@@ -240,42 +240,80 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-11-28T18:07:24Z",
-    "lastSuccessfulRun": "2026-11-28T18:07:24Z",
-    "lastUpdated": "2026-11-28T18:07:24Z",
-    "articlesAdded": 10,
+    "lastRun": "2026-11-28T23:53:40Z",
+    "lastSuccessfulRun": "2026-11-28T23:53:40Z",
+    "lastUpdated": "2026-11-28T23:53:40Z",
+    "articlesAdded": 8,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 23,
+    "duplicatesRemoved": 29,
     "failedSources": [],
     "newArticleIds": [
-      "847abf24a808df8d2b1a",
-      "3a10d3630e5ceef92da0",
-      "e1c6dc569bc950c67876",
-      "134537dc875a6b623370",
-      "65a5b302de741cf8b38e",
-      "d5569cf9d0d37e7b61bc",
-      "8d46d23e12639bb4fb80",
-      "01f904ca8248e2dea610",
-      "ea50a0b007673ada5c45",
-      "010081064a8f8f7ea1a0"
+      "f353de71125cf49c3107",
+      "a1415a5b01e16caefe1b",
+      "87be427f53c7cffd8fe7",
+      "671eea04e5d7f30eb0e8",
+      "5c32cef221972754c317",
+      "88b1b1c9ad961b3451b1",
+      "1758fba503d8f4b2f56c",
+      "bae7b164a257ac9fad8e"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 11,
+    "articlesRemoved": 2,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 234,
+    "totalArticles": 240,
     "categories": {
-      "World": 144,
+      "World": 149,
       "India": 20,
       "Technology": 7,
-      "Environment": 53,
+      "Environment": 54,
       "Disaster": 10
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "f353de71125cf49c3107",
+      "title": "Gingerbread World International Art Festival held in St. Petersburg, Russia - Xinhua",
+      "description": "Gingerbread World International Art Festival held in St. Petersburg, Russia Xinhua",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNm00TzV4ajVkanFoVmZpS3FyUGExa3VuYW5uRGVfUFhXUFZWSW45aHVLZEUxb2c4WUFfOHZacmdXQ0hkWTl3NWtxaXpiOUpxaU9mQkQtcXY4bnJfelFoYlY5S1N5LWg2LVpibjVVbDZ3d2RyRC10Z2lrOC1RRl9yVjV4dmRxQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNm00TzV4ajVkanFoVmZpS3FyUGExa3VuYW5uRGVfUFhXUFZWSW45aHVLZEUxb2c4WUFfOHZacmdXQ0hkWTl3NWtxaXpiOUpxaU9mQkQtcXY4bnJfelFoYlY5S1N5LWg2LVpibjVVbDZ3d2RyRC10Z2lrOC1RRl9yVjV4dmRxQQ?oc=5",
+      "source": "Xinhua",
+      "category": "World",
+      "publishedAt": "2026-11-28T23:18:58Z"
+    },
+    {
+      "id": "a1415a5b01e16caefe1b",
+      "title": "International courts play a role in divided world - The Star",
+      "description": "International courts play a role in divided world The Star",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbjQxTHFKOWtoeHQxR09JcXhveDh0TGcwZ2xyVG95Unp6MU16VnhnYmxNWDVJejNQRlhMR2dfRW9RenlJVk81VzFVQTJZRlJTeUxidDJPY3h2TDhWREpObzBSUFVqMVJ4bzVNWmI0cXE0MHgtaFgyeFlaSlhNZG9xd2tIdGkxanFpeXhxenBkUl9QZzFqMkUxcVZCNjBOREE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbjQxTHFKOWtoeHQxR09JcXhveDh0TGcwZ2xyVG95Unp6MU16VnhnYmxNWDVJejNQRlhMR2dfRW9RenlJVk81VzFVQTJZRlJTeUxidDJPY3h2TDhWREpObzBSUFVqMVJ4bzVNWmI0cXE0MHgtaFgyeFlaSlhNZG9xd2tIdGkxanFpeXhxenBkUl9QZzFqMkUxcVZCNjBOREE?oc=5",
+      "source": "The Star",
+      "category": "World",
+      "publishedAt": "2026-11-28T23:04:48Z"
+    },
+    {
+      "id": "87be427f53c7cffd8fe7",
+      "title": "Argentina’s bid to stop U.K. oil activity near Falklands rejected by international court - CTV News",
+      "description": "Argentina’s bid to stop U.K. oil activity near Falklands rejected by international court CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQlJ0U2tyWkhqWnRyUER1VjlBeUhVOERtU2RKUk42b1ZQdG02a0FhV2htbmlaT0I0MGFINDYyOEJLY2piT2RCTk9IRHhBRS1ZTFpfS1JQNDVxVWZKdDZqTUs1bWdJbDJVMVM3Q3NmZlNrNTFVVm9IZDFzbURLRXdMVWZlb0xnZnA4b21tT2w3N2Y1N2FxWDFTRktZNnlYS3F6MkV0MVduRnZyNTV1SDg0dEZRdEdwLWRpZWZvQnI3clQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQlJ0U2tyWkhqWnRyUER1VjlBeUhVOERtU2RKUk42b1ZQdG02a0FhV2htbmlaT0I0MGFINDYyOEJLY2piT2RCTk9IRHhBRS1ZTFpfS1JQNDVxVWZKdDZqTUs1bWdJbDJVMVM3Q3NmZlNrNTFVVm9IZDFzbURLRXdMVWZlb0xnZnA4b21tT2w3N2Y1N2FxWDFTRktZNnlYS3F6MkV0MVduRnZyNTV1SDg0dEZRdEdwLWRpZWZvQnI3clQ?oc=5",
+      "source": "CTV News",
+      "category": "World",
+      "publishedAt": "2026-11-28T22:51:11Z"
+    },
+    {
+      "id": "671eea04e5d7f30eb0e8",
+      "title": "Oceans and forests have absorbed roughly half our carbon emissions for decades, slowing climate change – but can they keep it up? - Japan Today",
+      "description": "Oceans and forests have absorbed roughly half our carbon emissions for decades, slowing climate change – but can they keep it up? Japan Today",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNNzNfVDgzUmxnekc3c3ZQQ0pmM18tdDIxekZUbWt2N1pjSmxXbFBkUnBZdFdmVGVMazVpOXdSa0o2OGxZUzRvdmVtQUJkMkhibTBTYzRoT1lmUnJxbDhEal9GcC1FZHdOMUtlQS1LQW50c1BBX3NMYVRsbjlIMmpfeERLb3NfN0FlSTZyYldTdmNaVS1OWEJVRUZfd2tuQi1NaHBCeHF0RFBZaUJfODJNWVU2dnIwR2xOMUxWbW5PSWx5bno1N3drbUU4cEp6bWRvTjdpUG5NTzlkOFI1U2xlTllvOTJEUUZDZWxNbTliRi16RjF6blNBQmY3Wmp2eGYwWlpnZW1yOGdSdTZiS0VZTjlUR3U3alk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNNzNfVDgzUmxnekc3c3ZQQ0pmM18tdDIxekZUbWt2N1pjSmxXbFBkUnBZdFdmVGVMazVpOXdSa0o2OGxZUzRvdmVtQUJkMkhibTBTYzRoT1lmUnJxbDhEal9GcC1FZHdOMUtlQS1LQW50c1BBX3NMYVRsbjlIMmpfeERLb3NfN0FlSTZyYldTdmNaVS1OWEJVRUZfd2tuQi1NaHBCeHF0RFBZaUJfODJNWVU2dnIwR2xOMUxWbW5PSWx5bno1N3drbUU4cEp6bWRvTjdpUG5NTzlkOFI1U2xlTllvOTJEUUZDZWxNbTliRi16RjF6blNBQmY3Wmp2eGYwWlpnZW1yOGdSdTZiS0VZTjlUR3U3alk?oc=5",
+      "source": "Japan Today",
+      "category": "Environment",
+      "publishedAt": "2026-11-28T20:05:00Z"
+    },
     {
       "id": "847abf24a808df8d2b1a",
       "title": "World Aquatics moving 2 World Cup events out of Canada over stance on Russia, Belarus in international sports - CBC",
@@ -284,7 +322,17 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTHhBcE40UndqdmpRNmdYZmIxa1hxZVZWSUUtOFNFZzM3Nl9hbm03bzhUZWtzZU5vdjZDbmQtdHNWazJsX3lrUGhydFhISDY2LU9xWUFrRkxWUnRVZXIwSFNpSm9nOXd5U2kwelZWSjFRZkxNWGtwOFpfNnJGVmdmUGpuVzhBS3RHZUtKck15UDlPdWdtT2tKaEdKZWN3cG5QM2hCZ3hXSnJKbzlvMGxyRmdaMA?oc=5",
       "source": "CBC",
       "category": "World",
-      "publishedAt": "2026-11-28T15:17:12Z"
+      "publishedAt": "2026-11-28T17:45:43Z"
+    },
+    {
+      "id": "5c32cef221972754c317",
+      "title": "The Santa Fe Opera’s Co-Commission ‘Of One Blood’ Wins 2026 International Opera Award For Best World Premiere - Los Alamos Daily Post",
+      "description": "The Santa Fe Opera’s Co-Commission ‘Of One Blood’ Wins 2026 International Opera Award For Best World Premiere Los Alamos Daily Post",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOS0xnQTB2UGNkczZNeWQ2UkxGamx3Y1pqcjZpMldSdDB0clZjOU9oUE9teGJjSlk5dy14MVpvdGMxRVlRRTEwNS02dlJBYmhMRzhRdmxXdlRlVm5aYUlGT0NRUUpwUDJscUsyX1FWVTQ2T0YwUHFCM0Z5Vk51cWppcUNjUGxLOXEzM1lhMkhfRTFBYnZzc3Z3QXdWZGFabVdHcWFmS3pSY1NlR3hORllJSkR2Zl80SF9lQmlsZHE4M3RQQ0RHSjdWbG90NUN0SWx3bnphMDVLdVVGMWYtT3JnaGo2ZmFNSE9vb3VFdWU5dWI4SkZ2d1lLQURXSGI4Z3pNb2c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOS0xnQTB2UGNkczZNeWQ2UkxGamx3Y1pqcjZpMldSdDB0clZjOU9oUE9teGJjSlk5dy14MVpvdGMxRVlRRTEwNS02dlJBYmhMRzhRdmxXdlRlVm5aYUlGT0NRUUpwUDJscUsyX1FWVTQ2T0YwUHFCM0Z5Vk51cWppcUNjUGxLOXEzM1lhMkhfRTFBYnZzc3Z3QXdWZGFabVdHcWFmS3pSY1NlR3hORllJSkR2Zl80SF9lQmlsZHE4M3RQQ0RHSjdWbG90NUN0SWx3bnphMDVLdVVGMWYtT3JnaGo2ZmFNSE9vb3VFdWU5dWI4SkZ2d1lLQURXSGI4Z3pNb2c?oc=5",
+      "source": "Los Alamos Daily Post",
+      "category": "World",
+      "publishedAt": "2026-11-28T16:47:00Z"
     },
     {
       "id": "3a10d3630e5ceef92da0",
@@ -307,6 +355,16 @@
       "publishedAt": "2026-11-28T14:14:00Z"
     },
     {
+      "id": "88b1b1c9ad961b3451b1",
+      "title": "One of Earth’s most essential resources has been overlooked by international law - Earth.com",
+      "description": "One of Earth’s most essential resources has been overlooked by international law Earth.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU2hrRS1GWGZnU25NVkgzVU83MXFBUURBZ0ljdEVQenJWRmpUaGtyUjdxbDJONUVnWUh2UEk2eVJaNXV1ZXlDT3BDSFdudDJwMmQ4T2N4bzBpZElaenNETXZnM08zRU5ub1V3dEtaLVFvdkdlT01kWlB2Z0J0OXFVa0FKRFVwVzFEY1B4OFZEMGtYN0Vja0hoRzU3NjN1eUxsWWJ6TXhRVU1xNDJhMlF0ZE9MZUo?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU2hrRS1GWGZnU25NVkgzVU83MXFBUURBZ0ljdEVQenJWRmpUaGtyUjdxbDJONUVnWUh2UEk2eVJaNXV1ZXlDT3BDSFdudDJwMmQ4T2N4bzBpZElaenNETXZnM08zRU5ub1V3dEtaLVFvdkdlT01kWlB2Z0J0OXFVa0FKRFVwVzFEY1B4OFZEMGtYN0Vja0hoRzU3NjN1eUxsWWJ6TXhRVU1xNDJhMlF0ZE9MZUo?oc=5",
+      "source": "Earth.com",
+      "category": "World",
+      "publishedAt": "2026-11-28T12:46:00Z"
+    },
+    {
       "id": "134537dc875a6b623370",
       "title": "Argentina's Bid to Stop UK Oil Activity Near Falklands Rejected by International Court - U.S. News & World Report",
       "description": "Argentina's Bid to Stop UK Oil Activity Near Falklands Rejected by International Court U.S. News & World Report",
@@ -317,6 +375,16 @@
       "publishedAt": "2026-11-28T12:23:00Z"
     },
     {
+      "id": "1758fba503d8f4b2f56c",
+      "title": "** 17th International Specialized Pre-Conference of 6th World Congress of Imam Reza (as)** - آستان نیوز",
+      "description": "** 17th International Specialized Pre-Conference of 6th World Congress of Imam Reza (as)** آستان نیوز",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd2JRelh2WFZ4ZGV1UXB6LVpSblhVUDRjdGs3NUxVajNScXVPTE91UE42MWZBQm5KcFdVU0F1czJqU3lObU5XSnlkQnU1b2U0dW9ub3RnZHFZSXB6NzNuTml2U3ZVMUhDNHhNc3pDZENmOHVHRHZmZlk4a2tCVHFZZm9NY0laLTZTYzU0LXlnOXVNbk1Hd2NHcXMxbFVVZ2E5T2otaVpPT2RvTS12X1RfVHFzMTh0MzJGZ1E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd2JRelh2WFZ4ZGV1UXB6LVpSblhVUDRjdGs3NUxVajNScXVPTE91UE42MWZBQm5KcFdVU0F1czJqU3lObU5XSnlkQnU1b2U0dW9ub3RnZHFZSXB6NzNuTml2U3ZVMUhDNHhNc3pDZENmOHVHRHZmZlk4a2tCVHFZZm9NY0laLTZTYzU0LXlnOXVNbk1Hd2NHcXMxbFVVZ2E5T2otaVpPT2RvTS12X1RfVHFzMTh0MzJGZ1E?oc=5",
+      "source": "آستان نیوز",
+      "category": "World",
+      "publishedAt": "2026-11-28T11:54:49Z"
+    },
+    {
       "id": "65a5b302de741cf8b38e",
       "title": "Türkiye’s foreign minister urges Muslim world to help shape emerging international order - Anadolu Ajansı",
       "description": "Türkiye’s foreign minister urges Muslim world to help shape emerging international order Anadolu Ajansı",
@@ -325,6 +393,16 @@
       "source": "Anadolu Ajansı",
       "category": "World",
       "publishedAt": "2026-11-28T11:45:45Z"
+    },
+    {
+      "id": "bae7b164a257ac9fad8e",
+      "title": "** 17th International Pre-Conference of 6th World Congress of Imam Reza (as) Commences** - آستان نیوز",
+      "description": "** 17th International Pre-Conference of 6th World Congress of Imam Reza (as) Commences** آستان نیوز",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3FJMTFMUURrVHJqTjNuVHhKUlQzdkQxcUZDM09wTllSYmZlZ2J3SUlDVU1BZ1dKSzJheFRaRXc2azNrN08zMk9WNU5ybDBOdVEtZ3o0ZXBSaVMxaGNfLVlmbXZzQ0JQMlFIRzQ2QzU4a1lNUXBIeHBBVE1Va3ZUYlBWdjdtRVl4QVF2MUJCZ3g0ZmpKd0xKYTU4Sm82QkZ6UGtwRVhOWWZlVUFjQ0Q5U001TlhPRlk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3FJMTFMUURrVHJqTjNuVHhKUlQzdkQxcUZDM09wTllSYmZlZ2J3SUlDVU1BZ1dKSzJheFRaRXc2azNrN08zMk9WNU5ybDBOdVEtZ3o0ZXBSaVMxaGNfLVlmbXZzQ0JQMlFIRzQ2QzU4a1lNUXBIeHBBVE1Va3ZUYlBWdjdtRVl4QVF2MUJCZ3g0ZmpKd0xKYTU4Sm82QkZ6UGtwRVhOWWZlVUFjQ0Q5U001TlhPRlk?oc=5",
+      "source": "آستان نیوز",
+      "category": "World",
+      "publishedAt": "2026-11-28T11:43:19Z"
     },
     {
       "id": "d5569cf9d0d37e7b61bc",
@@ -2595,28 +2673,8 @@
       "source": "Eurasia Review",
       "category": "Environment",
       "publishedAt": "2026-11-22T00:44:07Z"
-    },
-    {
-      "id": "b3c3847bea768cc50c51",
-      "title": "10,000 runners take part in Haifa’s first international marathon - World Israel News",
-      "description": "10,000 runners take part in Haifa’s first international marathon World Israel News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaVRCb1N1dEl5YVdlckFtY0p2anRWekFWdnVfVjFaS0l3R3RuVHU2cVZEYWxqM0dBTTVEUTJRRlRWLWRaYjRKbVJINE1yUl96QnM4YkFvelRPSGNDN0tQTF9iMXdBNVU3SVNJdy1zMFRIdUY2NENhektsdFZSSC0xSmVzLVI1Y3oyNDgtZ3BrWnM4Sl9sdHfSAZsBQVVfeXFMUGtsQmhlczluMzRVMDI1Y2pOb0ROaklOTjgtdVAxXzZ2Y0tkb0xFdEZBVTFZWUgwd2xnN0VhdjZlb2dCeW5sLUZZdGk0WjMxNDJKVDFteUVDUXJvS0trbDdNQVg3aGNJSjVmVk1jRG5VMnlwWE5Oa2ZBek5ScHhrYWhLSEw5ZzZBN0xkbDM0WEZOUzVqLWRiSmJvVGc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaVRCb1N1dEl5YVdlckFtY0p2anRWekFWdnVfVjFaS0l3R3RuVHU2cVZEYWxqM0dBTTVEUTJRRlRWLWRaYjRKbVJINE1yUl96QnM4YkFvelRPSGNDN0tQTF9iMXdBNVU3SVNJdy1zMFRIdUY2NENhektsdFZSSC0xSmVzLVI1Y3oyNDgtZ3BrWnM4Sl9sdHfSAZsBQVVfeXFMUGtsQmhlczluMzRVMDI1Y2pOb0ROaklOTjgtdVAxXzZ2Y0tkb0xFdEZBVTFZWUgwd2xnN0VhdjZlb2dCeW5sLUZZdGk0WjMxNDJKVDFteUVDUXJvS0trbDdNQVg3aGNJSjVmVk1jRG5VMnlwWE5Oa2ZBek5ScHhrYWhLSEw5ZzZBN0xkbDM0WEZOUzVqLWRiSmJvVGc?oc=5",
-      "source": "World Israel News",
-      "category": "World",
-      "publishedAt": "2026-11-21T21:33:32Z"
-    },
-    {
-      "id": "a2ccbf28ca69289022a0",
-      "title": "Fossil fuel dispute threatens to scupper climate deal - International - World - Ahram Online",
-      "description": "Fossil fuel dispute threatens to scupper climate deal - International - World Ahram Online",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVFFVQzRDSVVHZW5zdnNvVDFzd05DWWprNWNnSkpVVXNPd2RYTGVXdWVNa3d4d1hZeGJLNHBCd0lwSjl2VnMwblZYX2JHVmQ0QWFDMVVlc1BBMnVlUFVnVVAwUVY4YVZ4ZGZFdERKRUtVUk1HSUYzN2x0N1JjUHBpVk9uSkFTVGI0SEVLY05XSkdmazhXd2xhZUFLR2FxSHBvbV9HZzEtX1BQVlVRSE1QTVducFBnREF1VXFNMFFsNEJod0NMYUE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVFFVQzRDSVVHZW5zdnNvVDFzd05DWWprNWNnSkpVVXNPd2RYTGVXdWVNa3d4d1hZeGJLNHBCd0lwSjl2VnMwblZYX2JHVmQ0QWFDMVVlc1BBMnVlUFVnVVAwUVY4YVZ4ZGZFdERKRUtVUk1HSUYzN2x0N1JjUHBpVk9uSkFTVGI0SEVLY05XSkdmazhXd2xhZUFLR2FxSHBvbV9HZzEtX1BQVlVRSE1QTVducFBnREF1VXFNMFFsNEJod0NMYUE?oc=5",
-      "source": "Ahram Online",
-      "category": "World",
-      "publishedAt": "2026-11-21T18:50:48Z"
     }
   ],
-  "lastUpdated": "2026-11-28T18:07:24Z",
-  "updatedAt": "2026-11-28T18:07:24Z"
+  "lastUpdated": "2026-11-28T23:53:40Z",
+  "updatedAt": "2026-11-28T23:53:40Z"
 }
