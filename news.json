@@ -240,42 +240,142 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-11-28T09:58:00Z",
-    "lastSuccessfulRun": "2026-11-28T09:58:00Z",
-    "lastUpdated": "2026-11-28T09:58:00Z",
+    "lastRun": "2026-11-28T18:07:24Z",
+    "lastSuccessfulRun": "2026-11-28T18:07:24Z",
+    "lastUpdated": "2026-11-28T18:07:24Z",
     "articlesAdded": 10,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 22,
+    "duplicatesRemoved": 23,
     "failedSources": [],
     "newArticleIds": [
-      "27cccfeb5e7c302d80c6",
-      "c41de6259a19d3fdce73",
-      "8150d3d44610b3f427a2",
-      "c2345d885da6e07ccfbc",
-      "77fbb415697a51d61e19",
-      "030184b046a7ac18de80",
-      "17ba9f4f39151536e2e2",
-      "1040e0f80d0debebe89b",
-      "31983960b02a5c6966f8",
-      "b21607dadcd0df2716c1"
+      "847abf24a808df8d2b1a",
+      "3a10d3630e5ceef92da0",
+      "e1c6dc569bc950c67876",
+      "134537dc875a6b623370",
+      "65a5b302de741cf8b38e",
+      "d5569cf9d0d37e7b61bc",
+      "8d46d23e12639bb4fb80",
+      "01f904ca8248e2dea610",
+      "ea50a0b007673ada5c45",
+      "010081064a8f8f7ea1a0"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 10,
+    "articlesRemoved": 11,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 235,
+    "totalArticles": 234,
     "categories": {
-      "World": 141,
-      "India": 18,
+      "World": 144,
+      "India": 20,
       "Technology": 7,
-      "Environment": 58,
-      "Disaster": 11
+      "Environment": 53,
+      "Disaster": 10
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "847abf24a808df8d2b1a",
+      "title": "World Aquatics moving 2 World Cup events out of Canada over stance on Russia, Belarus in international sports - CBC",
+      "description": "World Aquatics moving 2 World Cup events out of Canada over stance on Russia, Belarus in international sports CBC",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTHhBcE40UndqdmpRNmdYZmIxa1hxZVZWSUUtOFNFZzM3Nl9hbm03bzhUZWtzZU5vdjZDbmQtdHNWazJsX3lrUGhydFhISDY2LU9xWUFrRkxWUnRVZXIwSFNpSm9nOXd5U2kwelZWSjFRZkxNWGtwOFpfNnJGVmdmUGpuVzhBS3RHZUtKck15UDlPdWdtT2tKaEdKZWN3cG5QM2hCZ3hXSnJKbzlvMGxyRmdaMA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTHhBcE40UndqdmpRNmdYZmIxa1hxZVZWSUUtOFNFZzM3Nl9hbm03bzhUZWtzZU5vdjZDbmQtdHNWazJsX3lrUGhydFhISDY2LU9xWUFrRkxWUnRVZXIwSFNpSm9nOXd5U2kwelZWSjFRZkxNWGtwOFpfNnJGVmdmUGpuVzhBS3RHZUtKck15UDlPdWdtT2tKaEdKZWN3cG5QM2hCZ3hXSnJKbzlvMGxyRmdaMA?oc=5",
+      "source": "CBC",
+      "category": "World",
+      "publishedAt": "2026-11-28T15:17:12Z"
+    },
+    {
+      "id": "3a10d3630e5ceef92da0",
+      "title": "Towards a Child Marriage Free World by 2030: The World Unites to Mark the First International Day for the Elimination of Child, Early and Forced Marriage - PR Newswire",
+      "description": "Towards a Child Marriage Free World by 2030: The World Unites to Mark the First International Day for the Elimination of Child, Early and Forced Marriage PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQeDFtR2NRNk5RY1lKdW5KczlRUDVfNndVZ0h0Mkh1aHRPcGFtcFBNRDFzZ0RhMW9TVWJLU1NPdm5LUGdPRlJIZk42T0tyZG1wb2tHUURkbm5pZU03ZUtUVVFqcTA0YnBwbkxYV3JMd1I4cW5FdWxobWxnMW8zUlppZGZLSUV1aVczNnp0TVlQbnpmYkxRMkRMbHp4LXVhcHBtRFF2X1VVNmEzVUhSNVdQcDJnSFoxQXFjWUhTdVdZYjVERS1tcUtXam5rYjFUUjQ3ZVJMNkdCZVhzbEhQS3hEYW8yRnNPTFdsZFNnbHg5bEpzaVNoRnZSOWhTM0UyUHFoUUVOX21uS2FFbDlUNEl1NXNEUlI5WTRSYUNORlpHbVVseXFHbWQza1NRdFhoZ25P?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQeDFtR2NRNk5RY1lKdW5KczlRUDVfNndVZ0h0Mkh1aHRPcGFtcFBNRDFzZ0RhMW9TVWJLU1NPdm5LUGdPRlJIZk42T0tyZG1wb2tHUURkbm5pZU03ZUtUVVFqcTA0YnBwbkxYV3JMd1I4cW5FdWxobWxnMW8zUlppZGZLSUV1aVczNnp0TVlQbnpmYkxRMkRMbHp4LXVhcHBtRFF2X1VVNmEzVUhSNVdQcDJnSFoxQXFjWUhTdVdZYjVERS1tcUtXam5rYjFUUjQ3ZVJMNkdCZVhzbEhQS3hEYW8yRnNPTFdsZFNnbHg5bEpzaVNoRnZSOWhTM0UyUHFoUUVOX21uS2FFbDlUNEl1NXNEUlI5WTRSYUNORlpHbVVseXFHbWQza1NRdFhoZ25P?oc=5",
+      "source": "PR Newswire",
+      "category": "World",
+      "publishedAt": "2026-11-28T14:43:00Z"
+    },
+    {
+      "id": "e1c6dc569bc950c67876",
+      "title": "Syed Modi India International 2026 badminton: Tanvi Sharma makes second BWF World Tour final of the year - Olympics",
+      "description": "Syed Modi India International 2026 badminton: Tanvi Sharma makes second BWF World Tour final of the year Olympics",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNVN1bUtJNUhDYzM2WVRxREZfZm1ndFJxdElUNlp5U1YzcHlaSFlJczZDMHVaemZ3NHEzUjg0LUxWYVZ6YnQtT29jTXNBTjNQOE9PYm00b0p0N3U3QTJrV3dzWV9yZncxRHZIOWxTTFdaTk1iTGpJMHNCbk00dDJNc25fY0tTNWdEQ0hQNVhaUUJqNjVSbzlmaVNvcFFZd2VidzBRN3J3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNVN1bUtJNUhDYzM2WVRxREZfZm1ndFJxdElUNlp5U1YzcHlaSFlJczZDMHVaemZ3NHEzUjg0LUxWYVZ6YnQtT29jTXNBTjNQOE9PYm00b0p0N3U3QTJrV3dzWV9yZncxRHZIOWxTTFdaTk1iTGpJMHNCbk00dDJNc25fY0tTNWdEQ0hQNVhaUUJqNjVSbzlmaVNvcFFZd2VidzBRN3J3?oc=5",
+      "source": "Olympics",
+      "category": "World",
+      "publishedAt": "2026-11-28T14:14:00Z"
+    },
+    {
+      "id": "134537dc875a6b623370",
+      "title": "Argentina's Bid to Stop UK Oil Activity Near Falklands Rejected by International Court - U.S. News & World Report",
+      "description": "Argentina's Bid to Stop UK Oil Activity Near Falklands Rejected by International Court U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTmRzY0hOVGgwdDBzY1VWWlJoSUFNcUt1djBQT2tac0pYMTI1S2dRWERXbDZWZk9ENlVfVVE3ckNwY2Ezbk1yQ3VjNWllX0txekVtR0s4MFNpREtGeVh6a0l3SzNQVUdwNWlDa1RVdDNrM2JzYnAxUHZESGNDcjNPVkFvWjIwampLM2JnRHdyeHhmX3JXdnNHTDZsRUV4a1drRk0xdnY5YUF2R09sUkRFaDJubXNPcm1ldkNfQXJYcTg1RXVBOXBTbmJHRWVVa0FKX3BKU3BB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTmRzY0hOVGgwdDBzY1VWWlJoSUFNcUt1djBQT2tac0pYMTI1S2dRWERXbDZWZk9ENlVfVVE3ckNwY2Ezbk1yQ3VjNWllX0txekVtR0s4MFNpREtGeVh6a0l3SzNQVUdwNWlDa1RVdDNrM2JzYnAxUHZESGNDcjNPVkFvWjIwampLM2JnRHdyeHhmX3JXdnNHTDZsRUV4a1drRk0xdnY5YUF2R09sUkRFaDJubXNPcm1ldkNfQXJYcTg1RXVBOXBTbmJHRWVVa0FKX3BKU3BB?oc=5",
+      "source": "U.S. News & World Report",
+      "category": "World",
+      "publishedAt": "2026-11-28T12:23:00Z"
+    },
+    {
+      "id": "65a5b302de741cf8b38e",
+      "title": "Türkiye’s foreign minister urges Muslim world to help shape emerging international order - Anadolu Ajansı",
+      "description": "Türkiye’s foreign minister urges Muslim world to help shape emerging international order Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbmU0M25YSWszUE90SXFoaHFyTS00QVJNZFNMVnZreWdObC1ZQVUyZWxabUNOVGx2ck1XbndyX1EyNk5JcmNFaWJ5amxNSkZwZnFoUzVuTDJXUjJ2UzhQcFZwbUFUYi1VOU9QcmY3ZEdJTl9RS3pyYzlFeGxXM29RMTZKdFpDYmE3eDBOT1J6WklJYzJJWENPTThLNDMtQVlYYXhINlZlejdYNjVnZ0V4VS1tM2pyRzFOY1FOUXFLTnd0a2sweDRMdA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbmU0M25YSWszUE90SXFoaHFyTS00QVJNZFNMVnZreWdObC1ZQVUyZWxabUNOVGx2ck1XbndyX1EyNk5JcmNFaWJ5amxNSkZwZnFoUzVuTDJXUjJ2UzhQcFZwbUFUYi1VOU9QcmY3ZEdJTl9RS3pyYzlFeGxXM29RMTZKdFpDYmE3eDBOT1J6WklJYzJJWENPTThLNDMtQVlYYXhINlZlejdYNjVnZ0V4VS1tM2pyRzFOY1FOUXFLTnd0a2sweDRMdA?oc=5",
+      "source": "Anadolu Ajansı",
+      "category": "World",
+      "publishedAt": "2026-11-28T11:45:45Z"
+    },
+    {
+      "id": "d5569cf9d0d37e7b61bc",
+      "title": "How is China exploring space together with the world? - Awani International",
+      "description": "How is China exploring space together with the world? Awani International",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQajFDWXBqMWZlcmo5U2NkMTZfNDNvdjVUTUtFQVFhbGpHdm1PVlp6VzBVeEhUc1ZyblhSVjFIWlNVY19rQ3h1bHNyY0lsVE1UZTFULU5Nd0NjS3dEOFRCanZGcEFSR3NYNzVlVzZfcEl0SFA4NFVTTk1iSmRVVmZaN1JQZk5EMnNfRGRlLS1faWJ6azUyRl9zUA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQajFDWXBqMWZlcmo5U2NkMTZfNDNvdjVUTUtFQVFhbGpHdm1PVlp6VzBVeEhUc1ZyblhSVjFIWlNVY19rQ3h1bHNyY0lsVE1UZTFULU5Nd0NjS3dEOFRCanZGcEFSR3NYNzVlVzZfcEl0SFA4NFVTTk1iSmRVVmZaN1JQZk5EMnNfRGRlLS1faWJ6azUyRl9zUA?oc=5",
+      "source": "Awani International",
+      "category": "World",
+      "publishedAt": "2026-11-28T11:30:19Z"
+    },
+    {
+      "id": "8d46d23e12639bb4fb80",
+      "title": "Home heroes dominate at Jumping International Saint-Lô - World of Showjumping",
+      "description": "Home heroes dominate at Jumping International Saint-Lô World of Showjumping",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGFZdFZ5QWRLUVRTS2RXVTQzeG5rTkhGb29uNjU1VnZtZXRIdEpZSkIxSHhmWkZxMmdKWXNFXzRsLXFJQzdtYjMzc1g4eDh1a0pGRDJCeEhEMDhrWElmcjRSYU5VYTF0M0ptQ1lKbVFXM1FEb0ZXUF9rMDBnd2NBMlhHM3pQMGhOMWxEaWNsM3ppVnJGSXMycnA2Z282MWpIZXQwcnV0VE5ucG5CeDZVXw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGFZdFZ5QWRLUVRTS2RXVTQzeG5rTkhGb29uNjU1VnZtZXRIdEpZSkIxSHhmWkZxMmdKWXNFXzRsLXFJQzdtYjMzc1g4eDh1a0pGRDJCeEhEMDhrWElmcjRSYU5VYTF0M0ptQ1lKbVFXM1FEb0ZXUF9rMDBnd2NBMlhHM3pQMGhOMWxEaWNsM3ppVnJGSXMycnA2Z282MWpIZXQwcnV0VE5ucG5CeDZVXw?oc=5",
+      "source": "World of Showjumping",
+      "category": "World",
+      "publishedAt": "2026-11-28T11:25:54Z"
+    },
+    {
+      "id": "01f904ca8248e2dea610",
+      "title": "A sister stuck in Riyadh, a family waiting in India: The human cost of Saudi flight ban - The Times of India",
+      "description": "A sister stuck in Riyadh, a family waiting in India: The human cost of Saudi flight ban The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWFFYQ3BaamNLVndCczFvLW5vZ0VnRGVYbWxJdGIyeWt3blhjQnFtc0MwYWp4bzdHdkk5WkhPcnNONUhJNDFpTEFkRmQwQTRKa01ZV1VoV1lGem94Uk5ITnJIUC15aFhGb1RBelZiVmtac1JrLU43NFd3ZkhBZHUzanl0VkVJUXkxb250Ymo4WnJ6eElld0plWnFOZVhpaG14Nm9ocHVJc2REWHBuX0FULUJrWHJUUHlSampNQm1WNDdOWkQ5VFFpWEtnZHZMSTV1MlJIeDA1clpWU3htcE1oMlUwMG45UFkxV0NWdjJVWngyRU1GM3lPYg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWFFYQ3BaamNLVndCczFvLW5vZ0VnRGVYbWxJdGIyeWt3blhjQnFtc0MwYWp4bzdHdkk5WkhPcnNONUhJNDFpTEFkRmQwQTRKa01ZV1VoV1lGem94Uk5ITnJIUC15aFhGb1RBelZiVmtac1JrLU43NFd3ZkhBZHUzanl0VkVJUXkxb250Ymo4WnJ6eElld0plWnFOZVhpaG14Nm9ocHVJc2REWHBuX0FULUJrWHJUUHlSampNQm1WNDdOWkQ5VFFpWEtnZHZMSTV1MlJIeDA1clpWU3htcE1oMlUwMG45UFkxV0NWdjJVWngyRU1GM3lPYg?oc=5",
+      "source": "The Times of India",
+      "category": "India",
+      "publishedAt": "2026-11-28T10:19:00Z"
+    },
+    {
+      "id": "ea50a0b007673ada5c45",
+      "title": "Cleaning India’s air: Why retrofitting old diesel trucks must be a year-round national priority - ET Government",
+      "description": "Cleaning India’s air: Why retrofitting old diesel trucks must be a year-round national priority ET Government",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPN3h3TXQzeHhzOGU1UEVjVTVQZGNnWXdPQVA1d0dsSjRpLTZUWjNMaHZhQTFYR29vVlRiR2ZnMWFXT2tHOFotXzNpdXpBc0VHSjE0SDlwa3pnWlpiVUdoRVkzYlp1THpnc3R0V2U4Y1RRejhxX1VtUmo5Q000a2I4TUNGOHRUUUJrYk9Fb2NWNlRpZkFBZnFfSWJySlIyUGVNbUJDal9xUmFrQXozSC01NW5pZ1laT3BGQ2UwUGRDSzZLMEdDaHQ0TWxFUUxERFpKTENrOWo2M2NMNlEtQm9lQk5HQzhKZTJlcXhvYU5sdjdBbUNoTXfSAfsBQVVfeXFMT0lzV01rUUd5cTNMTmN6WnpvT3BrMXpQaHoyZVdDYXFxUUdGTVBGOE9sQTlVTjlhMnppcDRvdFhPSE1pUk5DZDJlMG9ZZHBRRkJmQW1HbUd3dUdRLV9wdE5FLVNmOFZIWjhKTWhVbmR3NF9qVGVoSXppV0pGaTRUcUh5N3RNeDFrU2lRY3JrQ2xJNW13WWwxaVFISm9vZWhmWURTb1V2dEt5a25VRXczUDc5SHRmeHowa3pzZzFsU2dtVnRVcUhVbjBWS0EzUXdTYVVERHlZZU9oWHE5eEFic0ZEekdlbFdPM3g0Z3JFenNjaVFQa1Jqcm0wSXM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPN3h3TXQzeHhzOGU1UEVjVTVQZGNnWXdPQVA1d0dsSjRpLTZUWjNMaHZhQTFYR29vVlRiR2ZnMWFXT2tHOFotXzNpdXpBc0VHSjE0SDlwa3pnWlpiVUdoRVkzYlp1THpnc3R0V2U4Y1RRejhxX1VtUmo5Q000a2I4TUNGOHRUUUJrYk9Fb2NWNlRpZkFBZnFfSWJySlIyUGVNbUJDal9xUmFrQXozSC01NW5pZ1laT3BGQ2UwUGRDSzZLMEdDaHQ0TWxFUUxERFpKTENrOWo2M2NMNlEtQm9lQk5HQzhKZTJlcXhvYU5sdjdBbUNoTXfSAfsBQVVfeXFMT0lzV01rUUd5cTNMTmN6WnpvT3BrMXpQaHoyZVdDYXFxUUdGTVBGOE9sQTlVTjlhMnppcDRvdFhPSE1pUk5DZDJlMG9ZZHBRRkJmQW1HbUd3dUdRLV9wdE5FLVNmOFZIWjhKTWhVbmR3NF9qVGVoSXppV0pGaTRUcUh5N3RNeDFrU2lRY3JrQ2xJNW13WWwxaVFISm9vZWhmWURTb1V2dEt5a25VRXczUDc5SHRmeHowa3pzZzFsU2dtVnRVcUhVbjBWS0EzUXdTYVVERHlZZU9oWHE5eEFic0ZEekdlbFdPM3g0Z3JFenNjaVFQa1Jqcm0wSXM?oc=5",
+      "source": "ET Government",
+      "category": "India",
+      "publishedAt": "2026-11-28T09:28:44Z"
+    },
+    {
+      "id": "010081064a8f8f7ea1a0",
+      "title": "India key partner in shaping sustainable, secure world: Danish Foreign Minister - The Hawk",
+      "description": "India key partner in shaping sustainable, secure world: Danish Foreign Minister The Hawk",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNXFhYkdQbi1hYWpVZGo3RFhJR2pwV1d1bzU4amFtX2VTNlJ3TUdsNzR4aHBfXzFxV2kzTzlVRUVWY2MxNWoyRlp5SHlFc2VpZWRMVnAwck1wRlFjcjhUeGdMOW5YMmNVTlZNbDNWNnM1VFA0ZkhXMlNfbUJWWkFSaUJfSTQ1c0VnZTd1eE9MVjZOV2dIOWhJcE56TE40Y1ZfLWpDMlEyNGN2bEJ5UmJ1UEpQRmFLUGY2Y0llc05fLTZhSDBkOVlpWg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNXFhYkdQbi1hYWpVZGo3RFhJR2pwV1d1bzU4amFtX2VTNlJ3TUdsNzR4aHBfXzFxV2kzTzlVRUVWY2MxNWoyRlp5SHlFc2VpZWRMVnAwck1wRlFjcjhUeGdMOW5YMmNVTlZNbDNWNnM1VFA0ZkhXMlNfbUJWWkFSaUJfSTQ1c0VnZTd1eE9MVjZOV2dIOWhJcE56TE40Y1ZfLWpDMlEyNGN2bEJ5UmJ1UEpQRmFLUGY2Y0llc05fLTZhSDBkOVlpWg?oc=5",
+      "source": "The Hawk",
+      "category": "World",
+      "publishedAt": "2026-11-28T08:28:29Z"
+    },
     {
       "id": "27cccfeb5e7c302d80c6",
       "title": "Final spring deluge delivers storms and flood warnings - https://aapnews.aap.com.au/",
@@ -2515,118 +2615,8 @@
       "source": "Ahram Online",
       "category": "World",
       "publishedAt": "2026-11-21T18:50:48Z"
-    },
-    {
-      "id": "c2adefa39b6597a96100",
-      "title": "Climate talks in overtime as nations wrestle with response to worsening global warming - PBS",
-      "description": "Climate talks in overtime as nations wrestle with response to worsening global warming PBS",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUjhYT25tdl9LV2FTMGtCVVhPam0xVVk5X1RsaXRudjgwb0tFRW12SzM1YnhSOWVSU2FXN1hodXNaQllmbkFYcUh6X1ZZMXpsMjQ3TFBDZ3NybFk4ZDF3NTdKMVBqZVRqRnFNU2lNSFBxbzRtVnpTVGpHRUY0MG55cHZGQ3lrZHFENFYybTE2bmJMckhWcGwwbkZkTFNzdWNLY2pZRVFEWkVidFYwZExOUkM1bkp4Y3RGY3hHUjB30gHDAUFVX3lxTE1zSWdkbkRQekZnbFNiZjg0X0lmUGZaM1d1ejgtUTNVMk9PNEtUM0lFOEJQVFFWRkpfR1E4X3ZQRkdzbklxeXc3clphUnlENjdaMTllSkJKOF9ESHdsZVptdFFIZ1FIbVl1eHRzZVpqNHJXWWEtNWh1Y3pWb3M5WGt6TG83OFN4cTBLbjc4OXlVamtqcm1QQWpXY0hRQVBGZllEMlpyNTQyMmxRTmYzeHdCd1lvcGJQYnozaHNOT01iWlJyQQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUjhYT25tdl9LV2FTMGtCVVhPam0xVVk5X1RsaXRudjgwb0tFRW12SzM1YnhSOWVSU2FXN1hodXNaQllmbkFYcUh6X1ZZMXpsMjQ3TFBDZ3NybFk4ZDF3NTdKMVBqZVRqRnFNU2lNSFBxbzRtVnpTVGpHRUY0MG55cHZGQ3lrZHFENFYybTE2bmJMckhWcGwwbkZkTFNzdWNLY2pZRVFEWkVidFYwZExOUkM1bkp4Y3RGY3hHUjB30gHDAUFVX3lxTE1zSWdkbkRQekZnbFNiZjg0X0lmUGZaM1d1ejgtUTNVMk9PNEtUM0lFOEJQVFFWRkpfR1E4X3ZQRkdzbklxeXc3clphUnlENjdaMTllSkJKOF9ESHdsZVptdFFIZ1FIbVl1eHRzZVpqNHJXWWEtNWh1Y3pWb3M5WGt6TG83OFN4cTBLbjc4OXlVamtqcm1QQWpXY0hRQVBGZllEMlpyNTQyMmxRTmYzeHdCd1lvcGJQYnozaHNOT01iWlJyQQ?oc=5",
-      "source": "PBS",
-      "category": "Environment",
-      "publishedAt": "2026-11-21T17:03:39Z"
-    },
-    {
-      "id": "d1dc9bd26ec9c71e08e6",
-      "title": "Weekend weather: SA braces for severe thunderstorms, flooding and damaging winds as Orange Level 5 warning issued - IOL",
-      "description": "Weekend weather: SA braces for severe thunderstorms, flooding and damaging winds as Orange Level 5 warning issued IOL",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNnJoTE9jS1FsSHlObEdLMlBFZGlLOXczQU93T2ZqMWxWMEM3cGdHS1BXMkZRdGtDRHBzMlFRR3JMRk5uSWNkNG0tRkw3SkVOMjdVdW5rcl8zUUhZUWJWVXZ2aVg5bVhCTHctbTBDb2t4cHU3bG5abUhtdjN6Ymx6Sk9oWnRFS3E2Z1RDcHJOcWNkT213d0czcERTOTBMTFhKcXJJck5kbVBfaENtekxHSGlMOTliaDVDU1prUXNRWDJFMHBuMDZsRm10YzNjUE1VcDZFdFFiMUJoRk1XUnRZNUgtdFlqamczZGc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNnJoTE9jS1FsSHlObEdLMlBFZGlLOXczQU93T2ZqMWxWMEM3cGdHS1BXMkZRdGtDRHBzMlFRR3JMRk5uSWNkNG0tRkw3SkVOMjdVdW5rcl8zUUhZUWJWVXZ2aVg5bVhCTHctbTBDb2t4cHU3bG5abUhtdjN6Ymx6Sk9oWnRFS3E2Z1RDcHJOcWNkT213d0czcERTOTBMTFhKcXJJck5kbVBfaENtekxHSGlMOTliaDVDU1prUXNRWDJFMHBuMDZsRm10YzNjUE1VcDZFdFFiMUJoRk1XUnRZNUgtdFlqamczZGc?oc=5",
-      "source": "IOL",
-      "category": "Disaster",
-      "publishedAt": "2026-11-21T14:42:07Z"
-    },
-    {
-      "id": "3aab466451b4adc34ca4",
-      "title": "Ghanaian cyclist takes climate campaign to COP31, calls for youth-led environmental action - MyJoyOnline",
-      "description": "Ghanaian cyclist takes climate campaign to COP31, calls for youth-led environmental action MyJoyOnline",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVW5WOXFYQ0EyaGtpWXdzbWduY3ZReTFNNndlQVB5Z1RTMnNiaVU0TGw4YWhjeVNwTHcxcm9YbnJ5dzFndGtod0s4MHNydGdmd2xvcU5sSWp3N0p3cjUtdkZEQ05aa08ySE1talc4aDRmeHdrR3hwTHg5UmFEX2p0Ql9wSzE3YU5nZ3NScFFVN2N3TkJqV0wyTnF1dmZKbVAwUzA2WmFhNHc0ZHlKcTRfNkc0VW9LblpJRVE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVW5WOXFYQ0EyaGtpWXdzbWduY3ZReTFNNndlQVB5Z1RTMnNiaVU0TGw4YWhjeVNwTHcxcm9YbnJ5dzFndGtod0s4MHNydGdmd2xvcU5sSWp3N0p3cjUtdkZEQ05aa08ySE1talc4aDRmeHdrR3hwTHg5UmFEX2p0Ql9wSzE3YU5nZ3NScFFVN2N3TkJqV0wyTnF1dmZKbVAwUzA2WmFhNHc0ZHlKcTRfNkc0VW9LblpJRVE?oc=5",
-      "source": "MyJoyOnline",
-      "category": "Environment",
-      "publishedAt": "2026-11-21T14:40:53Z"
-    },
-    {
-      "id": "a60d19ddf3c4e623ba56",
-      "title": "ASRA Q. NOMANI: Communist, hard-left groups mount global youth strike to bring 'socialist revolution' - Fox News",
-      "description": "ASRA Q. NOMANI: Communist, hard-left groups mount global youth strike to bring 'socialist revolution' Fox News",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZzk4aEs3clczMGRDVmxBVjUyRFpTY2dySnVQTTR0SDFJY3FvVFFoWmpGa0FueHVaczN5RG16NXQxSEp6NVB2Uk9zVGFidGpqRFhxS2Z1VkM0WWJTQTl1R2Yxc0lQZ054c0dzbzV4YkpVYjU1Uk4wNE5jRW5yWVBTS3Rpak1Kb2VQNXItOFBkMDQ2LXpTbU92N01paFFVTEh4X1V4LXNybHpQNGlTMVlwOXFjcmxQaVNCU3EzbF9ROGxuR1Q4NE5zWmV1a9IB0AFBVV95cUxOX04wWk1PbmRwNk5Id013THBJUllLN0JmdlV2RllvUUZELXpuR0s2VU9jYTRIcFdnUzRIU2xmREppUjV6NUw0cG9BQVFmUkhpWDc2NU1GMzZvSUQ5bEQwRUlfbjNjLTZkajJ5Z183VVZ4QTBHTFRmUWdWZVR0Ukg3aVA3SVNnWFZyenkwYXhDR1pNN21mR2oxTnVtOXdQRVNDZWEtZ0xkLWlRVldkaWZSQ1FKV3BGaHpDNVFTc3Y0UXZ2dTMzT3ZCWWd0cFRCV3VZ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZzk4aEs3clczMGRDVmxBVjUyRFpTY2dySnVQTTR0SDFJY3FvVFFoWmpGa0FueHVaczN5RG16NXQxSEp6NVB2Uk9zVGFidGpqRFhxS2Z1VkM0WWJTQTl1R2Yxc0lQZ054c0dzbzV4YkpVYjU1Uk4wNE5jRW5yWVBTS3Rpak1Kb2VQNXItOFBkMDQ2LXpTbU92N01paFFVTEh4X1V4LXNybHpQNGlTMVlwOXFjcmxQaVNCU3EzbF9ROGxuR1Q4NE5zWmV1a9IB0AFBVV95cUxOX04wWk1PbmRwNk5Id013THBJUllLN0JmdlV2RllvUUZELXpuR0s2VU9jYTRIcFdnUzRIU2xmREppUjV6NUw0cG9BQVFmUkhpWDc2NU1GMzZvSUQ5bEQwRUlfbjNjLTZkajJ5Z183VVZ4QTBHTFRmUWdWZVR0Ukg3aVA3SVNnWFZyenkwYXhDR1pNN21mR2oxTnVtOXdQRVNDZWEtZ0xkLWlRVldkaWZSQ1FKV3BGaHpDNVFTc3Y0UXZ2dTMzT3ZCWWd0cFRCV3VZ?oc=5",
-      "source": "Fox News",
-      "category": "World",
-      "publishedAt": "2026-11-21T13:33:39Z"
-    },
-    {
-      "id": "e21aecf5f33d6d6a3141",
-      "title": "World leaders congratulate President Aoun on Lebanon's 83rd Independence Day - LBCI Lebanon",
-      "description": "World leaders congratulate President Aoun on Lebanon's 83rd Independence Day LBCI Lebanon",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORmkzeFkyTlVWcW9PSXpxM0I2cmZLQTB2NW4zWjRsV1lkVnZjSkxLbDR2cXFQNlVfVEVLU3dhSzRXemVWb21qcHNsME4wZGhSTGRlSlJiZzRaZGYtZXdlUDNUUzdza3hDZ1drMFN0NHVZbVpSZ2lBekx6R3hzM2N6VmRwRU9pQzdzcVl1Nnl4N05WNjNWRDZ6Q2hQQTVBY2pEeWZadDVlejFNN2Z4bjZKSVdfSm9DNnlUZjBMQl9BMA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORmkzeFkyTlVWcW9PSXpxM0I2cmZLQTB2NW4zWjRsV1lkVnZjSkxLbDR2cXFQNlVfVEVLU3dhSzRXemVWb21qcHNsME4wZGhSTGRlSlJiZzRaZGYtZXdlUDNUUzdza3hDZ1drMFN0NHVZbVpSZ2lBekx6R3hzM2N6VmRwRU9pQzdzcVl1Nnl4N05WNjNWRDZ6Q2hQQTVBY2pEeWZadDVlejFNN2Z4bjZKSVdfSm9DNnlUZjBMQl9BMA?oc=5",
-      "source": "LBCI Lebanon",
-      "category": "World",
-      "publishedAt": "2026-11-21T12:52:57Z"
-    },
-    {
-      "id": "f7a029a7a535fa500da2",
-      "title": "World Cup 2026 – LYL International : results - Kartcom",
-      "description": "World Cup 2026 – LYL International : results Kartcom",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkNURKdDJQbDk0YktaWWt3RlI0aXNrSTFuS1h0b2tydktpc1lMZmdEbl9mSG1qUnlUTnBuSFZpbXU5S2thS09XMjVtMXhIS3NOcnBxVlJzLTU1TVZDcy1TelBMbjFtZEQ2YlVsYlZMc19ZZXRWTF9DT1d1RQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkNURKdDJQbDk0YktaWWt3RlI0aXNrSTFuS1h0b2tydktpc1lMZmdEbl9mSG1qUnlUTnBuSFZpbXU5S2thS09XMjVtMXhIS3NOcnBxVlJzLTU1TVZDcy1TelBMbjFtZEQ2YlVsYlZMc19ZZXRWTF9DT1d1RQ?oc=5",
-      "source": "Kartcom",
-      "category": "World",
-      "publishedAt": "2026-11-21T12:33:23Z"
-    },
-    {
-      "id": "839dea9a9801e9a5f4b9",
-      "title": "Geography, violence, distrust hitting DR Congo Ebola fight: Handicap International - Africa - World - Ahram Online",
-      "description": "Geography, violence, distrust hitting DR Congo Ebola fight: Handicap International - Africa - World Ahram Online",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWnBBWEZ4TUlMd3FTakVLeS1wRVJqbkMzYjJWNDJUZmZIcjh0dEFWVFVEMkNIeXk0NnNvUG1OV0FncHhiWVNWQkt3WEw5eFRLbDV1WU9xVlRUQ052U1hxWXNIdXhhakFGckJEa0xiclhHMVFRUjBFSTNjWFZNZ3VMM2RuQms5WTVPUm5oNFZiam1HXzdDazU2aE9zUlF6TVJ3OHAtaVhLR3dCRFN0dWZHc1puUExOX3RJcjBuSDZB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWnBBWEZ4TUlMd3FTakVLeS1wRVJqbkMzYjJWNDJUZmZIcjh0dEFWVFVEMkNIeXk0NnNvUG1OV0FncHhiWVNWQkt3WEw5eFRLbDV1WU9xVlRUQ052U1hxWXNIdXhhakFGckJEa0xiclhHMVFRUjBFSTNjWFZNZ3VMM2RuQms5WTVPUm5oNFZiam1HXzdDazU2aE9zUlF6TVJ3OHAtaVhLR3dCRFN0dWZHc1puUExOX3RJcjBuSDZB?oc=5",
-      "source": "Ahram Online",
-      "category": "World",
-      "publishedAt": "2026-11-21T11:37:09Z"
-    },
-    {
-      "id": "56e1ded0577b14a58799",
-      "title": "Is Climate Change a Threat Multiplier? R2P and Environmental Disasters - E-International Relations",
-      "description": "Is Climate Change a Threat Multiplier? R2P and Environmental Disasters E-International Relations",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51S2czYllLeWhGZkhSMzlUMXd2R0ZpLWt3U1pYeEJuQmVJaW5BelVHQ2xaaXVfT0tlWkEwamV3T3RmLTA5ZTI5Y1dKZzlUUGZod1ZuS25Uc2xTVTBDNHRheTNzSDFUUUxZSUNZWA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51S2czYllLeWhGZkhSMzlUMXd2R0ZpLWt3U1pYeEJuQmVJaW5BelVHQ2xaaXVfT0tlWkEwamV3T3RmLTA5ZTI5Y1dKZzlUUGZod1ZuS25Uc2xTVTBDNHRheTNzSDFUUUxZSUNZWA?oc=5",
-      "source": "E-International Relations",
-      "category": "Environment",
-      "publishedAt": "2026-11-21T11:10:43Z"
-    },
-    {
-      "id": "45fc1c04744c6d2b9411",
-      "title": "3 Southeast Asian streets among world's coolest: Time Out - VnExpress International",
-      "description": "3 Southeast Asian streets among world's coolest: Time Out VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYnpVa1daUWlnTVN4UXUxZF9iS3BhNTRaanR4WVVuaWFJVUV6NUxldHA5QUZEUTQ0cm11d3EyNXJUaDREUTljejlpWTBxc0JfRFVyV1JVakpWdXd5d2QxQUVvVDlEUEVXYnBRMFBVSmxtWGNtYnBwVHRBNHp3SFdLSWZSRWhhZEtoYU5KakdVTFM0b2dBbzlQYmtqemp0WVFEYXFqMDB5ckUzNDJhYUVFRkxn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYnpVa1daUWlnTVN4UXUxZF9iS3BhNTRaanR4WVVuaWFJVUV6NUxldHA5QUZEUTQ0cm11d3EyNXJUaDREUTljejlpWTBxc0JfRFVyV1JVakpWdXd5d2QxQUVvVDlEUEVXYnBRMFBVSmxtWGNtYnBwVHRBNHp3SFdLSWZSRWhhZEtoYU5KakdVTFM0b2dBbzlQYmtqemp0WVFEYXFqMDB5ckUzNDJhYUVFRkxn?oc=5",
-      "source": "VnExpress International",
-      "category": "World",
-      "publishedAt": "2026-11-21T11:00:00Z"
-    },
-    {
-      "id": "daacd527b22a0e145745",
-      "title": "All Eyes on Lake Ontario: Renaming efforts draw new attention to lake’s environmental challenges - Great Lakes Echo",
-      "description": "All Eyes on Lake Ontario: Renaming efforts draw new attention to lake’s environmental challenges Great Lakes Echo",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVFBNei1ka240NlBxVDgzMWIyeUNYNkdpcldJS1FNQTlYTDlJdjU1U2pVaTRuTDB2VWc3MjlybkxtZUxBTGpFNUgyOWdxaE5TN1R2bUxSZThHc2d6MnZtUDZZeEtEeXR1b2NZYTJKRWxpWTB2S2RvbFF0VlU3eE94YnFrZVIxTlhCTW9MNDR0aWFrc3pEWTlKZjlBQ1g4bko4S3pmUnVJbU1LUGxERmpua2pCLTZhUmNmLVJMQlV3T3BjZE1QbFh0R00wNThodw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVFBNei1ka240NlBxVDgzMWIyeUNYNkdpcldJS1FNQTlYTDlJdjU1U2pVaTRuTDB2VWc3MjlybkxtZUxBTGpFNUgyOWdxaE5TN1R2bUxSZThHc2d6MnZtUDZZeEtEeXR1b2NZYTJKRWxpWTB2S2RvbFF0VlU3eE94YnFrZVIxTlhCTW9MNDR0aWFrc3pEWTlKZjlBQ1g4bko4S3pmUnVJbU1LUGxERmpua2pCLTZhUmNmLVJMQlV3T3BjZE1QbFh0R00wNThodw?oc=5",
-      "source": "Great Lakes Echo",
-      "category": "Environment",
-      "publishedAt": "2026-11-21T10:54:00Z"
-    },
-    {
-      "id": "40bd91d7afe500562235",
-      "title": "Chemicals and pollution action - UNEP - UN Environment Programme",
-      "description": "Chemicals and pollution action UNEP - UN Environment Programme",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GQ0RyOUNoYVRzR05pUmwzR05yU0J6emdFQjg0d0tOMUNfSGl2MDQ4RXYtOHgtdnV3SG9JWG9qVXdZRXJKWHhKZk9uMUVXaTJZUmhGWXhjNC1sSjhSSkVFZm5RS3dUQ3FzUEJiRWxpOUhOakU?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GQ0RyOUNoYVRzR05pUmwzR05yU0J6emdFQjg0d0tOMUNfSGl2MDQ4RXYtOHgtdnV3SG9JWG9qVXdZRXJKWHhKZk9uMUVXaTJZUmhGWXhjNC1sSjhSSkVFZm5RS3dUQ3FzUEJiRWxpOUhOakU?oc=5",
-      "source": "UNEP - UN Environment Programme",
-      "category": "Environment",
-      "publishedAt": "2026-11-21T10:41:36Z"
     }
   ],
-  "lastUpdated": "2026-11-28T09:58:00Z",
-  "updatedAt": "2026-11-28T09:58:00Z"
+  "lastUpdated": "2026-11-28T18:07:24Z",
+  "updatedAt": "2026-11-28T18:07:24Z"
 }
