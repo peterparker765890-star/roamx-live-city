@@ -240,40 +240,61 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-11-28T23:53:40Z",
-    "lastSuccessfulRun": "2026-11-28T23:53:40Z",
-    "lastUpdated": "2026-11-28T23:53:40Z",
-    "articlesAdded": 8,
+    "lastRun": "2026-11-29T06:28:54Z",
+    "lastSuccessfulRun": "2026-11-29T06:28:54Z",
+    "lastUpdated": "2026-11-29T06:28:54Z",
+    "articlesAdded": 9,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 29,
+    "duplicatesRemoved": 25,
     "failedSources": [],
     "newArticleIds": [
-      "f353de71125cf49c3107",
-      "a1415a5b01e16caefe1b",
-      "87be427f53c7cffd8fe7",
-      "671eea04e5d7f30eb0e8",
-      "5c32cef221972754c317",
-      "88b1b1c9ad961b3451b1",
-      "1758fba503d8f4b2f56c",
-      "bae7b164a257ac9fad8e"
+      "947b05273357875acaef",
+      "c90fb811cbb3029bfdba",
+      "e3638962867166843901",
+      "efad75ada3b23f263d83",
+      "47f5727cbb7091e1143e",
+      "cc8aacf2efd38e2c3588",
+      "c44e1e4b6951c508e6a7",
+      "c0df818bde2f881a3628",
+      "67fe828cd7fda41aca62"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 2,
+    "articlesRemoved": 8,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 240,
+    "totalArticles": 241,
     "categories": {
-      "World": 149,
+      "World": 152,
       "India": 20,
       "Technology": 7,
-      "Environment": 54,
-      "Disaster": 10
+      "Environment": 51,
+      "Disaster": 11
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "947b05273357875acaef",
+      "title": "Rodrigo Duterte Trial: Former Philippine President faces ICC charges over drug war killings, could face li - The Economic Times",
+      "description": "Rodrigo Duterte Trial: Former Philippine President faces ICC charges over drug war killings, could face li The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQRmR0N2U0emdlUWpwVFZQOGd4S2w0ajJ5VVQ0NDFDU25DVFdBdnhfUEVTSUZOLU5KVl9CVmlGNlJFaDBqVFJVVmM3NHJYdEROQkdiUzF3SXFxZXplS3k1dUxYb3BadnRkVjE5YzIyOGVzQ1VyMzVaTHBnb2dZN0swNjFTZEJHeGFwdzJQTjRpUHB1M01LT3V2dkpaVElQUHgyN2FzUHA4U1FHWUVpaGlWWmRXR1JZMmxlWVVoYy11enpOWjNoLUFtNlNSbWw5SDEybDRtZ0RISHE2Z3hFNkJ5eFZFUjNKakhjR1NveGxmR0R5OVRtdGxrdWtrUmY2b0xQV0MtdFNxSTBxYWluWjkzelYzZTlkSU02NldnSm4zLVF6bXdCOF9KeHRpa9IBsAJBVV95cUxNcVRMaEY0RExLN0hMZGtQc1RzcDQwU0pndlprb05vbXdWS19UOWpKUE9LdGpoMFhqdGxqdHpOWWRmZ05NOHIxOGRoRjRteEIwRkxsTWpla1BrNTlzMVFJNi1CSWxHZEJqZm5PVFg5Wk9YOWNiWnE1WEJDZjY3ZjBJUW1DZHR1WU9iQkc2MmszREFBd0E3dE43emNEaXNXcmREZVlNRHRxLXFjVnRObk5WTW1ROGJfT293Z0lHcGhhNTlJVHZ3eXVJYkpzT2Q3ZWVhZU5YVTh3MGk5VTFUcWotNUdtRzFBdW5NNmhVQnNheExHT1hDZXlURkRBdl9QckhYQ29wbWRSNGtMNjRzM21ma2hxUGFCTGU2cmpaczJuWEd0ZUpJb1BaTmMyV2sxR2o4?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQRmR0N2U0emdlUWpwVFZQOGd4S2w0ajJ5VVQ0NDFDU25DVFdBdnhfUEVTSUZOLU5KVl9CVmlGNlJFaDBqVFJVVmM3NHJYdEROQkdiUzF3SXFxZXplS3k1dUxYb3BadnRkVjE5YzIyOGVzQ1VyMzVaTHBnb2dZN0swNjFTZEJHeGFwdzJQTjRpUHB1M01LT3V2dkpaVElQUHgyN2FzUHA4U1FHWUVpaGlWWmRXR1JZMmxlWVVoYy11enpOWjNoLUFtNlNSbWw5SDEybDRtZ0RISHE2Z3hFNkJ5eFZFUjNKakhjR1NveGxmR0R5OVRtdGxrdWtrUmY2b0xQV0MtdFNxSTBxYWluWjkzelYzZTlkSU02NldnSm4zLVF6bXdCOF9KeHRpa9IBsAJBVV95cUxNcVRMaEY0RExLN0hMZGtQc1RzcDQwU0pndlprb05vbXdWS19UOWpKUE9LdGpoMFhqdGxqdHpOWWRmZ05NOHIxOGRoRjRteEIwRkxsTWpla1BrNTlzMVFJNi1CSWxHZEJqZm5PVFg5Wk9YOWNiWnE1WEJDZjY3ZjBJUW1DZHR1WU9iQkc2MmszREFBd0E3dE43emNEaXNXcmREZVlNRHRxLXFjVnRObk5WTW1ROGJfT293Z0lHcGhhNTlJVHZ3eXVJYkpzT2Q3ZWVhZU5YVTh3MGk5VTFUcWotNUdtRzFBdW5NNmhVQnNheExHT1hDZXlURkRBdl9QckhYQ29wbWRSNGtMNjRzM21ma2hxUGFCTGU2cmpaczJuWEd0ZUpJb1BaTmMyV2sxR2o4?oc=5",
+      "source": "The Economic Times",
+      "category": "World",
+      "publishedAt": "2026-11-29T04:21:25Z"
+    },
+    {
+      "id": "c90fb811cbb3029bfdba",
+      "title": "International & World News – 29 November 2026 - Saachi Baat",
+      "description": "International & World News – 29 November 2026 Saachi Baat",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUVN4MjhGbjlFdTRXX19ZM1hvb0RRY2VZdGduQnM3dzFvcnUyZlZzTUVQX1dqQjNKQmVQUlJjYlJMXzN3RkpLXzkzZE9BX3hIM3RrVkZ0VzZMU3c0dWpURlI1bW40dkktckhWdjR1OG5OMWdURmd0RFFEc2VpUEFMcTRxNGVsS2tQVUNwOQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUVN4MjhGbjlFdTRXX19ZM1hvb0RRY2VZdGduQnM3dzFvcnUyZlZzTUVQX1dqQjNKQmVQUlJjYlJMXzN3RkpLXzkzZE9BX3hIM3RrVkZ0VzZMU3c0dWpURlI1bW40dkktckhWdjR1OG5OMWdURmd0RFFEc2VpUEFMcTRxNGVsS2tQVUNwOQ?oc=5",
+      "source": "Saachi Baat",
+      "category": "World",
+      "publishedAt": "2026-11-29T02:00:28Z"
+    },
     {
       "id": "f353de71125cf49c3107",
       "title": "Gingerbread World International Art Festival held in St. Petersburg, Russia - Xinhua",
@@ -292,7 +313,7 @@
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbjQxTHFKOWtoeHQxR09JcXhveDh0TGcwZ2xyVG95Unp6MU16VnhnYmxNWDVJejNQRlhMR2dfRW9RenlJVk81VzFVQTJZRlJTeUxidDJPY3h2TDhWREpObzBSUFVqMVJ4bzVNWmI0cXE0MHgtaFgyeFlaSlhNZG9xd2tIdGkxanFpeXhxenBkUl9QZzFqMkUxcVZCNjBOREE?oc=5",
       "source": "The Star",
       "category": "World",
-      "publishedAt": "2026-11-28T23:04:48Z"
+      "publishedAt": "2026-11-28T23:05:35Z"
     },
     {
       "id": "87be427f53c7cffd8fe7",
@@ -305,6 +326,26 @@
       "publishedAt": "2026-11-28T22:51:11Z"
     },
     {
+      "id": "e3638962867166843901",
+      "title": "Argentina's bid to stop UK oil activity near Falklands rejected by international court | Hindustan Times - Hindustan Times",
+      "description": "Argentina's bid to stop UK oil activity near Falklands rejected by international court | Hindustan Times Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTGtWMHljbVhoU3lzSkFQa0JqOV9DZ2JFNE1KNGNMWktkVHhzMWEzTExPcHpTRjZsQTRtU0ZMWFBUeUJ1dXBLVEVlWUJkRU4yRm5hN3JPUm1yMnhxUUtReWI1VEN0TkVGU2F3Qmdld2pwcW9Kek54dkNzWUptWmthMHl1cWFNTlVXVUlCRHFpeUdqWXB1N0dkaTlYTlRrS09yVENUc2taelplOUMtWG4yOHRONXdYWU5RNDQxNkVsanUzZkduT2VVUVctX1BIUC1ONE5MODlLUVhITWhxclBSUnlib0U3Mlh2Z2V3UdIB8gFBVV95cUxOLXNkNHlQdHRWc0p3U3FsRUR4NDNqUVUyTUxjOTFOcS1lMVlOOGtBcVBud0hjWEpIdF9jZmhhaEZFVEdwSmlKdFNDR1lMbHExWWlybEx4N3J5LUpJajZPQy1wVHo3aS1GamJ1SHFiUjVYanZBRk94YzMwakFLdEMyOUJoM09sVW5qQ1FxYkozOWtrb0RuaS1faG9LdHR0SWNLbjFZVzROUW5oejVsUkt2djZkYmdyM0w4WHlUc3RDWnJYek5LUkdSbm1FWTh3bW01Zm1wZDlQcXVkZnBweUd6YTBuODhIcWJNSmMySE1SaEloQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTGtWMHljbVhoU3lzSkFQa0JqOV9DZ2JFNE1KNGNMWktkVHhzMWEzTExPcHpTRjZsQTRtU0ZMWFBUeUJ1dXBLVEVlWUJkRU4yRm5hN3JPUm1yMnhxUUtReWI1VEN0TkVGU2F3Qmdld2pwcW9Kek54dkNzWUptWmthMHl1cWFNTlVXVUlCRHFpeUdqWXB1N0dkaTlYTlRrS09yVENUc2taelplOUMtWG4yOHRONXdYWU5RNDQxNkVsanUzZkduT2VVUVctX1BIUC1ONE5MODlLUVhITWhxclBSUnlib0U3Mlh2Z2V3UdIB8gFBVV95cUxOLXNkNHlQdHRWc0p3U3FsRUR4NDNqUVUyTUxjOTFOcS1lMVlOOGtBcVBud0hjWEpIdF9jZmhhaEZFVEdwSmlKdFNDR1lMbHExWWlybEx4N3J5LUpJajZPQy1wVHo3aS1GamJ1SHFiUjVYanZBRk94YzMwakFLdEMyOUJoM09sVW5qQ1FxYkozOWtrb0RuaS1faG9LdHR0SWNLbjFZVzROUW5oejVsUkt2djZkYmdyM0w4WHlUc3RDWnJYek5LUkdSbm1FWTh3bW01Zm1wZDlQcXVkZnBweUd6YTBuODhIcWJNSmMySE1SaEloQQ?oc=5",
+      "source": "Hindustan Times",
+      "category": "World",
+      "publishedAt": "2026-11-28T20:55:01Z"
+    },
+    {
+      "id": "efad75ada3b23f263d83",
+      "title": "Emirates Arabian Horse Society maintains international presence at World Arabian Horse Championship Paris - www.wam.ae",
+      "description": "Emirates Arabian Horse Society maintains international presence at World Arabian Horse Championship Paris www.wam.ae",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRXFDNXQ3UkdnUU5sZXU1RkpYcEZmYWFENkVOdnBfVHl6NnY5U1doTlBKV3VvYlpqeDR5V1Z6MGt4QnFHcDUyc3VqTHFuRTBSREpsRjAwanZaQVNJYl9DcVRZWHFGUEVGVTNVS0hlN2hKOWlDanNBQmwxa3RHNHNxRVZmNEk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRXFDNXQ3UkdnUU5sZXU1RkpYcEZmYWFENkVOdnBfVHl6NnY5U1doTlBKV3VvYlpqeDR5V1Z6MGt4QnFHcDUyc3VqTHFuRTBSREpsRjAwanZaQVNJYl9DcVRZWHFGUEVGVTNVS0hlN2hKOWlDanNBQmwxa3RHNHNxRVZmNEk?oc=5",
+      "source": "www.wam.ae",
+      "category": "World",
+      "publishedAt": "2026-11-28T20:30:04Z"
+    },
+    {
       "id": "671eea04e5d7f30eb0e8",
       "title": "Oceans and forests have absorbed roughly half our carbon emissions for decades, slowing climate change – but can they keep it up? - Japan Today",
       "description": "Oceans and forests have absorbed roughly half our carbon emissions for decades, slowing climate change – but can they keep it up? Japan Today",
@@ -313,6 +354,16 @@
       "source": "Japan Today",
       "category": "Environment",
       "publishedAt": "2026-11-28T20:05:00Z"
+    },
+    {
+      "id": "47f5727cbb7091e1143e",
+      "title": "International Court Rejects Argentina's Request to Block UK Oil Project in Falklands - Times Now",
+      "description": "International Court Rejects Argentina's Request to Block UK Oil Project in Falklands Times Now",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcjZFaVZ3aFZwcWlpUC1ldjVsOHBELXlWZ1NBYmRBQndBT2Fvb2IxREI5Qm1CcE1FTnNGMmFvclM1RjdKS2lrckt1V19URWxvY3V2VjRseHFNYXNRTFRXR1ZxMVJuZkM0bUF3aHp4eWp5S2w2ZGxGdlQ0YWVYUFEyaFF3b2Z5aF9SM0Y0M3hsTEpIX3hCOUdUaE51eUNBdWxxN2RubFBaVVpISEhocC1taTdsaUFqVmNFQU8xQ1hPbmNDaEczcnBSenlaYmZ0NHVpNnfSAdcBQVVfeXFMT3gtMDRkRFQ3ME1pT0lmYXJHMHhfaGRCbkctQXFvTUNYdjdyQXROcWREdzc0Yld1alFOWE5UREJyQ01obkFTakpCbXdUaV9VWDFHTnJaM285NEx6a0dGR0RIT0NHOFo5Q0REWXE4SVVNMWJpUEJQZmcyWTdHOC1Ya0piRTFReTh0VUhLX3BTTGFvY25ncmE4WFA0UFRVMUdyOGhsWmZfelRvMDBlS0dWN1dVRkVvdnFSdE9OSnlsSnFaR1BsYlExUHM1eUNWWlp0Y1laU2pCeWs?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcjZFaVZ3aFZwcWlpUC1ldjVsOHBELXlWZ1NBYmRBQndBT2Fvb2IxREI5Qm1CcE1FTnNGMmFvclM1RjdKS2lrckt1V19URWxvY3V2VjRseHFNYXNRTFRXR1ZxMVJuZkM0bUF3aHp4eWp5S2w2ZGxGdlQ0YWVYUFEyaFF3b2Z5aF9SM0Y0M3hsTEpIX3hCOUdUaE51eUNBdWxxN2RubFBaVVpISEhocC1taTdsaUFqVmNFQU8xQ1hPbmNDaEczcnBSenlaYmZ0NHVpNnfSAdcBQVVfeXFMT3gtMDRkRFQ3ME1pT0lmYXJHMHhfaGRCbkctQXFvTUNYdjdyQXROcWREdzc0Yld1alFOWE5UREJyQ01obkFTakpCbXdUaV9VWDFHTnJaM285NEx6a0dGR0RIT0NHOFo5Q0REWXE4SVVNMWJpUEJQZmcyWTdHOC1Ya0piRTFReTh0VUhLX3BTTGFvY25ncmE4WFA0UFRVMUdyOGhsWmZfelRvMDBlS0dWN1dVRkVvdnFSdE9OSnlsSnFaR1BsYlExUHM1eUNWWlp0Y1laU2pCeWs?oc=5",
+      "source": "Times Now",
+      "category": "World",
+      "publishedAt": "2026-11-28T18:08:45Z"
     },
     {
       "id": "847abf24a808df8d2b1a",
@@ -353,6 +404,16 @@
       "source": "Olympics",
       "category": "World",
       "publishedAt": "2026-11-28T14:14:00Z"
+    },
+    {
+      "id": "cc8aacf2efd38e2c3588",
+      "title": "Turkiye’s foreign minister urges Muslim world to help shape emerging international order - Middle East Monitor",
+      "description": "Turkiye’s foreign minister urges Muslim world to help shape emerging international order Middle East Monitor",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWTA2ZWVicDR2U2hEZU8zRjZCU21pQXVMRXh1bmxuNjJuYm1qZnhxMjd5V3BPem9hVk01VmY0dnRNM3BYMHFXZ3NCZDdWcXVfS3RCNU16TVdYZHdIbjAweVJwNE5TX0V0NGZBdFlZVngtLXJzeDRzYmh5ektLNmpxT1J6Vy1WSTdWS1ZxN3g5MGdUTVZYOWw5Zy1zMEdxNTBXSWZScDZjcTdUMzN5RnV3cE91eUJHR2xCREdrLXdCNTI5NFhiSGkwVklmZ9IB0AFBVV95cUxQMjdyOTJETkk2eXF1LVRmaDRNcHYyZDUwbmlWREV2Tk5ncEszbDJ6NUpwdTYwRGtaY0VGcHRSMHhScDhyekRLX1IyS3VKc2czYVdPZHhBOUt2eXFBdWo1NXZyUDlXdnM5dUI1N1cwQjMwcDRsOS03NEhMaUhnOFY3enczX25QUGpXbkRFYS1Vd3dIdmZNSlpMVUYyQWpBd2FGUlU2XzYxOTMyNHExRHRfbjY4cHpTZFhEZzRYejVseGtKNGZfbmpyVmdTbGhKb2Q2?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWTA2ZWVicDR2U2hEZU8zRjZCU21pQXVMRXh1bmxuNjJuYm1qZnhxMjd5V3BPem9hVk01VmY0dnRNM3BYMHFXZ3NCZDdWcXVfS3RCNU16TVdYZHdIbjAweVJwNE5TX0V0NGZBdFlZVngtLXJzeDRzYmh5ektLNmpxT1J6Vy1WSTdWS1ZxN3g5MGdUTVZYOWw5Zy1zMEdxNTBXSWZScDZjcTdUMzN5RnV3cE91eUJHR2xCREdrLXdCNTI5NFhiSGkwVklmZ9IB0AFBVV95cUxQMjdyOTJETkk2eXF1LVRmaDRNcHYyZDUwbmlWREV2Tk5ncEszbDJ6NUpwdTYwRGtaY0VGcHRSMHhScDhyekRLX1IyS3VKc2czYVdPZHhBOUt2eXFBdWo1NXZyUDlXdnM5dUI1N1cwQjMwcDRsOS03NEhMaUhnOFY3enczX25QUGpXbkRFYS1Vd3dIdmZNSlpMVUYyQWpBd2FGUlU2XzYxOTMyNHExRHRfbjY4cHpTZFhEZzRYejVseGtKNGZfbmpyVmdTbGhKb2Q2?oc=5",
+      "source": "Middle East Monitor",
+      "category": "World",
+      "publishedAt": "2026-11-28T13:42:00Z"
     },
     {
       "id": "88b1b1c9ad961b3451b1",
@@ -463,6 +524,26 @@
       "source": "https://aapnews.aap.com.au/",
       "category": "Disaster",
       "publishedAt": "2026-11-28T07:24:35Z"
+    },
+    {
+      "id": "c44e1e4b6951c508e6a7",
+      "title": "Australia’s east coast deluged by storms as roads flood and damaging winds forecast for NSW and Victoria - The Guardian",
+      "description": "Australia’s east coast deluged by storms as roads flood and damaging winds forecast for NSW and Victoria The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcmlBcUJ4dnRHUUt6MUc2Q2JJcDlFZEV0Z0VtSXNxTkxoVDR1dU1EbWxhUVVHSlE0Ynd4SlZNRlJpRnJWaDRFaWpua1pjSnk4dkNPSlhYS0gtNGFUa3RubHUzQ2RGbmlwaEhvWjhIQWFFdWJUcUtTRmhFUmJ4S2hrSms4TEk4SmoxTDVQRlZTMUx2N3ZOeGhpeVZrR3NnMEgyTnZqSm9IOHNGeDQ2bE9DWU9TZkE3cVdDVE90RlgydlFGUGRQUkVlUGpjdHFKcXdjYl9SZmxoOFpxdzRhM29Rbm02dlhQWEdsS0hDazhJVQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcmlBcUJ4dnRHUUt6MUc2Q2JJcDlFZEV0Z0VtSXNxTkxoVDR1dU1EbWxhUVVHSlE0Ynd4SlZNRlJpRnJWaDRFaWpua1pjSnk4dkNPSlhYS0gtNGFUa3RubHUzQ2RGbmlwaEhvWjhIQWFFdWJUcUtTRmhFUmJ4S2hrSms4TEk4SmoxTDVQRlZTMUx2N3ZOeGhpeVZrR3NnMEgyTnZqSm9IOHNGeDQ2bE9DWU9TZkE3cVdDVE90RlgydlFGUGRQUkVlUGpjdHFKcXdjYl9SZmxoOFpxdzRhM29Rbm02dlhQWEdsS0hDazhJVQ?oc=5",
+      "source": "The Guardian",
+      "category": "Disaster",
+      "publishedAt": "2026-11-28T06:19:00Z"
+    },
+    {
+      "id": "c0df818bde2f881a3628",
+      "title": "Final spring deluge delivers storms and flood warnings - Canberra CityNews",
+      "description": "Final spring deluge delivers storms and flood warnings Canberra CityNews",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcWhZbDhuOHVNRlpuOUtQQ3ZGVGNHd2pfbloxSjFiM1ZBNjU3aVpyeG9udnlETnpfbUZyM1ZEeFMtOVJhM1pvYnFUb1dvdXducEVkRnBPVDExOWNZdTVpNHJMV2IyWG90OGU0dWtTbDRqemV0TkJINUtnc1BJakVmcUdQRXZiU09Kei1lQg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcWhZbDhuOHVNRlpuOUtQQ3ZGVGNHd2pfbloxSjFiM1ZBNjU3aVpyeG9udnlETnpfbUZyM1ZEeFMtOVJhM1pvYnFUb1dvdXducEVkRnBPVDExOWNZdTVpNHJMV2IyWG90OGU0dWtTbDRqemV0TkJINUtnc1BJakVmcUdQRXZiU09Kei1lQg?oc=5",
+      "source": "Canberra CityNews",
+      "category": "Disaster",
+      "publishedAt": "2026-11-28T05:28:59Z"
     },
     {
       "id": "c41de6259a19d3fdce73",
@@ -663,6 +744,16 @@
       "source": "FIDE",
       "category": "World",
       "publishedAt": "2026-11-27T08:05:19Z"
+    },
+    {
+      "id": "67fe828cd7fda41aca62",
+      "title": "Goa goes to the movies: The 57th International Film Festival of India is an introduction to world cinema - The Tribune",
+      "description": "Goa goes to the movies: The 57th International Film Festival of India is an introduction to world cinema The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeFpsMVMtb2NrMW8zRUgxb3lkSWtvZXpTN050WnRlYmtTT1YzaVNkNE4tVGVRUFVockNYOGdyeHc2TEJSQks3b25YQ0VpOXMxcy1VT0RfVDBpc1dMeWE4OUZ5TFRQb0hKdnpCRmQ3bjFzSTc5SjRDOTk1M0RDb0RzNklfQm5nLTI2Tnd3eDVaS1hOOHJ0ZmFOLVRSUmg4ZUZGOHlqUm5zXzVfb3p4UFQwZDN4dVhXMWpibEg3YWNrOVdrMzVwUGVzTXlSdDFITFdOandyc1lSdDkzVlHSAd8BQVVfeXFMTWphOUpLYmFTa0tJcmdYd19mZ1BYVExpVGRjWjAzR2ZUd0ROZldvZ1VMUFAwTU5LbHQtdThUcVdBQ0xzTC04U1FKOGVpR1ExVXdWQnhPTmFnWjVLWXpiWWZRM2pUWGtERXcxekx1N2NFalBrWHA2WExnVDI0dUFKbEtjbG41RGJiNVlyWjI1TEpFZWFnTENkbVp0RGtDQjFDWjNPZ1FVUEI5bF9acXpWY3VSN1BNaGNvak1mc0tsUUxEczd1SjVTR1BtY2s3ekdsM09CbW5HS2xDbV9JanF0RQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeFpsMVMtb2NrMW8zRUgxb3lkSWtvZXpTN050WnRlYmtTT1YzaVNkNE4tVGVRUFVockNYOGdyeHc2TEJSQks3b25YQ0VpOXMxcy1VT0RfVDBpc1dMeWE4OUZ5TFRQb0hKdnpCRmQ3bjFzSTc5SjRDOTk1M0RDb0RzNklfQm5nLTI2Tnd3eDVaS1hOOHJ0ZmFOLVRSUmg4ZUZGOHlqUm5zXzVfb3p4UFQwZDN4dVhXMWpibEg3YWNrOVdrMzVwUGVzTXlSdDFITFdOandyc1lSdDkzVlHSAd8BQVVfeXFMTWphOUpLYmFTa0tJcmdYd19mZ1BYVExpVGRjWjAzR2ZUd0ROZldvZ1VMUFAwTU5LbHQtdThUcVdBQ0xzTC04U1FKOGVpR1ExVXdWQnhPTmFnWjVLWXpiWWZRM2pUWGtERXcxekx1N2NFalBrWHA2WExnVDI0dUFKbEtjbG41RGJiNVlyWjI1TEpFZWFnTENkbVp0RGtDQjFDWjNPZ1FVUEI5bF9acXpWY3VSN1BNaGNvak1mc0tsUUxEczd1SjVTR1BtY2s3ekdsM09CbW5HS2xDbV9JanF0RQ?oc=5",
+      "source": "The Tribune",
+      "category": "World",
+      "publishedAt": "2026-11-27T08:00:00Z"
     },
     {
       "id": "8a07568e40e1ce82e6c9",
@@ -2593,88 +2684,8 @@
       "source": "Britannica",
       "category": "Disaster",
       "publishedAt": "2026-11-22T08:00:00Z"
-    },
-    {
-      "id": "5abf13232bb211bae1cc",
-      "title": "Cornell reopens CPT applications for international students after US court pauses tighter eligibility rules | Hindustan Times - Hindustan Times",
-      "description": "Cornell reopens CPT applications for international students after US court pauses tighter eligibility rules | Hindustan Times Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOZDFMYTF1blJoWTdBYlZqekdTbFpOamE5RVpIdXlfdGwyazZHOUd6aWJyZ0lMRTNQRWtTdWVzV2VFYUZYVjc1YU1TaHBsZnFjQzBSRGMzS3dzd1VMSmZ5ZEM2QnNacmRPbzJvenRtUkRxZEdWdUcyRDFydExkazg0cE5Ydk84M2FxR29JaTVEV2tnQkVqSS11d3lTeUlkRklzOXIzQTYxZ3EzUVNhakJSa1ZJNmdWS0JaMURuRWZFQlY1ck1jU01vRUo2Y2U4LUQwUkdLaG9OdkQ5b0hRb0thVWVOSjBtakJZWW8tQWFRcFg5VHB2eXNyaW9xdkRZZXZmT0ozdFl2XzRaUdIBjwJBVV95cUxQZzctRWs3TjFDZGhDWTVESzNBUzUtc0dsdk9NN1puTjU5ZFVXVnBTbEFGTFUxeWFaZ21wcC1lVnhQVGdwYTNQbTFGYUxwcmkya0N0Umx6M1hEckFSLU03RW8wY0tCYzVhbU5oaFdzSnRUZFI3dEV5bWlxdDlja2Y5SWRCSHowOEVycWh4dkgybElkV3hPbzl1czlJNlVEeGE1NDFtQWJicDJ3TDRId0laUk1Hakx5UTRwYWM3TG4ybHROdWVIR21KRGU2QVZGLWM4eHlMbnJ2QTZ0dXNySlZGcDJTYWI2Y1pia09sMnY1MkhnWGRjTEFtVVRaN3pFY29Xd2JSeHNUQTU0cjR1OFlR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOZDFMYTF1blJoWTdBYlZqekdTbFpOamE5RVpIdXlfdGwyazZHOUd6aWJyZ0lMRTNQRWtTdWVzV2VFYUZYVjc1YU1TaHBsZnFjQzBSRGMzS3dzd1VMSmZ5ZEM2QnNacmRPbzJvenRtUkRxZEdWdUcyRDFydExkazg0cE5Ydk84M2FxR29JaTVEV2tnQkVqSS11d3lTeUlkRklzOXIzQTYxZ3EzUVNhakJSa1ZJNmdWS0JaMURuRWZFQlY1ck1jU01vRUo2Y2U4LUQwUkdLaG9OdkQ5b0hRb0thVWVOSjBtakJZWW8tQWFRcFg5VHB2eXNyaW9xdkRZZXZmT0ozdFl2XzRaUdIBjwJBVV95cUxQZzctRWs3TjFDZGhDWTVESzNBUzUtc0dsdk9NN1puTjU5ZFVXVnBTbEFGTFUxeWFaZ21wcC1lVnhQVGdwYTNQbTFGYUxwcmkya0N0Umx6M1hEckFSLU03RW8wY0tCYzVhbU5oaFdzSnRUZFI3dEV5bWlxdDlja2Y5SWRCSHowOEVycWh4dkgybElkV3hPbzl1czlJNlVEeGE1NDFtQWJicDJ3TDRId0laUk1Hakx5UTRwYWM3TG4ybHROdWVIR21KRGU2QVZGLWM4eHlMbnJ2QTZ0dXNySlZGcDJTYWI2Y1pia09sMnY1MkhnWGRjTEFtVVRaN3pFY29Xd2JSeHNUQTU0cjR1OFlR?oc=5",
-      "source": "Hindustan Times",
-      "category": "World",
-      "publishedAt": "2026-11-22T06:26:57Z"
-    },
-    {
-      "id": "0d9ef66170dc7cb2fd61",
-      "title": "Crazy Taxi: World Tour Reveals Final International Map - Bleeding Cool News",
-      "description": "Crazy Taxi: World Tour Reveals Final International Map Bleeding Cool News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbGE1TzhRNWxYVTItcFRSMDlRWlE2V2xpSWx0TVllaWRRVFdKX1RQUmx5VWJ5UDAyT2ZzUnhrOEp2ZDRJSWJxWFVlalZpQnlzMkZENFFJZnlEY0tlUnl4bFZLc0FtNUpuUTFXdnRVSTlzTm8ydVQyY0hGMnZJc2tEMHlyaGxxbVV0T1Rla0p3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbGE1TzhRNWxYVTItcFRSMDlRWlE2V2xpSWx0TVllaWRRVFdKX1RQUmx5VWJ5UDAyT2ZzUnhrOEp2ZDRJSWJxWFVlalZpQnlzMkZENFFJZnlEY0tlUnl4bFZLc0FtNUpuUTFXdnRVSTlzTm8ydVQyY0hGMnZJc2tEMHlyaGxxbVV0T1Rla0p3?oc=5",
-      "source": "Bleeding Cool News",
-      "category": "World",
-      "publishedAt": "2026-11-22T04:42:08Z"
-    },
-    {
-      "id": "e87f2724a295d632dce6",
-      "title": "‘Water was on fire’: British swimmer flags environmental cost of war after 15-km Strait of Hormuz swim - The Times of India",
-      "description": "‘Water was on fire’: British swimmer flags environmental cost of war after 15-km Strait of Hormuz swim The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPNS12OEtYTW95Nm42UXVqM1R0cS1ydTZjd3J3azROUkhlcjlfb3ZYUTBDNmg2WG83MzlDcmItN2RyNGgzS0VPeUI4Ym1nZUVfZTZQUzl1WnhNYnFxV1lWcm11VFRYQU5ZNVVhUmRSbXd6cTJRSU1SdWtmbURXVk9uWVJ4U2V2UUdrUnpVRHlTTWlFeUZwMTRMR29MYnN3YlZtQ1kyamt3bkk1dE9rcWxwUTgycm4tVUs1eEVxMU5TZUFMeWljdEk1TmVRR0FPSG9pR3o4MTVYbnh4dnBGMC1oM0FVdmdDRmo1LU1RUWRZbGVjNHdaS2pnV2xWdmp2WmlxSDdrSUlqQkh0bGPSAZACQVVfeXFMT1VBcGJKclFod1VRQy00T1VQeDZsTzdNTG9wZmI2S2NnME5LN2p5Y1FWRVVLbWZZTDMybFlFdlRaMVhKejNuTk92WV9BNlE3bU5IVTY2ZHl6Nnl2dExXUWg3elZIbTUtTGY3UUJvWEd5ZXdYa0p0RFM3elJkenZhUEdMdFMzMEZ3MlZjbFp2bEtEWFpTTXRBeUdDSW82OVd3TzBqRkpnNmdaeUZKN2JBalkzaG9IWGRTbE1qUEpPZVFLTW55MUw0MFBjZmswSXlDM044VFJUWWh1VktmUWE3SXV3R3hxQ0ptRlQ3d2F3Wk43SkttcTNCN3BwVU1Mdm16bDNlMXFjc2tVUXhTMm1uSzI?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPNS12OEtYTW95Nm42UXVqM1R0cS1ydTZjd3J3azROUkhlcjlfb3ZYUTBDNmg2WG83MzlDcmItN2RyNGgzS0VPeUI4Ym1nZUVfZTZQUzl1WnhNYnFxV1lWcm11VFRYQU5ZNVVhUmRSbXd6cTJRSU1SdWtmbURXVk9uWVJ4U2V2UUdrUnpVRHlTTWlFeUZwMTRMR29MYnN3YlZtQ1kyamt3bkk1dE9rcWxwUTgycm4tVUs1eEVxMU5TZUFMeWljdEk1TmVRR0FPSG9pR3o4MTVYbnh4dnBGMC1oM0FVdmdDRmo1LU1RUWRZbGVjNHdaS2pnV2xWdmp2WmlxSDdrSUlqQkh0bGPSAZACQVVfeXFMT1VBcGJKclFod1VRQy00T1VQeDZsTzdNTG9wZmI2S2NnME5LN2p5Y1FWRVVLbWZZTDMybFlFdlRaMVhKejNuTk92WV9BNlE3bU5IVTY2ZHl6Nnl2dExXUWg3elZIbTUtTGY3UUJvWEd5ZXdYa0p0RFM3elJkenZhUEdMdFMzMEZ3MlZjbFp2bEtEWFpTTXRBeUdDSW82OVd3TzBqRkpnNmdaeUZKN2JBalkzaG9IWGRTbE1qUEpPZVFLTW55MUw0MFBjZmswSXlDM044VFJUWWh1VktmUWE3SXV3R3hxQ0ptRlQ3d2F3Wk43SkttcTNCN3BwVU1Mdm16bDNlMXFjc2tVUXhTMm1uSzI?oc=5",
-      "source": "The Times of India",
-      "category": "Environment",
-      "publishedAt": "2026-11-22T04:35:00Z"
-    },
-    {
-      "id": "f97ef9de6d00836687a2",
-      "title": "International & World News – 22 November 2026 - Saachi Baat",
-      "description": "International & World News – 22 November 2026 Saachi Baat",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdG5QaWlkSDhBNklfS1Z4SlZ3eDd4cWs1cVk4bkFQWXRQaUh6dkZ4VFYwQ2g3ZHRYTU5kbHZyaWVkU2ZaS1p1QUNId2d4eFR5TGQxMXhVcVl1QVZvSGJ1MmlpU3NSaWtJSEJJb0NhRE82VnVxVm14MlVPcUJQZjFRcGZIQTB2N2ZzeFdWcA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdG5QaWlkSDhBNklfS1Z4SlZ3eDd4cWs1cVk4bkFQWXRQaUh6dkZ4VFYwQ2g3ZHRYTU5kbHZyaWVkU2ZaS1p1QUNId2d4eFR5TGQxMXhVcVl1QVZvSGJ1MmlpU3NSaWtJSEJJb0NhRE82VnVxVm14MlVPcUJQZjFRcGZIQTB2N2ZzeFdWcA?oc=5",
-      "source": "Saachi Baat",
-      "category": "World",
-      "publishedAt": "2026-11-22T03:49:52Z"
-    },
-    {
-      "id": "b66b58e6e373cee17d38",
-      "title": "Guardians in orbit: How India’s satellites turned cyclone forecasts into saved lives - ET Government",
-      "description": "Guardians in orbit: How India’s satellites turned cyclone forecasts into saved lives ET Government",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUlZUM1dieHNDcVpCeEVRanYtX19pMWx1S2VqbmthTnFUYk1wRktVY0ZmdGMzT2xrUTZlSUFGbTNCMEpZeHpLcmVJQVVYd3dFSU5iazM3RXRiNzhJanhKYmVlYUZrQVI2Vm5Tc0h3Zm4yNlY0TEl2LVhTRkNBLUVudXRabnoxYUlqbGk2WWYtS2g0S0RBOEsyQ2lEVW1WYmlxOU1IZkRxQjdJOU5KQ1Q0ZEhqVDBoSzV4Y1JUUlRfdk1GMHR4LVpZYmRoWVRiNk1ZNjl3TEpaTDBPMHlX0gHiAUFVX3lxTE1pYUd1VjlUeWZsYmRmelZzTGZoVDZzZUlIMWJ2MzdsNXRRUS1tNkFoeElqc2NyZFBOZ0Yxb255TmVOOE9wLV9Kc0hvVXZON0x5OUt3WnJnQ0N0VWxGWGxTSi1LQ0ozUTBubzJkOW1SMTVtOXRCV0FPbUh5UHlabGlQM0J4QkJIYWNpX3dTNGdKQklmSnhiMUZOZGtZRVhlSjBvQ0pkeWVCeUdfWllZbEpWR21jNE5ydmR4QTFFczFIQXh4S21LRjRJbnlkR1JaY0ZjVTRhTHpZSi1lZzNSS05jNFE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUlZUM1dieHNDcVpCeEVRanYtX19pMWx1S2VqbmthTnFUYk1wRktVY0ZmdGMzT2xrUTZlSUFGbTNCMEpZeHpLcmVJQVVYd3dFSU5iazM3RXRiNzhJanhKYmVlYUZrQVI2Vm5Tc0h3Zm4yNlY0TEl2LVhTRkNBLUVudXRabnoxYUlqbGk2WWYtS2g0S0RBOEsyQ2lEVW1WYmlxOU1IZkRxQjdJOU5KQ1Q0ZEhqVDBoSzV4Y1JUUlRfdk1GMHR4LVpZYmRoWVRiNk1ZNjl3TEpaTDBPMHlX0gHiAUFVX3lxTE1pYUd1VjlUeWZsYmRmelZzTGZoVDZzZUlIMWJ2MzdsNXRRUS1tNkFoeElqc2NyZFBOZ0Yxb255TmVOOE9wLV9Kc0hvVXZON0x5OUt3WnJnQ0N0VWxGWGxTSi1LQ0ozUTBubzJkOW1SMTVtOXRCV0FPbUh5UHlabGlQM0J4QkJIYWNpX3dTNGdKQklmSnhiMUZOZGtZRVhlSjBvQ0pkeWVCeUdfWllZbEpWR21jNE5ydmR4QTFFczFIQXh4S21LRjRJbnlkR1JaY0ZjVTRhTHpZSi1lZzNSS05jNFE?oc=5",
-      "source": "ET Government",
-      "category": "Disaster",
-      "publishedAt": "2026-11-22T03:28:17Z"
-    },
-    {
-      "id": "14ff39c6ed0b8a8a74ea",
-      "title": "President Murmu calls for One Health approach, urges collaboration between human, animal and environmental health experts - DD News",
-      "description": "President Murmu calls for One Health approach, urges collaboration between human, animal and environmental health experts DD News",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNblRsZGowd3BtRmNZMS1hbW1ZbnNSenhPM1ZFWWpuSUxkU2FPbFdmV1F1dW4zSTBvZ3RSRGh3MlJYMzROWkl0bzdySkZMNlVnaHBGVGlZUm13UG4ySFN0amRuVEdVdTYxM0hnVVV1Tll4QlJ3dXVlLTJmTWx3MDlCeVgtaG1uYVoyN21xRE50cThrZmoxRGZqS2c0ZnRFemNrWjQ2MHJSX19GVzJfNlBUNWFDM0dRRmFfNjI4YzdURC0zVzNudTJ5bWx6TXlLY25Qd3IyQVpjX0NRNTVvQVE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNblRsZGowd3BtRmNZMS1hbW1ZbnNSenhPM1ZFWWpuSUxkU2FPbFdmV1F1dW4zSTBvZ3RSRGh3MlJYMzROWkl0bzdySkZMNlVnaHBGVGlZUm13UG4ySFN0amRuVEdVdTYxM0hnVVV1Tll4QlJ3dXVlLTJmTWx3MDlCeVgtaG1uYVoyN21xRE50cThrZmoxRGZqS2c0ZnRFemNrWjQ2MHJSX19GVzJfNlBUNWFDM0dRRmFfNjI4YzdURC0zVzNudTJ5bWx6TXlLY25Qd3IyQVpjX0NRNTVvQVE?oc=5",
-      "source": "DD News",
-      "category": "Environment",
-      "publishedAt": "2026-11-22T03:23:40Z"
-    },
-    {
-      "id": "8d0edc7a3f0f0e8cca53",
-      "title": "[World Class] SNU brings global push home with new international student division - The Korea Herald",
-      "description": "[World Class] SNU brings global push home with new international student division The Korea Herald",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Qd0RhVzVreEUzR21YeGJfMDlxLVhEN3ZfTHZ6RHBPVm9JQzJrRkFXS2V2X1FHa3JxMlJ3N3A2OEM5WHVHZTdBeTFOQ0Q1SWRSa3ZyM3gtbw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Qd0RhVzVreEUzR21YeGJfMDlxLVhEN3ZfTHZ6RHBPVm9JQzJrRkFXS2V2X1FHa3JxMlJ3N3A2OEM5WHVHZTdBeTFOQ0Q1SWRSa3ZyM3gtbw?oc=5",
-      "source": "The Korea Herald",
-      "category": "World",
-      "publishedAt": "2026-11-22T02:34:12Z"
-    },
-    {
-      "id": "c4943164f3f2472df852",
-      "title": "The Many Dimensions Of Environmental Crisis In Global South – OpEd - Eurasia Review",
-      "description": "The Many Dimensions Of Environmental Crisis In Global South – OpEd Eurasia Review",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPalZMUEV4ZFhaNUxFOHF2OThiVVRqWlZUN0Nra3hIN3huY0dmMG13aUg4SWJncnVEaTgzT0ZYMEV4dUEyQjlMaDFEcDBuRXdHUk5BOG9VS1pvR2RtaUxEdC0zc0tZaHJEZS11alI3NVhTdENNTEdIQ0lKaEZJeUhQY29HR3hNUkIzaHYyTV9SdXJlV0FYSWRhTi14NWdDemJUelhNV05wOA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPalZMUEV4ZFhaNUxFOHF2OThiVVRqWlZUN0Nra3hIN3huY0dmMG13aUg4SWJncnVEaTgzT0ZYMEV4dUEyQjlMaDFEcDBuRXdHUk5BOG9VS1pvR2RtaUxEdC0zc0tZaHJEZS11alI3NVhTdENNTEdIQ0lKaEZJeUhQY29HR3hNUkIzaHYyTV9SdXJlV0FYSWRhTi14NWdDemJUelhNV05wOA?oc=5",
-      "source": "Eurasia Review",
-      "category": "Environment",
-      "publishedAt": "2026-11-22T00:44:07Z"
     }
   ],
-  "lastUpdated": "2026-11-28T23:53:40Z",
-  "updatedAt": "2026-11-28T23:53:40Z"
+  "lastUpdated": "2026-11-29T06:28:54Z",
+  "updatedAt": "2026-11-29T06:28:54Z"
 }
