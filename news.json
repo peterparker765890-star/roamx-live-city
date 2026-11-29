@@ -240,42 +240,84 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-11-29T15:49:56Z",
-    "lastSuccessfulRun": "2026-11-29T15:49:56Z",
-    "lastUpdated": "2026-11-29T15:49:56Z",
-    "articlesAdded": 10,
+    "lastRun": "2026-11-29T22:34:44Z",
+    "lastSuccessfulRun": "2026-11-29T22:34:44Z",
+    "lastUpdated": "2026-11-29T22:34:44Z",
+    "articlesAdded": 12,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 20,
+    "duplicatesRemoved": 23,
     "failedSources": [],
     "newArticleIds": [
-      "edde1c4cf50e9dc43073",
-      "bff283980fb579c7a29f",
-      "61d828a882374685eea0",
-      "551ab710708d3c4fe487",
-      "25cea9f7a7ec769e086d",
-      "4efa96a7ad9971d2efbc",
-      "4e2f27fc46a3b96d938e",
-      "f27f8f22f465814e6352",
-      "339fa9fa3c2f14f075cd",
-      "7dfd6ee766096faa89e7"
+      "60d7d46470dc5b31f17d",
+      "545812a4a73d31d3e810",
+      "f9bc795902280223fcd9",
+      "fd33ae044213087a86f3",
+      "97ee8f0b3c4358a7e07a",
+      "8b8e944e68629368dfaf",
+      "8903d0a4406a9fb661f4",
+      "2d1d811a1b5d6ac5c65d",
+      "f4c362db3c086a5ff135",
+      "b90e075f26bfaface0b0",
+      "8269b0d3e766bd22dfe0",
+      "dad33425d9ed8c396ef9"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 14,
+    "articlesRemoved": 8,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 237,
+    "totalArticles": 241,
     "categories": {
-      "World": 158,
+      "World": 162,
       "India": 17,
       "Technology": 7,
-      "Environment": 45,
-      "Disaster": 10
+      "Environment": 42,
+      "Disaster": 13
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "60d7d46470dc5b31f17d",
+      "title": "Los Angeles flood watch issued as mudslide risks rise and winds reach 60 mph - Beinsure",
+      "description": "Los Angeles flood watch issued as mudslide risks rise and winds reach 60 mph Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90T1pkbi00WEwzcjB2Z0xJSWE4TU05THZNTmNGZjRrMlZqNHlfVG1QTHZObmM4d3YtWng2Yy14azJiTms3anYxWlFNX3RmbWNvdS1wN3Z3YWdfR3dBSXV6YVkzbHJWOTdF?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90T1pkbi00WEwzcjB2Z0xJSWE4TU05THZNTmNGZjRrMlZqNHlfVG1QTHZObmM4d3YtWng2Yy14azJiTms3anYxWlFNX3RmbWNvdS1wN3Z3YWdfR3dBSXV6YVkzbHJWOTdF?oc=5",
+      "source": "Beinsure",
+      "category": "Disaster",
+      "publishedAt": "2026-11-29T21:18:36Z"
+    },
+    {
+      "id": "545812a4a73d31d3e810",
+      "title": "Flood watch issued for Southern California as heavy rain threatens LA - Beinsure",
+      "description": "Flood watch issued for Southern California as heavy rain threatens LA Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV2dmaTByRGNVZDl6QUpLN0QwQW9PekJtWDBra21Oa3JCanpHR1ZKbTZTZmkxRGNTdUliSm53eENqQUZOTUZjOUphRTNHNzVZS2RVd1Ryb3RtSjRVQ1ZZNmJzSTg4el91UTBQeno4SHBCQ2dIUjhlVmJVMHJ5Wnl3a0lfYk5FNkpQS2hPem5YUFgyd3B3R0RkM2RKSnA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV2dmaTByRGNVZDl6QUpLN0QwQW9PekJtWDBra21Oa3JCanpHR1ZKbTZTZmkxRGNTdUliSm53eENqQUZOTUZjOUphRTNHNzVZS2RVd1Ryb3RtSjRVQ1ZZNmJzSTg4el91UTBQeno4SHBCQ2dIUjhlVmJVMHJ5Wnl3a0lfYk5FNkpQS2hPem5YUFgyd3B3R0RkM2RKSnA?oc=5",
+      "source": "Beinsure",
+      "category": "Disaster",
+      "publishedAt": "2026-11-29T21:10:02Z"
+    },
+    {
+      "id": "f9bc795902280223fcd9",
+      "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges - The Guardian",
+      "description": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb1JLX01wTmN4RUtqN01Zb0FnLV9hdUJnOGJEeFktTWNjX2NHRHpyVTV6WUVWbjFCRU5OSUI3M2NFNXF3OWU0bHF1UGRFTlF1UnczdjZ0YXYxUTV1UWxFNmdOb3JFVThUb1FNTmt2T2tqWklPN1NTLWtKWUUxNGdyLTdBRU1lRmp6YTR5UFNHNjJCclFrQnV6UjRTZlR3SXBlQXV0Y0VzbkRoSVJtSmIteWFVRVdBZEFQdS1qRnUzNlg0UlNkbGZuWUdsZi1YZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb1JLX01wTmN4RUtqN01Zb0FnLV9hdUJnOGJEeFktTWNjX2NHRHpyVTV6WUVWbjFCRU5OSUI3M2NFNXF3OWU0bHF1UGRFTlF1UnczdjZ0YXYxUTV1UWxFNmdOb3JFVThUb1FNTmt2T2tqWklPN1NTLWtKWUUxNGdyLTdBRU1lRmp6YTR5UFNHNjJCclFrQnV6UjRTZlR3SXBlQXV0Y0VzbkRoSVJtSmIteWFVRVdBZEFQdS1qRnUzNlg0UlNkbGZuWUdsZi1YZw?oc=5",
+      "source": "The Guardian",
+      "category": "World",
+      "publishedAt": "2026-11-29T19:23:00Z"
+    },
+    {
+      "id": "fd33ae044213087a86f3",
+      "title": "On International Day of Solidarity with Palestine the international community cannot allow the world to turn a blind eye – Ó Laoghaire - sinnfein.ie",
+      "description": "On International Day of Solidarity with Palestine the international community cannot allow the world to turn a blind eye – Ó Laoghaire sinnfein.ie",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWldDVlByRFJrRXZjYkhZWlB6NG9xcERILVMzQkIyMTdfSndHWDM3a3JRZXhFNllKbTdCUTlnemNZdTJVZFM1Z2V0dVJPTERVQUNjUzV1ekUwSUM0MmsxV0VYcjNlVzNKOHlJRlNvVTY0NjhGRWliOEdYYnZnWWpUUXJoM0swdHg3R1FhZnpBRTVwb2Y2bkNGT0VMWndYV3FJYUlmSFNCTjRiNW5lYWhvYXZoVnp0cklqZm02aU5wY0oxUkFIS19tRUhMUWt3d0tmN3h0bFZXMjMtem9xUHE1eFdISi1ldmw4MkZTQklCbw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWldDVlByRFJrRXZjYkhZWlB6NG9xcERILVMzQkIyMTdfSndHWDM3a3JRZXhFNllKbTdCUTlnemNZdTJVZFM1Z2V0dVJPTERVQUNjUzV1ekUwSUM0MmsxV0VYcjNlVzNKOHlJRlNvVTY0NjhGRWliOEdYYnZnWWpUUXJoM0swdHg3R1FhZnpBRTVwb2Y2bkNGT0VMWndYV3FJYUlmSFNCTjRiNW5lYWhvYXZoVnp0cklqZm02aU5wY0oxUkFIS19tRUhMUWt3d0tmN3h0bFZXMjMtem9xUHE1eFdISi1ldmw4MkZTQklCbw?oc=5",
+      "source": "sinnfein.ie",
+      "category": "World",
+      "publishedAt": "2026-11-29T18:35:56Z"
+    },
     {
       "id": "edde1c4cf50e9dc43073",
       "title": "Swiss voters back easing arms export restrictions, testing country's neutrality tradition - International - World - Ahram Online",
@@ -297,6 +339,26 @@
       "publishedAt": "2026-11-29T14:45:00Z"
     },
     {
+      "id": "97ee8f0b3c4358a7e07a",
+      "title": "The United Nations Environment Programme in Nairobi, Kenya - E-International Relations",
+      "description": "The United Nations Environment Programme in Nairobi, Kenya E-International Relations",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4SUFHbWUzeHVfcXNyeWRRSDU4NmttOW9ZZk94dEhaaWgxUVBUMkdJN0EzbGZ2V0Z3VXZhUld1Sjl5UU9lTk1TT08zRWFrOVdrT2RQempiMF9sVlZzNjdoY2VPeVNSbW5hQmQxb2VOa0w?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4SUFHbWUzeHVfcXNyeWRRSDU4NmttOW9ZZk94dEhaaWgxUVBUMkdJN0EzbGZ2V0Z3VXZhUld1Sjl5UU9lTk1TT08zRWFrOVdrT2RQempiMF9sVlZzNjdoY2VPeVNSbW5hQmQxb2VOa0w?oc=5",
+      "source": "E-International Relations",
+      "category": "World",
+      "publishedAt": "2026-11-29T14:42:28Z"
+    },
+    {
+      "id": "8b8e944e68629368dfaf",
+      "title": "'Disappointed' Meghan Markle won't return to Britain after Christmas in California - The News International",
+      "description": "'Disappointed' Meghan Markle won't return to Britain after Christmas in California The News International",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVM5RzFST2M1N3VvQjdpQXVNcldYekQ1aFROVWpwcU1VOEZDaERMR3RMT3J2a3VwcW9WaUFWWWpNeTJUNFo1R1lLMEQxbE9WLXZHZDFUcFJnNDFCUDA2RU9oZzZxTWg2Z3lBWVMzcUF0VkF5VDJmdHVTRktyT0E3Mm93T0ZqWHZYaXV3YTlDS1p2azh3VmI4VlJrTlBibk9WS01mYXRKaWE5QmpBajFDQlIwR2FPSkxHZ0twcXVR0gG6AUFVX3lxTE1JVDEtUUlWcFN2bHRISUluREFtdl9ZN01OSFpYYXVYTXcxWEZWMWM3dEFkYkE4X0NQUENFWWpfaVA5ckYzaGwtOFRSenU5UnBYVm45NTVRNzRDa3loc0tsaEhDd3pSekNYYWxndFVGMUZuMDdGeUhLdEF6cm5TMlhYSW56MDMyeHZjc0xYUWNHOFl1S3Azd0s5LVBuMUFLT09qTVAzbEpVZTNJeno4V21DeFBKSHl4Z0I2dw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVM5RzFST2M1N3VvQjdpQXVNcldYekQ1aFROVWpwcU1VOEZDaERMR3RMT3J2a3VwcW9WaUFWWWpNeTJUNFo1R1lLMEQxbE9WLXZHZDFUcFJnNDFCUDA2RU9oZzZxTWg2Z3lBWVMzcUF0VkF5VDJmdHVTRktyT0E3Mm93T0ZqWHZYaXV3YTlDS1p2azh3VmI4VlJrTlBibk9WS01mYXRKaWE5QmpBajFDQlIwR2FPSkxHZ0twcXVR0gG6AUFVX3lxTE1JVDEtUUlWcFN2bHRISUluREFtdl9ZN01OSFpYYXVYTXcxWEZWMWM3dEFkYkE4X0NQUENFWWpfaVA5ckYzaGwtOFRSenU5UnBYVm45NTVRNzRDa3loc0tsaEhDd3pSekNYYWxndFVGMUZuMDdGeUhLdEF6cm5TMlhYSW56MDMyeHZjc0xYUWNHOFl1S3Azd0s5LVBuMUFLT09qTVAzbEpVZTNJeno4V21DeFBKSHl4Z0I2dw?oc=5",
+      "source": "The News International",
+      "category": "World",
+      "publishedAt": "2026-11-29T13:22:00Z"
+    },
+    {
       "id": "61d828a882374685eea0",
       "title": "Zunyi Hosts 2026 “China’s Development: An Opportunity for a Colorful World” International Exchange Week - News-Press NOW",
       "description": "Zunyi Hosts 2026 “China’s Development: An Opportunity for a Colorful World” International Exchange Week News-Press NOW",
@@ -315,6 +377,36 @@
       "source": "Education Times",
       "category": "World",
       "publishedAt": "2026-11-29T11:41:00Z"
+    },
+    {
+      "id": "8903d0a4406a9fb661f4",
+      "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - The Economic Times",
+      "description": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbmF4YV94dHdoQ3hHbE9BT1dpQ094VWhQM2JOZHZJWGpmRjVaeE94SkdYaS0xVTd1WEM4amJRZHhNd1JuXzY5M3k2VW1FSFA5UXcxeXZLM3BjZEdyc1Jod25kWE1WSk1Vdlo5X1A2MXlwMU9LSGh6bjhJUnpzVzZCakFZV2VuSVFtNDBJSkpRazgtMmNQVS15bG1ZR0QwRmI3LTV6dUVEVTBla3V6NDczY08tVmpma0lPOW9nSDJkS2F1c2lIZ3FTUll3bXg5YXc4S3BFSmFiUlZNN0FKdzJ6WDJpS3RuNVVzeWFZbHV1OFIyT1FaX2dfVFFoMmk1YlFLS3Fz0gGIAkFVX3lxTE1zMnp4d0FoSGNMQjFqMkhaWnpsc2NEeHItcmNuTXJSNG8xQVVQX3kwQ3lBQjloNUhxQ1ZzbV93R1ctajhwLUdoQjNNZjN4U29zMmY2VnRCdk13YkVmdkFKR00tRDdTMkdsanB3cFI3cl9Wblo2WDlxTnlEN0w5Vm94dkhzMnFDNGFLMngzLVpUWkUwTE5EN3hZQ28ySjVJRlpqWEJsWDBLZUxUUTdpVWk0Mkk0YnFNcmlGendMRmtzci15bG5taWVuVVlIYk1WVDhZUjFJRHEtMkk0a2duTU1iamdXdFpkX2VKMGttbVVRaUxwenBYSHFWbW9SRUtpTWlvSWdXNy0wYQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbmF4YV94dHdoQ3hHbE9BT1dpQ094VWhQM2JOZHZJWGpmRjVaeE94SkdYaS0xVTd1WEM4amJRZHhNd1JuXzY5M3k2VW1FSFA5UXcxeXZLM3BjZEdyc1Jod25kWE1WSk1Vdlo5X1A2MXlwMU9LSGh6bjhJUnpzVzZCakFZV2VuSVFtNDBJSkpRazgtMmNQVS15bG1ZR0QwRmI3LTV6dUVEVTBla3V6NDczY08tVmpma0lPOW9nSDJkS2F1c2lIZ3FTUll3bXg5YXc4S3BFSmFiUlZNN0FKdzJ6WDJpS3RuNVVzeWFZbHV1OFIyT1FaX2dfVFFoMmk1YlFLS3Fz0gGIAkFVX3lxTE1zMnp4d0FoSGNMQjFqMkhaWnpsc2NEeHItcmNuTXJSNG8xQVVQX3kwQ3lBQjloNUhxQ1ZzbV93R1ctajhwLUdoQjNNZjN4U29zMmY2VnRCdk13YkVmdkFKR00tRDdTMkdsanB3cFI3cl9Wblo2WDlxTnlEN0w5Vm94dkhzMnFDNGFLMngzLVpUWkUwTE5EN3hZQ28ySjVJRlpqWEJsWDBLZUxUUTdpVWk0Mkk0YnFNcmlGendMRmtzci15bG5taWVuVVlIYk1WVDhZUjFJRHEtMkk0a2duTU1iamdXdFpkX2VKMGttbVVRaUxwenBYSHFWbW9SRUtpTWlvSWdXNy0wYQ?oc=5",
+      "source": "The Economic Times",
+      "category": "World",
+      "publishedAt": "2026-11-29T10:50:12Z"
+    },
+    {
+      "id": "2d1d811a1b5d6ac5c65d",
+      "title": "Chandigarh has biggest golfing talent, but needs sponsors to host international tournaments: Kapil Dev - The Indian Express",
+      "description": "Chandigarh has biggest golfing talent, but needs sponsors to host international tournaments: Kapil Dev The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRzF3QjlhYmJpeUc2MGJWYWdkS0k4NnljMmJ5NHg2M3BPMGx5MjVIZzN0Qm5rNTl5NFhGZm9pdkJwbzBLeGVudjhnZ3oxcVRGd2haMi1aeWtCUkhIdU9MQ2NZa01Kbm81eVlBV0FEa2c5R0ZkTnFKcTZJLXhYNHhWRjdmVFRWQkJuZmVUSzRfbEFwendpekJWTjltbDc4TTBKSU13bzJpb0t6VXVXM1EwLV9TOGd4Q3FNNG8yWXFLbjhFTjdyWklKekpn0gHQAUFVX3lxTFBZU2tKakhYLWxLb2QtZERYcFBQMTI1ZXhGVl9JSnpvek00YXBQTGZqY0h0ZHZENElZSURkVlFRUTZxemlSUnZhTnNzR3RuN2E2dEUyWTVNT2pMY2ZVV1dtUngtTEtFR1ZDSlhVZExEN3JkcktZWlRyLURTa2lyekNWOUctRDZKemZqQTEzYTB3ZDg2eGwyU1VDLXpteG9HajE0VENUMVQyMXJMdHc1bzFyY1VyN3JLY2VhdXctM0RoeFMwOUZVUlQ1ZDdyOTdCbTg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRzF3QjlhYmJpeUc2MGJWYWdkS0k4NnljMmJ5NHg2M3BPMGx5MjVIZzN0Qm5rNTl5NFhGZm9pdkJwbzBLeGVudjhnZ3oxcVRGd2haMi1aeWtCUkhIdU9MQ2NZa01Kbm81eVlBV0FEa2c5R0ZkTnFKcTZJLXhYNHhWRjdmVFRWQkJuZmVUSzRfbEFwendpekJWTjltbDc4TTBKSU13bzJpb0t6VXVXM1EwLV9TOGd4Q3FNNG8yWXFLbjhFTjdyWklKekpn0gHQAUFVX3lxTFBZU2tKakhYLWxLb2QtZERYcFBQMTI1ZXhGVl9JSnpvek00YXBQTGZqY0h0ZHZENElZSURkVlFRUTZxemlSUnZhTnNzR3RuN2E2dEUyWTVNT2pMY2ZVV1dtUngtTEtFR1ZDSlhVZExEN3JkcktZWlRyLURTa2lyekNWOUctRDZKemZqQTEzYTB3ZDg2eGwyU1VDLXpteG9HajE0VENUMVQyMXJMdHc1bzFyY1VyN3JLY2VhdXctM0RoeFMwOUZVUlQ1ZDdyOTdCbTg?oc=5",
+      "source": "The Indian Express",
+      "category": "World",
+      "publishedAt": "2026-11-29T08:32:17Z"
+    },
+    {
+      "id": "f4c362db3c086a5ff135",
+      "title": "Yee Hern-Vannee crowned champions at Syed Modi International - NST Online",
+      "description": "Yee Hern-Vannee crowned champions at Syed Modi International NST Online",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQUlTOGtmQXRNN2llRTljdjNHM3NXNDVVcXEycXNDNFl1a0JDa2pDcWczdlBaRWdGS29FVWtwVDkxZ1RiYzNMNzZybWpnbXJ0eXFmQmEybFA0YVlqci1UZ1hJTlBmcGhhcG83WFBCNmJpWTdSRUlwRk5oTWRIcDB2MWQ0bU5MWWlyV3kza1hpNDR4RzZadGFjS0ZqUnVmM2taZjNhOGlsalpZSGhSMC1GUU9OY9IBuAFBVV95cUxON2g4TXBkeDFDY1djcFNpYUxGWlBkWThFOExXMHpNT3pQS1VueXJHbnd4d1hMZ29PcDZDcl9xVDNJMHRFTGwzdUlmeTZLaUlBOVZEVWdHbFhIQWVIVDgtV2xxSm5kNzNZWVdhM1ExRC1fcE5Hb05nOHN0b0N6Rmtya3djeDRFWDN2TmxDOWp0OVpESGFlc2FZa2xOMzBOelVMbEx2MVJhOE5KSEFkelBycWMxbW1rc1ZR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQUlTOGtmQXRNN2llRTljdjNHM3NXNDVVcXEycXNDNFl1a0JDa2pDcWczdlBaRWdGS29FVWtwVDkxZ1RiYzNMNzZybWpnbXJ0eXFmQmEybFA0YVlqci1UZ1hJTlBmcGhhcG83WFBCNmJpWTdSRUlwRk5oTWRIcDB2MWQ0bU5MWWlyV3kza1hpNDR4RzZadGFjS0ZqUnVmM2taZjNhOGlsalpZSGhSMC1GUU9OY9IBuAFBVV95cUxON2g4TXBkeDFDY1djcFNpYUxGWlBkWThFOExXMHpNT3pQS1VueXJHbnd4d1hMZ29PcDZDcl9xVDNJMHRFTGwzdUlmeTZLaUlBOVZEVWdHbFhIQWVIVDgtV2xxSm5kNzNZWVdhM1ExRC1fcE5Hb05nOHN0b0N6Rmtya3djeDRFWDN2TmxDOWp0OVpESGFlc2FZa2xOMzBOelVMbEx2MVJhOE5KSEFkelBycWMxbW1rc1ZR?oc=5",
+      "source": "NST Online",
+      "category": "World",
+      "publishedAt": "2026-11-29T07:18:08Z"
     },
     {
       "id": "25cea9f7a7ec769e086d",
@@ -367,6 +459,16 @@
       "publishedAt": "2026-11-29T02:30:00Z"
     },
     {
+      "id": "b90e075f26bfaface0b0",
+      "title": "Argentina's bid to block Falklands oil drilling rejected by international court | World News - Hindustan Times",
+      "description": "Argentina's bid to block Falklands oil drilling rejected by international court | World News Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPY21nTHY4RHdDeVFfT2hQY1pzRzRQSEc0dE5BaGR5S1Uzb2s1bkV4VlNVbUEzclE3NkdLWDFvaGZYZE9uTXdibUdWVEtNOGlmQ0dJV3EtS1hRTVZiTElmQnpwUWxHSmdjb0lzSl9GQWI0V19DUEJRTmlWa2NuOS1iOVYzRGdqektHYkRRQjR2UkRWcHRpMUFqTXp6MG1aeE1BN2M1U1VJajZjazF2b1BRRGJGZUtVRjZ0c1pVQ0RUZU8ySm81d2xodlJvQ0JfWWlFVGtUeFRHZGzSAd4BQVVfeXFMTk9Iam9IYTYzOHV3Z2VjXzRFWW5tM2txRTVuMVJtRmZ1MHBvSW9qVU9CQUpabzE5Ukh1Q0lGUjBsZlk5Sm9NZVBQR2RVSkl4UldVN0NnaHlmSjQwdjBscThVTi1KODA2a0l1VjRQeFV3aGxabGtMTDQ0NmdZQm10LVlxaGg2M3pRXzJCYUpUc2V5WUNmY1V1ZnhhekdYbkxkQXEzOS1fWEVmUVN4Z0d0SXItNzZYYzNteXZidWx5U0F6ajJBM3FRRlMzVUJ0MnlwT05jZnFuVEhiWHZVU0F3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPY21nTHY4RHdDeVFfT2hQY1pzRzRQSEc0dE5BaGR5S1Uzb2s1bkV4VlNVbUEzclE3NkdLWDFvaGZYZE9uTXdibUdWVEtNOGlmQ0dJV3EtS1hRTVZiTElmQnpwUWxHSmdjb0lzSl9GQWI0V19DUEJRTmlWa2NuOS1iOVYzRGdqektHYkRRQjR2UkRWcHRpMUFqTXp6MG1aeE1BN2M1U1VJajZjazF2b1BRRGJGZUtVRjZ0c1pVQ0RUZU8ySm81d2xodlJvQ0JfWWlFVGtUeFRHZGzSAd4BQVVfeXFMTk9Iam9IYTYzOHV3Z2VjXzRFWW5tM2txRTVuMVJtRmZ1MHBvSW9qVU9CQUpabzE5Ukh1Q0lGUjBsZlk5Sm9NZVBQR2RVSkl4UldVN0NnaHlmSjQwdjBscThVTi1KODA2a0l1VjRQeFV3aGxabGtMTDQ0NmdZQm10LVlxaGg2M3pRXzJCYUpUc2V5WUNmY1V1ZnhhekdYbkxkQXEzOS1fWEVmUVN4Z0d0SXItNzZYYzNteXZidWx5U0F6ajJBM3FRRlMzVUJ0MnlwT05jZnFuVEhiWHZVU0F3?oc=5",
+      "source": "Hindustan Times",
+      "category": "World",
+      "publishedAt": "2026-11-29T02:11:46Z"
+    },
+    {
       "id": "c90fb811cbb3029bfdba",
       "title": "International & World News – 29 November 2026 - Saachi Baat",
       "description": "International & World News – 29 November 2026 Saachi Baat",
@@ -415,6 +517,16 @@
       "source": "CTV News",
       "category": "World",
       "publishedAt": "2026-11-28T22:51:11Z"
+    },
+    {
+      "id": "8269b0d3e766bd22dfe0",
+      "title": "Flooding and severe storms bring traffic to a halt across eastern Australia during record-wet spring - SSBCrack",
+      "description": "Flooding and severe storms bring traffic to a halt across eastern Australia during record-wet spring SSBCrack",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWURMUlJadDNpWkZJbmRVUUtsMjRBaU92ZV9obHF1N005V0lLRFN4VW9HYjU5aHVyQzdEakNiVWtPbUZtMUh2R1YxdGJRYmxJOHpGM0F2b3IyOGsxc0F2dGJKcmxSWkNocUFnVGV6bVdJeTJvLVFwS1BLMXk0RzE5VWtXT05yN3NERDhUZHBVSTZCcUJhT2wwak1xeWFyYmljZmxQcFNaTXJpdGlRa3c3cTlya0c4azd2dFB6QkR4T1JGNHAydUE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWURMUlJadDNpWkZJbmRVUUtsMjRBaU92ZV9obHF1N005V0lLRFN4VW9HYjU5aHVyQzdEakNiVWtPbUZtMUh2R1YxdGJRYmxJOHpGM0F2b3IyOGsxc0F2dGJKcmxSWkNocUFnVGV6bVdJeTJvLVFwS1BLMXk0RzE5VWtXT05yN3NERDhUZHBVSTZCcUJhT2wwak1xeWFyYmljZmxQcFNaTXJpdGlRa3c3cTlya0c4azd2dFB6QkR4T1JGNHAydUE?oc=5",
+      "source": "SSBCrack",
+      "category": "Disaster",
+      "publishedAt": "2026-11-28T22:05:16Z"
     },
     {
       "id": "e3638962867166843901",
@@ -755,6 +867,16 @@
       "source": "Pioneer Edge",
       "category": "Environment",
       "publishedAt": "2026-11-27T14:34:30Z"
+    },
+    {
+      "id": "dad33425d9ed8c396ef9",
+      "title": "Australia Faces a Weekend of Extreme Weather as Bushfires, Floods and Heatwaves Threaten Multiple Regions - Serrari Group",
+      "description": "Australia Faces a Weekend of Extreme Weather as Bushfires, Floods and Heatwaves Threaten Multiple Regions Serrari Group",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUkxibjRnaUhEQWZ5VmhVZUYzUng2dkI0OXBYMTJWN1BDMThzdlZVaUs5WkhDQTBmTGhqbUMxTG5yeTZUSnZUd19oNkNLSUxiRFpLWVFJVW83a1dsYWJhTzNtLVFfT3doNlBDMTgwZTZWY1otNFFVdjhXcXhlTVA0LUtTQ29pdUJtWTFsU0xiQWVhTXNJYldyM2Uwck85aTJDRHZ3a1RlMGk0M2lBYXdTX3lIU0hMelNCT1E3T09rc3U1MFpjV3pjQlJGQ0tnYU1kRDFmMEt0RFJzUW1saUN2bkNpUF84WnAyR1Exa2JB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUkxibjRnaUhEQWZ5VmhVZUYzUng2dkI0OXBYMTJWN1BDMThzdlZVaUs5WkhDQTBmTGhqbUMxTG5yeTZUSnZUd19oNkNLSUxiRFpLWVFJVW83a1dsYWJhTzNtLVFfT3doNlBDMTgwZTZWY1otNFFVdjhXcXhlTVA0LUtTQ29pdUJtWTFsU0xiQWVhTXNJYldyM2Uwck85aTJDRHZ3a1RlMGk0M2lBYXdTX3lIU0hMelNCT1E3T09rc3U1MFpjV3pjQlJGQ0tnYU1kRDFmMEt0RFJzUW1saUN2bkNpUF84WnAyR1Exa2JB?oc=5",
+      "source": "Serrari Group",
+      "category": "Disaster",
+      "publishedAt": "2026-11-27T14:00:00Z"
     },
     {
       "id": "049b440cbe8ff242cfc3",
@@ -2565,88 +2687,8 @@
       "source": "FIDE",
       "category": "World",
       "publishedAt": "2026-11-22T22:56:19Z"
-    },
-    {
-      "id": "c30dc8a629b6df73b795",
-      "title": "Sustainable Transportation and the Role of Geneva - Geneva Environment Network",
-      "description": "Sustainable Transportation and the Role of Geneva Geneva Environment Network",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnl5cGFiZWdHdkxqT25DXzFTUE5fUkRSY3pjbmdobVJvZVNOWnhMV3hheWhlcHNoQTRTVUhkUWQwQ044c1pCMzU0Z0tIeXJiQ2hLTTNxT3pJNlhrUkNDaVpobTdyVEdiZTk2WkYwd1FHZTN1YnVycHpJZmFOcGdoTzNfdlpQRXJFUHltV2ppRjZKT3RtWUFjc0dyWlhCNEtwWFFlUExKVUQtOEJCUUE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnl5cGFiZWdHdkxqT25DXzFTUE5fUkRSY3pjbmdobVJvZVNOWnhMV3hheWhlcHNoQTRTVUhkUWQwQ044c1pCMzU0Z0tIeXJiQ2hLTTNxT3pJNlhrUkNDaVpobTdyVEdiZTk2WkYwd1FHZTN1YnVycHpJZmFOcGdoTzNfdlpQRXJFUHltV2ppRjZKT3RtWUFjc0dyWlhCNEtwWFFlUExKVUQtOEJCUUE?oc=5",
-      "source": "Geneva Environment Network",
-      "category": "Environment",
-      "publishedAt": "2026-11-22T21:43:05Z"
-    },
-    {
-      "id": "7c019b41fd932966545b",
-      "title": "Storms to hit south-western Qld as heatwave lingers in far north - ABC News & Headlines – Australian Broadcasting Corporation",
-      "description": "Storms to hit south-western Qld as heatwave lingers in far north ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNGVKcE92OXJKWi1ydlZad2YxQVprSEtqOXlqd3FmTnpzMzRHUTI3NmFKY29YamxRWDUxTEFKUEVnUDRsTDU5LVB0OGNyWVAxd3A4YkhOM3FZZzBhN2F2MjZTNVJUcWlVcTNBbFVyLUpvWko5T2I0QWRXUTJhNjNtM0M5aXUtck9IMl91U1VlaXhUZWJwZ2x4Qk1TWFlIMXFC?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNGVKcE92OXJKWi1ydlZad2YxQVprSEtqOXlqd3FmTnpzMzRHUTI3NmFKY29YamxRWDUxTEFKUEVnUDRsTDU5LVB0OGNyWVAxd3A4YkhOM3FZZzBhN2F2MjZTNVJUcWlVcTNBbFVyLUpvWko5T2I0QWRXUTJhNjNtM0M5aXUtck9IMl91U1VlaXhUZWJwZ2x4Qk1TWFlIMXFC?oc=5",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "category": "Disaster",
-      "publishedAt": "2026-11-22T20:32:29Z"
-    },
-    {
-      "id": "6f9c8b2445c5458c747f",
-      "title": "Three Ghanaian referees earn international promotions at 2026 World Armwrestling Championship - Ghana News Agency",
-      "description": "Three Ghanaian referees earn international promotions at 2026 World Armwrestling Championship Ghana News Agency",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOUZaMXd4SzNHdzNGRkZNNXNaS2VkOXJac3ZnWk1mY3NZcHBCaXExVnlPN1VPMFFabW41UnRrZzN0dzdZWjU0bWI2b2s4dl9wZkNtNFB6TUp4R0VkWGhtZ3BYaUF1cnA5N0tTVmpFaklQTHBReTN1THFGXzgweUFvNjE2c20tS1V0RU1vMEVSUXBkaV9wMkk1NXlFa1VBeVpOaXBrc0g3YnB2aV9DazZud2xnSzNoa3NSRHpTVXFB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOUZaMXd4SzNHdzNGRkZNNXNaS2VkOXJac3ZnWk1mY3NZcHBCaXExVnlPN1VPMFFabW41UnRrZzN0dzdZWjU0bWI2b2s4dl9wZkNtNFB6TUp4R0VkWGhtZ3BYaUF1cnA5N0tTVmpFaklQTHBReTN1THFGXzgweUFvNjE2c20tS1V0RU1vMEVSUXBkaV9wMkk1NXlFa1VBeVpOaXBrc0g3YnB2aV9DazZud2xnSzNoa3NSRHpTVXFB?oc=5",
-      "source": "Ghana News Agency",
-      "category": "World",
-      "publishedAt": "2026-11-22T19:12:18Z"
-    },
-    {
-      "id": "664f3782a28b02b1e694",
-      "title": "Formatbiz Arrives in New York as the International Emmy World Television Festival Kicks Off Ahead of Monday’s Gala - FormatBiz",
-      "description": "Formatbiz Arrives in New York as the International Emmy World Television Festival Kicks Off Ahead of Monday’s Gala FormatBiz",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fajVGYUt3SW5fdVpzZzVhd3pMM0xpNjZCbl93cFZ5Q3VFNWhDMnk1LUZ2NnAzTVFlcEtndHJoLTBSbXIydGFnTjZ6cEFiZmFzQTRRcTI1SVNZQlU?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fajVGYUt3SW5fdVpzZzVhd3pMM0xpNjZCbl93cFZ5Q3VFNWhDMnk1LUZ2NnAzTVFlcEtndHJoLTBSbXIydGFnTjZ6cEFiZmFzQTRRcTI1SVNZQlU?oc=5",
-      "source": "FormatBiz",
-      "category": "World",
-      "publishedAt": "2026-11-22T18:21:59Z"
-    },
-    {
-      "id": "00c27da3d5f248db8bc0",
-      "title": "Crystal Heights International School makes history with 12 world’s highest marks at Pearson Awards - CitiNewsroom.com",
-      "description": "Crystal Heights International School makes history with 12 world’s highest marks at Pearson Awards CitiNewsroom.com",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRXZKSE1INjVnQWhKMm1uakcyUTBfN2VJUkJUbVI3WVluNFZfdm91Tm1QaXdnNnV3RTBSYnh6dmI0X0VfeE1qVmRSdEdRc2xmbnNILXFDQ3lGLWMwOGYtMkdCOElQXzdNNU9obHZfM0dpbkNTMFNRLXUzbWJ2QW03eXdrdlVfb3dsMUtiQ3NPNDRoSlN0WEVnNDBtT0lhdmNHamlwaC1rbTFkdXlEZkVtS3dMTXROVFk5czVTaXNIUlJqOGFLMzk3dUFqc1VobjJE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRXZKSE1INjVnQWhKMm1uakcyUTBfN2VJUkJUbVI3WVluNFZfdm91Tm1QaXdnNnV3RTBSYnh6dmI0X0VfeE1qVmRSdEdRc2xmbnNILXFDQ3lGLWMwOGYtMkdCOElQXzdNNU9obHZfM0dpbkNTMFNRLXUzbWJ2QW03eXdrdlVfb3dsMUtiQ3NPNDRoSlN0WEVnNDBtT0lhdmNHamlwaC1rbTFkdXlEZkVtS3dMTXROVFk5czVTaXNIUlJqOGFLMzk3dUFqc1VobjJE?oc=5",
-      "source": "CitiNewsroom.com",
-      "category": "World",
-      "publishedAt": "2026-11-22T18:10:51Z"
-    },
-    {
-      "id": "b28f7053f3f8d7b07fb3",
-      "title": "Why the failure to reach a major deal at UN climate talks matters as extreme weather worsens - AP News",
-      "description": "Why the failure to reach a major deal at UN climate talks matters as extreme weather worsens AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVlZ4dzdCVnBlV0g5cDVCV19scWJkTG9RQWtiMng5NFlVb2VqSng0SmhxRGxLaUJ5aEgyTXRVMlpGVV9abXMwX19naG9EMlhjdEhaemxUTHM2bVhTdWc5Q09NMTR5Wk4yVmtlY2NFSHVncDdMWkhtU05keGJ6NXlGSTVKaFNlOVpsVl80QWE0T3ZQY0t5ZDB4YlNVUWdJZXJaZnJPZmFhb3I?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVlZ4dzdCVnBlV0g5cDVCV19scWJkTG9RQWtiMng5NFlVb2VqSng0SmhxRGxLaUJ5aEgyTXRVMlpGVV9abXMwX19naG9EMlhjdEhaemxUTHM2bVhTdWc5Q09NMTR5Wk4yVmtlY2NFSHVncDdMWkhtU05keGJ6NXlGSTVKaFNlOVpsVl80QWE0T3ZQY0t5ZDB4YlNVUWdJZXJaZnJPZmFhb3I?oc=5",
-      "source": "AP News",
-      "category": "Environment",
-      "publishedAt": "2026-11-22T18:10:00Z"
-    },
-    {
-      "id": "36ca30874e81eb184ab6",
-      "title": "As World Powers Challenge International Justice, Tiny Gambia Makes History - CODEPINK - Women for Peace",
-      "description": "As World Powers Challenge International Justice, Tiny Gambia Makes History CODEPINK - Women for Peace",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11Nms3ajFZUW1ZWFpfTkh5TWllNFhqUGhJTzQ5WExXNEF4RGEycWxockEycmhtUC1HSjZ5bThXRFUyekd2TThpV2tQS0xmcnh0SHB5SXdHWXg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11Nms3ajFZUW1ZWFpfTkh5TWllNFhqUGhJTzQ5WExXNEF4RGEycWxockEycmhtUC1HSjZ5bThXRFUyekd2TThpV2tQS0xmcnh0SHB5SXdHWXg?oc=5",
-      "source": "CODEPINK - Women for Peace",
-      "category": "World",
-      "publishedAt": "2026-11-22T18:04:44Z"
-    },
-    {
-      "id": "c1e12cff3d7cd16cb9b0",
-      "title": "Climate change talks fall apart in final hours over fossil fuels - NPR",
-      "description": "Climate change talks fall apart in final hours over fossil fuels NPR",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEN2LWdsQ0xfZmJMcHRRNmdhd0FlSjNlZzVnbG1xbzl3SE9UMTNSZnU1UTU1WWZfLUd3UEJVUnY4Q2c2ODk3aGtEQ0w2QTF2YUUxVDlfRlhKU25xQVpoeUN2RzFlOURpaUhHT2JTWWttT1g5UVg3cWhRWThfTDlOX0NKOGF3QmRhOXdlNlVn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEN2LWdsQ0xfZmJMcHRRNmdhd0FlSjNlZzVnbG1xbzl3SE9UMTNSZnU1UTU1WWZfLUd3UEJVUnY4Q2c2ODk3aGtEQ0w2QTF2YUUxVDlfRlhKU25xQVpoeUN2RzFlOURpaUhHT2JTWWttT1g5UVg3cWhRWThfTDlOX0NKOGF3QmRhOXdlNlVn?oc=5",
-      "source": "NPR",
-      "category": "Environment",
-      "publishedAt": "2026-11-22T16:33:22Z"
     }
   ],
-  "lastUpdated": "2026-11-29T15:49:56Z",
-  "updatedAt": "2026-11-29T15:49:56Z"
+  "lastUpdated": "2026-11-29T22:34:44Z",
+  "updatedAt": "2026-11-29T22:34:44Z"
 }
