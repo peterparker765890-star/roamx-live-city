@@ -240,44 +240,125 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-11-29T22:34:44Z",
-    "lastSuccessfulRun": "2026-11-29T22:34:44Z",
-    "lastUpdated": "2026-11-29T22:34:44Z",
-    "articlesAdded": 12,
+    "lastRun": "2026-11-30T04:01:30Z",
+    "lastSuccessfulRun": "2026-11-30T04:01:30Z",
+    "lastUpdated": "2026-11-30T04:01:30Z",
+    "articlesAdded": 13,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 23,
+    "duplicatesRemoved": 18,
     "failedSources": [],
     "newArticleIds": [
-      "60d7d46470dc5b31f17d",
-      "545812a4a73d31d3e810",
-      "f9bc795902280223fcd9",
-      "fd33ae044213087a86f3",
-      "97ee8f0b3c4358a7e07a",
-      "8b8e944e68629368dfaf",
-      "8903d0a4406a9fb661f4",
-      "2d1d811a1b5d6ac5c65d",
-      "f4c362db3c086a5ff135",
-      "b90e075f26bfaface0b0",
-      "8269b0d3e766bd22dfe0",
-      "dad33425d9ed8c396ef9"
+      "2b103739f3a8900dcda6",
+      "eeabd80be1c75a68dab8",
+      "4c3b5278c591e4821fef",
+      "3a453ce387b7560f07a3",
+      "c7524619f7bc6e93a714",
+      "b87cef36a1e51445dc9d",
+      "0731ef425bb07e2a7850",
+      "03719d6b8b6ba398b01a",
+      "1505e67c628e7364bfdb",
+      "8e9ded52494dfbe06a01",
+      "cd402dcbdab355645536",
+      "7965c16aff9109dc5562",
+      "6114b83337f7c2980957"
     ],
     "updatedArticleIds": [],
     "articlesRemoved": 8,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 241,
+    "totalArticles": 246,
     "categories": {
-      "World": 162,
+      "World": 170,
       "India": 17,
-      "Technology": 7,
-      "Environment": 42,
+      "Technology": 5,
+      "Environment": 41,
       "Disaster": 13
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "2b103739f3a8900dcda6",
+      "title": "Metropolis commits to include climate change topics in school curriculum - OnlineKhabar English News",
+      "description": "Metropolis commits to include climate change topics in school curriculum OnlineKhabar English News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzTWhDSUQ0ODl5NTRPMDN4eS1aTThmMjlpU3pXd1A4bGNUYXNueVAtNE9vQUJlaHZsR2ZhRnFqZmc1ZlVuVGl4TG5lWWJ6U1JTTFl4cXgxSjNjZWgzZWp1V1NyV1NXQTdUTjE5WmdOTmdWR3hqaHlvdUNRcGs5QQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzTWhDSUQ0ODl5NTRPMDN4eS1aTThmMjlpU3pXd1A4bGNUYXNueVAtNE9vQUJlaHZsR2ZhRnFqZmc1ZlVuVGl4TG5lWWJ6U1JTTFl4cXgxSjNjZWgzZWp1V1NyV1NXQTdUTjE5WmdOTmdWR3hqaHlvdUNRcGs5QQ?oc=5",
+      "source": "OnlineKhabar English News",
+      "category": "Environment",
+      "publishedAt": "2026-11-30T03:53:04Z"
+    },
+    {
+      "id": "eeabd80be1c75a68dab8",
+      "title": "International & World News – 30 November 2026 - Saachi Baat",
+      "description": "International & World News – 30 November 2026 Saachi Baat",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSDFHVjcyRHZGV2pTbUFqdzRZQ1AweHpuUFlkbXJMSGpLS2V6VUxXOVRzTm5yWlNsbDQ4OFBfUXdrMHNBbnFXNlBLWUczZkZlTi1XN0ZqQVNObjVseWZpN1JOUWNwRS14MDBkLTZtdzdFVlNVVzY1U2pEVWlMZzhMaGx2dXVVQktFREotYQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSDFHVjcyRHZGV2pTbUFqdzRZQ1AweHpuUFlkbXJMSGpLS2V6VUxXOVRzTm5yWlNsbDQ4OFBfUXdrMHNBbnFXNlBLWUczZkZlTi1XN0ZqQVNObjVseWZpN1JOUWNwRS14MDBkLTZtdzdFVlNVVzY1U2pEVWlMZzhMaGx2dXVVQktFREotYQ?oc=5",
+      "source": "Saachi Baat",
+      "category": "World",
+      "publishedAt": "2026-11-30T03:41:10Z"
+    },
+    {
+      "id": "4c3b5278c591e4821fef",
+      "title": "Israel to allow an initial trial of international force into Gaza - Gulf Daily News (Bahrain)",
+      "description": "Israel to allow an initial trial of international force into Gaza Gulf Daily News (Bahrain)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbGt0MnlkWDJBSTl3TzdBRTNQa2pUanBLa09PYzh4bkEtMkJvTTYzTi1WNGt0dEdVbkZIRDBFa3I0OXpUX01fNnltUXNCUVdmRGphdDRrTG1TRDQwMWloVGNONlpXVmFMclpVRE9xRG9GTnlWQnNYX1hPOW1vQWVtaE1PSU9mWEpRUHdJTWNpVThiNDlXaHk2SW92aTAwUjVJclh3bERUV2FKbTA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbGt0MnlkWDJBSTl3TzdBRTNQa2pUanBLa09PYzh4bkEtMkJvTTYzTi1WNGt0dEdVbkZIRDBFa3I0OXpUX01fNnltUXNCUVdmRGphdDRrTG1TRDQwMWloVGNONlpXVmFMclpVRE9xRG9GTnlWQnNYX1hPOW1vQWVtaE1PSU9mWEpRUHdJTWNpVThiNDlXaHk2SW92aTAwUjVJclh3bERUV2FKbTA?oc=5",
+      "source": "Gulf Daily News (Bahrain)",
+      "category": "World",
+      "publishedAt": "2026-11-30T03:17:20Z"
+    },
+    {
+      "id": "3a453ce387b7560f07a3",
+      "title": "Israel Approves Initial Deployment Of International Stabilization Force In Gaza - NDTV",
+      "description": "Israel Approves Initial Deployment Of International Stabilization Force In Gaza NDTV",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSzJyMHUwa19RQTJfeGRzaTQzSlNBTWFSUUNrUHJkUGVoalQ0UlN2ck9odjdRT25SMF90U05jelpaS3dJYjVuNU9KSXp1cXFVcnoyRnpwZUtLVWVCMnJocEVyY3ZQWjFEVXE2XzFadGpDdmhLbmYzSUlmZFNXRkFsU3dkekk5dy1PVHpTVEM4bmdHVmNid1V3X3BGejFJS3dKNmNaWmU5N0J2NkNLejl6Y3FrWS1ka0tNRFh5V09qbTRFbERTZjA0VXRXTWhidWtiZVHSAdoBQVVfeXFMTVVCcXJXUEZPc2Jkd0RiSGtNY3VkcmM2UFpXTE9Vd2R4cE1xemNWVzI2LWxmODE1emhydXZMc1hNMjcyeGd3dlA5MXlIVnZlZTM4bGE1Ny1DZFM0Q0NYY3l5UktVRkU2ak9GV1F1V0dtV0w5QUhQQjhCRWxaT1NjSGxlaHktTHgwdk1ObVBfcnhsRUVCSWlBb0d3SHJVM2Y5dkxOekxZR2pUVUhkeGlmWmNocGZDLU5DeHJsUW5GS21JVHVYdVhhOFBFTlBxQ1IxTkJEZy1CdnpEcGc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSzJyMHUwa19RQTJfeGRzaTQzSlNBTWFSUUNrUHJkUGVoalQ0UlN2ck9odjdRT25SMF90U05jelpaS3dJYjVuNU9KSXp1cXFVcnoyRnpwZUtLVWVCMnJocEVyY3ZQWjFEVXE2XzFadGpDdmhLbmYzSUlmZFNXRkFsU3dkekk5dy1PVHpTVEM4bmdHVmNid1V3X3BGejFJS3dKNmNaWmU5N0J2NkNLejl6Y3FrWS1ka0tNRFh5V09qbTRFbERTZjA0VXRXTWhidWtiZVHSAdoBQVVfeXFMTVVCcXJXUEZPc2Jkd0RiSGtNY3VkcmM2UFpXTE9Vd2R4cE1xemNWVzI2LWxmODE1emhydXZMc1hNMjcyeGd3dlA5MXlIVnZlZTM4bGE1Ny1DZFM0Q0NYY3l5UktVRkU2ak9GV1F1V0dtV0w5QUhQQjhCRWxaT1NjSGxlaHktTHgwdk1ObVBfcnhsRUVCSWlBb0d3SHJVM2Y5dkxOekxZR2pUVUhkeGlmWmNocGZDLU5DeHJsUW5GS21JVHVYdVhhOFBFTlBxQ1IxTkJEZy1CdnpEcGc?oc=5",
+      "source": "NDTV",
+      "category": "World",
+      "publishedAt": "2026-11-30T02:48:22Z"
+    },
+    {
+      "id": "c7524619f7bc6e93a714",
+      "title": "SpaceX Falcon 9 Launches Cygnus XL With 11,000 Pounds of Cargo for International Space Station - Republic World",
+      "description": "SpaceX Falcon 9 Launches Cygnus XL With 11,000 Pounds of Cargo for International Space Station Republic World",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPakZaYmsxb1dvR05hNWQyTlVyM0dJQk9xUjRaa3BmQnRxVGR4TjBla2pwNmhpanFNYXRaTF9ESTNKNnEtMDdrQy1CMlFPUWlWcGNvaS0wSFYyemViZ25PVUJldTR2Ym9WNmUyX1FsLXR5TW5pbFp6Vld3V192bUxSbUE1UnFEU1U0YTJDcVVhSUkyWFZyeUphMzlXME1Tb1BlVFRxbms0TEdsV1plMndXMDdscU9fcVNoQXJzYVZvT0RpUzNaLVlZaVdnUDJkZDJtd1NjcDV4QVduSVdycDJmS3lfRdIB6AFBVV95cUxQMDJRblVYLU1ORTROTDNUeWJSczNuNW0wMnltQnVNN3k5QnhxR1J6QVZnelRXSkg2RlhYbGpTanNMelc5Z3Jkem82d053Z053b3BzTWt4N3QwR0pDZWhsX2FmOGNHQWpCWWxQZkRmbXpjVlRfT0VVcmFJeGZ3SUMwOTFZWGNISHhjSlJaR3lna0pTWmNXV1dqQXdoRndWRmNOZDlMRUZSUnBSdmVweXlBc3NNODJOTWhNMWJuOXY0bEhPS0E4ZDRPajh2X1lxdjBQSXotZGJrTGtaNVNLSUlUVl9yMGd4c2Fk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPakZaYmsxb1dvR05hNWQyTlVyM0dJQk9xUjRaa3BmQnRxVGR4TjBla2pwNmhpanFNYXRaTF9ESTNKNnEtMDdrQy1CMlFPUWlWcGNvaS0wSFYyemViZ25PVUJldTR2Ym9WNmUyX1FsLXR5TW5pbFp6Vld3V192bUxSbUE1UnFEU1U0YTJDcVVhSUkyWFZyeUphMzlXME1Tb1BlVFRxbms0TEdsV1plMndXMDdscU9fcVNoQXJzYVZvT0RpUzNaLVlZaVdnUDJkZDJtd1NjcDV4QVduSVdycDJmS3lfRdIB6AFBVV95cUxQMDJRblVYLU1ORTROTDNUeWJSczNuNW0wMnltQnVNN3k5QnhxR1J6QVZnelRXSkg2RlhYbGpTanNMelc5Z3Jkem82d053Z053b3BzTWt4N3QwR0pDZWhsX2FmOGNHQWpCWWxQZkRmbXpjVlRfT0VVcmFJeGZ3SUMwOTFZWGNISHhjSlJaR3lna0pTWmNXV1dqQXdoRndWRmNOZDlMRUZSUnBSdmVweXlBc3NNODJOTWhNMWJuOXY0bEhPS0E4ZDRPajh2X1lxdjBQSXotZGJrTGtaNVNLSUlUVl9yMGd4c2Fk?oc=5",
+      "source": "Republic World",
+      "category": "World",
+      "publishedAt": "2026-11-30T02:37:16Z"
+    },
+    {
+      "id": "b87cef36a1e51445dc9d",
+      "title": "International Criminal Court Meets Under Cloud of US Sanctions - U.S. News & World Report",
+      "description": "International Criminal Court Meets Under Cloud of US Sanctions U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYnJYbFpmRmJobXo2bkhJVWpKd1RFQzNBQ052UHR0U2tzcDFjMV9oRVNCbnhVUW5BNEF3eGJPbDU3WXV1NzNYN0d1OFFVTDBoQjBZeEVCZldiOWIwTU9aeXYwa1lLQlF3WFM4SDhiaW5DTXZRSnFSaVItRFc0MUl2UHNkcXFHUkRTMlBMLTRoN1hRYkNCbG1QVmFacF9PN0MtbGF5eUhJYzQ5Qm9fN19rTW9qdFVBLUU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYnJYbFpmRmJobXo2bkhJVWpKd1RFQzNBQ052UHR0U2tzcDFjMV9oRVNCbnhVUW5BNEF3eGJPbDU3WXV1NzNYN0d1OFFVTDBoQjBZeEVCZldiOWIwTU9aeXYwa1lLQlF3WFM4SDhiaW5DTXZRSnFSaVItRFc0MUl2UHNkcXFHUkRTMlBMLTRoN1hRYkNCbG1QVmFacF9PN0MtbGF5eUhJYzQ5Qm9fN19rTW9qdFVBLUU?oc=5",
+      "source": "U.S. News & World Report",
+      "category": "World",
+      "publishedAt": "2026-11-30T01:03:00Z"
+    },
+    {
+      "id": "0731ef425bb07e2a7850",
+      "title": "Ex-Philippine President Duterte's trial opens at International Criminal Court over drug crackdown - chronicleonline.com",
+      "description": "Ex-Philippine President Duterte's trial opens at International Criminal Court over drug crackdown chronicleonline.com",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNYk52RGVRNll6am1zRWFLblduN1pfS1dXamdaREk1Z1FHaC1YSFZ3T2FsaFR3cG1zQmpzQU9UWE85dXdNNE9lbFRpMENjcG9IWDg0d25EUWxqM1hreTdVc2ZsSnZ3SWJVYUZkdkkwQW13S1EzZ2l5X2wwa3QxcVQ1VFhyRHZPZTU4YVVDdmJwaWt6NDVPUk55amJjQTdhcExWVlF2ZHlzR25kZldFN0tqUDd5UzRCZVFGSHVQa3poaXZlTVcwazFXTVBuOW5vLXY3clRDMl91WDYtR2NmeFN5ZkN5dFhOZDlybEk5LTlwT2FiNml4cnBKcU9TbzhTN2NaaEphQ1hxOXNHbTFwS2xFOWdsTmduMEh1?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNYk52RGVRNll6am1zRWFLblduN1pfS1dXamdaREk1Z1FHaC1YSFZ3T2FsaFR3cG1zQmpzQU9UWE85dXdNNE9lbFRpMENjcG9IWDg0d25EUWxqM1hreTdVc2ZsSnZ3SWJVYUZkdkkwQW13S1EzZ2l5X2wwa3QxcVQ1VFhyRHZPZTU4YVVDdmJwaWt6NDVPUk55amJjQTdhcExWVlF2ZHlzR25kZldFN0tqUDd5UzRCZVFGSHVQa3poaXZlTVcwazFXTVBuOW5vLXY3clRDMl91WDYtR2NmeFN5ZkN5dFhOZDlybEk5LTlwT2FiNml4cnBKcU9TbzhTN2NaaEphQ1hxOXNHbTFwS2xFOWdsTmduMEh1?oc=5",
+      "source": "chronicleonline.com",
+      "category": "World",
+      "publishedAt": "2026-11-30T01:00:06Z"
+    },
+    {
+      "id": "03719d6b8b6ba398b01a",
+      "title": "Israel Approves Pilot Deployment of International Stabilisation Force in Gaza - Times Now",
+      "description": "Israel Approves Pilot Deployment of International Stabilisation Force in Gaza Times Now",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaWZNNUQ1Q2QydFF3WUJxR2tKZjdwcDZWZmVGZ2xTRnU1dVA1TkJHdjB4QTUyN3hyTkM5bHhKRVNzYWxIczNkLV9GWDNMNEFjci1QNEE2ai1EblhaaVFyMjlnTjFBZE9PNFJVWkEtcGNVMFZlUFhtWjBhZUxlbEFCVDVoQ19JZDJmSXJPRjFBWTNlWllnNkJ2ZWVYRHNYbXpGT21CX2dTVk1rSHRISW02Y2g4NWhPRDNfcmRyRDhOVnNORjkxTm5rT29R0gHPAUFVX3lxTE4yRUtDc0dtdU5YU0pFNWZvalYzNHhaUFlZb3RFZ01ubm1wOWdyLW9YM2VWUDZsV1dTcUtNQ0xKQlo3VlhURHdNa3VFaG9rQUE4TEdsaDVyS2FQS2hqSGJyUHFiU21uSXZjSHNINDNESUZoV1hJN3NyY1k0eWVxQXhIeEg5S0E5WmZOOUZKclBSdjFRWjRXRjZWcDVfQTB3Q2dUQlBlaTFzU05sSS0zcTZIVXdTRW1oNXpaUFNjekZCMndJODJNbi1VT2xkSEQ3RQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaWZNNUQ1Q2QydFF3WUJxR2tKZjdwcDZWZmVGZ2xTRnU1dVA1TkJHdjB4QTUyN3hyTkM5bHhKRVNzYWxIczNkLV9GWDNMNEFjci1QNEE2ai1EblhaaVFyMjlnTjFBZE9PNFJVWkEtcGNVMFZlUFhtWjBhZUxlbEFCVDVoQ19JZDJmSXJPRjFBWTNlWllnNkJ2ZWVYRHNYbXpGT21CX2dTVk1rSHRISW02Y2g4NWhPRDNfcmRyRDhOVnNORjkxTm5rT29R0gHPAUFVX3lxTE4yRUtDc0dtdU5YU0pFNWZvalYzNHhaUFlZb3RFZ01ubm1wOWdyLW9YM2VWUDZsV1dTcUtNQ0xKQlo3VlhURHdNa3VFaG9rQUE4TEdsaDVyS2FQS2hqSGJyUHFiU21uSXZjSHNINDNESUZoV1hJN3NyY1k0eWVxQXhIeEg5S0E5WmZOOUZKclBSdjFRWjRXRjZWcDVfQTB3Q2dUQlBlaTFzU05sSS0zcTZIVXdTRW1oNXpaUFNjekZCMndJODJNbi1VT2xkSEQ3RQ?oc=5",
+      "source": "Times Now",
+      "category": "World",
+      "publishedAt": "2026-11-29T23:55:30Z"
+    },
     {
       "id": "60d7d46470dc5b31f17d",
       "title": "Los Angeles flood watch issued as mudslide risks rise and winds reach 60 mph - Beinsure",
@@ -309,6 +390,16 @@
       "publishedAt": "2026-11-29T19:23:00Z"
     },
     {
+      "id": "1505e67c628e7364bfdb",
+      "title": "Evacuation warnings issued for L.A. County burn areas ahead of significant storm - KTLA",
+      "description": "Evacuation warnings issued for L.A. County burn areas ahead of significant storm KTLA",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRDljUDhXMzQwRUZudWpjQ2ZVaGNrTVpXdUNJdlFTREpOb2tnalEydUl2N0x6S0FsUExlcWs5M1RYeTMwYmhsOWhpN0l4ZFVGVThJRGRRbVREMk9WNnJ2OGR1OE42UFlPZVJObUVVRGo3ZVJRV05iekxSc3lwVlFVYUhpb1FnLVJpcjJ0RmNFVFZ4aHVBZkN1LXRZUUJQYU01MzRMa04yOHU5ZFpxRWFVTHFMc9IBuAFBVV95cUxPbm5KeGZhRkEycHB3aEdiQk52WVNDcWc0a1lHT0tQSVlWZzZhVzNxNkNINlFlc0R0NVpUWGhYZDJweS11X1h5RFVTZ2lOZVJmNW8yWnNKZFhxUThMNDJFU2tMVGNOSGxJQktLQUlkWEJOdWUteFhGNk5vZjdsb0VKN2Zrdk04QUpkUW81Mi1oVGxRT2swMS1nUm5RXzh5emZETGtjeDh5bHBydnhpWGFpOXVMaEVnV2tF?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRDljUDhXMzQwRUZudWpjQ2ZVaGNrTVpXdUNJdlFTREpOb2tnalEydUl2N0x6S0FsUExlcWs5M1RYeTMwYmhsOWhpN0l4ZFVGVThJRGRRbVREMk9WNnJ2OGR1OE42UFlPZVJObUVVRGo3ZVJRV05iekxSc3lwVlFVYUhpb1FnLVJpcjJ0RmNFVFZ4aHVBZkN1LXRZUUJQYU01MzRMa04yOHU5ZFpxRWFVTHFMc9IBuAFBVV95cUxPbm5KeGZhRkEycHB3aEdiQk52WVNDcWc0a1lHT0tQSVlWZzZhVzNxNkNINlFlc0R0NVpUWGhYZDJweS11X1h5RFVTZ2lOZVJmNW8yWnNKZFhxUThMNDJFU2tMVGNOSGxJQktLQUlkWEJOdWUteFhGNk5vZjdsb0VKN2Zrdk04QUpkUW81Mi1oVGxRT2swMS1nUm5RXzh5emZETGtjeDh5bHBydnhpWGFpOXVMaEVnV2tF?oc=5",
+      "source": "KTLA",
+      "category": "Disaster",
+      "publishedAt": "2026-11-29T19:14:58Z"
+    },
+    {
       "id": "fd33ae044213087a86f3",
       "title": "On International Day of Solidarity with Palestine the international community cannot allow the world to turn a blind eye – Ó Laoghaire - sinnfein.ie",
       "description": "On International Day of Solidarity with Palestine the international community cannot allow the world to turn a blind eye – Ó Laoghaire sinnfein.ie",
@@ -317,6 +408,16 @@
       "source": "sinnfein.ie",
       "category": "World",
       "publishedAt": "2026-11-29T18:35:56Z"
+    },
+    {
+      "id": "8e9ded52494dfbe06a01",
+      "title": "Ex-Philippine President Duterte's trial opens at International Criminal Court over drug crackdown - News4JAX",
+      "description": "Ex-Philippine President Duterte's trial opens at International Criminal Court over drug crackdown News4JAX",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOalhYUmVFQlhRVE0yWVdWVG5XZUZ0MEZudUIyYl84dFlyUWRySmItZHhkdmZCbUZUd3hPMWNLS3dwdm5mVDJrVGpsRUc4NTJKQjVZODJQNU56THhDN2RtWHlOb3lTSGx6TmVsRDR6cEExMEw3ZjQydUZZRTRoa1hkd1RZbjBLXzFmek45eUVTMXpNT2hzM1Bvc25RdTluRC1sQmY4S0NYMk40NWFGeFdVNUtaN2VrQWhBU0ZqakFZelJJY0dDTGtiQWEzR2o3MHQtWTVfa25TUDBjSXR6?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOalhYUmVFQlhRVE0yWVdWVG5XZUZ0MEZudUIyYl84dFlyUWRySmItZHhkdmZCbUZUd3hPMWNLS3dwdm5mVDJrVGpsRUc4NTJKQjVZODJQNU56THhDN2RtWHlOb3lTSGx6TmVsRDR6cEExMEw3ZjQydUZZRTRoa1hkd1RZbjBLXzFmek45eUVTMXpNT2hzM1Bvc25RdTluRC1sQmY4S0NYMk40NWFGeFdVNUtaN2VrQWhBU0ZqakFZelJJY0dDTGtiQWEzR2o3MHQtWTVfa25TUDBjSXR6?oc=5",
+      "source": "News4JAX",
+      "category": "World",
+      "publishedAt": "2026-11-29T18:19:03Z"
     },
     {
       "id": "edde1c4cf50e9dc43073",
@@ -367,6 +468,16 @@
       "source": "News-Press NOW",
       "category": "World",
       "publishedAt": "2026-11-29T12:45:10Z"
+    },
+    {
+      "id": "cd402dcbdab355645536",
+      "title": "Zunyi Hosts 2026 “China’s Development: An Opportunity for a Colorful World” International Exchange Week - Business Wire",
+      "description": "Zunyi Hosts 2026 “China’s Development: An Opportunity for a Colorful World” International Exchange Week Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTWg3NnNuczNfNS1CREQ5YmtqWXBiSUR1Y0lvbXo5Y1JONDktamRQeEtxZXpqSEIyZXAzcF9VV2daNUlodVdLeTZOb1hNRzhGUmNCUGZfQTRMeVdtaHBLT3dxNnZaVmhZX3htNG9xNFUwOVFTTjZmZ0RwRVV1Zm05elRFTlM1TXhiZTFtVGR0RzVhQ1hmWFg2VUtBTFZaYjY1bUwxNzNrVi1ycHlLVlY0Q1IzTXNOZkZVZGlpTmRGZkhaVFlBSHhOZ3RBaXViTGF4ak03dmJUeFJKQ3FIWUthNjM0N2k4YzJmclhKVA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTWg3NnNuczNfNS1CREQ5YmtqWXBiSUR1Y0lvbXo5Y1JONDktamRQeEtxZXpqSEIyZXAzcF9VV2daNUlodVdLeTZOb1hNRzhGUmNCUGZfQTRMeVdtaHBLT3dxNnZaVmhZX3htNG9xNFUwOVFTTjZmZ0RwRVV1Zm05elRFTlM1TXhiZTFtVGR0RzVhQ1hmWFg2VUtBTFZaYjY1bUwxNzNrVi1ycHlLVlY0Q1IzTXNOZkZVZGlpTmRGZkhaVFlBSHhOZ3RBaXViTGF4ak03dmJUeFJKQ3FIWUthNjM0N2k4YzJmclhKVA?oc=5",
+      "source": "Business Wire",
+      "category": "World",
+      "publishedAt": "2026-11-29T12:43:00Z"
     },
     {
       "id": "551ab710708d3c4fe487",
@@ -437,6 +548,16 @@
       "source": "chronicleonline.com",
       "category": "World",
       "publishedAt": "2026-11-29T06:12:55Z"
+    },
+    {
+      "id": "7965c16aff9109dc5562",
+      "title": "EU International Court Duterte - WV News",
+      "description": "EU International Court Duterte WV News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOclNjOGpvUlpqQnA1aV9ZMmVmVmlleHNad1psZzNORlJEemdKZDl3cHlXS3VJeFVWSjJMUHRWc1g3SDMtOGFDb1lOckd3SG8ydFNqMjFpbTVxcGkwSktKZ3ZkNEdCSnJGNW9YWEd4d0tpZ2lsWVRzN05pdmdqSXJTbzZXYi1LWTRXUS1lR2txLXVEMURQbTBDdThiUHExb3FNdW9IWHVYOTNCTXRMVXNSNW9tY054SGc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOclNjOGpvUlpqQnA1aV9ZMmVmVmlleHNad1psZzNORlJEemdKZDl3cHlXS3VJeFVWSjJMUHRWc1g3SDMtOGFDb1lOckd3SG8ydFNqMjFpbTVxcGkwSktKZ3ZkNEdCSnJGNW9YWEd4d0tpZ2lsWVRzN05pdmdqSXJTbzZXYi1LWTRXUS1lR2txLXVEMURQbTBDdThiUHExb3FNdW9IWHVYOTNCTXRMVXNSNW9tY054SGc?oc=5",
+      "source": "WV News",
+      "category": "World",
+      "publishedAt": "2026-11-29T06:12:06Z"
     },
     {
       "id": "947b05273357875acaef",
@@ -1649,6 +1770,16 @@
       "publishedAt": "2026-11-25T12:00:00Z"
     },
     {
+      "id": "6114b83337f7c2980957",
+      "title": "Cities - UNEP - UN Environment Programme",
+      "description": "Cities UNEP - UN Environment Programme",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnVE5rbl92d2tIR2JKd1E1MnAyd0xta0J0LUNDY0lMZmloTjRZb2hfVm1FVWdBTzNXbjlDUDZ0WFl3cGkycHBfZDNBQnRDMUxqaVlr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnVE5rbl92d2tIR2JKd1E1MnAyd0xta0J0LUNDY0lMZmloTjRZb2hfVm1FVWdBTzNXbjlDUDZ0WFl3cGkycHBfZDNBQnRDMUxqaVlr?oc=5",
+      "source": "UNEP - UN Environment Programme",
+      "category": "Environment",
+      "publishedAt": "2026-11-25T11:49:12Z"
+    },
+    {
       "id": "b929dc71349e1eefb8c9",
       "title": "Pope Leo Calls COP31 Failure 'Troubling,' Urges Action on Climate Change - U.S. News & World Report",
       "description": "Pope Leo Calls COP31 Failure 'Troubling,' Urges Action on Climate Change U.S. News & World Report",
@@ -2607,88 +2738,8 @@
       "source": "Bureaucrats India",
       "category": "Disaster",
       "publishedAt": "2026-11-23T04:30:05Z"
-    },
-    {
-      "id": "be9d9f88b1a4aaa7ec45",
-      "title": "International & World News – 23 November 2026 - Saachi Baat",
-      "description": "International & World News – 23 November 2026 Saachi Baat",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN3pMVEVudFNvTFlQZ0RqWjdMT25Nbk9nNXgzcldwQV9sX1B4Q3NrWEN4S0tIZTNvYS1HdERlelJ4aENwclJBZE4tZHpLMVhjdGNTdkV1Zk5vaFNpa3lHUThqb21qYllpZXpfOVV5QkM0S1NVRTVULVBZdXlpUFRGdHhNdGF2NkhaajQzVw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN3pMVEVudFNvTFlQZ0RqWjdMT25Nbk9nNXgzcldwQV9sX1B4Q3NrWEN4S0tIZTNvYS1HdERlelJ4aENwclJBZE4tZHpLMVhjdGNTdkV1Zk5vaFNpa3lHUThqb21qYllpZXpfOVV5QkM0S1NVRTVULVBZdXlpUFRGdHhNdGF2NkhaajQzVw?oc=5",
-      "source": "Saachi Baat",
-      "category": "World",
-      "publishedAt": "2026-11-23T03:46:06Z"
-    },
-    {
-      "id": "90878f0def051d691dc5",
-      "title": "Why Nations Failed to Secure a New Global Climate Change Agreement - Bloomberg.com",
-      "description": "Why Nations Failed to Secure a New Global Climate Change Agreement Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOEZaeWtwOXBoWTBIVU00ZThzR1gycVhSLXJQcko2VnNkdWNKaWRJY2VReFJ5R3loTVRHbk5jLVBnd0pPeUJkNlpfeG5GbG04dmdQb3RoVUE0dTVPQUwtbTZpU1lKTHhleWROZXJYUlZiVzR0RElsbExCRlJ0Vk43MUswZzNOSUxNazhTWm5vbF9WbDlnV2R0NVp4cmJmWUNJanBMeUhtUFlFd090dXdkNXQ5OHRTeEVvY183Q2ZOS1RWQktQTXc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOEZaeWtwOXBoWTBIVU00ZThzR1gycVhSLXJQcko2VnNkdWNKaWRJY2VReFJ5R3loTVRHbk5jLVBnd0pPeUJkNlpfeG5GbG04dmdQb3RoVUE0dTVPQUwtbTZpU1lKTHhleWROZXJYUlZiVzR0RElsbExCRlJ0Vk43MUswZzNOSUxNazhTWm5vbF9WbDlnV2R0NVp4cmJmWUNJanBMeUhtUFlFd090dXdkNXQ5OHRTeEVvY183Q2ZOS1RWQktQTXc?oc=5",
-      "source": "Bloomberg.com",
-      "category": "Environment",
-      "publishedAt": "2026-11-23T02:48:19Z"
-    },
-    {
-      "id": "1f5d2adf71eba51bb6f1",
-      "title": "Sunday Weather: KZN on high alert after severe storm warning; heatwave for highveld - IOL",
-      "description": "Sunday Weather: KZN on high alert after severe storm warning; heatwave for highveld IOL",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2JXTGpvQXpyLVdyZXVOM25ObDA3aUdjbWZnYnFIT3had0hyRTIwQU5lNkh6azFJVFliaWZLbGtnbUdsZ3lUVF9CTDZURkVEVFBOWkdGRlhJUTYtWm5IcEZXZnVIZFVoWWNoLW9lY0tlY2ZkbjRqS3l4SlBKSFUyVkJ0MUpIbG43QXNjVFRQN0FJbEF2dmotMG5NMFNyc0ZuT2FvX1Jtd3BnVm5STHJ4TWJVSkJUVVNISW1yc3RwUjY3aEdPUndhTw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2JXTGpvQXpyLVdyZXVOM25ObDA3aUdjbWZnYnFIT3had0hyRTIwQU5lNkh6azFJVFliaWZLbGtnbUdsZ3lUVF9CTDZURkVEVFBOWkdGRlhJUTYtWm5IcEZXZnVIZFVoWWNoLW9lY0tlY2ZkbjRqS3l4SlBKSFUyVkJ0MUpIbG43QXNjVFRQN0FJbEF2dmotMG5NMFNyc0ZuT2FvX1Jtd3BnVm5STHJ4TWJVSkJUVVNISW1yc3RwUjY3aEdPUndhTw?oc=5",
-      "source": "IOL",
-      "category": "Disaster",
-      "publishedAt": "2026-11-23T02:01:23Z"
-    },
-    {
-      "id": "8b44ddbc25d87b7e6b61",
-      "title": "AI's 'Beijing Chapter': From Innovation to Economic Growth - International Web Portal of Beijing",
-      "description": "AI's 'Beijing Chapter': From Innovation to Economic Growth International Web Portal of Beijing",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQlZMc3NWSHBGU2NzaHJYTFBiMTFxbFFRdHAwZFdlSkdNTlRMeW16djBaSGxwejV0QkM4TU9mQ2ZRdWNxM3Q0elZjMUdBZmVEaWZ5UXlmQ3NxZDE3X3ZMTS03U0NqQ1dXNUV6V1RNUXZQQ3FFSWh4ZE1zSmlTMl9CanlRN2FjU3N3RGY4bjk1RUh5LU0?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQlZMc3NWSHBGU2NzaHJYTFBiMTFxbFFRdHAwZFdlSkdNTlRMeW16djBaSGxwejV0QkM4TU9mQ2ZRdWNxM3Q0elZjMUdBZmVEaWZ5UXlmQ3NxZDE3X3ZMTS03U0NqQ1dXNUV6V1RNUXZQQ3FFSWh4ZE1zSmlTMl9CanlRN2FjU3N3RGY4bjk1RUh5LU0?oc=5",
-      "source": "International Web Portal of Beijing",
-      "category": "Technology",
-      "publishedAt": "2026-11-23T01:53:54Z"
-    },
-    {
-      "id": "cca281720f3b0d7ffae5",
-      "title": "Environmental War Crimes: How Israel’s military assault has turned Gaza into a toxic wasteland, threatening human survival (November 2026) - ReliefWeb",
-      "description": "Environmental War Crimes: How Israel’s military assault has turned Gaza into a toxic wasteland, threatening human survival (November 2026) ReliefWeb",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOeUZWQzM5M0JvVGdRRW9QaFRRWGRRenplR1ZYdWNhcTA5am5DNEE5aU5BVXN5UnRlS3Nnd3Zub1VkcTFuaEk0dm5jR3EzUDVERG5WU1I3N09OM3d1N2VTalF3NElqY25FZE5UWnh0T0xQVTJYMVFmY3pkdi05S2czVDBQU2hwMXB2SlIyNXU1cXVERkNUODJtLUNMdFFhdkRyX2JsVkp6ZThGbWlxYkVYbWdFRHFHOXdQS2pFWlB5XzAtb0RxVi1WbS1sejl2OXJOTjgxN3A1YWNxTDZfbkNkcVRsTW1kQmk4UlozQy11c1lnb2ZFcE9pSHItMlhpN2xYbjJPc3BjV0JnOEtVV3FMR0oxbXA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOeUZWQzM5M0JvVGdRRW9QaFRRWGRRenplR1ZYdWNhcTA5am5DNEE5aU5BVXN5UnRlS3Nnd3Zub1VkcTFuaEk0dm5jR3EzUDVERG5WU1I3N09OM3d1N2VTalF3NElqY25FZE5UWnh0T0xQVTJYMVFmY3pkdi05S2czVDBQU2hwMXB2SlIyNXU1cXVERkNUODJtLUNMdFFhdkRyX2JsVkp6ZThGbWlxYkVYbWdFRHFHOXdQS2pFWlB5XzAtb0RxVi1WbS1sejl2OXJOTjgxN3A1YWNxTDZfbkNkcVRsTW1kQmk4UlozQy11c1lnb2ZFcE9pSHItMlhpN2xYbjJPc3BjV0JnOEtVV3FMR0oxbXA?oc=5",
-      "source": "ReliefWeb",
-      "category": "Environment",
-      "publishedAt": "2026-11-23T01:03:05Z"
-    },
-    {
-      "id": "02fb2690cb6dc96d79a2",
-      "title": "Batangas LGUs tap universities for science-based solutions to local problems - Daily Tribune",
-      "description": "Batangas LGUs tap universities for science-based solutions to local problems Daily Tribune",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPampGTTFJR1dRLVlvYVBvVlY2SXZrVE1BQkNnbzhEYUlyeEZIUXdJaktSMmx5U2hxWlpHM0twanNiRnBiQTNPY3FsLVF4V2YwSm1rWjFWdjRZREFMUnN0MWZIdzY0X2VPbGY4UUVMdjY5emJHNEQxVjZZZjAtRW9GTnVQLUVkX2t4WlkzS3h4WWJMTlh6NlhrTWRXaHlLcXpPaTk3ZFpmQi1GbVdoQlgw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPampGTTFJR1dRLVlvYVBvVlY2SXZrVE1BQkNnbzhEYUlyeEZIUXdJaktSMmx5U2hxWlpHM0twanNiRnBiQTNPY3FsLVF4V2YwSm1rWjFWdjRZREFMUnN0MWZIdzY0X2VPbGY4UUVMdjY5emJHNEQxVjZZZjAtRW9GTnVQLUVkX2t4WlkzS3h4WWJMTlh6NlhrTWRXaHlLcXpPaTk3ZFpmQi1GbVdoQlgw?oc=5",
-      "source": "Daily Tribune",
-      "category": "Technology",
-      "publishedAt": "2026-11-23T00:50:12Z"
-    },
-    {
-      "id": "864853f86ce9edbadef7",
-      "title": "AI data centers increase their environmental footprint and push for clean energy - Noticias Ambientales",
-      "description": "AI data centers increase their environmental footprint and push for clean energy Noticias Ambientales",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeUYyZFZrRDJXNzFYdkxRekk1THVucFBzMk54RzB2NWxjeDZXWmwzYjJlYk4yNEV4XzU1dmxBZmpfSERPM3BJclN6YmljRXVNeXdSZW1YYmZ6bzhKVGNfOXlxSTdCWXY5cGRwZFZtUElIUzJoaVJkWFN6YU5PcnVSem55cDQxdXI0Ni1aRzZUUzJjREhpZC0zelFvYW5zaFUxb2VSSDMzLTlUNkFPcV9wYmJZV0FoRXlaRHp3UVFFODNKYlY5UmtN0gHMAUFVX3lxTE5wWDNfdUp1N21qMy1wczBrWjBHc1BZemRSZGxtWDhtM0xydGJIck9jZ3pJQjZ2enBmUTZ1MldXT0pVVF9rV2tUaG81eGhxRWNHb3dLeU1CZnFKNEJrcVVnYVE0WU9xQjlvVVBzRWNxVWkta1Q3TmZVWGlOOVNPQ0N6MXdXN2dHX1g0WlM0YjhrakxObUh1MzZmQWhVei11Z0tMSFJOdVY3UkllOXlBYTNFaW1qdi1tOGpMM2l3T3A3eGVsenFQdnBKbExCLQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeUYyZFZrRDJXNzFYdkxRekk1THVucFBzMk54RzB2NWxjeDZXWmwzYjJlYk4yNEV4XzU1dmxBZmpfSERPM3BJclN6YmljRXVNeXdSZW1YYmZ6bzhKVGNfOXlxSTdCWXY5cGRwZFZtUElIUzJoaVJkWFN6YU5PcnVSem55cDQxdXI0Ni1aRzZUUzJjREhpZC0zelFvYW5zaFUxb2VSSDMzLTlUNkFPcV9wYmJZV0FoRXlaRHp3UVFFODNKYlY5UmtN0gHMAUFVX3lxTE5wWDNfdUp1N21qMy1wczBrWjBHc1BZemRSZGxtWDhtM0xydGJIck9jZ3pJQjZ2enBmUTZ1MldXT0pVVF9rV2tUaG81eGhxRWNHb3dLeU1CZnFKNEJrcVVnYVE0WU9xQjlvVVBzRWNxVWkta1Q3TmZVWGlOOVNPQ0N6MXdXN2dHX1g0WlM0YjhrakxObUh1MzZmQWhVei11Z0tMSFJOdVY3UkllOXlBYTNFaW1qdi1tOGpMM2l3T3A3eGVsenFQdnBKbExCLQ?oc=5",
-      "source": "Noticias Ambientales",
-      "category": "Environment",
-      "publishedAt": "2026-11-22T23:06:04Z"
-    },
-    {
-      "id": "f70d0fcb1938adbd67d7",
-      "title": "World Championship Match 2026 opens in Geneva at a historic venue – International Chess Federation - FIDE",
-      "description": "World Championship Match 2026 opens in Geneva at a historic venue – International Chess Federation FIDE",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcXR3R0J0bFE1cFhkTXdtM0ZBeW55eFQ4d1hrSmNUMHdGSjVNU0xaQjZzVkpTV0tfQzNQZVpqVGczem05YVBOZUdxaGlxNGk1bXlrdlVCekNpM3BfcDJCQ1FvNm5SMGJKRmt2dHgycl9VdFVtRXhuOS1YZ0hWNzJEMTd2T3I0TFdwYjNHaTZ4VGQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcXR3R0J0bFE1cFhkTXdtM0ZBeW55eFQ4d1hrSmNUMHdGSjVNU0xaQjZzVkpTV0tfQzNQZVpqVGczem05YVBOZUdxaGlxNGk1bXlrdlVCekNpM3BfcDJCQ1FvNm5SMGJKRmt2dHgycl9VdFVtRXhuOS1YZ0hWNzJEMTd2T3I0TFdwYjNHaTZ4VGQ?oc=5",
-      "source": "FIDE",
-      "category": "World",
-      "publishedAt": "2026-11-22T22:56:19Z"
     }
   ],
-  "lastUpdated": "2026-11-29T22:34:44Z",
-  "updatedAt": "2026-11-29T22:34:44Z"
+  "lastUpdated": "2026-11-30T04:01:30Z",
+  "updatedAt": "2026-11-30T04:01:30Z"
 }
