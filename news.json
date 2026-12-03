@@ -240,67 +240,261 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-02T04:08:46Z",
-    "lastSuccessfulRun": "2026-12-02T04:08:46Z",
-    "lastUpdated": "2026-12-02T04:08:46Z",
-    "articlesAdded": 35,
+    "lastRun": "2026-12-03T04:10:23Z",
+    "lastSuccessfulRun": "2026-12-03T04:10:23Z",
+    "lastUpdated": "2026-12-03T04:10:23Z",
+    "articlesAdded": 29,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 19,
+    "duplicatesRemoved": 15,
     "failedSources": [],
     "newArticleIds": [
-      "a62c2ea0de896220b562",
-      "1640742c30a0ad49cc5f",
-      "d990aee4a75752dc5418",
-      "ab9b02a339fbb5a14e6a",
-      "4155fd3e75ee55648135",
-      "b818ded0bd4f56c8ef56",
-      "877829a5c0876731894e",
-      "6b85b31b7aaf705d2f72",
-      "f4e04b2b413a718c9ba3",
-      "f99d6a70a98eea52d129",
-      "3f056038bafbdf1fa182",
-      "974a0860fa6c1f2c0c7e",
-      "4d609451b6b17c3f9ab4",
-      "cc377298ca86a072f4cb",
-      "2f24fa21a75cbd33da48",
-      "31148e7a0910631d5aa6",
-      "682f1a3053f056a4d207",
-      "9e94de222aadbbc3368c",
-      "36b926191c76dc9d1684",
-      "286eea9ed03e9f78eaee",
-      "66e75f372056de1f1110",
-      "36836291a99a9bba8edc",
-      "8bb54a4187348227e9da",
-      "a791f7cfe2868ccb181b",
-      "2de6ffe5be6567a9ff8a",
-      "cd4f86d3094a1b3ef8cd",
-      "5b5b4d3e57e2a3e0cebf",
-      "afa64883242e04fa0941",
-      "2e9ab3abda475c89a348",
-      "f566604945f50835b6bd",
-      "37ac1f1da6963de678fc",
-      "3e2bacaf50f56a87b473",
-      "c68e33f083e139a819ad",
-      "f10d8d28eee8dd6089b0",
-      "76b8ab6e61aab78670b1"
+      "0ab4683e119b86789bdd",
+      "a46d48811a3fe5a552dc",
+      "af40eca5489f1ce83c1b",
+      "0247e4a12a6511a7cf36",
+      "365398771a0a08ef1dc5",
+      "bbae1e72f57b5f45c699",
+      "20e86e38d61580199b75",
+      "34bd4c47c657d22f806d",
+      "d44aa589031e0bb0393e",
+      "692c70181857887e66db",
+      "f1d62871bd317a34a8b4",
+      "2f3fedb543448d90b75b",
+      "7ebecdb61df11f8d8386",
+      "dd7bd4e636d9679d5802",
+      "354b986c1b22ab4dab7b",
+      "e666eb4e8ed8ef18b8c7",
+      "24de22a9156cd9ca1765",
+      "67236ee5d9a32b9eb892",
+      "6e0d8398de19a58a029f",
+      "a1729f7efc6b62a9f8e5",
+      "19f057193df1ebd137f9",
+      "173cd95b891872590a22",
+      "2df2594045c30acb6c0f",
+      "d3845e75cc00b8da2274",
+      "3ad65c4ee82c33408048",
+      "9a18d23785f0d2f7e3cc",
+      "87c0a9dbdf8f04bbd813",
+      "23113bd4407271659a31",
+      "8c6d32121e8864476cc0"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 43,
+    "articlesRemoved": 49,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 235,
+    "totalArticles": 215,
     "categories": {
-      "World": 169,
-      "India": 19,
-      "Technology": 6,
-      "Environment": 26,
-      "Disaster": 15
+      "World": 157,
+      "India": 13,
+      "Technology": 8,
+      "Environment": 19,
+      "Disaster": 18
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "0ab4683e119b86789bdd",
+      "title": "Sherrymae Valenzuela determined to win Miss Foreign World International 2026 - ABS-CBN",
+      "description": "Sherrymae Valenzuela determined to win Miss Foreign World International 2026 ABS-CBN",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZDc1cGhLdmU5QTAxSFpMZ2FLZDBzejgzTXZ6UXFxcFd4ckp3YXBDSzFlMmJKajNRZGZCR2U1bVFvX2pYdTR0TXlCOGppVGZfcHZFaVVfYVhKaXM4UTJRSDdJSklHMWczYzdxQVlRNl9HY2FNMGtaQWE0Z0ROM25HSzRUWmlrZXNreUIwd0NKODBBbElieFlOOGJOd1diWkI1aExmQWE0RnF2bWttcl9DSDZwUEhZRVZ6Z2VHY0VpR0xZY1h4cjZvc2ExVkNQZ3ZMN2RqMjJPbFpOYUVnSlY4SXZn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZDc1cGhLdmU5QTAxSFpMZ2FLZDBzejgzTXZ6UXFxcFd4ckp3YXBDSzFlMmJKajNRZGZCR2U1bVFvX2pYdTR0TXlCOGppVGZfcHZFaVVfYVhKaXM4UTJRSDdJSklHMWczYzdxQVlRNl9HY2FNMGtaQWE0Z0ROM25HSzRUWmlrZXNreUIwd0NKODBBbElieFlOOGJOd1diWkI1aExmQWE0RnF2bWttcl9DSDZwUEhZRVZ6Z2VHY0VpR0xZY1h4cjZvc2ExVkNQZ3ZMN2RqMjJPbFpOYUVnSlY4SXZn?oc=5",
+      "source": "ABS-CBN",
+      "category": "World",
+      "publishedAt": "2026-12-03T03:57:52Z"
+    },
+    {
+      "id": "a46d48811a3fe5a552dc",
+      "title": "Kochi will get comprehensive master plan to address growing traffic congestion: CM Satheesan - The New Indian Express",
+      "description": "Kochi will get comprehensive master plan to address growing traffic congestion: CM Satheesan The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcHZwQUJIekFoaU81OV9BcVBLSE02dERHX1Z4cjNJVWxTc3RYc3ptcXpiSzN0MDJqdC1sQ3ZjN2J0YUlnem9mdkh2OWd1dVZDcVktSUp6Mzl6S2paTGRYcFdzRWNWdVV1X2tDVjFQQUF2Zzh5ekFidnBGQTZ0cUFqaWZROG1DeWJwTDdnNk9kXzFQMHZ3c3BWS2dzQTVkZUJna0JpemJmWnFfbHRwd05LSUNRRllZSENRRVNjdVZJbTZyUDJ1ZWt5YVJ5ZmNYamNNRVpXUmZhTVllb2VEem16aGxCMNIB8AFBVV95cUxOa2xmdG9nOFhoRUItQXBvWl9rS1ZnMFZFYjlVc3hzTTl0VXdjS3ZxMVVOZjhuLU5HbXNwdWtweFJrNzl2dkxvR3hQWE9aU2h1Z2FvNDRoeWRWMzVieHJlalJjMi02ZEhPcTZiU0ZWcnd5RE03dkk3VEQ5ZnNpUFpmZ2kwUE9TeFhtNXVpZE5Fc2ROdUJ3UGNGdnlvMHZGMTc2REZ4clp6bTNDVmVxRjBHblNkeDNkT091LThKWVNTa2Q2RWdJX19iVzQ1ZXktNDFYd3lkc3gwX0ppam9wMjVwNTNaY3Zia1pfQ0VxQU5UZU0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcHZwQUJIekFoaU81OV9BcVBLSE02dERHX1Z4cjNJVWxTc3RYc3ptcXpiSzN0MDJqdC1sQ3ZjN2J0YUlnem9mdkh2OWd1dVZDcVktSUp6Mzl6S2paTGRYcFdzRWNWdVV1X2tDVjFQQUF2Zzh5ekFidnBGQTZ0cUFqaWZROG1DeWJwTDdnNk9kXzFQMHZ3c3BWS2dzQTVkZUJna0JpemJmWnFfbHRwd05LSUNRRllZSENRRVNjdVZJbTZyUDJ1ZWt5YVJ5ZmNYamNNRVpXUmZhTVllb2VEem16aGxCMNIB8AFBVV95cUxOa2xmdG9nOFhoRUItQXBvWl9rS1ZnMFZFYjlVc3hzTTl0VXdjS3ZxMVVOZjhuLU5HbXNwdWtweFJrNzl2dkxvR3hQWE9aU2h1Z2FvNDRoeWRWMzVieHJlalJjMi02ZEhPcTZiU0ZWcnd5RE03dkk3VEQ5ZnNpUFpmZ2kwUE9TeFhtNXVpZE5Fc2ROdUJ3UGNGdnlvMHZGMTc2REZ4clp6bTNDVmVxRjBHblNkeDNkT091LThKWVNTa2Q2RWdJX19iVzQ1ZXktNDFYd3lkc3gwX0ppam9wMjVwNTNaY3Zia1pfQ0VxQU5UZU0?oc=5",
+      "source": "The New Indian Express",
+      "category": "India",
+      "publishedAt": "2026-12-03T02:47:04Z"
+    },
+    {
+      "id": "af40eca5489f1ce83c1b",
+      "title": "2026 World Bowls Junior Indoor Championship wrap day two - Bowls international",
+      "description": "2026 World Bowls Junior Indoor Championship wrap day two Bowls international",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdmJQQmd2cTRtZEdmT0xXUXRVcFBEUlVCM3ZPb2ZLcEtnZ19BQWpmT3BOWlAwcTFGYV9NMzIyeldHWExxOF9NNm9BQ3J2aXY2YlFRR0lXZ3BPdlFuS2M0WmZFaktHbklRQTJZRkVlNjBjT0tNbW5NcEZRTlo5Slp3TG9uSnV1YXlEOHVKTXZzTVNzUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdmJQQmd2cTRtZEdmT0xXUXRVcFBEUlVCM3ZPb2ZLcEtnZ19BQWpmT3BOWlAwcTFGYV9NMzIyeldHWExxOF9NNm9BQ3J2aXY2YlFRR0lXZ3BPdlFuS2M0WmZFaktHbklRQTJZRkVlNjBjT0tNbW5NcEZRTlo5Slp3TG9uSnV1YXlEOHVKTXZzTVNzUQ?oc=5",
+      "source": "Bowls international",
+      "category": "World",
+      "publishedAt": "2026-12-03T02:39:55Z"
+    },
+    {
+      "id": "0247e4a12a6511a7cf36",
+      "title": "Best in the world: Christchurch's new covered stadium wins top global award - NZ Herald",
+      "description": "Best in the world: Christchurch's new covered stadium wins top global award NZ Herald",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ3VScE5hRzJLVmplYkl4QmRsZGhCdGs5bWs1VnpsbDNpMUR3QjhRYVBYNTVGSHhQODFjdFY3QzkwRzMwQlo3VXNRM3JNbjU5NnpnajhxMVkta2FEWjZfMDJBNEw3ektRbVNSbTBfSzQ4ZHo3Z091OFIzYmE0RmxFLS14eDREYlV2QV9kTDlsclJvVFFGdERHQ3ZSVFVialE0cmw1bUtJNHFselNaRGZaSjhPRWNjM3ZHcWp6Z0E3MHVQdGFQcHlFUkFlb05KNVhqSndIbDFVcFo2YllFeTNR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ3VScE5hRzJLVmplYkl4QmRsZGhCdGs5bWs1VnpsbDNpMUR3QjhRYVBYNTVGSHhQODFjdFY3QzkwRzMwQlo3VXNRM3JNbjU5NnpnajhxMVkta2FEWjZfMDJBNEw3ektRbVNSbTBfSzQ4ZHo3Z091OFIzYmE0RmxFLS14eDREYlV2QV9kTDlsclJvVFFGdERHQ3ZSVFVialE0cmw1bUtJNHFselNaRGZaSjhPRWNjM3ZHcWp6Z0E3MHVQdGFQcHlFUkFlb05KNVhqSndIbDFVcFo2YllFeTNR?oc=5",
+      "source": "NZ Herald",
+      "category": "World",
+      "publishedAt": "2026-12-03T01:04:33Z"
+    },
+    {
+      "id": "365398771a0a08ef1dc5",
+      "title": "A Global Pledge to Combat the Environmental Impact of AI Has Attracted Only 11 Countries - Discover Magazine",
+      "description": "A Global Pledge to Combat the Environmental Impact of AI Has Attracted Only 11 Countries Discover Magazine",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMEZjN093ai1LZGlfUnIxQktSenIzdldDQzdwbExabEI1SFJBdUY3a29KTHVWdFVJS013SmxUTUZzNERkTEFBUmlpY2FzNG5NTkJ1Zk5XZ1ROLUdLLU9kRVJyRU5CZVhJS1Zrektld3dDX19nQ29uR050VUtzMW9YY1BmWlAzSHcwLTNhc01IaFZqcXVoMWlPRVdlWUxxVWdzZmRpMXd1NlpWTHo1ZlpuMWhiZFpEYThrYlhKckI1OEx6cW9CS2c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMEZjN093ai1LZGlfUnIxQktSenIzdldDQzdwbExabEI1SFJBdUY3a29KTHVWdFVJS013SmxUTUZzNERkTEFBUmlpY2FzNG5NTkJ1Zk5XZ1ROLUdLLU9kRVJyRU5CZVhJS1Zrektld3dDX19nQ29uR050VUtzMW9YY1BmWlAzSHcwLTNhc01IaFZqcXVoMWlPRVdlWUxxVWdzZmRpMXd1NlpWTHo1ZlpuMWhiZFpEYThrYlhKckI1OEx6cW9CS2c?oc=5",
+      "source": "Discover Magazine",
+      "category": "Environment",
+      "publishedAt": "2026-12-02T21:49:21Z"
+    },
+    {
+      "id": "bbae1e72f57b5f45c699",
+      "title": "ABB helps scale industrial AI with world’s first motor featuring built-in intelligence - International Mining",
+      "description": "ABB helps scale industrial AI with world’s first motor featuring built-in intelligence International Mining",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd1Fhak42WEs5eDNqNkFKdXdZbHpJRERQTVlOTjRIMHVwZXBSYTliVndVN2lPYkZWdHFQWm9scXlwdE95LThvLXFKNzBMeURxOGYtdy1FNUV5V3RRcEpHd0NTZVU2TkRSQ1dTVVM3TEIxYlA4RDVKb1UtSWo5WXdTOFRINm9LOXhSVTkwZlBjNUdxVlhIMmtGX2h0bmRnRWt2SC1odDhJRXM3RktnakZGbmJUNzJsaXhDS1dZ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd1Fhak42WEs5eDNqNkFKdXdZbHpJRERQTVlOTjRIMHVwZXBSYTliVndVN2lPYkZWdHFQWm9scXlwdE95LThvLXFKNzBMeURxOGYtdy1FNUV5V3RRcEpHd0NTZVU2TkRSQ1dTVVM3TEIxYlA4RDVKb1UtSWo5WXdTOFRINm9LOXhSVTkwZlBjNUdxVlhIMmtGX2h0bmRnRWt2SC1odDhJRXM3RktnakZGbmJUNzJsaXhDS1dZ?oc=5",
+      "source": "International Mining",
+      "category": "World",
+      "publishedAt": "2026-12-02T19:39:30Z"
+    },
+    {
+      "id": "20e86e38d61580199b75",
+      "title": "Singapore International Marathon aims to be Southeast Asia's first World Athletics Platinum race - CNA",
+      "description": "Singapore International Marathon aims to be Southeast Asia's first World Athletics Platinum race CNA",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOenRoSGRJN19TZVpBaDNkWnJpSHpqTUZUSWc0LXFtTmNMS2dCbEtPZFVnTzc3R0lfYllvQUc4S1RJTUFkV2lXVFlhcU1USGdRRlRyN2VvWm9faG41LWp5TFFncGtrRllnbDdIYmF0ajg5SldyajBBZzNOQlg5Q2hfTEdrZTdZQl9JMW1Ta3FjbjVPREtDejQ3d0I3bWRqQnZkNnJvdS1lQTFROVZTVWU2SzFRNUpINW5hS09PQVFIQjJmbk91dDBfMG1tTHp6NFVHem1NMg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOenRoSGRJN19TZVpBaDNkWnJpSHpqTUZUSWc0LXFtTmNMS2dCbEtPZFVnTzc3R0lfYllvQUc4S1RJTUFkV2lXVFlhcU1USGdRRlRyN2VvWm9faG41LWp5TFFncGtrRllnbDdIYmF0ajg5SldyajBBZzNOQlg5Q2hfTEdrZTdZQl9JMW1Ta3FjbjVPREtDejQ3d0I3bWRqQnZkNnJvdS1lQTFROVZTVWU2SzFRNUpINW5hS09PQVFIQjJmbk91dDBfMG1tTHp6NFVHem1NMg?oc=5",
+      "source": "CNA",
+      "category": "World",
+      "publishedAt": "2026-12-02T16:00:25Z"
+    },
+    {
+      "id": "34bd4c47c657d22f806d",
+      "title": "Life lessons and international affairs: Gordon Duguid ’78 brings world-class diplomacy to political science classroom at Illinois State - Illinois State University News",
+      "description": "Life lessons and international affairs: Gordon Duguid ’78 brings world-class diplomacy to political science classroom at Illinois State Illinois State University News",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPX1VJRGpsLUs1TlE4NWpJdFFOTTVLTDhkRWp3ZWEtazZhRWZqdXRVSm9Fc05rLUh5bWhSbnVrYmFPTGNzY2ZWUnBTWTI1QzVQSFJFYkY0TXZ4V3hfSi1DclBNTUFWX1M1SU5scDRfZ3I2T09GckRuTzMtZF84MFFHVnEySUpyejdpdUtrZUM2bjVYNlZQTG52b1lZdGRuUUVYaWljOG5NaGRyUXh6Z1JmdEVOaV81VDN2SGREYlRRZFJ2cWoxQ2FnWEpxM1FDZllFNjlVTmlzVl9fWHpITEJjcmxPVXB4V3BycDFKM1BmYXFTWjBCN3VwamVGREF4SUs5TGN3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPX1VJRGpsLUs1TlE4NWpJdFFOTTVLTDhkRWp3ZWEtazZhRWZqdXRVSm9Fc05rLUh5bWhSbnVrYmFPTGNzY2ZWUnBTWTI1QzVQSFJFYkY0TXZ4V3hfSi1DclBNTUFWX1M1SU5scDRfZ3I2T09GckRuTzMtZF84MFFHVnEySUpyejdpdUtrZUM2bjVYNlZQTG52b1lZdGRuUUVYaWljOG5NaGRyUXh6Z1JmdEVOaV81VDN2SGREYlRRZFJ2cWoxQ2FnWEpxM1FDZllFNjlVTmlzVl9fWHpITEJjcmxPVXB4V3BycDFKM1BmYXFTWjBCN3VwamVGREF4SUs5TGN3?oc=5",
+      "source": "Illinois State University News",
+      "category": "World",
+      "publishedAt": "2026-12-02T15:03:51Z"
+    },
+    {
+      "id": "d44aa589031e0bb0393e",
+      "title": "What the Parandur decision means for Chennai’s hospitality industry - ET HospitalityWorld",
+      "description": "What the Parandur decision means for Chennai’s hospitality industry ET HospitalityWorld",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMlZUbkluQlh2Zk5KaVJwVmh5QzhDVHU3NjdNREFfVmp1UURrSlE5Y1V2d0ZkZ2RCdVpsWkMxb2lrUnZIeXBoLUlrZ3l5NGpXOVJ3VDVsMkFLUUJQUGhxQ3ZZcDhYbWUyR2NwZFdIdzk4QXQ1NTZBZWZTcDQ5azJfaUdodllMVl8wb3ZqYkt4SlphN3B1TWJNS08tXzVPakpEY1gta2JHb0hFQnNTUXJ1R20zNTZDQTB3ZnZmdHBBTGttRzlrRDZyajdkbFlQeGxDZGhkaTZNckdsUXRQVUHSAeMBQVVfeXFMTUE4MVhaSjViQjQzRzFuMlRIajhMYXpJTjY1bHNTdjJNQmpLYklKUUFaSUNFc0drN2o0Ny1pejdzbmV0NTBoTE1VTHVPQ25zTmZhRTVGbGtOdnB3dkZya2VGTlE1VTJyamdlTHNGSm9RakMwWkdPU1RtaWs0RFBrdDNDazFyY0w2ajlNS0dpZVZhYUNwNE1UYWJ3RktITTJYZUpTZ01HNHpKNmtLaWJub2Zsb1VCYWV4MERTYW9WVlNSYi0tZWlLUFRQMU03MFRMUWI2NXA4YUtWY2NxX2lPakZPMlE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMlZUbkluQlh2Zk5KaVJwVmh5QzhDVHU3NjdNREFfVmp1UURrSlE5Y1V2d0ZkZ2RCdVpsWkMxb2lrUnZIeXBoLUlrZ3l5NGpXOVJ3VDVsMkFLUUJQUGhxQ3ZZcDhYbWUyR2NwZFdIdzk4QXQ1NTZBZWZTcDQ5azJfaUdodllMVl8wb3ZqYkt4SlphN3B1TWJNS08tXzVPakpEY1gta2JHb0hFQnNTUXJ1R20zNTZDQTB3ZnZmdHBBTGttRzlrRDZyajdkbFlQeGxDZGhkaTZNckdsUXRQVUHSAeMBQVVfeXFMTUE4MVhaSjViQjQzRzFuMlRIajhMYXpJTjY1bHNTdjJNQmpLYklKUUFaSUNFc0drN2o0Ny1pejdzbmV0NTBoTE1VTHVPQ25zTmZhRTVGbGtOdnB3dkZya2VGTlE1VTJyamdlTHNGSm9RakMwWkdPU1RtaWs0RFBrdDNDazFyY0w2ajlNS0dpZVZhYUNwNE1UYWJ3RktITTJYZUpTZ01HNHpKNmtLaWJub2Zsb1VCYWV4MERTYW9WVlNSYi0tZWlLUFRQMU03MFRMUWI2NXA4YUtWY2NxX2lPakZPMlE?oc=5",
+      "source": "ET HospitalityWorld",
+      "category": "India",
+      "publishedAt": "2026-12-02T14:50:01Z"
+    },
+    {
+      "id": "692c70181857887e66db",
+      "title": "Dubai retains world's busiest international airport title in 2026 despite regional war - Gulf News",
+      "description": "Dubai retains world's busiest international airport title in 2026 despite regional war Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWDVxMWJfempQX0ZYYlpIMTltQTZtX0daYmoyM3I0UmFCaWdfTDA3N2l1QlpVd0hFbGxTN3J4ZkNWUWxfVGRmUTRwTVh5WVRtc0tHTlE5ZFdFWEZsU1FWeUQ2d3lHN3pxdm52U3dVcURPYno3czloV3dmUUItSEJ3U2h3bFlpR3M0NDVXQnRZUFRQTkQweTgxTG9NUVJYQ185ZUZ4TVl5X1BFX3FEY3kzMGhmVWdfRGE1RG9vVmUtTXgydE9QQXlVOXNGbmdKT1hiOGfSAeQBQVVfeXFMTjhyNU1WWUFQdktKMm5qSDRUdUV5ZTJGbTE3RWhTNHplczBtSUlXQjh4S0pqT01wNVZQNjhCeTlnTkpPSDR5ZnBUZmY2RjVwN2tYdklQUUd0RjJBdFoxZlNTZVQ5b0I1WTJ4b2ZPZDRSZUEwZjk5WDdUV29fbW0zQ3JRazd0eHN5OGxRZDRUUmRFVmRvRUZzd2RTYUJuRXdRRFZMUmJwOF9PZEU5U3JscHBJOVZNdkhFMUVfT1VYNkU2TGNHMDdiYlpkeUsyalZGRElZZ1hCVjZCNmNvMGhiMXNRZFND?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWDVxMWJfempQX0ZYYlpIMTltQTZtX0daYmoyM3I0UmFCaWdfTDA3N2l1QlpVd0hFbGxTN3J4ZkNWUWxfVGRmUTRwTVh5WVRtc0tHTlE5ZFdFWEZsU1FWeUQ2d3lHN3pxdm52U3dVcURPYno3czloV3dmUUItSEJ3U2h3bFlpR3M0NDVXQnRZUFRQTkQweTgxTG9NUVJYQ185ZUZ4TVl5X1BFX3FEY3kzMGhmVWdfRGE1RG9vVmUtTXgydE9QQXlVOXNGbmdKT1hiOGfSAeQBQVVfeXFMTjhyNU1WWUFQdktKMm5qSDRUdUV5ZTJGbTE3RWhTNHplczBtSUlXQjh4S0pqT01wNVZQNjhCeTlnTkpPSDR5ZnBUZmY2RjVwN2tYdklQUUd0RjJBdFoxZlNTZVQ5b0I1WTJ4b2ZPZDRSZUEwZjk5WDdUV29fbW0zQ3JRazd0eHN5OGxRZDRUUmRFVmRvRUZzd2RTYUJuRXdRRFZMUmJwOF9PZEU5U3JscHBJOVZNdkhFMUVfT1VYNkU2TGNHMDdiYlpkeUsyalZGRElZZ1hCVjZCNmNvMGhiMXNRZFND?oc=5",
+      "source": "Gulf News",
+      "category": "World",
+      "publishedAt": "2026-12-02T14:13:29Z"
+    },
+    {
+      "id": "f1d62871bd317a34a8b4",
+      "title": "International Olive Council Meets in Morocco as Global Membership Expands - Olive Oil Times",
+      "description": "International Olive Council Meets in Morocco as Global Membership Expands Olive Oil Times",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUkQ3VzZsSW1wZnpQUlBLdUMwYnJnWWZQS05JbUNqdzIzUW02UWVfTG82YTRGMnpMTVN1Y0ZlWlREYkxnX0pYLXR3Z3VRR3R5MzB0cjhnenBxZ3dkbkZxSkxvU0hDVmY1S2g4ODlUa25qZG9BSVA5ZDhWekwxLUFqR2RnU3Z4THhmeXozSG1MdnhST0stSnpTM1c1aEdlYnZQeEtrcExYNU5sZkhSV21fOHk1bkNrNUk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUkQ3VzZsSW1wZnpQUlBLdUMwYnJnWWZQS05JbUNqdzIzUW02UWVfTG82YTRGMnpMTVN1Y0ZlWlREYkxnX0pYLXR3Z3VRR3R5MzB0cjhnenBxZ3dkbkZxSkxvU0hDVmY1S2g4ODlUa25qZG9BSVA5ZDhWekwxLUFqR2RnU3Z4THhmeXozSG1MdnhST0stSnpTM1c1aEdlYnZQeEtrcExYNU5sZkhSV21fOHk1bkNrNUk?oc=5",
+      "source": "Olive Oil Times",
+      "category": "World",
+      "publishedAt": "2026-12-02T14:08:54Z"
+    },
+    {
+      "id": "2f3fedb543448d90b75b",
+      "title": "Congress forces a reckoning over environmentalism - Axios",
+      "description": "Congress forces a reckoning over environmentalism Axios",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaTAyUGV0NTkwSW1xNW5GV01EOTVXZFpHdFo3clJLMWNlMzFBdUtSLWktVkd1clZPYkg4cjdlR3A5cW40cDhlVTItcVRFWVEtb3BTSFpBRzlpMHNJNk1HaDJlQkpHSHNYVElaOXFoVkxwV2drQjlPZkVNUEQ5QjJxYQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaTAyUGV0NTkwSW1xNW5GV01EOTVXZFpHdFo3clJLMWNlMzFBdUtSLWktVkd1clZPYkg4cjdlR3A5cW40cDhlVTItcVRFWVEtb3BTSFpBRzlpMHNJNk1HaDJlQkpHSHNYVElaOXFoVkxwV2drQjlPZkVNUEQ5QjJxYQ?oc=5",
+      "source": "Axios",
+      "category": "Environment",
+      "publishedAt": "2026-12-02T11:53:28Z"
+    },
+    {
+      "id": "7ebecdb61df11f8d8386",
+      "title": "Smart cities key to sustaining double-digit growth, forum hears - SGGP English Edition",
+      "description": "Smart cities key to sustaining double-digit growth, forum hears SGGP English Edition",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVTVwQWt0c2pzejczWGU5bUxhdFRrUjBudHM3RUVtR2p6cWF3Q2lSUDVIMDFLQzY0ODBsWlRadl9PbnhBRzhlM01JcWlIeTduSWhIb211b3BnVG91aGJGYkFFdGpvbElib19qLXZGSDA5eUxfaldqT1FCUm5MTFJwYnVJYlZwRUYxYl9RYlpmNnlpeXJxWV8xN0dSdEFkWnNPYkJj?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVTVwQWt0c2pzejczWGU5bUxhdFRrUjBudHM3RUVtR2p6cWF3Q2lSUDVIMDFLQzY0ODBsWlRadl9PbnhBRzhlM01JcWlIeTduSWhIb211b3BnVG91aGJGYkFFdGpvbElib19qLXZGSDA5eUxfaldqT1FCUm5MTFJwYnVJYlZwRUYxYl9RYlpmNnlpeXJxWV8xN0dSdEFkWnNPYkJj?oc=5",
+      "source": "SGGP English Edition",
+      "category": "Technology",
+      "publishedAt": "2026-12-02T11:44:42Z"
+    },
+    {
+      "id": "dd7bd4e636d9679d5802",
+      "title": "'Gnarly' storm causes flash flooding and prompts rescues across southern California - BBC",
+      "description": "'Gnarly' storm causes flash flooding and prompts rescues across southern California BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OSF9wY1IyTGxMejNDc2FHOXgxcU1QMnRDNVc4Nms3anVHTTNTSndoT1pHMGJOMU9kR1dpWjM0bkNuWnh2TEp5aXpua2FEX2U0M1Q4bndHZjlJS28?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OSF9wY1IyTGxMejNDc2FHOXgxcU1QMnRDNVc4Nms3anVHTTNTSndoT1pHMGJOMU9kR1dpWjM0bkNuWnh2TEp5aXpua2FEX2U0M1Q4bndHZjlJS28?oc=5",
+      "source": "BBC",
+      "category": "Disaster",
+      "publishedAt": "2026-12-02T11:31:35Z"
+    },
+    {
+      "id": "354b986c1b22ab4dab7b",
+      "title": "Fsas Technologies and University of Manchester launch FUJITSU-MONAKA proof of concept for climate and environmental research - The National Tribune",
+      "description": "Fsas Technologies and University of Manchester launch FUJITSU-MONAKA proof of concept for climate and environmental research The National Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVTBsMUFBd19PcGFidGdUaVdHMHhkb19JSV85ZU1YWFg4dS1XYmF2LTZhbE9KMEVEcnBKODZCbDM5bHc0Q3BJVVY1ZkhJcGw4OHRma2h6ZXYxYVdlaDFQZ3RPSWRxN1BRYUVHSlFqb3VUMEFONGVNWlNlR0RScHRWRVVtaF9jNlhMLWtZMmdVZXNyeWJRMmEybkM4NHBtc0FpdHBtZTdXYXRQb0ktQUFYSFVPdHREQWN5ckpyNFB1WDNFSE0zb0o5a1huRHdxRHhDTldGUkxTS0xZLUZrQ2lqNTJDVFk0ekZGTWdDY3FRUm5EQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVTBsMUFBd19PcGFidGdUaVdHMHhkb19JSV85ZU1YWFg4dS1XYmF2LTZhbE9KMEVEcnBKODZCbDM5bHc0Q3BJVVY1ZkhJcGw4OHRma2h6ZXYxYVdlaDFQZ3RPSWRxN1BRYUVHSlFqb3VUMEFONGVNWlNlR0RScHRWRVVtaF9jNlhMLWtZMmdVZXNyeWJRMmEybkM4NHBtc0FpdHBtZTdXYXRQb0ktQUFYSFVPdHREQWN5ckpyNFB1WDNFSE0zb0o5a1huRHdxRHhDTldGUkxTS0xZLUZrQ2lqNTJDVFk0ekZGTWdDY3FRUm5EQQ?oc=5",
+      "source": "The National Tribune",
+      "category": "Environment",
+      "publishedAt": "2026-12-02T11:04:40Z"
+    },
+    {
+      "id": "e666eb4e8ed8ef18b8c7",
+      "title": "Hanoi uses the quality of life of its citizens as a measure of smart city development. - Vietnam.vn",
+      "description": "Hanoi uses the quality of life of its citizens as a measure of smart city development. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdC1JYTZOWUtDaElCYTlLRUpvNVVveF9hMHV6TGJJLVk5YmF2YURJZjllQTV2clpMQkp2dlB1cjNobVAxVDRpUmtIdkg5dGtCNG5oeEc0cFM4Q3BRV0oyMkxXWHZ2VE1pYkk0WFJjM2ZGTGZ6c3ZRdU04ZVIwQXpCTnR5cDBfV0MtdG9hdGFJc3p3T2JvSENtOUpraVdDU1VQb3Jjcll3RQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdC1JYTZOWUtDaElCYTlLRUpvNVVveF9hMHV6TGJJLVk5YmF2YURJZjllQTV2clpMQkp2dlB1cjNobVAxVDRpUmtIdkg5dGtCNG5oeEc0cFM4Q3BRV0oyMkxXWHZ2VE1pYkk0WFJjM2ZGTGZ6c3ZRdU04ZVIwQXpCTnR5cDBfV0MtdG9hdGFJc3p3T2JvSENtOUpraVdDU1VQb3Jjcll3RQ?oc=5",
+      "source": "Vietnam.vn",
+      "category": "Technology",
+      "publishedAt": "2026-12-02T10:38:31Z"
+    },
+    {
+      "id": "24de22a9156cd9ca1765",
+      "title": "Smart city: Hanoi puts people at the center. - Vietnam.vn",
+      "description": "Smart city: Hanoi puts people at the center. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVlBhTlBIZXFoRVUxLTJXT1NXaXVzOXFoNUhIczBYcVMybG5vY1BhLUFDN0RHQXFsLWZ4eEdjVDNVWjBxRmtMS1lDdTNGZGEyczc2V0IwLWFsNUhuYW9CSnh1TW9DdUVMa2tBUGwwekVJUmgyZkQ2ZXdKemJic0xDTnp4N1p1bUhualpB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVlBhTlBIZXFoRVUxLTJXT1NXaXVzOXFoNUhIczBYcVMybG5vY1BhLUFDN0RHQXFsLWZ4eEdjVDNVWjBxRmtMS1lDdTNGZGEyczc2V0IwLWFsNUhuYW9CSnh1TW9DdUVMa2tBUGwwekVJUmgyZkQ2ZXdKemJic0xDTnp4N1p1bUhualpB?oc=5",
+      "source": "Vietnam.vn",
+      "category": "Technology",
+      "publishedAt": "2026-12-02T10:36:29Z"
+    },
+    {
+      "id": "67236ee5d9a32b9eb892",
+      "title": "Foley Hoag Establishes Global Disputes Practice Co-Chaired by Amal Clooney and Ambassador David Pressman - Foley Hoag",
+      "description": "Foley Hoag Establishes Global Disputes Practice Co-Chaired by Amal Clooney and Ambassador David Pressman Foley Hoag",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNckR0czhSSFBma1lfSnNKQkxSQUIwcUJQWmFXYXo1S2VHZTd1WjkwRUdtbjFnNkNHOUI2WGx3SzE5MWZUdG9WajVlSHNrTW1TWEtLcVZjY2R4dHdsTDFuYmZRQjJqZHRPZ3UtTDNiYUNTTTc5UFdTWk5EMjFXZURpWHcxdWJwXzBpcGphXzZvQXFHZ21zSXVyUmZ6bFBLa25DRkVrUUptV3dGUWNqX1lNVW0wZTAtQWxBWmZhYWpNNy1ScmN5WTNzLWZTeTRsQ2VWbzhyRnFHZjRlSGw3UFc5aXNlYlE5eTI5?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNckR0czhSSFBma1lfSnNKQkxSQUIwcUJQWmFXYXo1S2VHZTd1WjkwRUdtbjFnNkNHOUI2WGx3SzE5MWZUdG9WajVlSHNrTW1TWEtLcVZjY2R4dHdsTDFuYmZRQjJqZHRPZ3UtTDNiYUNTTTc5UFdTWk5EMjFXZURpWHcxdWJwXzBpcGphXzZvQXFHZ21zSXVyUmZ6bFBLa25DRkVrUUptV3dGUWNqX1lNVW0wZTAtQWxBWmZhYWpNNy1ScmN5WTNzLWZTeTRsQ2VWbzhyRnFHZjRlSGw3UFc5aXNlYlE5eTI5?oc=5",
+      "source": "Foley Hoag",
+      "category": "World",
+      "publishedAt": "2026-12-02T10:14:39Z"
+    },
+    {
+      "id": "6e0d8398de19a58a029f",
+      "title": "From archives to action: Marking the International Day for the - UNESCO",
+      "description": "From archives to action: Marking the International Day for the UNESCO",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV1ltUTgtTVhfbTFvOHE4RHM3UUo0VFVrTW1kS09fSXJkOGduRVhZSzNqdG5HOWhMd2RFTGhvOUZsUHc1Vm1SWVJ5V2ladzBXVF9aSVhjZWl5YW1uV0RrbkhSZDJDQ2V4ZktJUTJBUmQ1RGdqenVndnBtWlRkTi1wVl9sWHR3VG5XY21GbzB2LWtDcUgwTjU5bHY0Z0lDbzFjUnlWd0xfaC1kVU5Cbzd5dEpMNkd0TjhxYjlldkxSTHNUb2ZzelE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV1ltUTgtTVhfbTFvOHE4RHM3UUo0VFVrTW1kS09fSXJkOGduRVhZSzNqdG5HOWhMd2RFTGhvOUZsUHc1Vm1SWVJ5V2ladzBXVF9aSVhjZWl5YW1uV0RrbkhSZDJDQ2V4ZktJUTJBUmQ1RGdqenVndnBtWlRkTi1wVl9sWHR3VG5XY21GbzB2LWtDcUgwTjU5bHY0Z0lDbzFjUnlWd0xfaC1kVU5Cbzd5dEpMNkd0TjhxYjlldkxSTHNUb2ZzelE?oc=5",
+      "source": "UNESCO",
+      "category": "World",
+      "publishedAt": "2026-12-02T09:38:15Z"
+    },
+    {
+      "id": "a1729f7efc6b62a9f8e5",
+      "title": "Amnesty International: World Must Not Ignore the Dire Situation Facing Afghan Women - 8AM Media",
+      "description": "Amnesty International: World Must Not Ignore the Dire Situation Facing Afghan Women 8AM Media",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4tOVVhRmE0STlOZnZab3dYdXBteWp0b1hXbTFaclFFcFI4bG10RzRRczFMN3AtNUNPR3phUnpHZE1NS2pL?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4tOVVhRmE0STlOZnZab3dYdXBteWp0b1hXbTFaclFFcFI4bG10RzRRczFMN3AtNUNPR3phUnpHZE1NS2pL?oc=5",
+      "source": "8AM Media",
+      "category": "World",
+      "publishedAt": "2026-12-02T04:16:30Z"
+    },
     {
       "id": "a62c2ea0de896220b562",
       "title": "International & World News – 02 December 2026 - Saachi Baat",
@@ -462,6 +656,16 @@
       "publishedAt": "2026-12-01T19:01:45Z"
     },
     {
+      "id": "19f057193df1ebd137f9",
+      "title": "UN chief calls for drastic change of course on climate change - Reuters",
+      "description": "UN chief calls for drastic change of course on climate change Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVHplM1pHeFhoT3VvQ01qMGN6UF9qTnhkVEs2WWx0NmN5c2FydzFHZmJqTnVHZ3ZqYmJRMTBoMXFYQVVvTEltcHdxbEVWRXVlcExYZ2IyZnJfaVZVdzdhdUptNkNHYzRyZVdlYzNhTll1anVzWVVod3BYV1pXTF9KdEl4MUc0Q0NDUnZKOVdTT2dTWWJtRVhfZWJWTHBjNDBBNHFoWnB4djNnZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVHplM1pHeFhoT3VvQ01qMGN6UF9qTnhkVEs2WWx0NmN5c2FydzFHZmJqTnVHZ3ZqYmJRMTBoMXFYQVVvTEltcHdxbEVWRXVlcExYZ2IyZnJfaVZVdzdhdUptNkNHYzRyZVdlYzNhTll1anVzWVVod3BYV1pXTF9KdEl4MUc0Q0NDUnZKOVdTT2dTWWJtRVhfZWJWTHBjNDBBNHFoWnB4djNnZw?oc=5",
+      "source": "Reuters",
+      "category": "Environment",
+      "publishedAt": "2026-12-01T18:46:54Z"
+    },
+    {
       "id": "682f1a3053f056a4d207",
       "title": "Hanoi integrates technology into the value chain of traditional craft villages. - Vietnam.vn",
       "description": "Hanoi integrates technology into the value chain of traditional craft villages. Vietnam.vn",
@@ -542,6 +746,16 @@
       "publishedAt": "2026-12-01T12:48:14Z"
     },
     {
+      "id": "173cd95b891872590a22",
+      "title": "SpaceX plans to launch a million new satellites – but their environmental impact has barely been assessed - Inside Ecology",
+      "description": "SpaceX plans to launch a million new satellites – but their environmental impact has barely been assessed Inside Ecology",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGxqTjhubEgxamZDOGhlUnhTRnpIX3RJSDRpV0dTaldDVTU2WXlaVjFfbHowYndKczk0cFFSVWlZVlNVaHdESUJBd3FSVnhtdlVsWEJxYWIwQ3p6U25xaVJhblc1ejJfRmlJN0htRG9lZEdTaDNEZnVMOW51cGRGUHQwd2hTZUx5TzJpaVFCM1lDNGZKaUtRcWhTelY1QURqcGNmb2tfOGgzUC0xdHVLSG10MEp1cXM4TmJyekFYT1gzMEVXN2MtV0F0NEdocXd6djlob0ZpNkU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGxqTjhubEgxamZDOGhlUnhTRnpIX3RJSDRpV0dTaldDVTU2WXlaVjFfbHowYndKczk0cFFSVWlZVlNVaHdESUJBd3FSVnhtdlVsWEJxYWIwQ3p6U25xaVJhblc1ejJfRmlJN0htRG9lZEdTaDNEZnVMOW51cGRGUHQwd2hTZUx5TzJpaVFCM1lDNGZKaUtRcWhTelY1QURqcGNmb2tfOGgzUC0xdHVLSG10MEp1cXM4TmJyekFYT1gzMEVXN2MtV0F0NEdocXd6djlob0ZpNkU?oc=5",
+      "source": "Inside Ecology",
+      "category": "Environment",
+      "publishedAt": "2026-12-01T12:42:31Z"
+    },
+    {
       "id": "2de6ffe5be6567a9ff8a",
       "title": "Duterte defence tells International Criminal Court drug war killings aren't crimes against humanity - Stuff",
       "description": "Duterte defence tells International Criminal Court drug war killings aren't crimes against humanity Stuff",
@@ -550,6 +764,16 @@
       "source": "Stuff",
       "category": "World",
       "publishedAt": "2026-12-01T11:22:54Z"
+    },
+    {
+      "id": "4ea8c1031c3a51d74ca5",
+      "title": "Los Angeles braces for 'life-threatening' storms and flash floods - BBC",
+      "description": "Los Angeles braces for 'life-threatening' storms and flash floods BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CTDJUaS0td181Yms2b29tYmV1ZjFzRUZaeThiWXU5cWRqRUhLX3Q5d0dCeG1JVjNLb1o3YklwNjRBVUFfSFFYdDkzRWhwMDdpeU9Wa183TmZNNkk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CTDJUaS0td181Yms2b29tYmV1ZjFzRUZaeThiWXU5cWRqRUhLX3Q5d0dCeG1JVjNLb1o3YklwNjRBVUFfSFFYdDkzRWhwMDdpeU9Wa183TmZNNkk?oc=5",
+      "source": "BBC",
+      "category": "Disaster",
+      "publishedAt": "2026-12-01T11:19:10Z"
     },
     {
       "id": "cd4f86d3094a1b3ef8cd",
@@ -572,6 +796,26 @@
       "publishedAt": "2026-12-01T10:56:31Z"
     },
     {
+      "id": "2df2594045c30acb6c0f",
+      "title": "Long Beach weather: After wildfires and earthquake, Los Angeles braces for rare tornado; mayor asks reside - The Economic Times",
+      "description": "Long Beach weather: After wildfires and earthquake, Los Angeles braces for rare tornado; mayor asks reside The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOcEktM1dJdkJGa2d3TWJDYUxBemFOUkx6WTVMNlc3cDBWYXV6bjR5NmZxX1lQWEdRNUF1YnY4d3pOUkN6d25lZWMySXl5NUZObU9vVDkzMEYxZjFOMUpqZXJmQ1BFUVpPWF9GeGNQSkJSU2JScUEzcy1nSE1IVXpZSGNvaHR5R2hWMFNaLVRXYVRXQXA5U2h4WTVPU3F3MzlQcXd1WkFOakpVMXpiMjFLYU9fVC1GN1lDS2tCZ2hGWC0xVk5KVGZwWVN5eTJHXzNydFdpTFJUYW15a191ZS1BQVlxaUxsc3lhQXVJZmdZSU1IOWR4MUw3cWtwQUdnUFRja280cURDOFJkbklJX3E4aTlfaE1pMWNybHQ1b0N0Q1lUTXc4NGYyNlNudG55NUR4a0lqTXhjUlBWSmgzWlhVYXVycWdlQdIBywJBVV95cUxQVGFSU1g1eTBBX041TEtScWN5ZXJXVXNXWUtzNUxfSWhUTnc2Z1ZpTWRudnVMMmwyUEhnRWxzeDVHMUg5c1p0R3VDUUxPZlI3R29Nc2NGaG1zbk5HeWRaWTB4YnNWczlYbVRybjdTSm1tX3MxZDZzMUlpemJDbUxvQXB6NWFwQ3BaSTJ2czdfb0V0ak9oTWFHdUc3RnB3WW13YTlGdndna0xRMjNJOE5TWnFEVnh1N3hEbDNDZE9DNnRuNmNmeFRpd2VrZi1hak1GeW9WUmdONE1RLXhpdDM1NGxGUGNYMWVJVmhFdlFVN0x6YkxRazFfX0ZXcTIyZHI3MEtvbTRiYU1OSlNpYXdWVEpFTWpLamp5RjZhSnZ1cUMyVW5mVnlMam9heUhXVDBIU0RtRjlpdC1vWGhVNzRGSVdQLVIxdUN6cTNN?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOcEktM1dJdkJGa2d3TWJDYUxBemFOUkx6WTVMNlc3cDBWYXV6bjR5NmZxX1lQWEdRNUF1YnY4d3pOUkN6d25lZWMySXl5NUZObU9vVDkzMEYxZjFOMUpqZXJmQ1BFUVpPWF9GeGNQSkJSU2JScUEzcy1nSE1IVXpZSGNvaHR5R2hWMFNaLVRXYVRXQXA5U2h4WTVPU3F3MzlQcXd1WkFOakpVMXpiMjFLYU9fVC1GN1lDS2tCZ2hGWC0xVk5KVGZwWVN5eTJHXzNydFdpTFJUYW15a191ZS1BQVlxaUxsc3lhQXVJZmdZSU1IOWR4MUw3cWtwQUdnUFRja280cURDOFJkbklJX3E4aTlfaE1pMWNybHQ1b0N0Q1lUTXc4NGYyNlNudG55NUR4a0lqTXhjUlBWSmgzWlhVYXVycWdlQdIBywJBVV95cUxQVGFSU1g1eTBBX041TEtScWN5ZXJXVXNXWUtzNUxfSWhUTnc2Z1ZpTWRudnVMMmwyUEhnRWxzeDVHMUg5c1p0R3VDUUxPZlI3R29Nc2NGaG1zbk5HeWRaWTB4YnNWczlYbVRybjdTSm1tX3MxZDZzMUlpemJDbUxvQXB6NWFwQ3BaSTJ2czdfb0V0ak9oTWFHdUc3RnB3WW13YTlGdndna0xRMjNJOE5TWnFEVnh1N3hEbDNDZE9DNnRuNmNmeFRpd2VrZi1hak1GeW9WUmdONE1RLXhpdDM1NGxGUGNYMWVJVmhFdlFVN0x6YkxRazFfX0ZXcTIyZHI3MEtvbTRiYU1OSlNpYXdWVEpFTWpLamp5RjZhSnZ1cUMyVW5mVnlMam9heUhXVDBIU0RtRjlpdC1vWGhVNzRGSVdQLVIxdUN6cTNN?oc=5",
+      "source": "The Economic Times",
+      "category": "Disaster",
+      "publishedAt": "2026-12-01T10:56:10Z"
+    },
+    {
+      "id": "d3845e75cc00b8da2274",
+      "title": "Duterte Defense Tells International Criminal Court Drug War Killings Aren't Crimes Against Humanity - U.S. News & World Report",
+      "description": "Duterte Defense Tells International Criminal Court Drug War Killings Aren't Crimes Against Humanity U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQclJ2VlpISDItVHRsaFBZbEE0cFJoX0ZmMzRqVk1WZUQyNlh3dGpIV2ZlSEtPT1ROTEZQei1ybU1sTEVpQVMteEkxamxWUTNPeEY0bEZyT3V6dFQ5LVBFMElTekRXSWdqa196Sy11M18weTZncGlwc2txODZ6cklRS1YwcTlEbkd4cjZydUdETk5ndXdBM0dHd21qZjV1akVWSGVLS1ZEM3hkZnEwWldEdldwTmVqbmJtZU9VY3F0dXI5MHhiMDBnT1B3ODFWUVhYX2lqTzlfX0tDdndGY2RlWXBWVU53N2M?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQclJ2VlpISDItVHRsaFBZbEE0cFJoX0ZmMzRqVk1WZUQyNlh3dGpIV2ZlSEtPT1ROTEZQei1ybU1sTEVpQVMteEkxamxWUTNPeEY0bEZyT3V6dFQ5LVBFMElTekRXSWdqa196Sy11M18weTZncGlwc2txODZ6cklRS1YwcTlEbkd4cjZydUdETk5ndXdBM0dHd21qZjV1akVWSGVLS1ZEM3hkZnEwWldEdldwTmVqbmJtZU9VY3F0dXI5MHhiMDBnT1B3ODFWUVhYX2lqTzlfX0tDdndGY2RlWXBWVU53N2M?oc=5",
+      "source": "U.S. News & World Report",
+      "category": "World",
+      "publishedAt": "2026-12-01T10:56:00Z"
+    },
+    {
       "id": "afa64883242e04fa0941",
       "title": "World AIDS Day 2026: Ending HIV and AIDS Requires Strong Public Health Systems - Public Services International",
       "description": "World AIDS Day 2026: Ending HIV and AIDS Requires Strong Public Health Systems Public Services International",
@@ -592,6 +836,16 @@
       "publishedAt": "2026-12-01T08:44:43Z"
     },
     {
+      "id": "3ad65c4ee82c33408048",
+      "title": "California on High Alert! Rare Flood Risk and Powerful Earthquakes Raise Concerns - Howl.Link",
+      "description": "California on High Alert! Rare Flood Risk and Powerful Earthquakes Raise Concerns Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Xc0xIc3Z0ZjQ0UVlZN1JhYUdCaXJvLXlNOU51Uk94RnhrSGpOaXp0UDFXTzU4SkxHelVJ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Xc0xIc3Z0ZjQ0UVlZN1JhYUdCaXJvLXlNOU51Uk94RnhrSGpOaXp0UDFXTzU4SkxHelVJ?oc=5",
+      "source": "Howl.Link",
+      "category": "Disaster",
+      "publishedAt": "2026-12-01T07:19:55Z"
+    },
+    {
       "id": "d3aa9881798bc235799a",
       "title": "“We are building Dominica’s international airport to open our country to the world”: Dr. Roosevelt Skerrit - Associates Times",
       "description": "“We are building Dominica’s international airport to open our country to the world”: Dr. Roosevelt Skerrit Associates Times",
@@ -600,6 +854,16 @@
       "source": "Associates Times",
       "category": "World",
       "publishedAt": "2026-12-01T05:42:10Z"
+    },
+    {
+      "id": "9a18d23785f0d2f7e3cc",
+      "title": "International Experts gather in Pretoria for the Inaugural Symposium on Sustainable Food Systems and the Launch of the World Food Academy - UNU | United Nations University",
+      "description": "International Experts gather in Pretoria for the Inaugural Symposium on Sustainable Food Systems and the Launch of the World Food Academy UNU | United Nations University",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOWJSSUsxeVRtcGtBYmxFeVJ3bDRVNXRoa2FLSFpFME5MaWI2RE1hRGwzN1p4NkRrZW9zOGxERVA3cTlSOUF5cTlIZVlCamk3TFAzQTc1OVg2ZmFYWEp3LXhfNF92bHpOMmFRT2ZOUGlXUWFiVHVfam9FT09xN1k3NVQxWjQwTlNzRlJ4TzVFRzNlVVB3dDJZaGNaV0p4UXlfX2ozMWlEQWxwQVJEeXJ3Y0hVWQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOWJSSUsxeVRtcGtBYmxFeVJ3bDRVNXRoa2FLSFpFME5MaWI2RE1hRGwzN1p4NkRrZW9zOGxERVA3cTlSOUF5cTlIZVlCamk3TFAzQTc1OVg2ZmFYWEp3LXhfNF92bHpOMmFRT2ZOUGlXUWFiVHVfam9FT09xN1k3NVQxWjQwTlNzRlJ4TzVFRzNlVVB3dDJZaGNaV0p4UXlfX2ozMWlEQWxwQVJEeXJ3Y0hVWQ?oc=5",
+      "source": "UNU | United Nations University",
+      "category": "World",
+      "publishedAt": "2026-12-01T05:30:00Z"
     },
     {
       "id": "f566604945f50835b6bd",
@@ -640,16 +904,6 @@
       "source": "Forbes",
       "category": "Environment",
       "publishedAt": "2026-12-01T03:50:40Z"
-    },
-    {
-      "id": "4ea8c1031c3a51d74ca5",
-      "title": "Los Angeles braces for 'life-threatening' storms and flash floods - BBC",
-      "description": "Los Angeles braces for 'life-threatening' storms and flash floods BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CTDJUaS0td181Yms2b29tYmV1ZjFzRUZaeThiWXU5cWRqRUhLX3Q5d0dCeG1JVjNLb1o3YklwNjRBVUFfSFFYdDkzRWhwMDdpeU9Wa183TmZNNkk?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CTDJUaS0td181Yms2b29tYmV1ZjFzRUZaeThiWXU5cWRqRUhLX3Q5d0dCeG1JVjNLb1o3YklwNjRBVUFfSFFYdDkzRWhwMDdpeU9Wa183TmZNNkk?oc=5",
-      "source": "BBC",
-      "category": "Disaster",
-      "publishedAt": "2026-12-01T02:05:08Z"
     },
     {
       "id": "0cb241657601c2c61230",
@@ -750,6 +1004,26 @@
       "source": "Facebook",
       "category": "World",
       "publishedAt": "2026-11-30T17:20:02Z"
+    },
+    {
+      "id": "87c0a9dbdf8f04bbd813",
+      "title": "Los Angeles residents brace for evacuations and flooding after earthquake chaos - The Independent",
+      "description": "Los Angeles residents brace for evacuations and flooding after earthquake chaos The Independent",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObDB1MEpxQ1YyYm84eWkzVEJzMWNIaVBwMUlSZ2p3WUZYdndwekJERW9XZ29OdV93R3Y3U25pRjE3aEtzMG85QnRKeE9JRXM3VGpSazJtaE55a0FsWmoyeHhPWlJONG9ka25OTXZrV1pOUHppRk5vRnkzOHExUEJyUGR2ZWRFM2FSOFJ2UzFOTFBMenV0THg5SFJwakJXZEdYLUdOLU82NmNCUGwzN3MxNjNTZlk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObDB1MEpxQ1YyYm84eWkzVEJzMWNIaVBwMUlSZ2p3WUZYdndwekJERW9XZ29OdV93R3Y3U25pRjE3aEtzMG85QnRKeE9JRXM3VGpSazJtaE55a0FsWmoyeHhPWlJONG9ka25OTXZrV1pOUHppRk5vRnkzOHExUEJyUGR2ZWRFM2FSOFJ2UzFOTFBMenV0THg5SFJwakJXZEdYLUdOLU82NmNCUGwzN3MxNjNTZlk?oc=5",
+      "source": "The Independent",
+      "category": "Disaster",
+      "publishedAt": "2026-11-30T17:13:00Z"
+    },
+    {
+      "id": "23113bd4407271659a31",
+      "title": "Indoor Air Quality Alert: Southern California, USA Flood Watch - IQAir",
+      "description": "Indoor Air Quality Alert: Southern California, USA Flood Watch IQAir",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd19ud1RHWUNxYUZlaUY3LURmQ1FqQUx4ejZpNXdIU05uc3RjeFBEUlFTWUk2QVFlbTRzWkJla1M1T0ZvYXhkcmV6UHdfUkRRaFdjbnFUN1pJYTgybkRqSTFpWFczTEVXNm5PQVVoQzhVSklsNld1VXRjWk9welk1ckE3Vm1FRjQtOXVKWnBhVzNLZDAzT0E5VzRjNklnZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd19ud1RHWUNxYUZlaUY3LURmQ1FqQUx4ejZpNXdIU05uc3RjeFBEUlFTWUk2QVFlbTRzWkJla1M1T0ZvYXhkcmV6UHdfUkRRaFdjbnFUN1pJYTgybkRqSTFpWFczTEVXNm5PQVVoQzhVSklsNld1VXRjWk9welk1ckE3Vm1FRjQtOXVKWnBhVzNLZDAzT0E5VzRjNklnZw?oc=5",
+      "source": "IQAir",
+      "category": "Environment",
+      "publishedAt": "2026-11-30T16:30:55Z"
     },
     {
       "id": "aece26c53ff157a63d47",
@@ -930,6 +1204,16 @@
       "source": "News9live",
       "category": "World",
       "publishedAt": "2026-11-30T08:08:00Z"
+    },
+    {
+      "id": "8c6d32121e8864476cc0",
+      "title": "Exploring cultures with USF international student groups - University of South Florida",
+      "description": "Exploring cultures with USF international student groups University of South Florida",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CSTJabm9sVWlRX0pSdjVtT0FTMkV2RXVmVnJEcW42RWljVVFCbmo2dVpBd1ZvZURpVHJxSzlHbkk5NmZaTi1uZWRCdlZlZ1JuMnEzS254V3llSzY2dm1KUHlsTU1oVmR5bFc5ak5wbw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CSTJabm9sVWlRX0pSdjVtT0FTMkV2RXVmVnJEcW42RWljVVFCbmo2dVpBd1ZvZURpVHJxSzlHbkk5NmZaTi1uZWRCdlZlZ1JuMnEzS254V3llSzY2dm1KUHlsTU1oVmR5bFc5ak5wbw?oc=5",
+      "source": "University of South Florida",
+      "category": "World",
+      "publishedAt": "2026-11-30T08:00:00Z"
     },
     {
       "id": "2527d264fbe30314b2ca",
@@ -2160,498 +2444,8 @@
       "source": "Saachi Baat",
       "category": "World",
       "publishedAt": "2026-11-26T04:17:22Z"
-    },
-    {
-      "id": "b2cde9712c8d07eb8a7e",
-      "title": "From youth voices to global action: Chinese youth in environmental health governance - Global Times",
-      "description": "From youth voices to global action: Chinese youth in environmental health governance Global Times",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13R0pUWjhnSmhBQ0FUVXhsN0MzZGdVbEVsclRCanF1UFdRQ1haUk1zTTByTjdQUzM4S3k1X0NicE1IWmdLejVjTXJYeEx5VGd3WV9SekZhTkp3RElMQ2RUZG53?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13R0pUWjhnSmhBQ0FUVXhsN0MzZGdVbEVsclRCanF1UFdRQ1haUk1zTTByTjdQUzM4S3k1X0NicE1IWmdLejVjTXJYeEx5VGd3WV9SekZhTkp3RElMQ2RUZG53?oc=5",
-      "source": "Global Times",
-      "category": "Environment",
-      "publishedAt": "2026-11-26T04:02:00Z"
-    },
-    {
-      "id": "c196ef3b9b43b4b90cf6",
-      "title": "South Korea's passport slips to third place, trailing Japan and UAE - VnExpress International",
-      "description": "South Korea's passport slips to third place, trailing Japan and UAE VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRENhVTI5ZEZ6QTdxYnoxb045WFh4c1A1U0w0S3pEVjFxcGNDRkhwTWZSY1VxYTRscVNtYWZYblp6a3FXdGRIZnpoSFlZdW5ZZXd2c1Y2ampOeEVtSFUyMTBCLXVOT3VyUndNN2VwbDZSTkdlV2RRenljMDdxOFBVaHNJWC1tc0hndXpsTHlKY1RmTnAwN183clk2LVZPWWZMTUcwZnl2NEJaRE9YLXFkaW1qVFduVTlIMEdRNw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRENhVTI5ZEZ6QTdxYnoxb045WFh4c1A1U0w0S3pEVjFxcGNDRkhwTWZSY1VxYTRscVNtYWZYblp6a3FXdGRIZnpoSFlZdW5ZZXd2c1Y2ampOeEVtSFUyMTBCLXVOT3VyUndNN2VwbDZSTkdlV2RRenljMDdxOFBVaHNJWC1tc0hndXpsTHlKY1RmTnAwN183clk2LVZPWWZMTUcwZnl2NEJaRE9YLXFkaW1qVFduVTlIMEdRNw?oc=5",
-      "source": "VnExpress International",
-      "category": "World",
-      "publishedAt": "2026-11-26T03:34:07Z"
-    },
-    {
-      "id": "b2b3efa95b65127ac0e6",
-      "title": "AccuWeather Forecast: Cloud cover moves in overnight; flood, high surf warnings remain in effect - ABC7 Bay Area",
-      "description": "AccuWeather Forecast: Cloud cover moves in overnight; flood, high surf warnings remain in effect ABC7 Bay Area",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NMC1vaHF6bzNMaWRMVXJVMzBLWmN2ai1tcVVfUDVORjNSQXFNSXF5c2VzZ1JadFVpc2d6QU1QV0lpOXprTUJEYmJmOTdscmRoQmVkTWZoWEtxOUIzRkxja1luNFFWRkMzZ3BEMXgtMjhUZWFpWVkzd0kyZ9IBgAFBVV95cUxOWUlqWFp5X2otVDRzc0M3di1QRC1jV1BwaXBxeERwMzlobDF5OFVUNjlpVWQ0YVhzQjl6VzJqZHNrVHRiWXRzRDdTMC0wVm1GOG4wOWNaaF9WU2s2YlRlMElqTnFWNDNkNVFUWFM2V0ZMN3I4a25OelFndHdPNm44cw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NMC1vaHF6bzNMaWRMVXJVMzBLWmN2ai1tcVVfUDVORjNSQXFNSXF5c2VzZ1JadFVpc2d6QU1QV0lpOXprTUJEYmJmOTdscmRoQmVkTWZoWEtxOUIzRkxja1luNFFWRkMzZ3BEMXgtMjhUZWFpWVkzd0kyZ9IBgAFBVV95cUxOWUlqWFp5X2otVDRzc0M3di1QRC1jV1BwaXBxeERwMzlobDF5OFVUNjlpVWQ0YVhzQjl6VzJqZHNrVHRiWXRzRDdTMC0wVm1GOG4wOWNaaF9WU2s2YlRlMElqTnFWNDNkNVFUWFM2V0ZMN3I4a25OelFndHdPNm44cw?oc=5",
-      "source": "ABC7 Bay Area",
-      "category": "Disaster",
-      "publishedAt": "2026-11-26T03:06:54Z"
-    },
-    {
-      "id": "861bf46088921f219366",
-      "title": "Strengthening control over water, air, and soil environmental quality. - Vietnam.vn",
-      "description": "Strengthening control over water, air, and soil environmental quality. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRHJaSWM3MHlmMUxnaEdIOVRUWVRSVnQ4bkJQVTZibUdtTUJBWlpBQVV5bFlJR2pQX3ZWUmdlZnc5YkhURkRMZl9oTmt1Vi1OZ3VsR05kQk8wVDFXVjFJTTE2NUs4MmZCYzJuaVV6TmJGVXpiUTE4YUFrOHhJTnpqb3M4YV9yRlFEbTBMamsxZjZTakdQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRHJaSWM3MHlmMUxnaEdIOVRUWVRSVnQ4bkJQVTZibUdtTUJBWlpBQVV5bFlJR2pQX3ZWUmdlZnc5YkhURkRMZl9oTmt1Vi1OZ3VsR05kQk8wVDFXVjFJTTE2NUs4MmZCYzJuaVV6TmJGVXpiUTE4YUFrOHhJTnpqb3M4YV9yRlFEbTBMamsxZjZTakdQ?oc=5",
-      "source": "Vietnam.vn",
-      "category": "Environment",
-      "publishedAt": "2026-11-26T02:12:25Z"
-    },
-    {
-      "id": "2909ec9528548c2dce2a",
-      "title": "Korean ministries to discuss integrated land and environmental planning - Chosunbiz",
-      "description": "Korean ministries to discuss integrated land and environmental planning Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUmstbFY5NXRacXdPeHZEUjJvOEFTTFpBb0VDOG1ybFhocWFOZ29MWktYSkpqYTBza0gxYlpvS2pZRjFDVmw3S0R3TTUxTWgzQWxjcnpYVTdvQzd6QU5Xd2lVTkk5LW93czJXNEdhaG9LOFVYaEgxRUl3RURvT2VBWl9YZ3nSAZgBQVVfeXFMTTRGZDFTRmpGLUxfLWZhbmlHWWc1YlJHZ1ZLTzNaY2F6Wjh6a3JhUkJxb0UweGVXbTl3ZHEwR2NpUHVZczdZWnNPRmFqTjN5NGVxQkVZSUpQcXZjMndFUnZhRUlOOERlWGxhaFpnU2lIQjRwZFRhWnphVDhta1l6QWF1cG5KTWY4amplZWhNalVWVmJ0Uk5FV0c?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUmstbFY5NXRacXdPeHZEUjJvOEFTTFpBb0VDOG1ybFhocWFOZ29MWktYSkpqYTBza0gxYlpvS2pZRjFDVmw3S0R3TTUxTWgzQWxjcnpYVTdvQzd6QU5Xd2lVTkk5LW93czJXNEdhaG9LOFVYaEgxRUl3RURvT2VBWl9YZ3nSAZgBQVVfeXFMTTRGZDFTRmpGLUxfLWZhbmlHWWc1YlJHZ1ZLTzNaY2F6Wjh6a3JhUkJxb0UweGVXbTl3ZHEwR2NpUHVZczdZWnNPRmFqTjN5NGVxQkVZSUpQcXZjMndFUnZhRUlOOERlWGxhaFpnU2lIQjRwZFRhWnphVDhta1l6QWF1cG5KTWY4amplZWhNalVWVmJ0Uk5FV0c?oc=5",
-      "source": "Chosunbiz",
-      "category": "Environment",
-      "publishedAt": "2026-11-26T02:00:00Z"
-    },
-    {
-      "id": "48ed5f3a1dc9981fbc0a",
-      "title": "DW News. . Demonstrations took place around the world to mark the UN's International Day for the Elimination of Violence against Women. Protestors from Bolivia to Turkey marched to denounce feminicide, gender inequality and sexual violence. #dwnews - Facebook",
-      "description": "DW News. . Demonstrations took place around the world to mark the UN's International Day for the Elimination of Violence against Women. Protestors from Bolivia to Turkey marched to denounce feminicide, gender inequality and sexual violence. #dwnews Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObWJFdGJQLWNKckdFM1hEUEYzckZRVU9xQy1rTV9RdmlhRUpKZ2VYOHlnRGUwMHFGYmIwVFBBUWZpWk1HV1lzazJrdnltWjVNSVhlM3NmVE1GYW5WYUxtQm1FSHotekpIb3BiNk8xVE5mQmVHQW9qekRIZDBMcjVTZnAyeEF1bTViWnZKb1haN2g0VGNUblNyUWFxN2ludGR5amFzZHpjRWFjYU1TWldZV25saXpzQlNxQ3o0cVN1MllCMEFJVGgwblFKX3lvb3pyQ2d5UWlBSFpQbTVBU0NhQlNn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObWJFdGJQLWNKckdFM1hEUEYzckZRVU9xQy1rTV9RdmlhRUpKZ2VYOHlnRGUwMHFGYmIwVFBBUWZpWk1HV1lzazJrdnltWjVNSVhlM3NmVE1GYW5WYUxtQm1FSHotekpIb3BiNk8xVE5mQmVHQW9qekRIZDBMcjVTZnAyeEF1bTViWnZKb1haN2g0VGNUblNyUWFxN2ludGR5amFzZHpjRWFjYU1TWldZV25saXpzQlNxQ3o0cVN1MllCMEFJVGgwblFKX3lvb3pyQ2d5UWlBSFpQbTVBU0NhQlNn?oc=5",
-      "source": "Facebook",
-      "category": "World",
-      "publishedAt": "2026-11-26T01:22:19Z"
-    },
-    {
-      "id": "d77a31431bd2b734a273",
-      "title": "Out-of-Box Hyderabad: Watching India’s Infrastructure from Orbit - The New Indian Express",
-      "description": "Out-of-Box Hyderabad: Watching India’s Infrastructure from Orbit The New Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdGs5VkExTldGS0c0NFhsV0diTjYyNUl0Ni14TE1sd2w4R3Y4N2duLV8zMnZzS3QtU010cWJhcnRJYko5d1N0d0NMWnVWMl85MFloSFRmeWt3aFk1TUlTUjgtVFlfcEpuUmNJUGVCdEVHcWd6U25rV0J4V1hCRnlkZ1RuTkZmb3FhV1FTVGEzS2JLX2lpTU9jZnRqeTZmZFNVN1VXYWU3RG13Y1FfZDQyWmhlaHNfQjV1LXhzNDdkejJKZ9IBzwFBVV95cUxNbElXZXJ4MzdDYUdfeFNGWVkzR3AxRXlmd2N0Rml4NHVXSlpJVDZCejBpRDlCeElpdVpaVHAzVTMxc0tJeURTQnBCeGU0bTc2aEZIZXZpNWs1OGN3OTZtUW8zZmpmWjdkdDRvU1hCN3Q1c0JrWXNzeDlrWlQtTHYyMnY2VnZLNVNnVlpYdFpNOFQxWG1WcnhZRjFmSUFQNTNzUUZxTGpPZ0Q0Mnp2T0pabzZpZTVKQVVZSm5sakNmN21pR3hrU0ZjM0U2WnhQaU0?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdGs5VkExTldGS0c0NFhsV0diTjYyNUl0Ni14TE1sd2w4R3Y4N2duLV8zMnZzS3QtU010cWJhcnRJYko5d1N0d0NMWnVWMl85MFloSFRmeWt3aFk1TUlTUjgtVFlfcEpuUmNJUGVCdEVHcWd6U25rV0J4V1hCRnlkZ1RuTkZmb3FhV1FTVGEzS2JLX2lpTU9jZnRqeTZmZFNVN1VXYWU3RG13Y1FfZDQyWmhlaHNfQjV1LXhzNDdkejJKZ9IBzwFBVV95cUxNbElXZXJ4MzdDYUdfeFNGWVkzR3AxRXlmd2N0Rml4NHVXSlpJVDZCejBpRDlCeElpdVpaVHAzVTMxc0tJeURTQnBCeGU0bTc2aEZIZXZpNWs1OGN3OTZtUW8zZmpmWjdkdDRvU1hCN3Q1c0JrWXNzeDlrWlQtTHYyMnY2VnZLNVNnVlpYdFpNOFQxWG1WcnhZRjFmSUFQNTNzUUZxTGpPZ0Q0Mnp2T0pabzZpZTVKQVVZSm5sakNmN21pR3hrU0ZjM0U2WnhQaU0?oc=5",
-      "source": "The New Indian Express",
-      "category": "India",
-      "publishedAt": "2026-11-26T00:30:00Z"
-    },
-    {
-      "id": "066ff0f5b717b03e70db",
-      "title": "A Skeptic’s Response to Marc Defant’s Call for Us to Be Skeptical of Environmental Alarmism - Skeptic",
-      "description": "A Skeptic’s Response to Marc Defant’s Call for Us to Be Skeptical of Environmental Alarmism Skeptic",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNakhiZXpkdlJuX2lOSVlVNmRaeVViVldKWi16bFJFYXdJbWRMM2ZuTkJ3QkZQRXE4VUtUUzZUaC00ZjF6Wmk3UUhjeDRSdDBISFlKSFJlNzFUNUdpeU5EbnVGcEFqRG9IZE15ZGxSSHBDcHlIamxlYWJsZFQxZEdKYUw3NDBUdHRTYWdKU2RMZGoxaVBBWVhMNFVyVTNzRF9TTkZOUXgxV0hQWnAyV2Y4c0RncHNiX28zbGRnbkJn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNakhiZXpkdlJuX2lOSVlVNmRaeVViVldKWi16bFJFYXdJbWRMM2ZuTkJ3QkZQRXE4VUtUUzZUaC00ZjF6Wmk3UUhjeDRSdDBISFlKSFJlNzFUNUdpeU5EbnVGcEFqRG9IZE15ZGxSSHBDcHlIamxlYWJsZFQxZEdKYUw3NDBUdHRTYWdKU2RMZGoxaVBBWVhMNFVyVTNzRF9TTkZOUXgxV0hQWnAyV2Y4c0RncHNiX28zbGRnbkJn?oc=5",
-      "source": "Skeptic",
-      "category": "Environment",
-      "publishedAt": "2026-11-26T00:21:12Z"
-    },
-    {
-      "id": "8e46d25907c2a73fbd49",
-      "title": "Four Gotham FC Players Called Up for World Cup Qualifying Playoffs, International Friendlies - GothamFC.com",
-      "description": "Four Gotham FC Players Called Up for World Cup Qualifying Playoffs, International Friendlies GothamFC.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOW9rY2ZlcFhrdHpCaENTZlJSYkx2ZkFLRFRIQ0lvLTRETHZvMUtmUEpNVUdDMzM2cW1ER2J5X0RnbFZMeHNJVnJpVXcxNWkxZkdNbldXekRBaUNMS19RYi12QWpXdlJKbXVLWTdjQVI1YnQyYlRnbG1yR2tfTm1aeFpsNnl6SmV3THBjRDlYYkZBOTBxQThMWUZjQ2g4T0x4YjBQZjdqMzNnM1p5N3A4RHhGZTBleGp4NVpYU2VB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOW9rY2ZlcFhrdHpCaENTZlJSYkx2ZkFLRFRIQ0lvLTRETHZvMUtmUEpNVUdDMzM2cW1ER2J5X0RnbFZMeHNJVnJpVXcxNWkxZkdNbldXekRBaUNMS19RYi12QWpXdlJKbXVLWTdjQVI1YnQyYlRnbG1yR2tfTm1aeFpsNnl6SmV3THBjRDlYYkZBOTBxQThMWUZjQ2g4T0x4YjBQZjdqMzNnM1p5N3A4RHhGZTBleGp4NVpYU2VB?oc=5",
-      "source": "GothamFC.com",
-      "category": "World",
-      "publishedAt": "2026-11-26T00:00:25Z"
-    },
-    {
-      "id": "2bd47cb76320456c8817",
-      "title": "EXCLUSIVE: Billionaire Boehly signs US-backed share swap deal to buy Lukoil global assets - Reuters",
-      "description": "EXCLUSIVE: Billionaire Boehly signs US-backed share swap deal to buy Lukoil global assets Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM05VWXNudnhTWW1BY2VFUHpZRzdNSjU4TG1Ob3NYZTRKM0tNUWNGQmxyNEp6NW0yTEJWaTZabF9UNW9CUUZTclBhaGpnQmZ6WVRZTVhqS3dpOTBsZEtaOGZnMzFPQlR5MDRpZThJNmU0cXc5Q0trMDNhdWtxVjV4V1lMYzYyR1RHU0lBNDdWZDlzOWxBN1J1Wm0xWlJkNEVMaVNXUXdQcTRuUHlvczlnMTd1VGRWQQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM05VWXNudnhTWW1BY2VFUHpZRzdNSjU4TG1Ob3NYZTRKM0tNUWNGQmxyNEp6NW0yTEJWaTZabF9UNW9CUUZTclBhaGpnQmZ6WVRZTVhqS3dpOTBsZEtaOGZnMzFPQlR5MDRpZThJNmU0cXc5Q0trMDNhdWtxVjV4V1lMYzYyR1RHU0lBNDdWZDlzOWxBN1J1Wm0xWlJkNEVMaVNXUXdQcTRuUHlvczlnMTd1VGRWQQ?oc=5",
-      "source": "Reuters",
-      "category": "World",
-      "publishedAt": "2026-11-25T22:54:57Z"
-    },
-    {
-      "id": "4bba1ab3183d2937261c",
-      "title": "S Jaishankar Engages With International Journalists On India Defence - Asianet Newsable",
-      "description": "S Jaishankar Engages With International Journalists On India Defence Asianet Newsable",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLUhoLU1pXzM4U0tUSFh6d2VvbV9GdUlDcFdENDI5Y1pxcXlrZ1RqXzROMzlUTExCSzNUMVdtT1VPTi1WcFV5RUlYS1dGcDZBZERNT1I1Q0l0b2tPbmRTaS15aVpVLVhoWnNRaDlaTnA2REItYjNQVHpfZkJ6RjVfYWlKYXp1ZU9FbjdnOWNONlgwdVAyOW1sb29Ncl8tcF9QZm9CS1gtWW5QMHNVcHZpOWxucFlnbzg4SGdHOFdCM3kzOGM0V0HSAcsBQVVfeXFMTTFKQkZiN0dfN3lQT3JlYUlURExxYmtzcl9lRElNWGlxRDlib3VQaFh0a3JkekhHaEtteHNMLU5tTEJ6Wi1UWEo4ME9PaVJhSEhVZkdKbDBOYkZGYUdwM0htaHp1eWlxVjdvZzdJZldHUlVmV2t4eWtTbnIycEtsM1pacF9NREd5NzlEbzZWUmxWcmVpOXdBdWVRS2RKSURMWWtsdjdVdjlyNVdnazhWVEczenBzN1JCM0VpdG43Nzkwb0NkTzl5YmlseXc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLUhoLU1pXzM4U0tUSFh6d2VvbV9GdUlDcFdENDI5Y1pxcXlrZ1RqXzROMzlUTExCSzNUMVdtT1VPTi1WcFV5RUlYS1dGcDZBZERNT1I1Q0l0b2tPbmRTaS15aVpVLVhoWnNRaDlaTnA2REItYjNQVHpfZkJ6RjVfYWlKYXp1ZU9FbjdnOWNONlgwdVAyOW1sb29Ncl8tcF9QZm9CS1gtWW5QMHNVcHZpOWxucFlnbzg4SGdHOFdCM3kzOGM0V0HSAcsBQVVfeXFMTTFKQkZiN0dfN3lQT3JlYUlURExxYmtzcl9lRElNWGlxRDlib3VQaFh0a3JkekhHaEtteHNMLU5tTEJ6Wi1UWEo4ME9PaVJhSEhVZkdKbDBOYkZGYUdwM0htaHp1eWlxVjdvZzdJZldHUlVmV2t4eWtTbnIycEtsM1pacF9NREd5NzlEbzZWUmxWcmVpOXdBdWVRS2RKSURMWWtsdjdVdjlyNVdnazhWVEczenBzN1JCM0VpdG43Nzkwb0NkTzl5YmlseXc?oc=5",
-      "source": "Asianet Newsable",
-      "category": "World",
-      "publishedAt": "2026-11-25T21:30:03Z"
-    },
-    {
-      "id": "6e9e59af91fef0091843",
-      "title": "U.S.-Backed Consortium Signs Deal for Lukoil's International Oil Empire - Crude Oil Prices Today | OilPrice.com",
-      "description": "U.S.-Backed Consortium Signs Deal for Lukoil's International Oil Empire Crude Oil Prices Today | OilPrice.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQ3BBMzY4MGJnM3M3d3hJSENYUnFpQk5OeEx6dXdSS0I0Zlo4U2NyaXp2RmloTVoyYkVDSGxpMi01bjN6Z1pfcExkMG5oMG4wTzNzbzZpd0doNXBISFpUYl9UVnlqTEEtYlpJSnNySWtfVHM2NjVkdlVoRjFOM3FGenVIRjB6Nk03YXNFUGxDMVdOenptdW85YUJ5TDNRTVNzdU1NOG5uOW1oYXF3aGN3SC1UMkZZalp1VXBSOUNZY05vZ9IBxwFBVV95cUxNVW5ZeTRYZVdpWC1OeTl4WDlJRjZ1WGZaWTlrdV9BOWpPZC1QOVFSTnhKLXRIZFlWVUI3TDVpVzBWSkdnT0NhMjMzS2pJbks4N0ppVWxlYVJ2UzR6ak5qeUx3V3BOX2RJQ05GLURvS1BXekNqeDJhRUVmSHFwbXBDcm9jNkIzSTQxM1lSc1lLd1gxNGFsaG5WVktIbGhob0NDSV9ybFhYQ0NSX0NYUnpwaEFsQTNVR3dmcVM1THRfTDFqYmNTYWFN?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQ3BBMzY4MGJnM3M3d3hJSENYUnFpQk5OeEx6dXdSS0I0Zlo4U2NyaXp2RmloTVoyYkVDSGxpMi01bjN6Z1pfcExkMG5oMG4wTzNzbzZpd0doNXBISFpUYl9UVnlqTEEtYlpJSnNySWtfVHM2NjVkdlVoRjFOM3FGenVIRjB6Nk03YXNFUGxDMVdOenptdW85YUJ5TDNRTVNzdU1NOG5uOW1oYXF3aGN3SC1UMkZZalp1VXBSOUNZY05vZ9IBxwFBVV95cUxNVW5ZeTRYZVdpWC1OeTl4WDlJRjZ1WGZaWTlrdV9BOWpPZC1QOVFSTnhKLXRIZFlWVUI3TDVpVzBWSkdnT0NhMjMzS2pJbks4N0ppVWxlYVJ2UzR6ak5qeUx3V3BOX2RJQ05GLURvS1BXekNqeDJhRUVmSHFwbXBDcm9jNkIzSTQxM1lSc1lLd1gxNGFsaG5WVktIbGhob0NDSV9ybFhYQ0NSX0NYUnpwaEFsQTNVR3dmcVM1THRfTDFqYmNTYWFN?oc=5",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "category": "World",
-      "publishedAt": "2026-11-25T20:30:00Z"
-    },
-    {
-      "id": "462c30a82cb9ec459fed",
-      "title": "Bhadrachalam temple set for major infrastructure transformation ahead of Mukkoti Ekadasi - The Hans India",
-      "description": "Bhadrachalam temple set for major infrastructure transformation ahead of Mukkoti Ekadasi The Hans India",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd3pjWlpBMHNJVksyR3JrTGdiUTJab0lIcEpOR2Z3NjRaU3RGd2t5ckRMQmZ0UjhsaXB4bUNsRk43dHhWRzlyVXkxcFFlS0VsLUQxRTE5SkNDT29ZbjRHdmtfdy1oT3VjOGdqeGNTa3JIbmY1OTNQMjhaejRwNV9oYXF1Qmt2U3hNYWdIdWxaVWF5T21jQXJOWjd3RjczZm5NdnlPMVZJYUFHejhmRm1EbWxycVRNQVNHa2hWQjYzY0g4MU5zbm9CZ0dWbm5pRllNZHViYmkxY284ZWVPWnfSAeMBQVVfeXFMTmtEUHZYQ0hzdFUxUGRtR1dNcVE0ZTZmTHo5d0dxSG5DeVdRYks5Zl9VZHg5NXdSVms1NDdNUGFuUzhhOXZTMlB2S0dsay0tNzBtTlhTbU0tSTlqM1VNd1FMN3NWTng3ZDV2cy1WR2NiM3Q0SWkwX1ZmRHRkUVpGR0dueEF4NHpOTDZ6WnhHRm9PWDVqZjZQSEpUbGFDS3lmQ0M1dUxERzRQZWxRM2NjZjdMZ3c5Z2pmX3VMX1pnMFhJbi1jY3U4WVpreHB6VjVEa0tRUXo0RnQ3S1U4QUlDQlBac0E?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd3pjWlpBMHNJVksyR3JrTGdiUTJab0lIcEpOR2Z3NjRaU3RGd2t5ckRMQmZ0UjhsaXB4bUNsRk43dHhWRzlyVXkxcFFlS0VsLUQxRTE5SkNDT29ZbjRHdmtfdy1oT3VjOGdqeGNTa3JIbmY1OTNQMjhaejRwNV9oYXF1Qmt2U3hNYWdIdWxaVWF5T21jQXJOWjd3RjczZm5NdnlPMVZJYUFHejhmRm1EbWxycVRNQVNHa2hWQjYzY0g4MU5zbm9CZ0dWbm5pRllNZHViYmkxY284ZWVPWnfSAeMBQVVfeXFMTmtEUHZYQ0hzdFUxUGRtR1dNcVE0ZTZmTHo5d0dxSG5DeVdRYks5Zl9VZHg5NXdSVms1NDdNUGFuUzhhOXZTMlB2S0dsay0tNzBtTlhTbU0tSTlqM1VNd1FMN3NWTng3ZDV2cy1WR2NiM3Q0SWkwX1ZmRHRkUVpGR0dueEF4NHpOTDZ6WnhHRm9PWDVqZjZQSEpUbGFDS3lmQ0M1dUxERzRQZWxRM2NjZjdMZ3c5Z2pmX3VMX1pnMFhJbi1jY3U4WVpreHB6VjVEa0tRUXo0RnQ3S1U4QUlDQlBac0E?oc=5",
-      "source": "The Hans India",
-      "category": "India",
-      "publishedAt": "2026-11-25T18:56:47Z"
-    },
-    {
-      "id": "4dc7b0f077ddeaa35b24",
-      "title": "Maharashtra Sets Out $100 Billion Urban Infrastructure Plan - Urban Acres",
-      "description": "Maharashtra Sets Out $100 Billion Urban Infrastructure Plan Urban Acres",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV05VbjVxU0J2TDduZ0pVTHcyZzkzSFNyV3Vqa1AyNDk5QW9kZFpkY1VhTDZ0NWhmLWF6Q0R2Yk1wTkFLenJrQzk5a1RqUzVybUc5MkxRNVFZa0dxSUxNSXd6TVFnTEFFZGwyR0U1Z2gtNjFNb0N1UHlmN240SWhGUU54QnhndkZRMnVuWUo4M0o0OXhjU29ITXBXV09yZUtJSVE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV05VbjVxU0J2TDduZ0pVTHcyZzkzSFNyV3Vqa1AyNDk5QW9kZFpkY1VhTDZ0NWhmLWF6Q0R2Yk1wTkFLenJrQzk5a1RqUzVybUc5MkxRNVFZa0dxSUxNSXd6TVFnTEFFZGwyR0U1Z2gtNjFNb0N1UHlmN240SWhGUU54QnhndkZRMnVuWUo4M0o0OXhjU29ITXBXV09yZUtJSVE?oc=5",
-      "source": "Urban Acres",
-      "category": "India",
-      "publishedAt": "2026-11-25T18:41:37Z"
-    },
-    {
-      "id": "2ae4da4e131833b53b12",
-      "title": "Japan’s Leader, in Break With U.S., Defends International Criminal Court - The New York Times",
-      "description": "Japan’s Leader, in Break With U.S., Defends International Criminal Court The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX2pwdGlHY05MZ1FBb2gxNGt6TlI2ZGpjX2tnX0ozSlMzUDZBWkNEbDVRMmZjX1lQZVlweG5nR01fN0FkNTJIUFNoQ2NQT3VxRjNKMURObTlCcktfX3hQRmQtT2R0bW1pejFjTHd4VHR3ZGMydUJBTWlfTWdzcUwwNmM5YVdGc1U4bjlyMHZPT0pvd0lrcHBuNDhmM3BkWEJtWHc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX2pwdGlHY05MZ1FBb2gxNGt6TlI2ZGpjX2tnX0ozSlMzUDZBWkNEbDVRMmZjX1lQZVlweG5nR01fN0FkNTJIUFNoQ2NQT3VxRjNKMURObTlCcktfX3hQRmQtT2R0bW1pejFjTHd4VHR3ZGMydUJBTWlfTWdzcUwwNmM5YVdGc1U4bjlyMHZPT0pvd0lrcHBuNDhmM3BkWEJtWHc?oc=5",
-      "source": "The New York Times",
-      "category": "World",
-      "publishedAt": "2026-11-25T17:41:00Z"
-    },
-    {
-      "id": "b2f34c394ce58478c4e6",
-      "title": "Indoor Air Quality Alert: West Coast, USA Flooding - IQAir",
-      "description": "Indoor Air Quality Alert: West Coast, USA Flooding IQAir",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3JsTWMxVUtQS2kwU2JvRDFidDZWWC1fZFJPN3haOERHclRIQldjZ0NPVnJsV3REVnh6VDYyZnZKMU1pVFRHYXpTVjFIb28ySXlibVJYOWpoQUlYdldFUUo2WHNIYnZkZnNLUTRFemFSUDRTbGEyMEpEajR0OVZ4SlV4bHoxZ2ktQ192Um5n?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3JsTWMxVUtQS2kwU2JvRDFidDZWWC1fZFJPN3haOERHclRIQldjZ0NPVnJsV3REVnh6VDYyZnZKMU1pVFRHYXpTVjFIb28ySXlibVJYOWpoQUlYdldFUUo2WHNIYnZkZnNLUTRFemFSUDRTbGEyMEpEajR0OVZ4SlV4bHoxZ2ktQ192Um5n?oc=5",
-      "source": "IQAir",
-      "category": "Environment",
-      "publishedAt": "2026-11-25T17:24:50Z"
-    },
-    {
-      "id": "a01318cf696851342bd1",
-      "title": "‘Gen Z wants good opportunities, education, and infrastructure’: Dipke on Uttar Pradesh polls | India News - Hindustan Times",
-      "description": "‘Gen Z wants good opportunities, education, and infrastructure’: Dipke on Uttar Pradesh polls | India News Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQb3BhRkdJNjVDdG4xWjBneFJ2NElvTE4ybGItSUQ3TEY0QjdwU3l6aWh6MnFEeUNFQUVuTEs5LU44WjRLeWFaTDd4QllaNk9NVXY0Y1lwQXQ0V2RnZnp4eGl0SEUwRk1vWVV0UWwtQnU3a3otU2NDZTZsNzlPSTE2a1JSbDlkTWs0ZDZvTkZWODZ3RTBJbEwyMFNQSjJpSDcwRWZPU1VaV1prR01tYlJ5UkZvNDBjX2N6cGpmUU56aEkzZUM2bktfTVY0dGNvNUdFUGJQY1pJbF8tc3ZSUlR5OWw5cjNfX2tUQXljOU96Y0VoWDAtVURr0gH3AUFVX3lxTFBvcGFGR0k2NUN0bjFaMGd4UnY0SW9MTjJsYi1JRDdMRjRCN3BTeXppaHoycUR5Q0VBRW5MSzktTjhaNEt5YVpMN3hCWVo2T01VdjRjWXBBdDRXZGdmenh4aXRIRTBGTW9ZVXRRbC1CdTdrei1TY0NlNmw3OU9JMTZrUlJsOWRNazRkNm9ORlY4NndFMElsTDIwU1BKMmlINzBFZk9TVVpXWmtHTW1iUnlSRm80MGNfY3pwamZRTnpoSTNlQzZuS19NVjR0Y281R0VQYlBjWklsXy1zdlJSVHk5bDlyM19fa1RBeWM5T3pjRWhYMC1VRGs?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQb3BhRkdJNjVDdG4xWjBneFJ2NElvTE4ybGItSUQ3TEY0QjdwU3l6aWh6MnFEeUNFQUVuTEs5LU44WjRLeWFaTDd4QllaNk9NVXY0Y1lwQXQ0V2RnZnp4eGl0SEUwRk1vWVV0UWwtQnU3a3otU2NDZTZsNzlPSTE2a1JSbDlkTWs0ZDZvTkZWODZ3RTBJbEwyMFNQSjJpSDcwRWZPU1VaV1prR01tYlJ5UkZvNDBjX2N6cGpmUU56aEkzZUM2bktfTVY0dGNvNUdFUGJQY1pJbF8tc3ZSUlR5OWw5cjNfX2tUQXljOU96Y0VoWDAtVURr0gH3AUFVX3lxTFBvcGFGR0k2NUN0bjFaMGd4UnY0SW9MTjJsYi1JRDdMRjRCN3BTeXppaHoycUR5Q0VBRW5MSzktTjhaNEt5YVpMN3hCWVo2T01VdjRjWXBBdDRXZGdmenh4aXRIRTBGTW9ZVXRRbC1CdTdrei1TY0NlNmw3OU9JMTZrUlJsOWRNazRkNm9ORlY4NndFMElsTDIwU1BKMmlINzBFZk9TVVpXWmtHTW1iUnlSRm80MGNfY3pwamZRTnpoSTNlQzZuS19NVjR0Y281R0VQYlBjWklsXy1zdlJSVHk5bDlyM19fa1RBeWM5T3pjRWhYMC1VRGs?oc=5",
-      "source": "Hindustan Times",
-      "category": "India",
-      "publishedAt": "2026-11-25T17:10:01Z"
-    },
-    {
-      "id": "f4bfa831abd3ecd88e0c",
-      "title": "JUST IN: Full 2027 Drum Corps International Summer Tour Schedule - FloMarching",
-      "description": "JUST IN: Full 2027 Drum Corps International Summer Tour Schedule FloMarching",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQazNFS05LNE5zZDM5d2dTRE1JeFJiellNMG9yLTRUOFlzUl9NSElSUDRiNm1ORmxRVWVwUm4tc2JqcGpRVWNNM20tandjNGZoZldKV1Q5RTBEUlYzcGhUb1gxQ3hwem5EbmJseE9ZdFF3NkRBRy1fQ2xGdnZjWkZBcTQ3eGFPYndtZ0YtbXpfZWRLQ2xldjZELVB4UC1ScE4wbjM0?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQazNFS05LNE5zZDM5d2dTRE1JeFJiellNMG9yLTRUOFlzUl9NSElSUDRiNm1ORmxRVWVwUm4tc2JqcGpRVWNNM20tandjNGZoZldKV1Q5RTBEUlYzcGhUb1gxQ3hwem5EbmJseE9ZdFF3NkRBRy1fQ2xGdnZjWkZBcTQ3eGFPYndtZ0YtbXpfZWRLQ2xldjZELVB4UC1ScE4wbjM0?oc=5",
-      "source": "FloMarching",
-      "category": "World",
-      "publishedAt": "2026-11-25T17:09:00Z"
-    },
-    {
-      "id": "65960d588fd15f1f5068",
-      "title": "US environmental deregulation vs China’s climate progress - Friends of Socialist China",
-      "description": "US environmental deregulation vs China’s climate progress Friends of Socialist China",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTGxERVJPNEkxZlFuUHJfMTQ5dFJ0RmNmVlpfNWVBOU9YbGhjbWJsakZoT0tkUXBCZmtIVWFyNkhpYU03N2Vpb0gzcE1sNE9wMFVFc2lrTkdJY0tjOGR5VXFCNmFsRGc0YXh1RUpkcUNMWGhmbi0wZW1yamh2UUl5Q0VidjZ4LTRxUDEtN09PcFlsUkRDdlhhX0ctYw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTGxERVJPNEkxZlFuUHJfMTQ5dFJ0RmNmVlpfNWVBOU9YbGhjbWJsakZoT0tkUXBCZmtIVWFyNkhpYU03N2Vpb0gzcE1sNE9wMFVFc2lrTkdJY0tjOGR5VXFCNmFsRGc0YXh1RUpkcUNMWGhmbi0wZW1yamh2UUl5Q0VidjZ4LTRxUDEtN09PcFlsUkRDdlhhX0ctYw?oc=5",
-      "source": "Friends of Socialist China",
-      "category": "Environment",
-      "publishedAt": "2026-11-25T16:47:24Z"
-    },
-    {
-      "id": "7a01d863d80c81cde88e",
-      "title": "TSCM International Becomes the World’s Largest Dedicated Bug-Sweeping Company - USA Today",
-      "description": "TSCM International Becomes the World’s Largest Dedicated Bug-Sweeping Company USA Today",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSmh4ZzZTaDNGNWdKV0FNRG9WYWdKckhpbmhIRDVvbVpjSTcwRjgwSHE2TFF3MTdjbnZzN1RiQlZPazc3c2YweEFTSGJuLXBKZENacVoyZk1UZEFRN3VkWWx0WDNxeDhmNUw2WUgxWmNBblZOOEVEVk5LUWVZVTFIMWM3d3IxazBMaVdVeFNnTlpURmN0ekRRWktYellEeGVjU0dXLWNaVHVqVkVwRW5UR3ZyeTFZczVRTVJ2UTFGdVIzS0U2bUNj?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSmh4ZzZTaDNGNWdKV0FNRG9WYWdKckhpbmhIRDVvbVpjSTcwRjgwSHE2TFF3MTdjbnZzN1RiQlZPazc3c2YweEFTSGJuLXBKZENacVoyZk1UZEFRN3VkWWx0WDNxeDhmNUw2WUgxWmNBblZOOEVEVk5LUWVZVTFIMWM3d3IxazBMaVdVeFNnTlpURmN0ekRRWktYellEeGVjU0dXLWNaVHVqVkVwRW5UR3ZyeTFZczVRTVJ2UTFGdVIzS0U2bUNj?oc=5",
-      "source": "USA Today",
-      "category": "World",
-      "publishedAt": "2026-11-25T16:24:36Z"
-    },
-    {
-      "id": "e3f75095793c755b9d4b",
-      "title": "Areen Barzani Holds Meetings with Distinguished International Guests During the Second Day of the World Youth Summit Kurdistan 2026 - Kurdistan24",
-      "description": "Areen Barzani Holds Meetings with Distinguished International Guests During the Second Day of the World Youth Summit Kurdistan 2026 Kurdistan24",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRUhkS05RNVlqalVyZUpCQUt0TWtEZTdNTG5wT2FIemZpdjVQWTBHTFBJYndpa2tXZVNpbzRpTE1XWndGS2JFeF9Gc2xkQmFjT25GVkVsaFA2WFQ5c0VNWVNIWUNjbmZWWmZaNlVEM2FpVmNlMTdxa2JKN0tFaTlsSUVpcE12cVE3SWRXTkctYThDb2pDZ0Y3QmhPUHV4Z3JLMEp0TkYxdVJkdTU3aDAyTzZWRnJhQUE2SFBraTNiS1drWE9Ib0YwWElHMXJBaHZrdlFiemt3S0NGTDk5Q0J6bVJOZThreE5kaW9pZDE3V3FfaFpDMU5KNE1Ha2M0V2VpZXRfYVlB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRUhkS05RNVlqalVyZUpCQUt0TWtEZTdNTG5wT2FIemZpdjVQWTBHTFBJYndpa2tXZVNpbzRpTE1XWndGS2JFeF9Gc2xkQmFjT25GVkVsaFA2WFQ5c0VNWVNIWUNjbmZWWmZaNlVEM2FpVmNlMTdxa2JKN0tFaTlsSUVpcE12cVE3SWRXTkctYThDb2pDZ0Y3QmhPUHV4Z3JLMEp0TkYxdVJkdTU3aDAyTzZWRnJhQUE2SFBraTNiS1drWE9Ib0YwWElHMXJBaHZrdlFiemt3S0NGTDk5Q0J6bVJOZThreE5kaW9pZDE3V3FfaFpDMU5KNE1Ha2M0V2VpZXRfYVlB?oc=5",
-      "source": "Kurdistan24",
-      "category": "World",
-      "publishedAt": "2026-11-25T16:12:49Z"
-    },
-    {
-      "id": "fe6b5d5ebc7cdc6ab813",
-      "title": "\"We want to play all over the world\" Roger Goodell reflects on the 2026 NFL international games - DAZN",
-      "description": "\"We want to play all over the world\" Roger Goodell reflects on the 2026 NFL international games DAZN",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWmZ6NmNZaW1RNGFuVncxa1gxTFlfTjJlazAzNjhmV3M4cTVuVWJhUnQ1RUIzZlhnaFg3dTZwc3ZjUV91TnR0LTl4bkVPdHV4UU5xb1NzMk1mUkNuTTZ0TENhSktMdDM0V290RlI3ZjBJUHFXQVRIY29Hek9pWnV6dHdOYUo4dVMySHlVamtrUkNRQ3BHOGY3WFVCR3pEUnhzUkZlaE5YU2c2dVpTbkhPRlZuVHhMRVM3cGJ3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWmZ6NmNZaW1RNGFuVncxa1gxTFlfTjJlazAzNjhmV3M4cTVuVWJhUnQ1RUIzZlhnaFg3dTZwc3ZjUV91TnR0LTl4bkVPdHV4UU5xb1NzMk1mUkNuTTZ0TENhSktMdDM0V290RlI3ZjBJUHFXQVRIY29Hek9pWnV6dHdOYUo4dVMySHlVamtrUkNRQ3BHOGY3WFVCR3pEUnhzUkZlaE5YU2c2dVpTbkhPRlZuVHhMRVM3cGJ3?oc=5",
-      "source": "DAZN",
-      "category": "World",
-      "publishedAt": "2026-11-25T16:00:00Z"
-    },
-    {
-      "id": "ba30caab05f92c94f2e2",
-      "title": "Global fragrance makers hit with nearly $517 million EU fine for taking part in cartel - Reuters",
-      "description": "Global fragrance makers hit with nearly $517 million EU fine for taking part in cartel Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXdKc0Fib1ktQzJ1Umx4VE9DTjFjWHhQa3czVlJ6YVlTUVBxNG5IY2p5T3pGbVpkTDRXLV9GTWk5YXB3dHBUWTUyRVpVb1VPLTBfV1p2QUFjNnZqeFBWbE4zckpScDFnY2NtTzNQVVpadTdFcWZWMDNiM2RfVzZCZ3V1YVh3ZmhtbENaVGJvSG9yUFdZU0MySDA3LWZDNEt2U3BSY01RcExfT0lwWjdCMzlLNUZ5Mi1KdkYzaEpn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXdKc0Fib1ktQzJ1Umx4VE9DTjFjWHhQa3czVlJ6YVlTUVBxNG5IY2p5T3pGbVpkTDRXLV9GTWk5YXB3dHBUWTUyRVpVb1VPLTBfV1p2QUFjNnZqeFBWbE4zckpScDFnY2NtTzNQVVpadTdFcWZWMDNiM2RfVzZCZ3V1YVh3ZmhtbENaVGJvSG9yUFdZU0MySDA3LWZDNEt2U3BSY01RcExfT0lwWjdCMzlLNUZ5Mi1KdkYzaEpn?oc=5",
-      "source": "Reuters",
-      "category": "World",
-      "publishedAt": "2026-11-25T15:27:44Z"
-    },
-    {
-      "id": "55aabf29ec934c9e6c52",
-      "title": "Maharashtra Sets $100 Billion Infrastructure Investment Target - Urban Acres",
-      "description": "Maharashtra Sets $100 Billion Infrastructure Investment Target Urban Acres",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbzhzV2tpOFNqanItcTVBNjJhZTZGR1pQYW1Geml5YkhPMXpLV25IS2wwMjhVX0ljT3M3S1RjN1ZtZFp6YkN3a3d6NlRUTHRtcGFxX2ZURG1hakRhdUlMOUFSbE1LNHNKdU94c2FWTEZzbjlIT3FoV29OT3hjRDNZRVAxSDA0cE53VTNuUjNTNG5iNmJPbjFLdEs4SWc4bjFVQW9fV3VB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbzhzV2tpOFNqanItcTVBNjJhZTZGR1pQYW1Geml5YkhPMXpLV25IS2wwMjhVX0ljT3M3S1RjN1ZtZFp6YkN3a3d6NlRUTHRtcGFxX2ZURG1hakRhdUlMOUFSbE1LNHNKdU94c2FWTEZzbjlIT3FoV29OT3hjRDNZRVAxSDA0cE53VTNuUjNTNG5iNmJPbjFLdEs4SWc4bjFVQW9fV3VB?oc=5",
-      "source": "Urban Acres",
-      "category": "India",
-      "publishedAt": "2026-11-25T15:23:59Z"
-    },
-    {
-      "id": "f3d6ef9563062a9b3708",
-      "title": "How the Media Frames Both Sides of the Environmental Debate - Countercurrents",
-      "description": "How the Media Frames Both Sides of the Environmental Debate Countercurrents",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM1hMeEJPd2JzVTk5dVY5bkxSQ1BLNktpY2s0VnhwS0RmdDZqbHpBdmw3cTY3ZmM5NXJYZlJaVEZqY2NRSVNMMFJtOVREODYwWlZrUkxnRlp0LW5lRlRzZ1ZWNnMzQ190MkphMkRIeGx1S3Y1MzRqc1hhdkJFc29wd3g5SThpcHc4NkdTYXBucmhfT3FaajItWnA1WnM?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM1hMeEJPd2JzVTk5dVY5bkxSQ1BLNktpY2s0VnhwS0RmdDZqbHpBdmw3cTY3ZmM5NXJYZlJaVEZqY2NRSVNMMFJtOVREODYwWlZrUkxnRlp0LW5lRlRzZ1ZWNnMzQ190MkphMkRIeGx1S3Y1MzRqc1hhdkJFc29wd3g5SThpcHc4NkdTYXBucmhfT3FaajItWnA1WnM?oc=5",
-      "source": "Countercurrents",
-      "category": "Environment",
-      "publishedAt": "2026-11-25T15:17:23Z"
-    },
-    {
-      "id": "26d6e97466b2368307e6",
-      "title": "13-year-old starts international campaign against cigarette-butt pollution, leads app design and team that removed over 30,000 discarded butts - The Times of India",
-      "description": "13-year-old starts international campaign against cigarette-butt pollution, leads app design and team that removed over 30,000 discarded butts The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQNTJyLXJQczlhUFRfOHpJN09VU0JIV1pYZ0w4dWFUUGQweDgtSlNiSkVNYVRYNkQ4VERWXzJhRFdRSHliUm9Rbm5vb3h4MzZLVkpCTXBaWlg5Zy11T0QxQi1wWmFIUmJSOGZqVS1TNjdJOXI0UW9yVUY1d2VrN3YwY3lIWHo2MnlycUo4Umg3R2U1VHZxdFFMMWZXaC1ha2VNNUs0RTc5UVZOSHJlMDB6SmxaQk1rQnVqYVhwNTh5VGIyOXZwX1Yyc3oxZ3JYV2hya2w5dWVNTjFXWkt4RFEwb2N2eDg4ckpLYm9ScGY2Q00wYW1lRF9Ha0VuVEV4NVU2alk5eTQtSjlZYzYyaUFZZDRKQTN5a1RFNURjZXJBZHloQU4wMGx1N3BGRHVhQ3lBb2NTTHpVaFpQVURFMzROXzFwX2w?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQNTJyLXJQczlhUFRfOHpJN09VU0JIV1pYZ0w4dWFUUGQweDgtSlNiSkVNYVRYNkQ4VERWXzJhRFdRSHliUm9Rbm5vb3h4MzZLVkpCTXBaWlg5Zy11T0QxQi1wWmFIUmJSOGZqVS1TNjdJOXI0UW9yVUY1d2VrN3YwY3lIWHo2MnlycUo4Umg3R2U1VHZxdFFMMWZXaC1ha2VNNUs0RTc5UVZOSHJlMDB6SmxaQk1rQnVqYVhwNTh5VGIyOXZwX1Yyc3oxZ3JYV2hya2w5dWVNTjFXWkt4RFEwb2N2eDg4ckpLYm9ScGY2Q00wYW1lRF9Ha0VuVEV4NVU2alk5eTQtSjlZYzYyaUFZZDRKQTN5a1RFNURjZXJBZHloQU4wMGx1N3BGRHVhQ3lBb2NTTHpVaFpQVURFMzROXzFwX2w?oc=5",
-      "source": "The Times of India",
-      "category": "World",
-      "publishedAt": "2026-11-25T15:00:00Z"
-    },
-    {
-      "id": "772ce9761c3e1cd3e94c",
-      "title": "MEDays 2026 Kicks Off in Tangier With Focus on Investment, Global Cooperation - Morocco World News",
-      "description": "MEDays 2026 Kicks Off in Tangier With Focus on Investment, Global Cooperation Morocco World News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZEhGR0Jna3huT2lJSDJwR3hvd0FkQ3ZNeTUyejBjUFJ1OFdnLTB6WUZ2bG9zd055bS1BZFdsd1hmVVZkTWZGczVGanQtTmJ0VE44U0x4SDl1dC13a2pvTmhXVFQ5M29pbklIOWV0Q3hxT3F5U2ZhMm1kV3JwTWx2OGphX1JCcW84dWhzX2tHd3NES2xDZ2M1TkowaVpGeURwdW0ybThSaThpT1lWZm5sLWU3TWtmQUFHeWIyTTc3dHZYcVE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZEhGR0Jna3huT2lJSDJwR3hvd0FkQ3ZNeTUyejBjUFJ1OFdnLTB6WUZ2bG9zd055bS1BZFdsd1hmVVZkTWZGczVGanQtTmJ0VE44U0x4SDl1dC13a2pvTmhXVFQ5M29pbklIOWV0Q3hxT3F5U2ZhMm1kV3JwTWx2OGphX1JCcW84dWhzX2tHd3NES2xDZ2M1TkowaVpGeURwdW0ybThSaThpT1lWZm5sLWU3TWtmQUFHeWIyTTc3dHZYcVE?oc=5",
-      "source": "Morocco World News",
-      "category": "World",
-      "publishedAt": "2026-11-25T14:52:49Z"
-    },
-    {
-      "id": "2348cf594e10968bc1e5",
-      "title": "DOST opens 2026 science week, highlights innovation for national development - Newswav",
-      "description": "DOST opens 2026 science week, highlights innovation for national development Newswav",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcEppZU84NjY4eWpLUHprT1NhaWRpMkZuYTZBRXktbC1RY1E1a3d0ZkxkcWwtUFdkdEpqem1Ud1FHTmhJaVJpTjV1OWFMN0lxTVZKczEyajBtajhFX3dYaGlMZDE4WXpSTjVvQk9CTllpVk9QNDRxU2FzYnN0Vi1CTnN4UE1maFZlZFZzMGZqeVRXZ0Z2bWdRR3htcll4VUFRUVhBNFpjWDA5aUtudWQtWXVSQ1FFWmM?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcEppZU84NjY4eWpLUHprT1NhaWRpMkZuYTZBRXktbC1RY1E1a3d0ZkxkcWwtUFdkdEpqem1Ud1FHTmhJaVJpTjV1OWFMN0lxTVZKczEyajBtajhFX3dYaGlMZDE4WXpSTjVvQk9CTllpVk9QNDRxU2FzYnN0Vi1CTnN4UE1maFZlZFZzMGZqeVRXZ0Z2bWdRR3htcll4VUFRUVhBNFpjWDA5aUtudWQtWXVSQ1FFWmM?oc=5",
-      "source": "Newswav",
-      "category": "Technology",
-      "publishedAt": "2026-11-25T14:47:00Z"
-    },
-    {
-      "id": "2858f78db4fdf46493f4",
-      "title": "Maharashtra Eyes $100 Billion Infrastructure Investment In 5 Years; Fadnavis Unveils Plans For 3rd & 4th - Free Press Journal",
-      "description": "Maharashtra Eyes $100 Billion Infrastructure Investment In 5 Years; Fadnavis Unveils Plans For 3rd & 4th Free Press Journal",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNnphZmxVdjlFMDh3VHFnMU1GS3lkRnk0YjZfdWN3N2dFQ3BzNGtwa1FpOENCR3VDX1hxaHdlZ082ZmZiNXplQUNRNWtoVGZxcUUzQzVnaE9tU010b25aM2V4bjVQMk5CeXNJdDFwaTNrM0s4cGNBdnVUVlJaVHZNdVFGWFRBek9pUFpIMDNERzFoUllkSGROYlVTOHNKWDh3VWcxbFl0LVZ3UkI5Z1VyRk5hRGg1OTk2U1lWbHF4OWYyd29nS0dacjgwZW96bGtQX0hEMkJjM2V6YjB5MFZIeDJRQUU5UC1hR3pGaUo0b9IB9AFBVV95cUxPcVhBZHJOVFpPMnVrRGlyMmJjMDZOUkZNX05TMTJaanBXdXR5Y3NJYjEycGpLS19Nd2lmNFRuckV5X09NMTFPVmVQMVRvMUl6VUdHcGlXT0N5SXYwNDIwbmdMSF80bkZReFBTQUw0YlBYUHFGQi03QmxPUXozNVZ3cjBKWEREWGY0MjdBeVhVTzJPVy15Ykp0MThoTkthQXJPYXFkSm9zaFFNbnpPUGRZN3VnckxBYVRZN0x1ZVg5TGZGRlQyWk5RNDM4ckI3YWtDOGhLSzN1eHVjV1dydUtuUnUwRzFoWXdWUzF5WmItQ2ZCc1l6?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNnphZmxVdjlFMDh3VHFnMU1GS3lkRnk0YjZfdWN3N2dFQ3BzNGtwa1FpOENCR3VDX1hxaHdlZ082ZmZiNXplQUNRNWtoVGZxcUUzQzVnaE9tU010b25aM2V4bjVQMk5CeXNJdDFwaTNrM0s4cGNBdnVUVlJaVHZNdVFGWFRBek9pUFpIMDNERzFoUllkSGROYlVTOHNKWDh3VWcxbFl0LVZ3UkI5Z1VyRk5hRGg1OTk2U1lWbHF4OWYyd29nS0dacjgwZW96bGtQX0hEMkJjM2V6YjB5MFZIeDJRQUU5UC1hR3pGaUo0b9IB9AFBVV95cUxPcVhBZHJOVFpPMnVrRGlyMmJjMDZOUkZNX05TMTJaanBXdXR5Y3NJYjEycGpLS19Nd2lmNFRuckV5X09NMTFPVmVQMVRvMUl6VUdHcGlXT0N5SXYwNDIwbmdMSF80bkZReFBTQUw0YlBYUHFGQi03QmxPUXozNVZ3cjBKWEREWGY0MjdBeVhVTzJPVy15Ykp0MThoTkthQXJPYXFkSm9zaFFNbnpPUGRZN3VnckxBYVRZN0x1ZVg5TGZGRlQyWk5RNDM4ckI3YWtDOGhLSzN1eHVjV1dydUtuUnUwRzFoWXdWUzF5WmItQ2ZCc1l6?oc=5",
-      "source": "Free Press Journal",
-      "category": "India",
-      "publishedAt": "2026-11-25T14:45:27Z"
-    },
-    {
-      "id": "5193d841b4391cc44720",
-      "title": "Environmental group sues King County over nitrogen, phosphorus from West Point treatment plant - KING5.com",
-      "description": "Environmental group sues King County over nitrogen, phosphorus from West Point treatment plant KING5.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNWEJERUhuYlRqcWNnVTZVb094eGlkT3BjOENwYUt5bkhYV3JfSjEzSndKdXNOaXVLTFZPbkpWaDlGZUJocXViWEtPVEs5SV9QRm9lQkNBMkpBbjVhamdERVRZU1NLWURDVmJVeHBXYV9wekFXTFJaTWpNb2FGZkdRNldHdVVWUTUxS0F1eFZ5OEhSWTJIYlA5ZXpyYUM0X3UtVFc3SFY3dGdCNnoySWVxZjdqX2FTSGhReUNjX0F5a09EMFJpZXNhLU5CYWhmN25QNXZEWmdzMjNieU1neXhLMVJZaG9zWHNXUWp0d0VTd3dWRFlyME92SnVpU3dKZWlaX1BKVXpFVV9uVmM?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNWEJERUhuYlRqcWNnVTZVb094eGlkT3BjOENwYUt5bkhYV3JfSjEzSndKdXNOaXVLTFZPbkpWaDlGZUJocXViWEtPVEs5SV9QRm9lQkNBMkpBbjVhamdERVRZU1NLWURDVmJVeHBXYV9wekFXTFJaTWpNb2FGZkdRNldHdVVWUTUxS0F1eFZ5OEhSWTJIYlA5ZXpyYUM0X3UtVFc3SFY3dGdCNnoySWVxZjdqX2FTSGhReUNjX0F5a09EMFJpZXNhLU5CYWhmN25QNXZEWmdzMjNieU1neXhLMVJZaG9zWHNXUWp0d0VTd3dWRFlyME92SnVpU3dKZWlaX1BKVXpFVV9uVmM?oc=5",
-      "source": "KING5.com",
-      "category": "Environment",
-      "publishedAt": "2026-11-25T14:42:00Z"
-    },
-    {
-      "id": "25cc42cef26d0ff540fc",
-      "title": "FIVB becomes the biggest International Federation in the world as Congress comes to a close in the Dominican Republic - FIVB",
-      "description": "FIVB becomes the biggest International Federation in the world as Congress comes to a close in the Dominican Republic FIVB",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdTloT2JBZFJZZjBPSll2eUJlaVdRWFhpVUhEU2ZIZW5EN3NpS1ZkalM5dXRVNW8ydDlNSWNsT3ZFRFBMUndLaHRHZmRsZjZCc3dJclJOaUU0VTVYa0hiUmg4aVRldFVFcUFCZmEzanJndXg3dmFFZ0ExODBRZHR6Y1VNai1RUmdwbW1pT2s4ZTRITWlHTUhfVzRnZU5xd3h5cTVEZHJuN1dfQzItLUhzaUtIRUFxbHVxejZBTjRZZVE2em4tZzMyc1FMMlFzcmFVdGRvSk5n?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdTloT2JBZFJZZjBPSll2eUJlaVdRWFhpVUhEU2ZIZW5EN3NpS1ZkalM5dXRVNW8ydDlNSWNsT3ZFRFBMUndLaHRHZmRsZjZCc3dJclJOaUU0VTVYa0hiUmg4aVRldFVFcUFCZmEzanJndXg3dmFFZ0ExODBRZHR6Y1VNai1RUmdwbW1pT2s4ZTRITWlHTUhfVzRnZU5xd3h5cTVEZHJuN1dfQzItLUhzaUtIRUFxbHVxejZBTjRZZVE2em4tZzMyc1FMMlFzcmFVdGRvSk5n?oc=5",
-      "source": "FIVB",
-      "category": "World",
-      "publishedAt": "2026-11-25T14:17:18Z"
-    },
-    {
-      "id": "985d0f9068a05f12984c",
-      "title": "Emerge Global Solutions LLC Drives Black Women-owned Businesses to International Stage - The Michigan Chronicle",
-      "description": "Emerge Global Solutions LLC Drives Black Women-owned Businesses to International Stage The Michigan Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVS0xRU00THZ5a3l1WW1CYlRwM0l6RUl2b0VNbjg1cXdTVFROTm9mMlVFVUZmcGV5ak5DVlVSYm9ER016aEk2Q0tZTkplQkdnRjNwTjM2UHItOW1LeHIxUHlQXzNmMGlnUjB2RUUxUXFXY3MwZ3dkZ1pCSGptcXEwalFzZm12dEU0MlI2ek5nNTFKazJuMFpSSFZxSkUzNnMwLXJPc1c5UXdGNFp4WUowVDExbmhUWEtq?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVS0xRU00THZ5a3l1WW1CYlRwM0l6RUl2b0VNbjg1cXdTVFROTm9mMlVFVUZmcGV5ak5DVlVSYm9ER016aEk2Q0tZTkplQkdnRjNwTjM2UHItOW1LeHIxUHlQXzNmMGlnUjB2RUUxUXFXY3MwZ3dkZ1pCSGptcXEwalFzZm12dEU0MlI2ek5nNTFKazJuMFpSSFZxSkUzNnMwLXJPc1c5UXdGNFp4WUowVDExbmhUWEtq?oc=5",
-      "source": "The Michigan Chronicle",
-      "category": "World",
-      "publishedAt": "2026-11-25T13:43:00Z"
-    },
-    {
-      "id": "785b95fed0aad20cd96d",
-      "title": "Maha govt targets $100 billion infrastructure investment over next five years - IANS LIVE",
-      "description": "Maha govt targets $100 billion infrastructure investment over next five years IANS LIVE",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUGVfVG5CR1RwdWFQTDZVUHRiUmwtcEVVTFJCV2RtalEtS0ViaWVBVDl0Yk85OGFxbHpDcFVKcW14NmlvYl9Vd2lhM1FOeEJ1V2ctM19OcFNIeWJlc3o0NWxjOF9NOXEza3IzbV8zYzVTX0FKMDZlNktVbnB5NU4zeWdIUlpqeVA2eWJXM3VQQkY5a1FhSGU0RUJMZGdSTHc5S1RwN1I2NDZYY1plRWRuVjM0TnlpVzJOQjEtbjUxMEtWUHNhbjE4UVh5UFFwN2ZPalQyOUdxeGJLSkg1?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUGVfVG5CR1RwdWFQTDZVUHRiUmwtcEVVTFJCV2RtalEtS0ViaWVBVDl0Yk85OGFxbHpDcFVKcW14NmlvYl9Vd2lhM1FOeEJ1V2ctM19OcFNIeWJlc3o0NWxjOF9NOXEza3IzbV8zYzVTX0FKMDZlNktVbnB5NU4zeWdIUlpqeVA2eWJXM3VQQkY5a1FhSGU0RUJMZGdSTHc5S1RwN1I2NDZYY1plRWRuVjM0TnlpVzJOQjEtbjUxMEtWUHNhbjE4UVh5UFFwN2ZPalQyOUdxeGJLSkg1?oc=5",
-      "source": "IANS LIVE",
-      "category": "India",
-      "publishedAt": "2026-11-25T12:51:00Z"
-    },
-    {
-      "id": "a81d29e005671adc5015",
-      "title": "World Mayors’ Forum 2026: CM Fadnavis outlines Maharashtra's USD 100 billion infrastructure investment target - Mid-Day",
-      "description": "World Mayors’ Forum 2026: CM Fadnavis outlines Maharashtra's USD 100 billion infrastructure investment target Mid-Day",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNck1UaEhrQXFVS2FjUG80ZlM5VGVDQmg1ZlF6VmlLcFZ4d0N5WXR4X00tZ25TVkdXRlpGWlhLTDg2c0FBMDduTDI3d3JOVEMtVFJWWExXa05mLTVkbVBOdjdYWHVwUjdCY0dkWmExV3VnVEptMm80XzBPb1hoSThhcnBRMHBOalp1NzBQZHgtcWlQNjQwanpYUkZMNW5tQk9GbFhxZHRiemFNRzZPYTBJM05BVWx1SEtDeThLVUtuVXhoNzBsQmVZbWd1eS1MUG4wOGxBeEpzclAtZnFmSjBmeldrS0Zmbzg3cHpYdXk0aEotYkdVSExqOWVB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNck1UaEhrQXFVS2FjUG80ZlM5VGVDQmg1ZlF6VmlLcFZ4d0N5WXR4X00tZ25TVkdXRlpGWlhLTDg2c0FBMDduTDI3d3JOVEMtVFJWWExXa05mLTVkbVBOdjdYWHVwUjdCY0dkWmExV3VnVEptMm80XzBPb1hoSThhcnBRMHBOalp1NzBQZHgtcWlQNjQwanpYUkZMNW5tQk9GbFhxZHRiemFNRzZPYTBJM05BVWx1SEtDeThLVUtuVXhoNzBsQmVZbWd1eS1MUG4wOGxBeEpzclAtZnFmSjBmeldrS0Zmbzg3cHpYdXk0aEotYkdVSExqOWVB?oc=5",
-      "source": "Mid-Day",
-      "category": "India",
-      "publishedAt": "2026-11-25T12:13:00Z"
-    },
-    {
-      "id": "4792d3c487241800c968",
-      "title": "Top 10 World Championship finish for PACTRAC's Great Britain international - Peterborough Telegraph",
-      "description": "Top 10 World Championship finish for PACTRAC's Great Britain international Peterborough Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWS1aZzROU0ZPaV9tdnRaNEo4RG5LbmxEMWNYQVdHWm04WjAyZF9fY3RVdGVFbVRSWS1zSWxCSUNSLS1lN0MzYVVLT2lPVDUwQXdqLW9JRTZHTm41MDBrbXVlVXRhX1pLT1V3MU1pZDZLcXlYUDNzVWl0S3RvdENtQW1uVy1oUGRJb2ZHWmZsOEszQmhqYlBpbjlac3dNNlJmMlNydW5ORWlES29tc0VWVzdlWGdvTmhXVlBUc0hUXzdRVy1vQ013aHlZZW0waldU?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWS1aZzROU0ZPaV9tdnRaNEo4RG5LbmxEMWNYQVdHWm04WjAyZF9fY3RVdGVFbVRSWS1zSWxCSUNSLS1lN0MzYVVLT2lPVDUwQXdqLW9JRTZHTm41MDBrbXVlVXRhX1pLT1V3MU1pZDZLcXlYUDNzVWl0S3RvdENtQW1uVy1oUGRJb2ZHWmZsOEszQmhqYlBpbjlac3dNNlJmMlNydW5ORWlES29tc0VWVzdlWGdvTmhXVlBUc0hUXzdRVy1vQ013aHlZZW0waldU?oc=5",
-      "source": "Peterborough Telegraph",
-      "category": "World",
-      "publishedAt": "2026-11-25T12:00:00Z"
-    },
-    {
-      "id": "6114b83337f7c2980957",
-      "title": "Cities - UNEP - UN Environment Programme",
-      "description": "Cities UNEP - UN Environment Programme",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnVE5rbl92d2tIR2JKd1E1MnAyd0xta0J0LUNDY0lMZmloTjRZb2hfVm1FVWdBTzNXbjlDUDZ0WFl3cGkycHBfZDNBQnRDMUxqaVlr?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnVE5rbl92d2tIR2JKd1E1MnAyd0xta0J0LUNDY0lMZmloTjRZb2hfVm1FVWdBTzNXbjlDUDZ0WFl3cGkycHBfZDNBQnRDMUxqaVlr?oc=5",
-      "source": "UNEP - UN Environment Programme",
-      "category": "Environment",
-      "publishedAt": "2026-11-25T11:49:12Z"
-    },
-    {
-      "id": "b929dc71349e1eefb8c9",
-      "title": "Pope Leo Calls COP31 Failure 'Troubling,' Urges Action on Climate Change - U.S. News & World Report",
-      "description": "Pope Leo Calls COP31 Failure 'Troubling,' Urges Action on Climate Change U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQU2xSZHBIX3MtM0JQYXBjc3c5bzFOdVZNZjYzREwxWjlXNGU1VVQtTmhMb2dDMTI5bVEwbnVJbWZvZV9YdlZrMHJOTEh6YlRQYkhSOVdOZDZHNFNZLXlfUWVJSlVtVkk5MlMtQ1ZhUzN4eEVEYmZWX2k1VWdLR0JYbWRPYUFNWnpWaWVPTDZBN0J0NXZnSjA2SGxYME9xVERLR1dLeTZEYkdTbEdnQkl4UjJBbEszVUR4ZUJKUWstYXl0bWZPR3VfZHRiM0E?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQU2xSZHBIX3MtM0JQYXBjc3c5bzFOdVZNZjYzREwxWjlXNGU1VVQtTmhMb2dDMTI5bVEwbnVJbWZvZV9YdlZrMHJOTEh6YlRQYkhSOVdOZDZHNFNZLXlfUWVJSlVtVkk5MlMtQ1ZhUzN4eEVEYmZWX2k1VWdLR0JYbWRPYUFNWnpWaWVPTDZBN0J0NXZnSjA2SGxYME9xVERLR1dLeTZEYkdTbEdnQkl4UjJBbEszVUR4ZUJKUWstYXl0bWZPR3VfZHRiM0E?oc=5",
-      "source": "U.S. News & World Report",
-      "category": "Environment",
-      "publishedAt": "2026-11-25T11:25:51Z"
-    },
-    {
-      "id": "d8ae7c4dc055eb3b996b",
-      "title": "Lewis Pugh, UN Patron of the Oceans, swims through the Strait of Hormuz to highlight the environmental devastation of war - UNEP - UN Environment Programme",
-      "description": "Lewis Pugh, UN Patron of the Oceans, swims through the Strait of Hormuz to highlight the environmental devastation of war UNEP - UN Environment Programme",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMVJkYzlWMEsyODBERFpRdk9QUUZHQjQzYXd4aV9wR1lqUEtwWHFyQzZ3NmpNQVMwcXgxMWJwOVI1Zk5CRTRfYkNRU29sTTUyYUo2ZFNRalNFdWUtMGVwalF0cUtYWC1JMkdWWU95cnNFekZ1aHE2ZDI4bW5kbDR3RmdCQ244Yi0zYTY3SkYzWHBrMnZNZFFnSTBqcE9kYmFpelBqQVNGX0xPc2ZJZUs1R05n?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMVJkYzlWMEsyODBERFpRdk9QUUZHQjQzYXd4aV9wR1lqUEtwWHFyQzZ3NmpNQVMwcXgxMWJwOVI1Zk5CRTRfYkNRU29sTTUyYUo2ZFNRalNFdWUtMGVwalF0cUtYWC1JMkdWWU95cnNFekZ1aHE2ZDI4bW5kbDR3RmdCQ244Yi0zYTY3SkYzWHBrMnZNZFFnSTBqcE9kYmFpelBqQVNGX0xPc2ZJZUs1R05n?oc=5",
-      "source": "UNEP - UN Environment Programme",
-      "category": "Environment",
-      "publishedAt": "2026-11-25T11:15:33Z"
-    },
-    {
-      "id": "6ffff1aceaa3f65bae24",
-      "title": "UK cracks down on online abuse ahead of international summit seeking to end violence against women and girls - GOV.UK",
-      "description": "UK cracks down on online abuse ahead of international summit seeking to end violence against women and girls GOV.UK",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQc2VhTTAxczlMaTI2T05zd0VlNjhWS1RpSkhGQVBCa2otT1JPd3J3ZERkSlJ1eExwVHNKYUlmNnJnLWhfTFpUcFM2WFcwYUhwNURZcUdpbTNMOEVnbDBfeTZ4WU03MXBpXzBlZmRLR0M3dWZUWlJ4ZEFGSkd4QmVCN0o4czB6SklFS19sRmZkX0o5NlgteW8yZzhiTHBPVzFnNnRsaEFXSjZtQXZsR2NQMm5LX2otc2hTOVdiWjdoSWN4TWVaUnNhVnA4dm1aWHd1clZBTnRTemdUdw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQc2VhTTAxczlMaTI2T05zd0VlNjhWS1RpSkhGQVBCa2otT1JPd3J3ZERkSlJ1eExwVHNKYUlmNnJnLWhfTFpUcFM2WFcwYUhwNURZcUdpbTNMOEVnbDBfeTZ4WU03MXBpXzBlZmRLR0M3dWZUWlJ4ZEFGSkd4QmVCN0o4czB6SklFS19sRmZkX0o5NlgteW8yZzhiTHBPVzFnNnRsaEFXSjZtQXZsR2NQMm5LX2otc2hTOVdiWjdoSWN4TWVaUnNhVnA4dm1aWHd1clZBTnRTemdUdw?oc=5",
-      "source": "GOV.UK",
-      "category": "World",
-      "publishedAt": "2026-11-25T10:41:18Z"
-    },
-    {
-      "id": "d5b77651ce14dc8e1ea5",
-      "title": "Dubai World Trade Centre to host 12 international events in December - www.wam.ae",
-      "description": "Dubai World Trade Centre to host 12 international events in December www.wam.ae",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd1lOWDA0dDZET1c2M0EyMTd6STNzSUlCT3RQVXNCWnBHXzlKMDh5OUxJVW9IbnpUaVg1OWVEZmZjcEF4Z2h6M3ItOUdZSGxTOUNTTUlnV1hXWHQ5S25SUFI2cjhNWGJOVHNlSzU4a0ZYa0xMTWJaLWdjNUxVbW1Ha2RsZXlhQTBRdG9EVnF6Q0hhZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd1lOWDA0dDZET1c2M0EyMTd6STNzSUlCT3RQVXNCWnBHXzlKMDh5OUxJVW9IbnpUaVg1OWVEZmZjcEF4Z2h6M3ItOUdZSGxTOUNTTUlnV1hXWHQ5S25SUFI2cjhNWGJOVHNlSzU4a0ZYa0xMTWJaLWdjNUxVbW1Ha2RsZXlhQTBRdG9EVnF6Q0hhZw?oc=5",
-      "source": "www.wam.ae",
-      "category": "World",
-      "publishedAt": "2026-11-25T10:18:50Z"
-    },
-    {
-      "id": "f0f24c1b16517b838593",
-      "title": "Dubai World Trade Centre to host 12 international events in December - Big News Network.com",
-      "description": "Dubai World Trade Centre to host 12 international events in December Big News Network.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUFpnazJKUXhjbkp0NDZCNDl6dDRQTmZLVEVELW4wSWJHdG54TEc0R0xCbGNnLUEtczV0anB2a3JyanNkRHNmRGJCVUlUZDFPNDdJRUNPS2gzeW5VeExIUzhTeWtVdlUyNkxiUnJqRXlNYnhqVTRNLThQcWh3ZmVfTG9MaHZGUXFsVE02eUVxVUxOSDQ4V2F1N2dCTXBYa2dyS2tJNXlRaEJoclNqaHlIRzBkME4?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUFpnazJKUXhjbkp0NDZCNDl6dDRQTmZLVEVELW4wSWJHdG54TEc0R0xCbGNnLUEtczV0anB2a3JyanNkRHNmRGJCVUlUZDFPNDdJRUNPS2gzeW5VeExIUzhTeWtVdlUyNkxiUnJqRXlNYnhqVTRNLThQcWh3ZmVfTG9MaHZGUXFsVE02eUVxVUxOSDQ4V2F1N2dCTXBYa2dyS2tJNXlRaEJoclNqaHlIRzBkME4?oc=5",
-      "source": "Big News Network.com",
-      "category": "World",
-      "publishedAt": "2026-11-25T10:18:00Z"
-    },
-    {
-      "id": "457686280ab11a9de956",
-      "title": "World and regional yacht premieres take centre stage at Dubai International Boat Show 2026 - SuperYacht Times",
-      "description": "World and regional yacht premieres take centre stage at Dubai International Boat Show 2026 SuperYacht Times",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4cFN6UFB0R1l2UEJFQnF5RFJJUFVpcEQ2ZHU3cmxzbzJ6UFhEc1Zlb0xfMVdXU1d5eWxOLUJTY2VXdkFGeHVvUGhWNS1ha2syWEdqQXdSMm1ULWtSZXBqMXo1QlVhNU9NeGczODZMeS15MHJtNnhIdmRRMA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4cFN6UFB0R1l2UEJFQnF5RFJJUFVpcEQ2ZHU3cmxzbzJ6UFhEc1Zlb0xfMVdXU1d5eWxOLUJTY2VXdkFGeHVvUGhWNS1ha2syWEdqQXdSMm1ULWtSZXBqMXo1QlVhNU9NeGczODZMeS15MHJtNnhIdmRRMA?oc=5",
-      "source": "SuperYacht Times",
-      "category": "World",
-      "publishedAt": "2026-11-25T09:45:00Z"
-    },
-    {
-      "id": "0cabc77abdb79e051929",
-      "title": "New international consensus statement separates ADHD fact from fiction - University of Southampton",
-      "description": "New international consensus statement separates ADHD fact from fiction University of Southampton",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTDBWNGxSaUpqLUFHR2N6bzlJcmVIcUNZY2U3UzdUNkctYWM4aDYyMjQzaXJJRTE4cTVGQTJndmhQV1VFaGl6a1lheDBoVUsyQ0tiOG1YTXAwZkhhOTItYnZiYXNjdjVaNkp6RzNXMF91YV8xc3hqWjNHM25LT3JWWFBySHNLWDdqTmpPdmQ4LUp6VlFUemZvazd3YVNBcVY4ZlJrS3BMVGlaR2ZoaFo2NXo4bFREUFpaVVE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTDBWNGxSaUpqLUFHR2N6bzlJcmVIcUNZY2U3UzdUNkctYWM4aDYyMjQzaXJJRTE4cTVGQTJndmhQV1VFaGl6a1lheDBoVUsyQ0tiOG1YTXAwZkhhOTItYnZiYXNjdjVaNkp6RzNXMF91YV8xc3hqWjNHM25LT3JWWFBySHNLWDdqTmpPdmQ4LUp6VlFUemZvazd3YVNBcVY4ZlJrS3BMVGlaR2ZoaFo2NXo4bFREUFpaVVE?oc=5",
-      "source": "University of Southampton",
-      "category": "World",
-      "publishedAt": "2026-11-25T09:17:51Z"
-    },
-    {
-      "id": "63f902e271479b7719a6",
-      "title": "Unclassified info exposed in CIA cybersecurity breach: Report - International - World - Ahram Online",
-      "description": "Unclassified info exposed in CIA cybersecurity breach: Report - International - World Ahram Online",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSF9fak1WdHA5bkhCTl9PZlhXT2lyaFRzWXZ1ZEtVS1FvQXBiaFI1T0QzQ0NvWE1nQ0VGSDd2WVFFdVlaMzlYWDVWNmpxMVY5NlNEVVU0SUg0S3JrQjBIQWZJQzVUNmJ6V2VkeDFmOWxJaG9CQ3l6aHVsRVliaWpDbGdpVW9YMkNlSi1DeU5heHVzSUllOUFNRUM0RmxOQzZRYVAxcGVpeFE2WHZYOWtDY29n?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSF9fak1WdHA5bkhCTl9PZlhXT2lyaFRzWXZ1ZEtVS1FvQXBiaFI1T0QzQ0NvWE1nQ0VGSDd2WVFFdVlaMzlYWDVWNmpxMVY5NlNEVVU0SUg0S3JrQjBIQWZJQzVUNmJ6V2VkeDFmOWxJaG9CQ3l6aHVsRVliaWpDbGdpVW9YMkNlSi1DeU5heHVzSUllOUFNRUM0RmxOQzZRYVAxcGVpeFE2WHZYOWtDY29n?oc=5",
-      "source": "Ahram Online",
-      "category": "World",
-      "publishedAt": "2026-11-25T08:24:24Z"
-    },
-    {
-      "id": "2af0e83c9d1e24c23da2",
-      "title": "Oscars 2027: Marathi Film Gondhal, Nagaland Drama Angh Among 104 Films In International Feature Film Race - Republic World",
-      "description": "Oscars 2027: Marathi Film Gondhal, Nagaland Drama Angh Among 104 Films In International Feature Film Race Republic World",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbUcwOWhPUFZmNV80ZGRHZGlfNXZEcTFyelRoYktod3FoSzhrZlJsOEhsVXRPQm9mTEw5UXF6aDkxVm85cU1OWGNITTBmSzRzZlpSZmt2QjFvdFpBbW1Nbk9Fd2drTFAxUEtGdlJFc01RWHc1TmVEbWdUejBEZW9mYl91cjI5bGNhX0MwdlozN0U3Nl81ckw1TkhCSVlDRWZjZkpaNmhYQkNGc1NoT2xPQUxCR3VkSnFYMzExQTBJTUMybFVYQnJDc21TU3gwODZ2d05CZXZRMWRWYTlIbDQ5V3hyQWZ1WXNzOWJNbXlNR1RHSExleXY0WWxMN0VOSU1tMVY4UGxLaDFkZFnSAZACQVVfeXFMTm9heklrbTVEZ0h5NVRwRjV6VVU0V0Q2dlpyTW5LVzBJc2RjZFZRZnZJb2I5QzRwTkFuQWRob2xBUE9KTmRzYXJGVEZCYjVyRmhMcmZSS2FnaFp3bUpnbTI1WmdhSURmeUN2Q2wxZUVJb3JIZ1VPQVNwaldCek1SWTBEZFp1ZWNmNGpPTDVWeHpRMlZiRmpnQzZnN2lwZ0xQN19jYkxOMkVYRFVMbms3emF2LXJWSmptdGNiZnY0YzFZaXVRa3JBOEFFZWlsakc0c0ctMXIweGtHTGdSc0NCMkN6MHpqS1F5TVlpWktlRTZldHVjWW5mNWo0Y3FxQmZhaW9qRU1tVnVFTXp4UmRDcE8?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbUcwOWhPUFZmNV80ZGRHZGlfNXZEcTFyelRoYktod3FoSzhrZlJsOEhsVXRPQm9mTEw5UXF6aDkxVm85cU1OWGNITTBmSzRzZlpSZmt2QjFvdFpBbW1Nbk9Fd2drTFAxUEtGdlJFc01RWHc1TmVEbWdUejBEZW9mYl91cjI5bGNhX0MwdlozN0U3Nl81ckw1TkhCSVlDRWZjZkpaNmhYQkNGc1NoT2xPQUxCR3VkSnFYMzExQTBJTUMybFVYQnJDc21TU3gwODZ2d05CZXZRMWRWYTlIbDQ5V3hyQWZ1WXNzOWJNbXlNR1RHSExleXY0WWxMN0VOSU1tMVY4UGxLaDFkZFnSAZACQVVfeXFMTm9heklrbTVEZ0h5NVRwRjV6VVU0V0Q2dlpyTW5LVzBJc2RjZFZRZnZJb2I5QzRwTkFuQWRob2xBUE9KTmRzYXJGVEZCYjVyRmhMcmZSS2FnaFp3bUpnbTI1WmdhSURmeUN2Q2wxZUVJb3JIZ1VPQVNwaldCek1SWTBEZFp1ZWNmNGpPTDVWeHpRMlZiRmpnQzZnN2lwZ0xQN19jYkxOMkVYRFVMbms3emF2LXJWSmptdGNiZnY0YzFZaXVRa3JBOEFFZWlsakc0c0ctMXIweGtHTGdSc0NCMkN6MHpqS1F5TVlpWktlRTZldHVjWW5mNWo0Y3FxQmZhaW9qRU1tVnVFTXp4UmRDcE8?oc=5",
-      "source": "Republic World",
-      "category": "World",
-      "publishedAt": "2026-11-25T07:34:18Z"
-    },
-    {
-      "id": "20e1a304eab130020046",
-      "title": "Canadian Doctors Call for Environmental Racism Solutions - Medscape",
-      "description": "Canadian Doctors Call for Environmental Racism Solutions Medscape",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRmZ4aVhDaHRKMU4tRXNMRzUtdHpvNUw3V2RnM3BrcVpHdDdSQk9qcFpTWGNSTjBsRkhlODZab2FQSFhuSnJpeXJENFV6ZlMxTFVwSi1PUUhxTFZuUl9sVldUTld2TUNvY0pGX1lrdXV2dVJrMGgyMTAtdUVSMlozTlBybXVCa2NLWk16Z21pRHdJNHpKd1dJS3BkRmVQSU5TdmxUVw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRmZ4aVhDaHRKMU4tRXNMRzUtdHpvNUw3V2RnM3BrcVpHdDdSQk9qcFpTWGNSTjBsRkhlODZab2FQSFhuSnJpeXJENFV6ZlMxTFVwSi1PUUhxTFZuUl9sVldUTld2TUNvY0pGX1lrdXV2dVJrMGgyMTAtdUVSMlozTlBybXVCa2NLWk16Z21pRHdJNHpKd1dJS3BkRmVQSU5TdmxUVw?oc=5",
-      "source": "Medscape",
-      "category": "Environment",
-      "publishedAt": "2026-11-25T07:18:32Z"
-    },
-    {
-      "id": "e910222f7a6b17bd8d7c",
-      "title": "‘Great way to start World War Three Harry’: Another rotting egg lands in the Duke’s hat - The News International",
-      "description": "‘Great way to start World War Three Harry’: Another rotting egg lands in the Duke’s hat The News International",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaDZSdEpic3pQSk9VazVsVF9QeFZDTjlycnlza01yNDgwRWw3bUlRWWdVb1VYV1FpQmplbFhBc09zOGloMW9JZnlOQWZyZE5lNnZtWTd5ckpmMEp0RkIyQmtNRXU0bDYyZU81aTA0SVE2MWh1dlYyMnZoakdQOVVaMUR6OFJrT0Jmb1BNME1lT2dUeTJVUmdmT2lWdWZXYmZveS01Zi16WDZJMzBJQkFfV1dnZXRWSVBnOWVhRDR0aFN6aTDSAb8BQVVfeXFMTjdBM1VoN0VTZUZ2ZkdCRnlad21laXNHbVpYMFJSSENSeFpVdU9ObTJteGo4cmRTX1hCWkRGSUpkVV9hRlhwbk9kbHBlMUVfclltQ1pDUmVuZ1NJXzBjRG4wb2NacnpiWEpXZUg0eEFVTWkxa1IxeGZOazczdXdjbXJyZ3E0bUU5OUh0UkJVT2duX0h0X2psNm9YVDVjZHl1X0c4cUpOSXhsbk9QNUVZRzJxS3FYVE1qVzl2WlhnamM?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaDZSdEpic3pQSk9VazVsVF9QeFZDTjlycnlza01yNDgwRWw3bUlRWWdVb1VYV1FpQmplbFhBc09zOGloMW9JZnlOQWZyZE5lNnZtWTd5ckpmMEp0RkIyQmtNRXU0bDYyZU81aTA0SVE2MWh1dlYyMnZoakdQOVVaMUR6OFJrT0Jmb1BNME1lT2dUeTJVUmdmT2lWdWZXYmZveS01Zi16WDZJMzBJQkFfV1dnZXRWSVBnOWVhRDR0aFN6aTDSAb8BQVVfeXFMTjdBM1VoN0VTZUZ2ZkdCRnlad21laXNHbVpYMFJSSENSeFpVdU9ObTJteGo4cmRTX1hCWkRGSUpkVV9hRlhwbk9kbHBlMUVfclltQ1pDUmVuZ1NJXzBjRG4wb2NacnpiWEpXZUg0eEFVTWkxa1IxeGZOazczdXdjbXJyZ3E0bUU5OUh0UkJVT2duX0h0X2psNm9YVDVjZHl1X0c4cUpOSXhsbk9QNUVZRzJxS3FYVE1qVzl2WlhnamM?oc=5",
-      "source": "The News International",
-      "category": "World",
-      "publishedAt": "2026-11-25T06:18:00Z"
-    },
-    {
-      "id": "02953a8a3dd5749de15b",
-      "title": "LONGINES Hong Kong International Races to feature world-class assembly of equine talent - HKJC CEO Blog",
-      "description": "LONGINES Hong Kong International Races to feature world-class assembly of equine talent HKJC CEO Blog",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9fRlk0dzFtOWlodDdYOGE1dmg3VkJnZmRfNjR2bDJCdjRQRXU2QnRIZDk5RExteWxTWmwxNnlqQ0xCNG1r?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9fRlk0dzFtOWlodDdYOGE1dmg3VkJnZmRfNjR2bDJCdjRQRXU2QnRIZDk5RExteWxTWmwxNnlqQ0xCNG1r?oc=5",
-      "source": "HKJC CEO Blog",
-      "category": "World",
-      "publishedAt": "2026-11-25T06:11:37Z"
-    },
-    {
-      "id": "653f405adf1457a2a0b2",
-      "title": "A scientific response to climate change is incompatible with capitalism - World Socialist Web Site",
-      "description": "A scientific response to climate change is incompatible with capitalism World Socialist Web Site",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UaF9NYjlBQTZMT0VEZjNoYmpnZ1g3QTVXZWJMemhqSWZMbU1hcm1idFNta0RxbDNFUV9qZXB4SWc4VHpFUGlJalVkMzl2M3hnR09UdVhlVFBZMXNxNjFqaUNmQV9HTVZj?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UaF9NYjlBQTZMT0VEZjNoYmpnZ1g3QTVXZWJMemhqSWZMbU1hcm1idFNta0RxbDNFUV9qZXB4SWc4VHpFUGlJalVkMzl2M3hnR09UdVhlVFBZMXNxNjFqaUNmQV9HTVZj?oc=5",
-      "source": "World Socialist Web Site",
-      "category": "Environment",
-      "publishedAt": "2026-11-25T05:08:38Z"
     }
   ],
-  "lastUpdated": "2026-12-02T04:08:46Z",
-  "updatedAt": "2026-12-02T04:08:46Z"
+  "lastUpdated": "2026-12-03T04:10:23Z",
+  "updatedAt": "2026-12-03T04:10:23Z"
 }
