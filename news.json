@@ -240,57 +240,146 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-04T05:29:23Z",
-    "lastSuccessfulRun": "2026-12-04T05:29:23Z",
-    "lastUpdated": "2026-12-04T05:29:23Z",
-    "articlesAdded": 25,
+    "lastRun": "2026-12-04T14:04:13Z",
+    "lastSuccessfulRun": "2026-12-04T14:04:13Z",
+    "lastUpdated": "2026-12-04T14:04:13Z",
+    "articlesAdded": 14,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 21,
+    "duplicatesRemoved": 26,
     "failedSources": [],
     "newArticleIds": [
-      "0e34af286bd0f1d0427d",
-      "472f1a8df7ae598d132f",
-      "7dd92c552c483c4818c7",
-      "fb532f35a4a85f15a8fa",
-      "510a8f5d2e8909dcc436",
-      "8bbb28f6c6aad89a542a",
-      "45dbf68e4ef096acf748",
-      "784326381a27d3bd4f75",
-      "e4624aad0cdc10157ae7",
-      "6d7ebc916bf6494bbe33",
-      "1ed89486900e598cff64",
-      "41a1dd506c5c0bfdecb3",
-      "3a2dd24879d811fec6fc",
-      "5ad713ae8905f458bb1c",
-      "7491a838c6eb886e1272",
-      "c16b1ce4e33609dc414f",
-      "e5851e917be3be8b19c0",
-      "4998193088e077e6fd8e",
-      "c3e14d1a827c9257c867",
-      "afcc0091a3dbb6da1ad4",
-      "2ca8c02a63308ec6d6c1",
-      "8cb9710630bf68e5ace9",
-      "4624cace59a44af7b3f2",
-      "3fd780870e246122fa78",
-      "7822b0ccfccf83a11f53"
+      "94a4408bd152bcd9f722",
+      "1e92640bd1cf47f48920",
+      "7ddc49c9642e80b0b95f",
+      "dd169107fb19c48f5a5b",
+      "a8ee046e0d2192902d59",
+      "288ea27679280753c6f1",
+      "e2ae0d55bc65d4bf8c72",
+      "a10c16c4592539450c3e",
+      "1ec780a78bbe16670a4d",
+      "c371139d34452e40ea09",
+      "5cfedc0454f570c6d53d",
+      "1029508158b3201eff16",
+      "36a611d48e64263e4226",
+      "80823b5e45eda9a6be7f"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 29,
+    "articlesRemoved": 14,
     "successfulSources": 9
   },
   "statistics": {
     "totalArticles": 211,
     "categories": {
-      "World": 150,
-      "India": 14,
+      "World": 154,
+      "India": 12,
       "Technology": 11,
-      "Environment": 18,
-      "Disaster": 18
+      "Environment": 17,
+      "Disaster": 17
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "94a4408bd152bcd9f722",
+      "title": "Nora Fatehi on her new international track ‘Our Little World: I feel more confident - MorungExpress",
+      "description": "Nora Fatehi on her new international track ‘Our Little World: I feel more confident MorungExpress",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ0pPamdpZHBZWnNGdElKaUtHN0piZThyR1prdDNRZmR0SWZNVXFuQURwRzEtTThCWFI3ZWRrOER6VkZ5LUctSVJMbWVUM3lxT2k0YmxpeWdmeE5Bc3d6ZklKSTVyUHFSU3ZNR3RXc0FTcnI3cGs5bHE5YlhGRGszM3h4TGNPZFJTY2hBSFVkRlRqTGVRMklhbWxGZlotanQtQ0sxanJSU0N1c3J6c0Jlbw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ0pPamdpZHBZWnNGdElKaUtHN0piZThyR1prdDNRZmR0SWZNVXFuQURwRzEtTThCWFI3ZWRrOER6VkZ5LUctSVJMbWVUM3lxT2k0YmxpeWdmeE5Bc3d6ZklKSTVyUHFSU3ZNR3RXc0FTcnI3cGs5bHE5YlhGRGszM3h4TGNPZFJTY2hBSFVkRlRqTGVRMklhbWxGZlotanQtQ0sxanJSU0N1c3J6c0Jlbw?oc=5",
+      "source": "MorungExpress",
+      "category": "World",
+      "publishedAt": "2026-12-04T13:26:55Z"
+    },
+    {
+      "id": "1e92640bd1cf47f48920",
+      "title": "Could India Build Cities Around Ideas? Nikhil Kamath in Conversation with Balaji Srinivasan - Indian Startup Times",
+      "description": "Could India Build Cities Around Ideas? Nikhil Kamath in Conversation with Balaji Srinivasan Indian Startup Times",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUF8xRXc1OEY3ejFwd3o3NF9xeHhfTTVZbUdOYU5wcXRvWG5rclJjaUtJcHpkZWVVTnZ2OXNUVkxsanMwWVVKb1VJckt5MmMwRzh6X0tlbWU3VGMydnVzUUdiYUtoMUlOV21KS3lDSXBOTF9CRFQ0ZUpCaVRMSjF0eVZYeFlOeUk3UHRIQWFIT2VOTV8tZFZQOTNRSkZsZUktTTMyNnVNRXc4S2tVWW54OUM4RW4zUDgzM01EN1QtSGVjUGpoTkZjLXQ0RQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUF8xRXc1OEY3ejFwd3o3NF9xeHhfTTVZbUdOYU5wcXRvWG5rclJjaUtJcHpkZWVVTnZ2OXNUVkxsanMwWVVKb1VJckt5MmMwRzh6X0tlbWU3VGMydnVzUUdiYUtoMUlOV21KS3lDSXBOTF9CRFQ0ZUpCaVRMSjF0eVZYeFlOeUk3UHRIQWFIT2VOTV8tZFZQOTNRSkZsZUktTTMyNnVNRXc4S2tVWW54OUM4RW4zUDgzM01EN1QtSGVjUGpoTkZjLXQ0RQ?oc=5",
+      "source": "Indian Startup Times",
+      "category": "India",
+      "publishedAt": "2026-12-04T13:06:18Z"
+    },
+    {
+      "id": "7ddc49c9642e80b0b95f",
+      "title": "School assembly news headlines for December 5, 2026: Top national, international, sports and business news - Education Times",
+      "description": "School assembly news headlines for December 5, 2026: Top national, international, sports and business news Education Times",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPd2QyQkh0Tm1ydGFsUDZMNk5IWFFtWkYybGgyWjJoMjZxXzBVWWo3UnRkdWZWMkVIcWFxc2tYTHdONDBqN3BrbzlOU2pzOW9BQ0xEX3AtNW5ackhJaEs4RC1fdHJWR05BVllua3JiTXNKZUtHUFFTeUdWNV9UejlpX01Xclg2cllEaXFtSDB0bDM2UDljY0JpanJiWUR3TnVPcHlJbnFKTW95ZW1zenJjdlluMHRrZzV0eEtTRFJSclR5RU1xcERYbXAwMGJfTFgxT1NmTUJ1SWpKLUJtcXp6TTh0akVyRm1LSElfaDZBYnI0YnJqWkFN?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPd2QyQkh0Tm1ydGFsUDZMNk5IWFFtWkYybGgyWjJoMjZxXzBVWWo3UnRkdWZWMkVIcWFxc2tYTHdONDBqN3BrbzlOU2pzOW9BQ0xEX3AtNW5ackhJaEs4RC1fdHJWR05BVllua3JiTXNKZUtHUFFTeUdWNV9UejlpX01Xclg2cllEaXFtSDB0bDM2UDljY0JpanJiWUR3TnVPcHlJbnFKTW95ZW1zenJjdlluMHRrZzV0eEtTRFJSclR5RU1xcERYbXAwMGJfTFgxT1NmTUJ1SWpKLUJtcXp6TTh0akVyRm1LSElfaDZBYnI0YnJqWkFN?oc=5",
+      "source": "Education Times",
+      "category": "World",
+      "publishedAt": "2026-12-04T12:21:00Z"
+    },
+    {
+      "id": "2ca8c02a63308ec6d6c1",
+      "title": "Oaksmith® Introduces Oaksmith Red, an International Blend Crafted by the World's No.1 Producer of Japanese Whisky - Suntory Global Spirits",
+      "description": "Oaksmith® Introduces Oaksmith Red, an International Blend Crafted by the World's No.1 Producer of Japanese Whisky Suntory Global Spirits",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaExvWHpFMGdYQ3l3bEdVNnpBckEydmQtTWdrbnVKZE04dE9QSnk0eXdrbVJBSzQwcHc3aXlFUGZCaTRVZXdJZHdQMi1GTEM2Q0NCUFhYd0xRYWV1bjJpSzlIU0c2ZXBDNEFTR1YzOUFZT3BEZldja1FSWjRFZTljNlRPUWRBaE5DRGY1akljbVdqQlBKcUpQN1h1YWd5dkdtWVJ5RDM1bXFKeFd4bTJQZ0k4My1XbF9CLXdycnJXSnhIU0tkcHlic1lNbm14TnN0ZHJMRA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaExvWHpFMGdYQ3l3bEdVNnpBckEydmQtTWdrbnVKZE04dE9QSnk0eXdrbVJBSzQwcHc3aXlFUGZCaTRVZXdJZHdQMi1GTEM2Q0NCUFhYd0xRYWV1bjJpSzlIU0c2ZXBDNEFTR1YzOUFZT3BEZldja1FSWjRFZTljNlRPUWRBaE5DRGY1akljbVdqQlBKcUpQN1h1YWd5dkdtWVJ5RDM1bXFKeFd4bTJQZ0k4My1XbF9CLXdycnJXSnhIU0tkcHlic1lNbm14TnN0ZHJMRA?oc=5",
+      "source": "Suntory Global Spirits",
+      "category": "World",
+      "publishedAt": "2026-12-04T11:42:15Z"
+    },
+    {
+      "id": "dd169107fb19c48f5a5b",
+      "title": "Prishtina International Airport Named Green World Ambassador at the International Green Apple Awards - Routesonline",
+      "description": "Prishtina International Airport Named Green World Ambassador at the International Green Apple Awards Routesonline",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNUWE5VUxtQnpqaVU4N2hSOWpNalJBZDk5dlV4SkxZQW5rN3hvWl81SWJZUlkwOFhVREloZFFYTEJ1RVVHX2NPWE1scERJUVpUc01oYm5JNktsa01mdFhydkpHYXE3NHdYZUo1ZGhhUnhjSXU3NG82YUtWemFZRmlsZTFMSFVfcUhhQ3J0aHhvb2E0QnNpRndGQ1RHeENycU5lQXpyengwbjJkbmpOc21HSzhjcHhkWWk3emVDNW05X2czdXVfUXh1bzZSWHpRVWpJeWFzcjdBcTlEN3F0MXRUQjctMzQzMXlaaFY4MS0xMWYwX1ZxeWs3SUhyYU1tSnN1aE5CY2RfaDFraWdkdnIzejJKbDVxZWJwd2ExUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNUWE5VUxtQnpqaVU4N2hSOWpNalJBZDk5dlV4SkxZQW5rN3hvWl81SWJZUlkwOFhVREloZFFYTEJ1RVVHX2NPWE1scERJUVpUc01oYm5JNktsa01mdFhydkpHYXE3NHdYZUo1ZGhhUnhjSXU3NG82YUtWemFZRmlsZTFMSFVfcUhhQ3J0aHhvb2E0QnNpRndGQ1RHeENycU5lQXpyengwbjJkbmpOc21HSzhjcHhkWWk3emVDNW05X2czdXVfUXh1bzZSWHpRVWpJeWFzcjdBcTlEN3F0MXRUQjctMzQzMXlaaFY4MS0xMWYwX1ZxeWs3SUhyYU1tSnN1aE5CY2RfaDFraWdkdnIzejJKbDVxZWJwd2ExUQ?oc=5",
+      "source": "Routesonline",
+      "category": "World",
+      "publishedAt": "2026-12-04T10:43:00Z"
+    },
+    {
+      "id": "a8ee046e0d2192902d59",
+      "title": "COMECE hosts international conference on the role of the Catholic Church in a changing world - The Catholic Church in the European Union",
+      "description": "COMECE hosts international conference on the role of the Catholic Church in a changing world The Catholic Church in the European Union",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZWI0VHg3MTNUMjdjdlpUbWFpYzVnYjRoTTBJMWhaRjc4RnVTRjMtWjFGU1AzOVp4bkdNOEFzZ3pKWG5pdFF5eGxlS0pWQmZOaW5FSGcwRm5fOXdkYXl6MWNjRWExalJ6ajlfRVNoSDlEOVcwQVI4a1FfekhiZ3hXZERObDRKOHNJNWhMR1lkcVNQNnlxVlR0RzFESkIxOHNLbGl0a2J5dHFuZ0s3NmNRNzAzcGhJdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZWI0VHg3MTNUMjdjdlpUbWFpYzVnYjRoTTBJMWhaRjc4RnVTRjMtWjFGU1AzOVp4bkdNOEFzZ3pKWG5pdFF5eGxlS0pWQmZOaW5FSGcwRm5fOXdkYXl6MWNjRWExalJ6ajlfRVNoSDlEOVcwQVI4a1FfekhiZ3hXZERObDRKOHNJNWhMR1lkcVNQNnlxVlR0RzFESkIxOHNLbGl0a2J5dHFuZ0s3NmNRNzAzcGhJdw?oc=5",
+      "source": "The Catholic Church in the European Union",
+      "category": "World",
+      "publishedAt": "2026-12-04T09:30:12Z"
+    },
+    {
+      "id": "288ea27679280753c6f1",
+      "title": "Prishtina International Airport Participates in Routes World 2026 - Routesonline",
+      "description": "Prishtina International Airport Participates in Routes World 2026 Routesonline",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRUR5QTRfT2xvVmNaX2JKSHl5RzdlaXJLUVNfM1h1cXpVd2JxUG5CTEd1Y1JJdG9HWnpLdzA2T1d0RmRNczkzalBTQVVNR0REem9XZHBBcmYwMzFQVXJqWUoxOElwMUR2bXJaSTc0VXA1WnJGWHlSZl9lZk84ZC13Y1F1bGMyaVdhd3dmaXowVjdWeFNzU2lqMk94REdOaUNudnhDaXUxWTFoOWJTWU9FLUY4R0NvajhFQUl2WVVFQnphZzNDd3EyMzJhLU9sVXpHZ1Y4bVNWV2d0TjQtcVJEZWRHcXhPUjQ5aDJBNTJB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRUR5QTRfT2xvVmNaX2JKSHl5RzdlaXJLUVNfM1h1cXpVd2JxUG5CTEd1Y1JJdG9HWnpLdzA2T1d0RmRNczkzalBTQVVNR0REem9XZHBBcmYwMzFQVXJqWUoxOElwMUR2bXJaSTc0VXA1WnJGWHlSZl9lZk84ZC13Y1F1bGMyaVdhd3dmaXowVjdWeFNzU2lqMk94REdOaUNudnhDaXUxWTFoOWJTWU9FLUY4R0NvajhFQUl2WVVFQnphZzNDd3EyMzJhLU9sVXpHZ1Y4bVNWV2d0TjQtcVJEZWRHcXhPUjQ5aDJBNTJB?oc=5",
+      "source": "Routesonline",
+      "category": "World",
+      "publishedAt": "2026-12-04T08:58:00Z"
+    },
+    {
+      "id": "e2ae0d55bc65d4bf8c72",
+      "title": "ROUND THE WORLD 2027 TO LAUNCH WITH INTERNATIONAL TV SHOW ON DECEMBER 17 - The Ocean Race",
+      "description": "ROUND THE WORLD 2027 TO LAUNCH WITH INTERNATIONAL TV SHOW ON DECEMBER 17 The Ocean Race",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWJPam54V1NMUXRISUdTb1FLY1B2RGNZVkp1eUI1ekV0RExTRFVEZEJleDZ4eFNkMU9HbnMyaTRhSzdWZEVIZi1GT1ZXdnV0eEpHMnp1dXA4YkNpTTBJTGxsQVdzX0FmaXZyOWctZEVBbS1Pc21XU0EwSTNXMzJrRm80VlhhNFRVY1BFVnB3c3BSWHFpQXpJY0hUNDFNekNjTTZVcEkzbXhDYVl5U3ZlUEZPNUgyQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWJPam54V1NMUXRISUdTb1FLY1B2RGNZVkp1eUI1ekV0RExTRFVEZEJleDZ4eFNkMU9HbnMyaTRhSzdWZEVIZi1GT1ZXdnV0eEpHMnp1dXA4YkNpTTBJTGxsQVdzX0FmaXZyOWctZEVBbS1Pc21XU0EwSTNXMzJrRm80VlhhNFRVY1BFVnB3c3BSWHFpQXpJY0hUNDFNekNjTTZVcEkzbXhDYVl5U3ZlUEZPNUgyQQ?oc=5",
+      "source": "The Ocean Race",
+      "category": "World",
+      "publishedAt": "2026-12-04T08:00:00Z"
+    },
+    {
+      "id": "a10c16c4592539450c3e",
+      "title": "Ginang Filipinas International 2025 set to receive Honorable Men and Women of the World award in Mandaluyong - TV5 Kapatid Network",
+      "description": "Ginang Filipinas International 2025 set to receive Honorable Men and Women of the World award in Mandaluyong TV5 Kapatid Network",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbV9jRFNOUHFCWlJBTjVCZEFMamlaLUtoQnVCRV91RHFhSWNVT0pINWNULU93T2lneVhOdW0yN0xiM2lHUkVTUmQtVXc3TWU4VGhLWmFGd1dWZjJIM05WM1RSZVRmcHk0Y2N4bmszbFhQb25fQVNXWTVHcG5WbWxydlJlSkg2Mm1oeXdJSjdWQ1VUYVFLYVhfd2RvUjBCMHowRGFYYlphM3kzWU5jM05ycmsxbUtlV3k0TW9Da0wtYnd3WlNHNWMtcGRvQV9TQlh1MGFuYTAzUlZ3Z3hld3hj?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbV9jRFNOUHFCWlJBTjVCZEFMamlaLUtoQnVCRV91RHFhSWNVT0pINWNULU93T2lneVhOdW0yN0xiM2lHUkVTUmQtVXc3TWU4VGhLWmFGd1dWZjJIM05WM1RSZVRmcHk0Y2N4bmszbFhQb25fQVNXWTVHcG5WbWxydlJlSkg2Mm1oeXdJSjdWQ1VUYVFLYVhfd2RvUjBCMHowRGFYYlphM3kzWU5jM05ycmsxbUtlV3k0TW9Da0wtYnd3WlNHNWMtcGRvQV9TQlh1MGFuYTAzUlZ3Z3hld3hj?oc=5",
+      "source": "TV5 Kapatid Network",
+      "category": "World",
+      "publishedAt": "2026-12-04T07:23:51Z"
+    },
+    {
+      "id": "1ec780a78bbe16670a4d",
+      "title": "World Vision International Nepal: Social Accountability - Capacity Statement | 2026 - ReliefWeb",
+      "description": "World Vision International Nepal: Social Accountability - Capacity Statement | 2026 ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQblhkMG5MQ2JvYjdmTTNvQUltMGdGUUpoVW0xcThsZXVLZlBrOWFCS0dnT04yYmNOcWFiWG42XzYyZEFpQ1o4cTBSN3VMYlQ2YVFOdTYyX01QajRPczZCS2l5NVlIN201Zi03NkZSMG9xUDZwUXFvaXRPZUlJaWxiZmVBOC11ZHpkOThHMGJIMXZId1kzb1p0TzJWMHBJNlVzeFJZT2wxQ1dxdTdqRnNvUzRBZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQblhkMG5MQ2JvYjdmTTNvQUltMGdGUUpoVW0xcThsZXVLZlBrOWFCS0dnT04yYmNOcWFiWG42XzYyZEFpQ1o4cTBSN3VMYlQ2YVFOdTYyX01QajRPczZCS2l5NVlIN201Zi03NkZSMG9xUDZwUXFvaXRPZUlJaWxiZmVBOC11ZHpkOThHMGJIMXZId1kzb1p0TzJWMHBJNlVzeFJZT2wxQ1dxdTdqRnNvUzRBZw?oc=5",
+      "source": "ReliefWeb",
+      "category": "World",
+      "publishedAt": "2026-12-04T05:19:27Z"
+    },
     {
       "id": "0e34af286bd0f1d0427d",
       "title": "International & World News – 04 December 2026 - Saachi Baat",
@@ -300,6 +389,16 @@
       "source": "Saachi Baat",
       "category": "World",
       "publishedAt": "2026-12-04T04:07:11Z"
+    },
+    {
+      "id": "c371139d34452e40ea09",
+      "title": "World Vision International Nepal: Maternal, Newborn and Child Nutrition - Capacity Statement | 2026 - ReliefWeb",
+      "description": "World Vision International Nepal: Maternal, Newborn and Child Nutrition - Capacity Statement | 2026 ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcFJOWXdwMk5Jb0d2dlYxeTMyVTllcmtvOEV1MEVuemxNa1VOSzE3VkM5NFZGcGZ2b29MeFRSNlM3U3NQa25PVWZIZGNsaVUtOVIxbGtZRm5Nd3FXUlFRbDVVWk9KMHczaEFzdkRFaXdubGJ0NGNxM2xDTHFKMmNaODVCNnk2cUpFR2NxRXppVmM2UkpDWHRfN21hUWFVaWFlQnBoQ1JiQVZSWklkR3duMDZzRDFPUUh2TmdXN0ZCeE5QSGtQVG04?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcFJOWXdwMk5Jb0d2dlYxeTMyVTllcmtvOEV1MEVuemxNa1VOSzE3VkM5NFZGcGZ2b29MeFRSNlM3U3NQa25PVWZIZGNsaVUtOVIxbGtZRm5Nd3FXUlFRbDVVWk9KMHczaEFzdkRFaXdubGJ0NGNxM2xDTHFKMmNaODVCNnk2cUpFR2NxRXppVmM2UkpDWHRfN21hUWFVaWFlQnBoQ1JiQVZSWklkR3duMDZzRDFPUUh2TmdXN0ZCeE5QSGtQVG04?oc=5",
+      "source": "ReliefWeb",
+      "category": "World",
+      "publishedAt": "2026-12-04T03:20:43Z"
     },
     {
       "id": "472f1a8df7ae598d132f",
@@ -332,6 +431,16 @@
       "publishedAt": "2026-12-04T02:06:22Z"
     },
     {
+      "id": "5cfedc0454f570c6d53d",
+      "title": "Norway's Labour Party drops Nobel Peace Prize committee chair, raising questions over independence - The Economic Times",
+      "description": "Norway's Labour Party drops Nobel Peace Prize committee chair, raising questions over independence The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOakoxZzdrQngyNzc0azNPdlFFTDRibHZqeklWLV9ZVzVwVEwxV2ZMVmVISnRKZzA2TmdEd091NnFQSVloRGZHV1YtYTZjMlhqWDE1SnVsd3hnNko4VVBxODZCTnhPeXgxMGZTN1g2Ql8wNW1wOHlKckl6Skdkd2VTbjV0d1hLbVQ2bzlTd0Q3R0c1NVJhdlg3a2VSUE94Njdhd0pER19ZaVVEUkhhX25hTlR4R1pNOGd5aW5nN1owOGp1QWRLeHBMdEJnc3Y4S0lnbGg1YVd2VWpSYzFYZmM5d2ZXVGZLT0hmTG1TWGtMaDF5c2ZheFFucFRQa2otaGxaMjlVaUNobDJHRXlw0gGSAkFVX3lxTE5WR1B1X3VmOXhmQ2czcFFTMzlJaFZsOXpwaGxjenlOalotMER1TXdsX0hoRGtLQUQ4bzRueG0wWVgtVjBQUm1oUjAzUVUtdXJEazVLRjdBNi0tdjNYZXpreEhqQUJIRE5xRF9faE5xRUZEdTlWY0t3eWtFYS1mbVpEZng4dGlCOGxqYVNuWmhuaGhCbDBjVmlIWWxodlkzemVXSWJRR1lmd0NPTHFJTDNHQnFVOHRfNFJTZXJydjk4d2RjelNPM004alJDOEYxVXJMTmxBVFBicm5zbTdoRVFBbXFINGpWWmZUbFhsa1ZvMzVrYWpGYkxqaUJpVWxoTm1XbU5iUDhpZWhPWWp5N3Y4ZUE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOakoxZzdrQngyNzc0azNPdlFFTDRibHZqeklWLV9ZVzVwVEwxV2ZMVmVISnRKZzA2TmdEd091NnFQSVloRGZHV1YtYTZjMlhqWDE1SnVsd3hnNko4VVBxODZCTnhPeXgxMGZTN1g2Ql8wNW1wOHlKckl6Skdkd2VTbjV0d1hLbVQ2bzlTd0Q3R0c1NVJhdlg3a2VSUE94Njdhd0pER19ZaVVEUkhhX25hTlR4R1pNOGd5aW5nN1owOGp1QWRLeHBMdEJnc3Y4S0lnbGg1YVd2VWpSYzFYZmM5d2ZXVGZLT0hmTG1TWGtMaDF5c2ZheFFucFRQa2otaGxaMjlVaUNobDJHRXlw0gGSAkFVX3lxTE5WR1B1X3VmOXhmQ2czcFFTMzlJaFZsOXpwaGxjenlOalotMER1TXdsX0hoRGtLQUQ4bzRueG0wWVgtVjBQUm1oUjAzUVUtdXJEazVLRjdBNi0tdjNYZXpreEhqQUJIRE5xRF9faE5xRUZEdTlWY0t3eWtFYS1mbVpEZng4dGlCOGxqYVNuWmhuaGhCbDBjVmlIWWxodlkzemVXSWJRR1lmd0NPTHFJTDNHQnFVOHRfNFJTZXJydjk4d2RjelNPM004alJDOEYxVXJMTmxBVFBicm5zbTdoRVFBbXFINGpWWmZUbFhsa1ZvMzVrYWpGYkxqaUJpVWxoTm1XbU5iUDhpZWhPWWp5N3Y4ZUE?oc=5",
+      "source": "The Economic Times",
+      "category": "World",
+      "publishedAt": "2026-12-04T01:51:37Z"
+    },
+    {
       "id": "510a8f5d2e8909dcc436",
       "title": "Indonesia, A Year-Round Stage for World-Class International Events in 2027 - The Malaysian Reserve",
       "description": "Indonesia, A Year-Round Stage for World-Class International Events in 2027 The Malaysian Reserve",
@@ -340,6 +449,16 @@
       "source": "The Malaysian Reserve",
       "category": "World",
       "publishedAt": "2026-12-04T01:42:34Z"
+    },
+    {
+      "id": "1029508158b3201eff16",
+      "title": "Indonesia, A Year-Round Stage for World-Class International Events in 2027 - PR Newswire",
+      "description": "Indonesia, A Year-Round Stage for World-Class International Events in 2027 PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObktGbTRxcmJ5aVNjM1JtMEt3N19qanhETmlxU1BXM2dTNUZFMUVUMS1PUE9BMnNfSThpU1lDWlZLQ1lhdWRXdm02ZFJ4Tlo4cW1zeFdueFFWaExhNktTMDZ1UEhpcTdSaURWYnpzb1lVVHZYQTVJYS1DRkhFdjFvMG9aOUxDQllnaG5qclNFV2lNdGIxcGRSZlF1SXUzU21BTU8wNEp5SUp5QW1qTTdhYkhXbnVHaURaY0k4eldOU3RmT0dOVU9wLWhfMUkxaGs?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObktGbTRxcmJ5aVNjM1JtMEt3N19qanhETmlxU1BXM2dTNUZFMUVUMS1PUE9BMnNfSThpU1lDWlZLQ1lhdWRXdm02ZFJ4Tlo4cW1zeFdueFFWaExhNktTMDZ1UEhpcTdSaURWYnpzb1lVVHZYQTVJYS1DRkhFdjFvMG9aOUxDQllnaG5qclNFV2lNdGIxcGRSZlF1SXUzU21BTU8wNEp5SUp5QW1qTTdhYkhXbnVHaURaY0k4eldOU3RmT0dOVU9wLWhfMUkxaGs?oc=5",
+      "source": "PR Newswire",
+      "category": "World",
+      "publishedAt": "2026-12-04T00:39:38Z"
     },
     {
       "id": "8bbb28f6c6aad89a542a",
@@ -462,6 +581,16 @@
       "publishedAt": "2026-12-03T14:48:44Z"
     },
     {
+      "id": "36a611d48e64263e4226",
+      "title": "NHL, Fisher Investments agree to international partnership - NHL.com",
+      "description": "NHL, Fisher Investments agree to international partnership NHL.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFFHUmtUdEVJdk1MSVVYdVRzZldzaTJtLWd5enVIcjdXUUFfek1KZ08yMnFtZkZzbVhfMTNjbklSbEUzTExoZkNHdVB6S3NZbFFYSnNsTGhyUGhERHltY3NtUTFCQjdZYURyOWVkU1J1dHBtUXhFMUlFcEw0WXppZkFNbkZsa0pzQ1E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFFHUmtUdEVJdk1MSVVYdVRzZldzaTJtLWd5enVIcjdXUUFfek1KZ08yMnFtZkZzbVhfMTNjbklSbEUzTExoZkNHdVB6S3NZbFFYSnNsTGhyUGhERHltY3NtUTFCQjdZYURyOWVkU1J1dHBtUXhFMUlFcEw0WXppZkFNbkZsa0pzQ1E?oc=5",
+      "source": "NHL.com",
+      "category": "World",
+      "publishedAt": "2026-12-03T12:45:12Z"
+    },
+    {
       "id": "4998193088e077e6fd8e",
       "title": "Taichung Shopping Festival Takes International Connections Around the World! Belgian and Korean Representatives Bring Global Destinations to Local Shoppers - Focus Taiwan",
       "description": "Taichung Shopping Festival Takes International Connections Around the World! Belgian and Korean Representatives Bring Global Destinations to Local Shoppers Focus Taiwan",
@@ -490,16 +619,6 @@
       "source": "香港賽馬會",
       "category": "World",
       "publishedAt": "2026-12-03T06:38:50Z"
-    },
-    {
-      "id": "2ca8c02a63308ec6d6c1",
-      "title": "Oaksmith® Introduces Oaksmith Red, an International Blend Crafted by the World's No.1 Producer of Japanese Whisky - Suntory Global Spirits",
-      "description": "Oaksmith® Introduces Oaksmith Red, an International Blend Crafted by the World's No.1 Producer of Japanese Whisky Suntory Global Spirits",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaExvWHpFMGdYQ3l3bEdVNnpBckEydmQtTWdrbnVKZE04dE9QSnk0eXdrbVJBSzQwcHc3aXlFUGZCaTRVZXdJZHdQMi1GTEM2Q0NCUFhYd0xRYWV1bjJpSzlIU0c2ZXBDNEFTR1YzOUFZT3BEZldja1FSWjRFZTljNlRPUWRBaE5DRGY1akljbVdqQlBKcUpQN1h1YWd5dkdtWVJ5RDM1bXFKeFd4bTJQZ0k4My1XbF9CLXdycnJXSnhIU0tkcHlic1lNbm14TnN0ZHJMRA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaExvWHpFMGdYQ3l3bEdVNnpBckEydmQtTWdrbnVKZE04dE9QSnk0eXdrbVJBSzQwcHc3aXlFUGZCaTRVZXdJZHdQMi1GTEM2Q0NCUFhYd0xRYWV1bjJpSzlIU0c2ZXBDNEFTR1YzOUFZT3BEZldja1FSWjRFZTljNlRPUWRBaE5DRGY1akljbVdqQlBKcUpQN1h1YWd5dkdtWVJ5RDM1bXFKeFd4bTJQZ0k4My1XbF9CLXdycnJXSnhIU0tkcHlic1lNbm14TnN0ZHJMRA?oc=5",
-      "source": "Suntory Global Spirits",
-      "category": "World",
-      "publishedAt": "2026-12-03T05:53:28Z"
     },
     {
       "id": "8cb9710630bf68e5ace9",
@@ -580,6 +699,16 @@
       "source": "CNA",
       "category": "World",
       "publishedAt": "2026-12-02T16:00:25Z"
+    },
+    {
+      "id": "80823b5e45eda9a6be7f",
+      "title": "Massive Southern California storm unleashes mudslides and widespread flooding - PBS",
+      "description": "Massive Southern California storm unleashes mudslides and widespread flooding PBS",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdk9ad3VoNDgwVnFENjhva0JzZl9BS0Y5Q09qaVVVWjg3RjlRV2hfR3BNS1hrcW5INWdWVDZZbU1QZDdNQTJCVDB5MUJaS3ZpTFB3MXU5T3M5NEdJZ2FJbzFMTlQtam91LWpmdm1sLUg3MnhJTXBQVFpjQXpzZFJSa1I3bjdpV2V4bEdXemJqZDVjU0xHT2hncWdPeHZubVZBdElCN1ZqWlAxTWw4ZGNQdUFGSQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdk9ad3VoNDgwVnFENjhva0JzZl9BS0Y5Q09qaVVVWjg3RjlRV2hfR3BNS1hrcW5INWdWVDZZbU1QZDdNQTJCVDB5MUJaS3ZpTFB3MXU5T3M5NEdJZ2FJbzFMTlQtam91LWpmdm1sLUg3MnhJTXBQVFpjQXpzZFJSa1I3bjdpV2V4bEdXemJqZDVjU0xHT2hncWdPeHZubVZBdElCN1ZqWlAxTWw4ZGNQdUFGSQ?oc=5",
+      "source": "PBS",
+      "category": "Disaster",
+      "publishedAt": "2026-12-02T15:39:03Z"
     },
     {
       "id": "34bd4c47c657d22f806d",
@@ -2260,148 +2389,8 @@
       "source": "Pioneer Edge",
       "category": "Environment",
       "publishedAt": "2026-11-27T14:34:30Z"
-    },
-    {
-      "id": "dad33425d9ed8c396ef9",
-      "title": "Australia Faces a Weekend of Extreme Weather as Bushfires, Floods and Heatwaves Threaten Multiple Regions - Serrari Group",
-      "description": "Australia Faces a Weekend of Extreme Weather as Bushfires, Floods and Heatwaves Threaten Multiple Regions Serrari Group",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUkxibjRnaUhEQWZ5VmhVZUYzUng2dkI0OXBYMTJWN1BDMThzdlZVaUs5WkhDQTBmTGhqbUMxTG5yeTZUSnZUd19oNkNLSUxiRFpLWVFJVW83a1dsYWJhTzNtLVFfT3doNlBDMTgwZTZWY1otNFFVdjhXcXhlTVA0LUtTQ29pdUJtWTFsU0xiQWVhTXNJYldyM2Uwck85aTJDRHZ3a1RlMGk0M2lBYXdTX3lIU0hMelNCT1E3T09rc3U1MFpjV3pjQlJGQ0tnYU1kRDFmMEt0RFJzUW1saUN2bkNpUF84WnAyR1Exa2JB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUkxibjRnaUhEQWZ5VmhVZUYzUng2dkI0OXBYMTJWN1BDMThzdlZVaUs5WkhDQTBmTGhqbUMxTG5yeTZUSnZUd19oNkNLSUxiRFpLWVFJVW83a1dsYWJhTzNtLVFfT3doNlBDMTgwZTZWY1otNFFVdjhXcXhlTVA0LUtTQ29pdUJtWTFsU0xiQWVhTXNJYldyM2Uwck85aTJDRHZ3a1RlMGk0M2lBYXdTX3lIU0hMelNCT1E3T09rc3U1MFpjV3pjQlJGQ0tnYU1kRDFmMEt0RFJzUW1saUN2bkNpUF84WnAyR1Exa2JB?oc=5",
-      "source": "Serrari Group",
-      "category": "Disaster",
-      "publishedAt": "2026-11-27T14:00:00Z"
-    },
-    {
-      "id": "049b440cbe8ff242cfc3",
-      "title": "Andhra Pradesh seeks Centre’s support for cyclone-resilient power infrastructure - The Hans India",
-      "description": "Andhra Pradesh seeks Centre’s support for cyclone-resilient power infrastructure The Hans India",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUnRIa0lneUszUkR5Z1BuUGRvRFJvTmhyanBJOEtsYXdfMTNILTJ2MnFyTm8tUFhjOGlPN2twdHdZSGQ4a0VWMXVhaktnVUxlNTFlU3V2Umx5cGVYZ2hZZnZiOXUzX2xudEpJM1V4MFFPMGdvc05hZ1lmVFduRUVyTVJlSmxucl9qNml6em9xcDBLRUluMXgxd1dGV2t0amdwdjZRWkNIQUM2RzFNLUVYYlc5TkN6Y2ZsN3RCa2o5Q0VOVU0tWEtpbDA2YTB6QlRzTG01WNIB2gFBVV95cUxQWkwweFlWaU84WDZRNXU3Vmd3OFZVYldjY3AzWHViaWVMQ3VrSzM3TDhFNVlpYjBtZ3d0U1VuNXN5WWZpNndxeW9ocDN0ZjJGR0VBeDU0R0IzLVJHdjlnVEZOaVhURjd0bWlmaGxYaWJwcklDNEdPMGt3Y081bEdBS292dEh2cnRTaVFYNmFWbm5pc2pmaGFLbUlZZU1IUGp3b1hUSjFDTlh6REFZQWlpTzhwcG9QRHliY0xNVko4a1JYMXpTM1hOdUk0MWp5c3N6c2gxOXE3N2tWZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUnRIa0lneUszUkR5Z1BuUGRvRFJvTmhyanBJOEtsYXdfMTNILTJ2MnFyTm8tUFhjOGlPN2twdHdZSGQ4a0VWMXVhaktnVUxlNTFlU3V2Umx5cGVYZ2hZZnZiOXUzX2xudEpJM1V4MFFPMGdvc05hZ1lmVFduRUVyTVJlSmxucl9qNml6em9xcDBLRUluMXgxd1dGV2t0amdwdjZRWkNIQUM2RzFNLUVYYlc5TkN6Y2ZsN3RCa2o5Q0VOVU0tWEtpbDA2YTB6QlRzTG01WNIB2gFBVV95cUxQWkwweFlWaU84WDZRNXU3Vmd3OFZVYldjY3AzWHViaWVMQ3VrSzM3TDhFNVlpYjBtZ3d0U1VuNXN5WWZpNndxeW9ocDN0ZjJGR0VBeDU0R0IzLVJHdjlnVEZOaVhURjd0bWlmaGxYaWJwcklDNEdPMGt3Y081bEdBS292dEh2cnRTaVFYNmFWbm5pc2pmaGFLbUlZZU1IUGp3b1hUSjFDTlh6REFZQWlpTzhwcG9QRHliY0xNVko4a1JYMXpTM1hOdUk0MWp5c3N6c2gxOXE3N2tWZw?oc=5",
-      "source": "The Hans India",
-      "category": "India",
-      "publishedAt": "2026-11-27T13:59:04Z"
-    },
-    {
-      "id": "40270b3527480b806c97",
-      "title": "UN marks first global day against child marriage as millions remain at risk - RFI",
-      "description": "UN marks first global day against child marriage as millions remain at risk RFI",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcVhlbnA4V3RwcG52UFNKYk9wZ3J0N0daQVVXRXVnRmlqVTRMZ3UxcmN2UF9qVUo3WHJGWlA4bXJmallXc24zd0RfV05FQXNsMWExdFY3LUNkRU56dHBjcEdvLTEzX3pQN1JIOXpsa3A2MmE0OVh1SkJnNklkb2k5N1U5S2xSUjlwMnRrUm1sWmdOQ3Zxb3pyUVhKcEdmWHAtZXpBbFVyWm9vTEVvMjEtOXVxNnRyVTBCWUpGRA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcVhlbnA4V3RwcG52UFNKYk9wZ3J0N0daQVVXRXVnRmlqVTRMZ3UxcmN2UF9qVUo3WHJGWlA4bXJmallXc24zd0RfV05FQXNsMWExdFY3LUNkRU56dHBjcEdvLTEzX3pQN1JIOXpsa3A2MmE0OVh1SkJnNklkb2k5N1U5S2xSUjlwMnRrUm1sWmdOQ3Zxb3pyUVhKcEdmWHAtZXpBbFVyWm9vTEVvMjEtOXVxNnRyVTBCWUpGRA?oc=5",
-      "source": "RFI",
-      "category": "World",
-      "publishedAt": "2026-11-27T12:44:11Z"
-    },
-    {
-      "id": "030184b046a7ac18de80",
-      "title": "Algeria’s Regime Threatens Morocco With ‘International Complaint’ Over Alleged Pollution - Morocco World News",
-      "description": "Algeria’s Regime Threatens Morocco With ‘International Complaint’ Over Alleged Pollution Morocco World News",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZElrWFgyWjB3MXZqcFBqb045QWc1ZUJ1LWlaSGptY3RzNHZYcUVZZkFmc2VRdFdMMU4yZ0VMMXhpYTYyVk1Va216QXZDU2ZIeEMtVUE2MENVNDhIcjV2WmxreHFuNFdkaWN6azRlYkpRX0ZscGRZbU01YmVKeVNZVHZZNjZkY08yOFY1dVp2bjVwRjZEX0REeThyU1FscjhhTVR3QVpJRWdDaUZjeTBpbzZ5Rm5sUUw0YXZzNWRfN0ozeTJVYXNCeGJRalpkaW8?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZElrWFgyWjB3MXZqcFBqb045QWc1ZUJ1LWlaSGptY3RzNHZYcUVZZkFmc2VRdFdMMU4yZ0VMMXhpYTYyVk1Va216QXZDU2ZIeEMtVUE2MENVNDhIcjV2WmxreHFuNFdkaWN6azRlYkpRX0ZscGRZbU01YmVKeVNZVHZZNjZkY08yOFY1dVp2bjVwRjZEX0REeThyU1FscjhhTVR3QVpJRWdDaUZjeTBpbzZ5Rm5sUUw0YXZzNWRfN0ozeTJVYXNCeGJRalpkaW8?oc=5",
-      "source": "Morocco World News",
-      "category": "World",
-      "publishedAt": "2026-11-27T12:29:54Z"
-    },
-    {
-      "id": "9de9a0adcd08f495575f",
-      "title": "Czechia approves plan to reduce antibiotic use — Radio Prague International - UA.NEWS",
-      "description": "Czechia approves plan to reduce antibiotic use — Radio Prague International UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTExXTmZNLWkwSk5VZzZjRHZBQnhNMXBHX21rLUgtSU5hbE9FV0ZoYXlyRFplXzJUVjNtZzUzXzg4TnFXaXZEWl9Md1M0Ry1GLTRteUNiNHV2R2xCTmhybFVnUFRTMmJTMEVQaFVqLTNncDVTdDNpUS01bUNSU3BBSE9JZXA5dnR3Y1VRWmY2UXZzN3NyZFE5eFVFSW1nc2h0bU0ydTFpZWFPdmN5c090ZVBpNGJSUQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTExXTmZNLWkwSk5VZzZjRHZBQnhNMXBHX21rLUgtSU5hbE9FV0ZoYXlyRFplXzJUVjNtZzUzXzg4TnFXaXZEWl9Md1M0Ry1GLTRteUNiNHV2R2xCTmhybFVnUFRTMmJTMEVQaFVqLTNncDVTdDNpUS01bUNSU3BBSE9JZXA5dnR3Y1VRWmY2UXZzN3NyZFE5eFVFSW1nc2h0bU0ydTFpZWFPdmN5c090ZVBpNGJSUQ?oc=5",
-      "source": "UA.NEWS",
-      "category": "World",
-      "publishedAt": "2026-11-27T11:30:51Z"
-    },
-    {
-      "id": "7e3279b1d5fa82aeb0bc",
-      "title": "India upbeat on 2036 Olympic bid after IOC presentation - Inside The Games",
-      "description": "India upbeat on 2036 Olympic bid after IOC presentation Inside The Games",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVThoQVFsWFotaHZFX1A4UzJCemdDaDZ2YmdwNkVvczNHUGhNbDVzSjUtV2V3TV9ua0FVdXplN3cxaWV2ZUxTazUzUktrZ2w5VzBZVUw1T0JtaG1ZWm5QaDNzb3Fub3Y2bm00b0dUN3k1cENWN05tSkM0Q0dBempneGJxTENzZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVThoQVFsWFotaHZFX1A4UzJCemdDaDZ2YmdwNkVvczNHUGhNbDVzSjUtV2V3TV9ua0FVdXplN3cxaWV2ZUxTazUzUktrZ2w5VzBZVUw1T0JtaG1ZWm5QaDNzb3Fub3Y2bm00b0dUN3k1cENWN05tSkM0Q0dBempneGJxTENzZw?oc=5",
-      "source": "Inside The Games",
-      "category": "India",
-      "publishedAt": "2026-11-27T11:15:12Z"
-    },
-    {
-      "id": "ddeed4917af8fae4dbe1",
-      "title": "Heatwaves, floods, fires and rain: weekend of weather extremes expected across Australia - The Guardian",
-      "description": "Heatwaves, floods, fires and rain: weekend of weather extremes expected across Australia The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcG5wbGlSNnpkU0h3MS1aTUVrSFV2QmFUMjlGX1hxckNZdWpaR0VmQ2MzTEg3ZE1DT0pDRlN6RENNak9WMWZSbHFZOXczOENZeVpYYXBHWTNxa2NsNWs0aVZsbGt3NXJLWGVtZW9pdmhpaTlhZjFrRlpJX05fVm1ScjNZaXl3dDBKbUZxNFdvSktvVXViMERuRXktblcybkRzbk44SFVzZjJOSjdOTHNNZG1KZWt2SlNRbzNudExwd0VadC16RHZ5UUhB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcG5wbGlSNnpkU0h3MS1aTUVrSFV2QmFUMjlGX1hxckNZdWpaR0VmQ2MzTEg3ZE1DT0pDRlN6RENNak9WMWZSbHFZOXczOENZeVpYYXBHWTNxa2NsNWs0aVZsbGt3NXJLWGVtZW9pdmhpaTlhZjFrRlpJX05fVm1ScjNZaXl3dDBKbUZxNFdvSktvVXViMERuRXktblcybkRzbk44SFVzZjJOSjdOTHNNZG1KZWt2SlNRbzNudExwd0VadC16RHZ5UUhB?oc=5",
-      "source": "The Guardian",
-      "category": "Disaster",
-      "publishedAt": "2026-11-27T10:45:00Z"
-    },
-    {
-      "id": "17ba9f4f39151536e2e2",
-      "title": "air pollution weakens global spring greening - Nature",
-      "description": "air pollution weakens global spring greening Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90YnFROGlSR3FVMkgwcFIwWDBGNzltZ0RINUJrNXRLdFRwYk9SQUZUNV9FeHBGOWtsNjdmR1B0ZnZKSnZFNXh2RzlIQlE1aXozSnQtMlRwLWtyWkdKYWtJ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90YnFROGlSR3FVMkgwcFIwWDBGNzltZ0RINUJrNXRLdFRwYk9SQUZUNV9FeHBGOWtsNjdmR1B0ZnZKSnZFNXh2RzlIQlE1aXozSnQtMlRwLWtyWkdKYWtJ?oc=5",
-      "source": "Nature",
-      "category": "Environment",
-      "publishedAt": "2026-11-27T10:22:14Z"
-    },
-    {
-      "id": "1040e0f80d0debebe89b",
-      "title": "Columbia-affiliated Barnard College resumes CPT approvals for international students | Hindustan Times - Hindustan Times",
-      "description": "Columbia-affiliated Barnard College resumes CPT approvals for international students | Hindustan Times Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMzBPSnp4WEQ3dC1hazF1VmszOHJnRFpXUG9zUzEzalZ2Uk1QNjRIX2g5NnlUZ0twY3lYNC1uRFB4OGR5YnZTUVZwdEVGVC1qc1Q1aU5INFc5c3NUclRlM0dwMEljMF94OHhzbVdEcHZNWDhnZmhRZjBOZkR0bERvRFRoRVZTOHpKajIteENXVmVBdGhDVzd0ZDkwTGRWSlhBM1JON0NiSUh4Q1lWbmNzZklNMi1rdU5uVkltTmRoT3Z3dXM1aVRjVm5pTHIzWG03azZJS2hLbE9FSHd6Tk03eGgyZjRrMC1lMFHSAe8BQVVfeXFMT2t4UGNya24xRjhfYkRQRTdudmY2Q051bmdJWE9IZXhMSlRoMmxGTkdBVXU2QmFXTExYN21QSk1ZTk5BT2czQlpJRHhoeXJaTHYyN1poZjg1QV9kOTEwNGQ2eWFZTUk1YkEtR0tfanFMT2k0dHFodEVadUlsa01rN1JHTDd3TU9ZSUhxN2RHQjZNa1hJcVUyM0RsZVI0Q3lTZEsxRHhGdEdiS1lybkIyOFdPQUNWU2NlZkpZQnBNMHJIVFJYYnlrV0ZuUWxaM0Uyc0I0eG9MRWt2WkNMYmpBU09TdzZNZDFGVElXWHhJTDg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMzBPSnp4WEQ3dC1hazF1VmszOHJnRFpXUG9zUzEzalZ2Uk1QNjRIX2g5NnlUZ0twY3lYNC1uRFB4OGR5YnZTUVZwdEVGVC1qc1Q1aU5INFc5c3NUclRlM0dwMEljMF94OHhzbVdEcHZNWDhnZmhRZjBOZkR0bERvRFRoRVZTOHpKajIteENXVmVBdGhDVzd0ZDkwTGRWSlhBM1JON0NiSUh4Q1lWbmNzZklNMi1rdU5uVkltTmRoT3Z3dXM1aVRjVm5pTHIzWG03azZJS2hLbE9FSHd6Tk03eGgyZjRrMC1lMFHSAe8BQVVfeXFMT2t4UGNya24xRjhfYkRQRTdudmY2Q051bmdJWE9IZXhMSlRoMmxGTkdBVXU2QmFXTExYN21QSk1ZTk5BT2czQlpJRHhoeXJaTHYyN1poZjg1QV9kOTEwNGQ2eWFZTUk1YkEtR0tfanFMT2k0dHFodEVadUlsa01rN1JHTDd3TU9ZSUhxN2RHQjZNa1hJcVUyM0RsZVI0Q3lTZEsxRHhGdEdiS1lybkIyOFdPQUNWU2NlZkpZQnBNMHJIVFJYYnlrV0ZuUWxaM0Uyc0I0eG9MRWt2WkNMYmpBU09TdzZNZDFGVElXWHhJTDg?oc=5",
-      "source": "Hindustan Times",
-      "category": "World",
-      "publishedAt": "2026-11-27T08:42:34Z"
-    },
-    {
-      "id": "079b4101b69d898c4c7b",
-      "title": "Salesforce FIDE World Championship Match: Gukesh and Sindarov size each other up – International Chess Federation - FIDE",
-      "description": "Salesforce FIDE World Championship Match: Gukesh and Sindarov size each other up – International Chess Federation FIDE",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN3FXOExhV2czeVBrdzMyUlpJLWhoelVheHRHRjBoczlVMnBNdXBSOUcyZTJGOEdMckJnVUx2RHJ0dHpzZVIxWkdWYXl0Q3VfSnZiSGI2bWo1YXl2NTBaMUxfX1ZCdDhRYXlsUmlTZ3ptSElCTE50SFpLNmE2TjZUQVUxNnJuemNFRUVkNzF3SVZKV1c5TmVMY3RTUV9xdnp3NEZV?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN3FXOExhV2czeVBrdzMyUlpJLWhoelVheHRHRjBoczlVMnBNdXBSOUcyZTJGOEdMckJnVUx2RHJ0dHpzZVIxWkdWYXl0Q3VfSnZiSGI2bWo1YXl2NTBaMUxfX1ZCdDhRYXlsUmlTZ3ptSElCTE50SFpLNmE2TjZUQVUxNnJuemNFRUVkNzF3SVZKV1c5TmVMY3RTUV9xdnp3NEZV?oc=5",
-      "source": "FIDE",
-      "category": "World",
-      "publishedAt": "2026-11-27T08:05:19Z"
-    },
-    {
-      "id": "67fe828cd7fda41aca62",
-      "title": "Goa goes to the movies: The 57th International Film Festival of India is an introduction to world cinema - The Tribune",
-      "description": "Goa goes to the movies: The 57th International Film Festival of India is an introduction to world cinema The Tribune",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeFpsMVMtb2NrMW8zRUgxb3lkSWtvZXpTN050WnRlYmtTT1YzaVNkNE4tVGVRUFVockNYOGdyeHc2TEJSQks3b25YQ0VpOXMxcy1VT0RfVDBpc1dMeWE4OUZ5TFRQb0hKdnpCRmQ3bjFzSTc5SjRDOTk1M0RDb0RzNklfQm5nLTI2Tnd3eDVaS1hOOHJ0ZmFOLVRSUmg4ZUZGOHlqUm5zXzVfb3p4UFQwZDN4dVhXMWpibEg3YWNrOVdrMzVwUGVzTXlSdDFITFdOandyc1lSdDkzVlHSAd8BQVVfeXFMTWphOUpLYmFTa0tJcmdYd19mZ1BYVExpVGRjWjAzR2ZUd0ROZldvZ1VMUFAwTU5LbHQtdThUcVdBQ0xzTC04U1FKOGVpR1ExVXdWQnhPTmFnWjVLWXpiWWZRM2pUWGtERXcxekx1N2NFalBrWHA2WExnVDI0dUFKbEtjbG41RGJiNVlyWjI1TEpFZWFnTENkbVp0RGtDQjFDWjNPZ1FVUEI5bF9acXpWY3VSN1BNaGNvak1mc0tsUUxEczd1SjVTR1BtY2s3ekdsM09CbW5HS2xDbV9JanF0RQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeFpsMVMtb2NrMW8zRUgxb3lkSWtvZXpTN050WnRlYmtTT1YzaVNkNE4tVGVRUFVockNYOGdyeHc2TEJSQks3b25YQ0VpOXMxcy1VT0RfVDBpc1dMeWE4OUZ5TFRQb0hKdnpCRmQ3bjFzSTc5SjRDOTk1M0RDb0RzNklfQm5nLTI2Tnd3eDVaS1hOOHJ0ZmFOLVRSUmg4ZUZGOHlqUm5zXzVfb3p4UFQwZDN4dVhXMWpibEg3YWNrOVdrMzVwUGVzTXlSdDFITFdOandyc1lSdDkzVlHSAd8BQVVfeXFMTWphOUpLYmFTa0tJcmdYd19mZ1BYVExpVGRjWjAzR2ZUd0ROZldvZ1VMUFAwTU5LbHQtdThUcVdBQ0xzTC04U1FKOGVpR1ExVXdWQnhPTmFnWjVLWXpiWWZRM2pUWGtERXcxekx1N2NFalBrWHA2WExnVDI0dUFKbEtjbG41RGJiNVlyWjI1TEpFZWFnTENkbVp0RGtDQjFDWjNPZ1FVUEI5bF9acXpWY3VSN1BNaGNvak1mc0tsUUxEczd1SjVTR1BtY2s3ekdsM09CbW5HS2xDbV9JanF0RQ?oc=5",
-      "source": "The Tribune",
-      "category": "World",
-      "publishedAt": "2026-11-27T08:00:00Z"
-    },
-    {
-      "id": "8a07568e40e1ce82e6c9",
-      "title": "Three international rugby coaches banned in the space of just eight days - Ruck.co.uk",
-      "description": "Three international rugby coaches banned in the space of just eight days Ruck.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVXBfdmx6Y29aOVI0QURkSldSMjRNakRwbWk5MGdNcThZZXpxUFJ5VC05Nk5BUUVvcUZfZUg5VHdxZ0w4S3poYktCRzlSTnlkVjdFRDZfX2ptOVFDRk4wbE5hT2Z2MW9rZUpzYWNDU1FUbmlQbDlwZ2QxNW5aZE4wTjdERmNJRTJ3ek1Fa1d6OTMyVmgwWHdEZG9IMmlyVC15TlNpN2otNWxjdw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVXBfdmx6Y29aOVI0QURkSldSMjRNakRwbWk5MGdNcThZZXpxUFJ5VC05Nk5BUUVvcUZfZUg5VHdxZ0w4S3poYktCRzlSTnlkVjdFRDZfX2ptOVFDRk4wbE5hT2Z2MW9rZUpzYWNDU1FUbmlQbDlwZ2QxNW5aZE4wTjdERmNJRTJ3ek1Fa1d6OTMyVmgwWHdEZG9IMmlyVC15TlNpN2otNWxjdw?oc=5",
-      "source": "Ruck.co.uk",
-      "category": "World",
-      "publishedAt": "2026-11-27T07:13:00Z"
-    },
-    {
-      "id": "8ed063225b6d188e7e53",
-      "title": "10 events that defined the world in 2026 - VnExpress International",
-      "description": "10 events that defined the world in 2026 VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZGdpdVhlaWxqNXdmM0pZQ3RJZDMySlNfUXVlaXM5VjR5MzV6Q3NVbnVQdzBUdjJ6Ump0eGM2bk5RMnExVXl5eUUtbnhsU1BLTjlPbEJLNzZJNjk2UHg0a1d6clVjd2pVQlhLc0JrTUNoN1FFbV9DUlBPNC11U1FCclJYTkJKRy0yak5nVHl4U1M?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZGdpdVhlaWxqNXdmM0pZQ3RJZDMySlNfUXVlaXM5VjR5MzV6Q3NVbnVQdzBUdjJ6Ump0eGM2bk5RMnExVXl5eUUtbnhsU1BLTjlPbEJLNzZJNjk2UHg0a1d6clVjd2pVQlhLc0JrTUNoN1FFbV9DUlBPNC11U1FCclJYTkJKRy0yak5nVHl4U1M?oc=5",
-      "source": "VnExpress International",
-      "category": "World",
-      "publishedAt": "2026-11-27T06:55:49Z"
-    },
-    {
-      "id": "26a4ecd1e44cab4173e7",
-      "title": "Breaking the cycle: How bike infrastructure can change cities - DW.com",
-      "description": "Breaking the cycle: How bike infrastructure can change cities DW.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdmg4VXNmWUVmek5udm11Ymx5UkpVazg4cFg4c1J1Q19YaE5RUFB5TDNLaGJDMzAxSWtOZWhUNThQbHJfN3N0cm1qYlQ3c1lmRXhVSkRpVGpmWlpPZmtiR0lKT3JtX0JfSnpwalJYSVBIdjV3OHlUYU4wdnlZSnpKX0pla0tnWDdwaURNWkp4Y25RT00yTHkxLUNNS2gwUQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdmg4VXNmWUVmek5udm11Ymx5UkpVazg4cFg4c1J1Q19YaE5RUFB5TDNLaGJDMzAxSWtOZWhUNThQbHJfN3N0cm1qYlQ3c1lmRXhVSkRpVGpmWlpPZmtiR0lKT3JtX0JfSnpwalJYSVBIdjV3OHlUYU4wdnlZSnpKX0pla0tnWDdwaURNWkp4Y25RT00yTHkxLUNNS2gwUQ?oc=5",
-      "source": "DW.com",
-      "category": "India",
-      "publishedAt": "2026-11-27T06:37:44Z"
     }
   ],
-  "lastUpdated": "2026-12-04T05:29:23Z",
-  "updatedAt": "2026-12-04T05:29:23Z"
+  "lastUpdated": "2026-12-04T14:04:13Z",
+  "updatedAt": "2026-12-04T14:04:13Z"
 }
