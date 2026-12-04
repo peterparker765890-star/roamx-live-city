@@ -240,46 +240,110 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-04T14:04:13Z",
-    "lastSuccessfulRun": "2026-12-04T14:04:13Z",
-    "lastUpdated": "2026-12-04T14:04:13Z",
-    "articlesAdded": 14,
+    "lastRun": "2026-12-04T22:07:13Z",
+    "lastSuccessfulRun": "2026-12-04T22:07:13Z",
+    "lastUpdated": "2026-12-04T22:07:13Z",
+    "articlesAdded": 8,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 26,
+    "duplicatesRemoved": 21,
     "failedSources": [],
     "newArticleIds": [
-      "94a4408bd152bcd9f722",
-      "1e92640bd1cf47f48920",
-      "7ddc49c9642e80b0b95f",
-      "dd169107fb19c48f5a5b",
-      "a8ee046e0d2192902d59",
-      "288ea27679280753c6f1",
-      "e2ae0d55bc65d4bf8c72",
-      "a10c16c4592539450c3e",
-      "1ec780a78bbe16670a4d",
-      "c371139d34452e40ea09",
-      "5cfedc0454f570c6d53d",
-      "1029508158b3201eff16",
-      "36a611d48e64263e4226",
-      "80823b5e45eda9a6be7f"
+      "36c34d2ab132a6a62f68",
+      "fd85a850c047c85c2d9c",
+      "b1a94e48013c2a49ef80",
+      "66710c715e28757bbb5a",
+      "a84844d77e2b42a87440",
+      "3e6436eedbd613681257",
+      "e2bc2ca76ac6d4328866",
+      "a5790a28923c98b4dd42"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 14,
+    "articlesRemoved": 9,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 211,
+    "totalArticles": 210,
     "categories": {
-      "World": 154,
+      "World": 155,
       "India": 12,
       "Technology": 11,
-      "Environment": 17,
+      "Environment": 15,
       "Disaster": 17
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "36c34d2ab132a6a62f68",
+      "title": "Tim Gray talks about Pearl Harbor artifacts in International Museum of World War II - The Providence Journal",
+      "description": "Tim Gray talks about Pearl Harbor artifacts in International Museum of World War II The Providence Journal",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdjFlVEpnOGs5QldPSDhfdGNibDJxcXY2NVpubjdkRDBRUkVYcVBpNEdKMlpSdHk2T0tsX1pKMDBqM0pvcEh2Qjg5Szk1R2lCMkxrM1BzSmNHb2Ixd1ItWTVMRV9yZ1d5MmFWREk1Y1ZENkVIVnlKVmQ5cnhVcXNMMHJSV2d4Tlk3RDZwM2NMUldSSXptVHh1VVZwcEI3VkF1NmFzWWJncW4zZEFnajBNV1dPT0xfdFBGbkFGUFZ6TmE4b0lkQnF3Z2FEbUJ3NVU5aVJaajBSSDNhZXQ5eDVEaDFSRTdOOW1tYVMtQmlLQ0M?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdjFlVEpnOGs5QldPSDhfdGNibDJxcXY2NVpubjdkRDBRUkVYcVBpNEdKMlpSdHk2T0tsX1pKMDBqM0pvcEh2Qjg5Szk1R2lCMkxrM1BzSmNHb2Ixd1ItWTVMRV9yZ1d5MmFWREk1Y1ZENkVIVnlKVmQ5cnhVcXNMMHJSV2d4Tlk3RDZwM2NMUldSSXptVHh1VVZwcEI3VkF1NmFzWWJncW4zZEFnajBNV1dPT0xfdFBGbkFGUFZ6TmE4b0lkQnF3Z2FEbUJ3NVU5aVJaajBSSDNhZXQ5eDVEaDFSRTdOOW1tYVMtQmlLQ0M?oc=5",
+      "source": "The Providence Journal",
+      "category": "World",
+      "publishedAt": "2026-12-04T20:08:59Z"
+    },
+    {
+      "id": "fd85a850c047c85c2d9c",
+      "title": "International Force Could Enter Gaza in a Month, Board of Peace Head Tells the AP - U.S. News & World Report",
+      "description": "International Force Could Enter Gaza in a Month, Board of Peace Head Tells the AP U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRDZkTG1ncXhfbjJYc0czcnlLVXlWLTNyczU5TFlKcm1obnlQbkp4d1RQYlRiMkVnNERBQXBLYmd4Um9oMEFabDFxaUdfdU05bFR6VldUSkhXMTZSQlZYMFc3MlhFUFRyNGV2bC1sTUlmdFZ0RVc0OXNwWGlmd25ZbzBNa0lwTXJNa0ZiU2ZwUGRvSFVJODJ4TW93RGZOcFk5XzBqcW41cTM5UFBMQVA5eU5HMlpka1NreXlqcVVjdVN0TlY4YTBaNG90LUQ2ejA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRDZkTG1ncXhfbjJYc0czcnlLVXlWLTNyczU5TFlKcm1obnlQbkp4d1RQYlRiMkVnNERBQXBLYmd4Um9oMEFabDFxaUdfdU05bFR6VldUSkhXMTZSQlZYMFc3MlhFUFRyNGV2bC1sTUlmdFZ0RVc0OXNwWGlmd25ZbzBNa0lwTXJNa0ZiU2ZwUGRvSFVJODJ4TW93RGZOcFk5XzBqcW41cTM5UFBMQVA5eU5HMlpka1NreXlqcVVjdVN0TlY4YTBaNG90LUQ2ejA?oc=5",
+      "source": "U.S. News & World Report",
+      "category": "World",
+      "publishedAt": "2026-12-04T19:55:00Z"
+    },
+    {
+      "id": "2ca8c02a63308ec6d6c1",
+      "title": "Oaksmith® Introduces Oaksmith Red, an International Blend Crafted by the World's No.1 Producer of Japanese Whisky - Suntory Global Spirits",
+      "description": "Oaksmith® Introduces Oaksmith Red, an International Blend Crafted by the World's No.1 Producer of Japanese Whisky Suntory Global Spirits",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaExvWHpFMGdYQ3l3bEdVNnpBckEydmQtTWdrbnVKZE04dE9QSnk0eXdrbVJBSzQwcHc3aXlFUGZCaTRVZXdJZHdQMi1GTEM2Q0NCUFhYd0xRYWV1bjJpSzlIU0c2ZXBDNEFTR1YzOUFZT3BEZldja1FSWjRFZTljNlRPUWRBaE5DRGY1akljbVdqQlBKcUpQN1h1YWd5dkdtWVJ5RDM1bXFKeFd4bTJQZ0k4My1XbF9CLXdycnJXSnhIU0tkcHlic1lNbm14TnN0ZHJMRA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaExvWHpFMGdYQ3l3bEdVNnpBckEydmQtTWdrbnVKZE04dE9QSnk0eXdrbVJBSzQwcHc3aXlFUGZCaTRVZXdJZHdQMi1GTEM2Q0NCUFhYd0xRYWV1bjJpSzlIU0c2ZXBDNEFTR1YzOUFZT3BEZldja1FSWjRFZTljNlRPUWRBaE5DRGY1akljbVdqQlBKcUpQN1h1YWd5dkdtWVJ5RDM1bXFKeFd4bTJQZ0k4My1XbF9CLXdycnJXSnhIU0tkcHlic1lNbm14TnN0ZHJMRA?oc=5",
+      "source": "Suntory Global Spirits",
+      "category": "World",
+      "publishedAt": "2026-12-04T17:49:12Z"
+    },
+    {
+      "id": "b1a94e48013c2a49ef80",
+      "title": "Madagascar Court Issues International Warrant for Ex-President - U.S. News & World Report",
+      "description": "Madagascar Court Issues International Warrant for Ex-President U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWZzLTEtYnk2OTNrelBjYWJOUXNxUEhQVXpObFJaMUtZZFhfNjBTYkl2SG4xWC1jRE5tMkZZR1F4ekxkNnlrRE5IeVcyV05QUXFCa3Vkd2FkdDFfU0NJQ3FnZmMyRnpMSk5KQmxCUTZZVXd6RE0ydjdwOW54SVZCVkN1NndUTldhY1YzckQzNTJWeWlFV2hyeTFkRXQ0aEJETW1pWUZwM3FIdG90RWZVVjdLVUlaT1E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWZzLTEtYnk2OTNrelBjYWJOUXNxUEhQVXpObFJaMUtZZFhfNjBTYkl2SG4xWC1jRE5tMkZZR1F4ekxkNnlrRE5IeVcyV05QUXFCa3Vkd2FkdDFfU0NJQ3FnZmMyRnpMSk5KQmxCUTZZVXd6RE0ydjdwOW54SVZCVkN1NndUTldhY1YzckQzNTJWeWlFV2hyeTFkRXQ0aEJETW1pWUZwM3FIdG90RWZVVjdLVUlaT1E?oc=5",
+      "source": "U.S. News & World Report",
+      "category": "World",
+      "publishedAt": "2026-12-04T17:44:00Z"
+    },
+    {
+      "id": "66710c715e28757bbb5a",
+      "title": "Korea signs first international export of NTD technology - World Nuclear News",
+      "description": "Korea signs first international export of NTD technology World Nuclear News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM01ScS12Vm9fbkhVbVFqS2luY1FZQ0JqbDhSRUJuSTh5ZElvdzRvT0ZfWGh0X2lfcThSNWNBcnpuUUVybUNhT1Y0LXJ5YWp4MmVWM0pzRUdxMDZ6V0NGcFd2TmVaRllBUEkzdlZXRk52SGpYZ25iOGNGblRva0dOS25XNUEybm1EdGprdkphT0JJNDUzcjZmbS1MUVphdWpZTHc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM01ScS12Vm9fbkhVbVFqS2luY1FZQ0JqbDhSRUJuSTh5ZElvdzRvT0ZfWGh0X2lfcThSNWNBcnpuUUVybUNhT1Y0LXJ5YWp4MmVWM0pzRUdxMDZ6V0NGcFd2TmVaRllBUEkzdlZXRk52SGpYZ25iOGNGblRva0dOS25XNUEybm1EdGprdkphT0JJNDUzcjZmbS1MUVphdWpZTHc?oc=5",
+      "source": "World Nuclear News",
+      "category": "World",
+      "publishedAt": "2026-12-04T17:29:14Z"
+    },
+    {
+      "id": "a84844d77e2b42a87440",
+      "title": "Countries again delay decision on global fee for shipping emissions - BNN Bloomberg",
+      "description": "Countries again delay decision on global fee for shipping emissions BNN Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQM29penJCeDVqa2ZFa1RVTFA2anFLX3FyQmhQRTByZVRnZU12QVF2WTlBdU1CU2NINmJjYlR6YlIwWGdQbGZkVG4wdzZweU9tczc5LUI5TlhzSGtaaFFBeGNUeFJLM1VyZlhMblJfejhJQmYxNHdDdVZrdG41RTRkak1rNlQ5NEwxcXpwN011QjlBSUxJNy03T0VmMlBMdVBuVXhFdUdJTzRYRUZYTm1MckJBVGV2Rzk0NHVDaV9LRG9tWmxqVjZoSk1R?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQM29penJCeDVqa2ZFa1RVTFA2anFLX3FyQmhQRTByZVRnZU12QVF2WTlBdU1CU2NINmJjYlR6YlIwWGdQbGZkVG4wdzZweU9tczc5LUI5TlhzSGtaaFFBeGNUeFJLM1VyZlhMblJfejhJQmYxNHdDdVZrdG41RTRkak1rNlQ5NEwxcXpwN011QjlBSUxJNy03T0VmMlBMdVBuVXhFdUdJTzRYRUZYTm1MckJBVGV2Rzk0NHVDaV9LRG9tWmxqVjZoSk1R?oc=5",
+      "source": "BNN Bloomberg",
+      "category": "World",
+      "publishedAt": "2026-12-04T16:38:49Z"
+    },
+    {
+      "id": "3e6436eedbd613681257",
+      "title": "Global: Kosovo’s ratification of the Ljubljana-The Hague Convention important step towards better prosecuting crimes under international law - Amnesty International",
+      "description": "Global: Kosovo’s ratification of the Ljubljana-The Hague Convention important step towards better prosecuting crimes under international law Amnesty International",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNGRKcndseDR2X1JYazlTM2VoN2ZKMng2cVVZNTZSR0VSNEFubGVvbDk3ODBCQXI4RjY1UWM0aTByVW50YVI1NENXTkpyOGJKampCcEtaY3E2bGRQcmI3RDhzbTBFd3U4S19ERkxfcnJEd0ZBZmhhY0tNVGpTU3RCdUxIWjVJRjFzRFBHUTFRbTFCZktNOTNuLXQtNzh0b1FFdEdQZmVLOFI5dTVmaGJ0SU9VbmhRZjhibFJYNFhKaWloX2I3NWdLMjZFODgwNFlaeTIwSXlzSFhNcTlCYktFSEpYeldVbm1pdk82VWpSR0E5cDc1Y3V0Ynhvdzk5MnY0RUxlS3BPazhVVTlCOGt4YkFsa0c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNGRKcndseDR2X1JYazlTM2VoN2ZKMng2cVVZNTZSR0VSNEFubGVvbDk3ODBCQXI4RjY1UWM0aTByVW50YVI1NENXTkpyOGJKampCcEtaY3E2bGRQcmI3RDhzbTBFd3U4S19ERkxfcnJEd0ZBZmhhY0tNVGpTU3RCdUxIWjVJRjFzRFBHUTFRbTFCZktNOTNuLXQtNzh0b1FFdEdQZmVLOFI5dTVmaGJ0SU9VbmhRZjhibFJYNFhKaWloX2I3NWdLMjZFODgwNFlaeTIwSXlzSFhNcTlCYktFSEpYeldVbm1pdk82VWpSR0E5cDc1Y3V0Ynhvdzk5MnY0RUxlS3BPazhVVTlCOGt4YkFsa0c?oc=5",
+      "source": "Amnesty International",
+      "category": "World",
+      "publishedAt": "2026-12-04T15:22:11Z"
+    },
     {
       "id": "94a4408bd152bcd9f722",
       "title": "Nora Fatehi on her new international track ‘Our Little World: I feel more confident - MorungExpress",
@@ -311,14 +375,14 @@
       "publishedAt": "2026-12-04T12:21:00Z"
     },
     {
-      "id": "2ca8c02a63308ec6d6c1",
-      "title": "Oaksmith® Introduces Oaksmith Red, an International Blend Crafted by the World's No.1 Producer of Japanese Whisky - Suntory Global Spirits",
-      "description": "Oaksmith® Introduces Oaksmith Red, an International Blend Crafted by the World's No.1 Producer of Japanese Whisky Suntory Global Spirits",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaExvWHpFMGdYQ3l3bEdVNnpBckEydmQtTWdrbnVKZE04dE9QSnk0eXdrbVJBSzQwcHc3aXlFUGZCaTRVZXdJZHdQMi1GTEM2Q0NCUFhYd0xRYWV1bjJpSzlIU0c2ZXBDNEFTR1YzOUFZT3BEZldja1FSWjRFZTljNlRPUWRBaE5DRGY1akljbVdqQlBKcUpQN1h1YWd5dkdtWVJ5RDM1bXFKeFd4bTJQZ0k4My1XbF9CLXdycnJXSnhIU0tkcHlic1lNbm14TnN0ZHJMRA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaExvWHpFMGdYQ3l3bEdVNnpBckEydmQtTWdrbnVKZE04dE9QSnk0eXdrbVJBSzQwcHc3aXlFUGZCaTRVZXdJZHdQMi1GTEM2Q0NCUFhYd0xRYWV1bjJpSzlIU0c2ZXBDNEFTR1YzOUFZT3BEZldja1FSWjRFZTljNlRPUWRBaE5DRGY1akljbVdqQlBKcUpQN1h1YWd5dkdtWVJ5RDM1bXFKeFd4bTJQZ0k4My1XbF9CLXdycnJXSnhIU0tkcHlic1lNbm14TnN0ZHJMRA?oc=5",
-      "source": "Suntory Global Spirits",
+      "id": "e2bc2ca76ac6d4328866",
+      "title": "Gia Lai welcomes luxury cruise ship carrying 200 international tourists - VOV World",
+      "description": "Gia Lai welcomes luxury cruise ship carrying 200 international tourists VOV World",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUWdpTWNNd3hPNFRCZGFlb2dIU3lIWVVWbDEyWng3eFlfbmxyUHRldEpXTkJORHNBRm0xUmdFRm5qUUNUM0xyYWVHUzFrdzc1UGdCaXAwUjNuR1NleFN5S0M4VVpZQXJ2OTgwZW9lSEg3UHBvRTlNNUx1bHFkTzhNQ2Z6ZFhMVGNMYjU3YWplNHhWY2xNWTgxcmN5a2puaC1DTUpLMEM3aWhpTHV6X2c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUWdpTWNNd3hPNFRCZGFlb2dIU3lIWVVWbDEyWng3eFlfbmxyUHRldEpXTkJORHNBRm0xUmdFRm5qUUNUM0xyYWVHUzFrdzc1UGdCaXAwUjNuR1NleFN5S0M4VVpZQXJ2OTgwZW9lSEg3UHBvRTlNNUx1bHFkTzhNQ2Z6ZFhMVGNMYjU3YWplNHhWY2xNWTgxcmN5a2puaC1DTUpLMEM3aWhpTHV6X2c?oc=5",
+      "source": "VOV World",
       "category": "World",
-      "publishedAt": "2026-12-04T11:42:15Z"
+      "publishedAt": "2026-12-04T11:58:00Z"
     },
     {
       "id": "dd169107fb19c48f5a5b",
@@ -1019,6 +1083,16 @@
       "source": "Reuters",
       "category": "Environment",
       "publishedAt": "2026-12-01T18:46:54Z"
+    },
+    {
+      "id": "a5790a28923c98b4dd42",
+      "title": "BBC reveals record-breaking global audience figures of over half a billion - BBC",
+      "description": "BBC reveals record-breaking global audience figures of over half a billion BBC",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15elpaWS1IaUI0Tnk0RV8tNGxXc3lKY0ZBeGpKbVV2Q1ZsdjdBQVNfbXVwbXQ0eGE5SDFGU2FyelpYM3lFeEswRkhoYTZrbnJNQUpZb3Z6UVExODNTVHJqMzg2Q2JSSXJ6OXBicE5aOUYyQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE15elpaWS1IaUI0Tnk0RV8tNGxXc3lKY0ZBeGpKbVV2Q1ZsdjdBQVNfbXVwbXQ0eGE5SDFGU2FyelpYM3lFeEswRkhoYTZrbnJNQUpZb3Z6UVExODNTVHJqMzg2Q2JSSXJ6OXBicE5aOUYyQQ?oc=5",
+      "source": "BBC",
+      "category": "World",
+      "publishedAt": "2026-12-01T18:24:07Z"
     },
     {
       "id": "682f1a3053f056a4d207",
@@ -2299,98 +2373,8 @@
       "source": "Saachi Baat",
       "category": "World",
       "publishedAt": "2026-11-28T01:52:23Z"
-    },
-    {
-      "id": "c2345d885da6e07ccfbc",
-      "title": "Ahead of Taiwan local elections, politicians crowd in at Art Taipei - The Art Newspaper",
-      "description": "Ahead of Taiwan local elections, politicians crowd in at Art Taipei The Art Newspaper",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV2l3U2RIWTdRRkdKYUlQdWxMOU1iRzhSYUU3d2dqOFdMcV9PSXYzREMxNk5yVUtMRGptLXk3bWRfaXJaODZGa0pPdTFDZ083NndwX3gxbUJhdHg3Ymt3SEJUT3BPeVBDc0h5SXpFbGtucy11RFhLUEVNNE5lSTBXTm5GMmwyNFVjR3o5VTZoYjBBdlk1UWJ0VUU1allrLVlS?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV2l3U2RIWTdRRkdKYUlQdWxMOU1iRzhSYUU3d2dqOFdMcV9PSXYzREMxNk5yVUtMRGptLXk3bWRfaXJaODZGa0pPdTFDZ083NndwX3gxbUJhdHg3Ymt3SEJUT3BPeVBDc0h5SXpFbGtucy11RFhLUEVNNE5lSTBXTm5GMmwyNFVjR3o5VTZoYjBBdlk1UWJ0VUU1allrLVlS?oc=5",
-      "source": "The Art Newspaper",
-      "category": "World",
-      "publishedAt": "2026-11-27T21:46:41Z"
-    },
-    {
-      "id": "7bb457442810cdcc8eed",
-      "title": "International Cottages bring food, drink and festivities from around the world to December Nights - San Diego Union-Tribune",
-      "description": "International Cottages bring food, drink and festivities from around the world to December Nights San Diego Union-Tribune",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS1ctVktQUHdoNTRwWjF5WGJsbDdadkhJQnBneU1wcEpKeDBmcldGZ3hiOWdCX3BpTG1VWmZCVzJVX1JhYldjc2Q1U2xJS0tZUUFkV0prN0FqYnRlU3VOZzN2OWxJWmNPWGlDZWtRVVg5MV9UQ1hFNWNJNEMxZENBLWozU25ZOHFPM1FBOXVDdnZLMVQxdVVWbXRfMzkzdjBMWkplN3pJZXRXZGNNQjBqRTMzeXY?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS1ctVktQUHdoNTRwWjF5WGJsbDdadkhJQnBneU1wcEpKeDBmcldGZ3hiOWdCX3BpTG1VWmZCVzJVX1JhYldjc2Q1U2xJS0tZUUFkV0prN0FqYnRlU3VOZzN2OWxJWmNPWGlDZWtRVVg5MV9UQ1hFNWNJNEMxZENBLWozU25ZOHFPM1FBOXVDdnZLMVQxdVVWbXRfMzkzdjBMWkplN3pJZXRXZGNNQjBqRTMzeXY?oc=5",
-      "source": "San Diego Union-Tribune",
-      "category": "World",
-      "publishedAt": "2026-11-27T20:12:52Z"
-    },
-    {
-      "id": "77fbb415697a51d61e19",
-      "title": "UH Mānoa sociology professor honored with international global studies award - University of Hawaii System",
-      "description": "UH Mānoa sociology professor honored with international global studies award University of Hawaii System",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tek5YNl9CeTFHNDZrdVcybFZ1NnBrMzU2Y1pqcTlTOHdnamlua1AxRzlhckpsemZkVlJMTUt4YVVLcUZyQU1FWGNBUWxqYnY2czN6M1pwTHhDWDhOb2NSTWZGdDBZT1NpMUlZVEZGRkwtSnE5ekE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tek5YNl9CeTFHNDZrdVcybFZ1NnBrMzU2Y1pqcTlTOHdnamlua1AxRzlhckpsemZkVlJMTUt4YVVLcUZyQU1FWGNBUWxqYnY2czN6M1pwTHhDWDhOb2NSTWZGdDBZT1NpMUlZVEZGRkwtSnE5ekE?oc=5",
-      "source": "University of Hawaii System",
-      "category": "World",
-      "publishedAt": "2026-11-27T19:21:34Z"
-    },
-    {
-      "id": "f9f30d68647d1b3be8b3",
-      "title": "Milton Keynes International Film Festival 2026 championed global cinema, cultural exchange and the next generation of independent filmmakers - Milton Keynes Citizen",
-      "description": "Milton Keynes International Film Festival 2026 championed global cinema, cultural exchange and the next generation of independent filmmakers Milton Keynes Citizen",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPN09IZC0wbXYwcUpTOTBna1pVMkhDbFA1a212RERHa2taWWlCUmY2Z1dZcDlkZ0IwaHFNWFlZOWtIbmVwUjllSDRmaF9ENkVOLUVycU15YVBtRGJBR0dHNlFaa3c5V3k3UTdRYWRRdGFGTS1KSkhfV2hKY0Z6OV85Q1FodmJ0SXg4SFVCb1VmM09Cckw5ODN6M0VSZ0p6QXVtWklsaXJWZnczNFdReE1RZWp2LW5fdVVuVDNTLWhXcS1GOXpsTzRiUHprUWJDUGhYUVlma3ZnWmc4ei1mRGtXM0JFZXRIQU8xcnZ6M0NkSl9uSWJjMHp3djh6N1poYnBQODFqWlhDenk5Z2hGa1BkcXFIbk5Vc1Vs?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPN09IZC0wbXYwcUpTOTBna1pVMkhDbFA1a212RERHa2taWWlCUmY2Z1dZcDlkZ0IwaHFNWFlZOWtIbmVwUjllSDRmaF9ENkVOLUVycU15YVBtRGJBR0dHNlFaa3c5V3k3UTdRYWRRdGFGTS1KSkhfV2hKY0Z6OV85Q1FodmJ0SXg4SFVCb1VmM09Cckw5ODN6M0VSZ0p6QXVtWklsaXJWZnczNFdReE1RZWp2LW5fdVVuVDNTLWhXcS1GOXpsTzRiUHprUWJDUGhYUVlma3ZnWmc4ei1mRGtXM0JFZXRIQU8xcnZ6M0NkSl9uSWJjMHp3djh6N1poYnBQODFqWlhDenk5Z2hGa1BkcXFIbk5Vc1Vs?oc=5",
-      "source": "Milton Keynes Citizen",
-      "category": "World",
-      "publishedAt": "2026-11-27T17:52:00Z"
-    },
-    {
-      "id": "eda5e68449cad8cba25a",
-      "title": "Opinion | Are We Out Of the Woods on Climate Change? - WSJ",
-      "description": "Opinion | Are We Out Of the Woods on Climate Change? WSJ",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNjJoMHFBbHhvQUllMkVQbUdZRGxfYnQ5ZFU0bTEzVEZleG9nYUdSdUcwVlkzUVhTWmJ5MEF0VGdLTm51NG1ZYWtoZW51bC1TVTJFX01Sdk44Uk5tWG5KcDRIWUFCM0lEZk1LYUlFZ3hwZDhyQzFGV2poQWNjc3pxS0F0Uko?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNjJoMHFBbHhvQUllMkVQbUdZRGxfYnQ5ZFU0bTEzVEZleG9nYUdSdUcwVlkzUVhTWmJ5MEF0VGdLTm51NG1ZYWtoZW51bC1TVTJFX01Sdk44Uk5tWG5KcDRIWUFCM0lEZk1LYUlFZ3hwZDhyQzFGV2poQWNjc3pxS0F0Uko?oc=5",
-      "source": "WSJ",
-      "category": "Environment",
-      "publishedAt": "2026-11-27T16:39:04Z"
-    },
-    {
-      "id": "01b6e66b501585aff597",
-      "title": "Amnesty International Quinte joins world’s largest human rights letter-writing campaign - Belleville Intelligencer",
-      "description": "Amnesty International Quinte joins world’s largest human rights letter-writing campaign Belleville Intelligencer",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTVFaQ2tnck0yVTdZcVVZSjdDZXZ4TW5oTWxUQkJxd3NydTMwUlNjd1RTVml0eGJSRFMtenJPU3FfOXVBajE3bFlrNDNzTW56bENoRkltTWtlMXN6TkoyN1ktOWF2VmxDLUFsX3EzWFdOcnFzX190QVVHU214c1d5cHRSQmhnVEJUODhmemVhVjh1QjBqVGNmMmdSaTNNZGtVcm9tZDcyRHBFMnMwXzhhYlhDMkhJd1pRaVU4a1VR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTVFaQ2tnck0yVTdZcVVZSjdDZXZ4TW5oTWxUQkJxd3NydTMwUlNjd1RTVml0eGJSRFMtenJPU3FfOXVBajE3bFlrNDNzTW56bENoRkltTWtlMXN6TkoyN1ktOWF2VmxDLUFsX3EzWFdOcnFzX190QVVHU214c1d5cHRSQmhnVEJUODhmemVhVjh1QjBqVGNmMmdSaTNNZGtVcm9tZDcyRHBFMnMwXzhhYlhDMkhJd1pRaVU4a1VR?oc=5",
-      "source": "Belleville Intelligencer",
-      "category": "World",
-      "publishedAt": "2026-11-27T15:56:00Z"
-    },
-    {
-      "id": "a531f1c65b4816ca6ffd",
-      "title": "International Bobsleigh & Skeleton Federation: First World Cup victory for skeleton athlete Felix Keisinger - International Bobsleigh & Skeleton Federation: IBSF",
-      "description": "International Bobsleigh & Skeleton Federation: First World Cup victory for skeleton athlete Felix Keisinger International Bobsleigh & Skeleton Federation: IBSF",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUXEwYjhGdkRCd1FjNEJUT1ZwSUdtVTJTa3h3Z1VRZFgybHhMV1Q5aFI4NVVBdWlDcGtfSUFMVEh1WjJwSEsyLThOczM1b253RUNCSEt1alVFbXg0Umx5R0d4VkVjNWNxeXd6b0xLNHJjSFZ1WVpWN2JiR09QanJ2bktqNl9RTEpxYTVNb0ZZVzhFTHA2TTQwNHhiNHo?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUXEwYjhGdkRCd1FjNEJUT1ZwSUdtVTJTa3h3Z1VRZFgybHhMV1Q5aFI4NVVBdWlDcGtfSUFMVEh1WjJwSEsyLThOczM1b253RUNCSEt1alVFbXg0Umx5R0d4VkVjNWNxeXd6b0xLNHJjSFZ1WVpWN2JiR09QanJ2bktqNl9RTEpxYTVNb0ZZVzhFTHA2TTQwNHhiNHo?oc=5",
-      "source": "International Bobsleigh & Skeleton Federation: IBSF",
-      "category": "World",
-      "publishedAt": "2026-11-27T15:25:21Z"
-    },
-    {
-      "id": "340e23c68de597012ba8",
-      "title": "International culinary festival attracts hundreds of food and beverage brands to Hanoi - VOV World",
-      "description": "International culinary festival attracts hundreds of food and beverage brands to Hanoi VOV World",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNm1CVVV4Z0JPWlhsN0ptc19hOTNYdGhHbS1Qb3lzOC1IQ0NRZ2hHZFk3eUhIOTBRbnVNMDktc1lTYjJDN19YeUxMYU9hUFdvZWx5ZzJzOWRzYXNmOGd2eEZfWTdxaWhDMmwwRXBWcE9Xa0txR1AyVE5Lb2JkRFE3N1hieXd2dkVwMWxxeDI3WExwSjhGXzJOYkdmSjdCeXdXMUoyZkZXbkdBM2VRLUhVN2h4VEJqLWVFX0dLLUhOY2h2QQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNm1CVVV4Z0JPWlhsN0ptc19hOTNYdGhHbS1Qb3lzOC1IQ0NRZ2hHZFk3eUhIOTBRbnVNMDktc1lTYjJDN19YeUxMYU9hUFdvZWx5ZzJzOWRzYXNmOGd2eEZfWTdxaWhDMmwwRXBWcE9Xa0txR1AyVE5Lb2JkRFE3N1hieXd2dkVwMWxxeDI3WExwSjhGXzJOYkdmSjdCeXdXMUoyZkZXbkdBM2VRLUhVN2h4VEJqLWVFX0dLLUhOY2h2QQ?oc=5",
-      "source": "VOV World",
-      "category": "World",
-      "publishedAt": "2026-11-27T15:05:00Z"
-    },
-    {
-      "id": "4002e9705180f44ff571",
-      "title": "MCD holds workshop to sensitise BEd students on environmental protection - Pioneer Edge",
-      "description": "MCD holds workshop to sensitise BEd students on environmental protection Pioneer Edge",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRkRPNFN5ZXRtLThzNVNPRmlFYkJ5eE5XQXZHdm9ZelRfMVBNZFNDTHpjTTVObVpzVjRtX0JNMlZUYWdoWFlsT1J3alBIMVVXWDk3alJCaE9pdGlTTXN6ZVU4LS1sdWFLUXh5NEVIeGRXOW02TzRKNmg4a3E5WEZQbnI1cXpCUjN3YVRKVkJzUjdYOEk5X0c1Nl9ucTg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRkRPNFN5ZXRtLThzNVNPRmlFYkJ5eE5XQXZHdm9ZelRfMVBNZFNDTHpjTTVObVpzVjRtX0JNMlZUYWdoWFlsT1J3alBIMVVXWDk3alJCaE9pdGlTTXN6ZVU4LS1sdWFLUXh5NEVIeGRXOW02TzRKNmg4a3E5WEZQbnI1cXpCUjN3YVRKVkJzUjdYOEk5X0c1Nl9ucTg?oc=5",
-      "source": "Pioneer Edge",
-      "category": "Environment",
-      "publishedAt": "2026-11-27T14:34:30Z"
     }
   ],
-  "lastUpdated": "2026-12-04T14:04:13Z",
-  "updatedAt": "2026-12-04T14:04:13Z"
+  "lastUpdated": "2026-12-04T22:07:13Z",
+  "updatedAt": "2026-12-04T22:07:13Z"
 }
