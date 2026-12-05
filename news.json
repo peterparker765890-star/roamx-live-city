@@ -240,40 +240,70 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-04T22:07:13Z",
-    "lastSuccessfulRun": "2026-12-04T22:07:13Z",
-    "lastUpdated": "2026-12-04T22:07:13Z",
+    "lastRun": "2026-12-05T03:45:19Z",
+    "lastSuccessfulRun": "2026-12-05T03:45:19Z",
+    "lastUpdated": "2026-12-05T03:45:19Z",
     "articlesAdded": 8,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 21,
+    "duplicatesRemoved": 23,
     "failedSources": [],
     "newArticleIds": [
-      "36c34d2ab132a6a62f68",
-      "fd85a850c047c85c2d9c",
-      "b1a94e48013c2a49ef80",
-      "66710c715e28757bbb5a",
-      "a84844d77e2b42a87440",
-      "3e6436eedbd613681257",
-      "e2bc2ca76ac6d4328866",
-      "a5790a28923c98b4dd42"
+      "68ddfd1bf4db15a3e723",
+      "5d2ee70497dc86c1fc64",
+      "d9b9b72bef9ff9245cb2",
+      "df7427122fff41677ee8",
+      "89847c6489d1493ec435",
+      "77c3f06b38bbccb3dd43",
+      "acd2baee3bb11fe971ea",
+      "d9db16dc7b60457c674c"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 9,
+    "articlesRemoved": 2,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 210,
+    "totalArticles": 216,
     "categories": {
-      "World": 155,
+      "World": 160,
       "India": 12,
       "Technology": 11,
-      "Environment": 15,
+      "Environment": 16,
       "Disaster": 17
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "68ddfd1bf4db15a3e723",
+      "title": "International students cook at Feast World Kitchen for a day to raise scholarship money - The Spokesman-Review",
+      "description": "International students cook at Feast World Kitchen for a day to raise scholarship money The Spokesman-Review",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOFkyUWtqbVluS0xEeUFXNnF2MlBXWGM1Q3dRWkdET1Y5SWZGeTRscnBjSnd2aDgzYVBaTWkwYjVwRVRGd1JoRy1fZjlTTXQtcUlhbUZuc0E3SHAzNDY0cDFNLWRuZ3NIRWcxMmZQZ1ZYWWphVmZEWGY3ZU5wMkF0X2U3WDFGcFFrX2s1bGpjbjhsM0JQMkZoX2pRS3c1QQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOFkyUWtqbVluS0xEeUFXNnF2MlBXWGM1Q3dRWkdET1Y5SWZGeTRscnBjSnd2aDgzYVBaTWkwYjVwRVRGd1JoRy1fZjlTTXQtcUlhbUZuc0E3SHAzNDY0cDFNLWRuZ3NIRWcxMmZQZ1ZYWWphVmZEWGY3ZU5wMkF0X2U3WDFGcFFrX2s1bGpjbjhsM0JQMkZoX2pRS3c1QQ?oc=5",
+      "source": "The Spokesman-Review",
+      "category": "World",
+      "publishedAt": "2026-12-05T03:15:40Z"
+    },
+    {
+      "id": "5d2ee70497dc86c1fc64",
+      "title": "Buddhist Quote Of The Day, December 5, 2026: On International Volunteer Day and World Soil Day, Serve and - The Times of India",
+      "description": "Buddhist Quote Of The Day, December 5, 2026: On International Volunteer Day and World Soil Day, Serve and The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOUG92MGxWT3RDQjNxU3BTTi1vTGhIaFZtcC13cktTVXBhMldncTRMMDVWNE04YzhFZDg0SUhCYjlnR3dMLUlBRmh3R2VsekhuTjBYSlRtMm5OeE1MTHcwblY3MjRPOTdXdUp6VGszWFlmVEpPNkpBNU9UanZNaExyVWo2SjZOQWNrMGRzMG54X3ZIY0NkSmVsRkVnSW5HVlZsd3FzUEtzZFhHWVlSM1czWkhsc1JBVnhmZzVBSGdDUlp2MnFOOUNXM1ZjSXBXQ3NjSkc4anViQVB4VV9nSTBUeURGLUhSU0p5VjZQVWtYSzZxQW9sY2lFd2JVbGVfR3ZfV180NUtlY045bW1RR2piNm1STGV5SGsyOG1odHBGTVhzREZrRks0Y3JYRjBPMVdyRGpuVkwyS1NRc0JOWHhHeU1xSzVvMm5iaEtoM0tR0gHTAkFVX3lxTE1ZY2VOazNoYU1ldXJBaGdzYkFzTVVJaG80dTJsQTc5QlNtSVpoLVB0Y2s4Yzg3enEyQzJXUnRTcG0zN3VsYVMxaWt1dE5TUS01eV9LZGl1dG9BYkVXVXBGd1dMUmZhMWVocXAxNlkwMUhCSmRkZUl0OHJYSWkwdTg3WUxpbXhSOFd2OXotTHRtRU5pcWVYeE1oY1ZhVkZjem1xZ0JrbGF0aDljVVhxQ09DYXhPcTh6S0Y3TTMxa0hxYjc1OTU0NU4yd1VJZkVHUUV3SkxUZ1kxZ1Z0dlNLb0lXbjZsb0ZqVk41MlRmZm40NTJ0SlpYd2pSbjRIRkVsOXUyb1JacHRWOE5Gd1N4aGhWMXk2emI0dTdZZVVoV2gyM1dqcXVQSTZBSi05aW9QX21PdXlGa3RQZFNJeXYza2dScDBKOXBfYUFiMWhmdzRWX0pxaw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOUG92MGxWT3RDQjNxU3BTTi1vTGhIaFZtcC13cktTVXBhMldncTRMMDVWNE04YzhFZDg0SUhCYjlnR3dMLUlBRmh3R2VsekhuTjBYSlRtMm5OeE1MTHcwblY3MjRPOTdXdUp6VGszWFlmVEpPNkpBNU9UanZNaExyVWo2SjZOQWNrMGRzMG54X3ZIY0NkSmVsRkVnSW5HVlZsd3FzUEtzZFhHWVlSM1czWkhsc1JBVnhmZzVBSGdDUlp2MnFOOUNXM1ZjSXBXQ3NjSkc4anViQVB4VV9nSTBUeURGLUhSU0p5VjZQVWtYSzZxQW9sY2lFd2JVbGVfR3ZfV180NUtlY045bW1RR2piNm1STGV5SGsyOG1odHBGTVhzREZrRks0Y3JYRjBPMVdyRGpuVkwyS1NRc0JOWHhHeU1xSzVvMm5iaEtoM0tR0gHTAkFVX3lxTE1ZY2VOazNoYU1ldXJBaGdzYkFzTVVJaG80dTJsQTc5QlNtSVpoLVB0Y2s4Yzg3enEyQzJXUnRTcG0zN3VsYVMxaWt1dE5TUS01eV9LZGl1dG9BYkVXVXBGd1dMUmZhMWVocXAxNlkwMUhCSmRkZUl0OHJYSWkwdTg3WUxpbXhSOFd2OXotTHRtRU5pcWVYeE1oY1ZhVkZjem1xZ0JrbGF0aDljVVhxQ09DYXhPcTh6S0Y3TTMxa0hxYjc1OTU0NU4yd1VJZkVHUUV3SkxUZ1kxZ1Z0dlNLb0lXbjZsb0ZqVk41MlRmZm40NTJ0SlpYd2pSbjRIRkVsOXUyb1JacHRWOE5Gd1N4aGhWMXk2emI0dTdZZVVoV2gyM1dqcXVQSTZBSi05aW9QX21PdXlGa3RQZFNJeXYza2dScDBKOXBfYUFiMWhmdzRWX0pxaw?oc=5",
+      "source": "The Times of India",
+      "category": "World",
+      "publishedAt": "2026-12-04T23:20:00Z"
+    },
+    {
+      "id": "d9b9b72bef9ff9245cb2",
+      "title": "International force could enter Gaza in a month, Board of Peace head tells the AP - The Herald Journal",
+      "description": "International force could enter Gaza in a month, Board of Peace head tells the AP The Herald Journal",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUzkwX2hEbFJUaUJiWGhxaHNMX1lFbVdOcndfNmZiaTlmbGFzNzk3UlhlYm1QWWg5MUEzUkdFWUI1ckRqMDRKZG1nMVg5aVVGYTd6WXlXNmxSYUJqd0w4OU1HOUlNLXlEbFNQUHpJTGVZOG5vZ1gxcm9zbFRmVG9DbzNSV0dNQlRoTm8tSUNPT3F6U2t4QVhVeGwtd2t4dVQ1ZTdTT2ZCNkJhYklsemtneVZiUHBQeTFPQlRLd01henVLM2NnZTBuQUt0bEJxaDlHLV82bFluOHlra3F2WlBxWmpjc3NScnNpNjR1SkprN3g?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUzkwX2hEbFJUaUJiWGhxaHNMX1lFbVdOcndfNmZiaTlmbGFzNzk3UlhlYm1QWWg5MUEzUkdFWUI1ckRqMDRKZG1nMVg5aVVGYTd6WXlXNmxSYUJqd0w4OU1HOUlNLXlEbFNQUHpJTGVZOG5vZ1gxcm9zbFRmVG9DbzNSV0dNQlRoTm8tSUNPT3F6U2t4QVhVeGwtd2t4dVQ1ZTdTT2ZCNkJhYklsemtneVZiUHBQeTFPQlRLd01henVLM2NnZTBuQUt0bEJxaDlHLV82bFluOHlra3F2WlBxWmpjc3NScnNpNjR1SkprN3g?oc=5",
+      "source": "The Herald Journal",
+      "category": "World",
+      "publishedAt": "2026-12-04T20:49:32Z"
+    },
     {
       "id": "36c34d2ab132a6a62f68",
       "title": "Tim Gray talks about Pearl Harbor artifacts in International Museum of World War II - The Providence Journal",
@@ -283,6 +313,16 @@
       "source": "The Providence Journal",
       "category": "World",
       "publishedAt": "2026-12-04T20:08:59Z"
+    },
+    {
+      "id": "df7427122fff41677ee8",
+      "title": "International force could enter Gaza in a month, Board of Peace head tells the AP - WSLS",
+      "description": "International force could enter Gaza in a month, Board of Peace head tells the AP WSLS",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzNJaFlKSVhmS0s1N09uQ3ItbFNLRExRYWxLTGZKaG1ZZVZJUTBjby1qSHJtQl9QeGJaQVhoUEFqM0xLcnl6d2VUVlFTOEljdWotM3dIenhKaWNBWVlpUFNSSDRGMHR6bU5odEgxQVZ2SDhIb3ptSWN4aVpmVzdfdHhJdVRLODZnOGFjNURod1cwZGZXc3JJRzNFdE9JMzNuNVd2RzBycmR6VXI0Wnd5dW05WTMxSFNlSlBaOHppeVpaQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzNJaFlKSVhmS0s1N09uQ3ItbFNLRExRYWxLTGZKaG1ZZVZJUTBjby1qSHJtQl9QeGJaQVhoUEFqM0xLcnl6d2VUVlFTOEljdWotM3dIenhKaWNBWVlpUFNSSDRGMHR6bU5odEgxQVZ2SDhIb3ptSWN4aVpmVzdfdHhJdVRLODZnOGFjNURod1cwZGZXc3JJRzNFdE9JMzNuNVd2RzBycmR6VXI0Wnd5dW05WTMxSFNlSlBaOHppeVpaQQ?oc=5",
+      "source": "WSLS",
+      "category": "World",
+      "publishedAt": "2026-12-04T19:55:12Z"
     },
     {
       "id": "fd85a850c047c85c2d9c",
@@ -455,6 +495,26 @@
       "publishedAt": "2026-12-04T04:07:11Z"
     },
     {
+      "id": "89847c6489d1493ec435",
+      "title": "World Vision International Nepal: Child Protection - Capacity Statement | 2026 - ReliefWeb",
+      "description": "World Vision International Nepal: Child Protection - Capacity Statement | 2026 ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnAxbUlYdHgydktmU3pKaEpzR2swZFljWS1FZGNLZjRQZGxtMkMtU1lRaThvWUVCS1BCQTV0SWhaR25tRUd0YjJ3clNnckJIcERsQ1pmNFlrd0U5T3pYSWY4dHVmQ2Z3MlpoNXVJT1FsT2hqa0dPTU94eVRRX1NoRVplTi1tcGxVQlpaNU16YlBETDlHakVwa1JxUnNBcHYyV1JfNDAxV2pPclht?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnAxbUlYdHgydktmU3pKaEpzR2swZFljWS1FZGNLZjRQZGxtMkMtU1lRaThvWUVCS1BCQTV0SWhaR25tRUd0YjJ3clNnckJIcERsQ1pmNFlrd0U5T3pYSWY4dHVmQ2Z3MlpoNXVJT1FsT2hqa0dPTU94eVRRX1NoRVplTi1tcGxVQlpaNU16YlBETDlHakVwa1JxUnNBcHYyV1JfNDAxV2pPclht?oc=5",
+      "source": "ReliefWeb",
+      "category": "World",
+      "publishedAt": "2026-12-04T03:28:51Z"
+    },
+    {
+      "id": "77c3f06b38bbccb3dd43",
+      "title": "World Vision International Nepal: Nepal Innovation Lab - Capacity Statement | 2026 - ReliefWeb",
+      "description": "World Vision International Nepal: Nepal Innovation Lab - Capacity Statement | 2026 ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdnhxdmZyWVN5a2JrTkJUcXFCZUxKUW9WbzhKaElsaFJVSFFRWGw1LVI1cXNsVVdFZmpEX2d0TFFEbmVpSHBrWGZJOEQwbWpiamhXV1JUY0pGcjlyYnpaSG5aN1RmNFNIY01zbXM4RkVxTFZzTUhTdl9BNjV2YUdjQXp6UDBzMmhCdDBUNkZqZWtjNFlJdFM5SFctVWNQUXh0RE5DYk9PM1IwWllrc1BXclln?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdnhxdmZyWVN5a2JrTkJUcXFCZUxKUW9WbzhKaElsaFJVSFFRWGw1LVI1cXNsVVdFZmpEX2d0TFFEbmVpSHBrWGZJOEQwbWpiamhXV1JUY0pGcjlyYnpaSG5aN1RmNFNIY01zbXM4RkVxTFZzTUhTdl9BNjV2YUdjQXp6UDBzMmhCdDBUNkZqZWtjNFlJdFM5SFctVWNQUXh0RE5DYk9PM1IwWllrc1BXclln?oc=5",
+      "source": "ReliefWeb",
+      "category": "World",
+      "publishedAt": "2026-12-04T03:24:39Z"
+    },
+    {
       "id": "c371139d34452e40ea09",
       "title": "World Vision International Nepal: Maternal, Newborn and Child Nutrition - Capacity Statement | 2026 - ReliefWeb",
       "description": "World Vision International Nepal: Maternal, Newborn and Child Nutrition - Capacity Statement | 2026 ReliefWeb",
@@ -585,6 +645,16 @@
       "publishedAt": "2026-12-03T19:27:54Z"
     },
     {
+      "id": "acd2baee3bb11fe971ea",
+      "title": "Aussies shine against elite international field at Australian Diving Cup - Australian Olympic Committee",
+      "description": "Aussies shine against elite international field at Australian Diving Cup Australian Olympic Committee",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUFVDOTY2dUxZY2lnbC1vZm5faUxSYWdocXIyRzVkNm0yQU4teTU0V2RVZzVqdXZIMGxRTkowQUtlSkozV2NxOWRTcEN3OS1pZUlrSWRLSnd1YURYQTVVd1NpYUhRcVRVOWYyRk9reUFMRDJVTVlIcWM1c2t2RGRuRWw1NXNGY2JsbWt3czB5REdTU1hoWklReXJvcGNPdHdLTlNSR3huZ0Nzdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUFVDOTY2dUxZY2lnbC1vZm5faUxSYWdocXIyRzVkNm0yQU4teTU0V2RVZzVqdXZIMGxRTkowQUtlSkozV2NxOWRTcEN3OS1pZUlrSWRLSnd1YURYQTVVd1NpYUhRcVRVOWYyRk9reUFMRDJVTVlIcWM1c2t2RGRuRWw1NXNGY2JsbWt3czB5REdTU1hoWklReXJvcGNPdHdLTlNSR3huZ0Nzdw?oc=5",
+      "source": "Australian Olympic Committee",
+      "category": "World",
+      "publishedAt": "2026-12-03T19:06:18Z"
+    },
+    {
       "id": "41a1dd506c5c0bfdecb3",
       "title": "Govt committed to strengthening infrastructure in villages and towns: MLA Nagaraju - The Hans India",
       "description": "Govt committed to strengthening infrastructure in villages and towns: MLA Nagaraju The Hans India",
@@ -623,6 +693,16 @@
       "source": "U.S. News & World Report",
       "category": "Environment",
       "publishedAt": "2026-12-03T17:13:47Z"
+    },
+    {
+      "id": "d9db16dc7b60457c674c",
+      "title": "AstraZeneca's Pam Cheng On Why Sustainability Is The Key To Driving Growth - Forbes",
+      "description": "AstraZeneca's Pam Cheng On Why Sustainability Is The Key To Driving Growth Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ1gyZlFXNktrQ1c2cjNiVm9oWUN5eXcxLUVKLUFpOXNKSUI4dVVUUW1wbTFJc1FTZmNWZV8yNlBEYk5FWVI2X0c4bmxoME14bFE5MEgzNmFNWlJMS0VIc2RoV3NRYWktbjlTai1wT3ZRaVAyVHliX2VIOXlneXZRYXZmRXlPRTdUVmt3NUcybUtaYVlmUW52clpBYm9CYzY0WnFsRnU4bkRGTVJXZFNFTFVHRWJ3Z3JUTF9rRE51ZXlwNm8?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ1gyZlFXNktrQ1c2cjNiVm9oWUN5eXcxLUVKLUFpOXNKSUI4dVVUUW1wbTFJc1FTZmNWZV8yNlBEYk5FWVI2X0c4bmxoME14bFE5MEgzNmFNWlJMS0VIc2RoV3NRYWktbjlTai1wT3ZRaVAyVHliX2VIOXlneXZRYXZmRXlPRTdUVmt3NUcybUtaYVlmUW52clpBYm9CYzY0WnFsRnU4bkRGTVJXZFNFTFVHRWJ3Z3JUTF9rRE51ZXlwNm8?oc=5",
+      "source": "Forbes",
+      "category": "Environment",
+      "publishedAt": "2026-12-03T17:00:27Z"
     },
     {
       "id": "c16b1ce4e33609dc414f",
@@ -2353,28 +2433,8 @@
       "source": "Canberra CityNews",
       "category": "Disaster",
       "publishedAt": "2026-11-28T05:28:59Z"
-    },
-    {
-      "id": "c41de6259a19d3fdce73",
-      "title": "Andy Cruz is crowned world champion of the International Boxing Federation - CiberCuba",
-      "description": "Andy Cruz is crowned world champion of the International Boxing Federation CiberCuba",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeThIaHd3ZnhGNEYyS1pJc0Q3dERWdlF0VURlamk0ZDctUGo5blUzQTd1OW1rTEtwbVRUZlZmVnlJYmpoSnEzRGVFUVpweVdGVzNnWnltdEpjUEhNbndCV1NVdmZ5WUJYc2ZQYmc3NkhoVGdUbkNWQXpMVTNDeTFLdTd4NGphRXZnZzVIRFdULVhmZ1o2YkRnbnZreS15U0lYcXd5XzRGMGR6SjJWbXZfbk82NE1OQVE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeThIaHd3ZnhGNEYyS1pJc0Q3dERWdlF0VURlamk0ZDctUGo5blUzQTd1OW1rTEtwbVRUZlZmVnlJYmpoSnEzRGVFUVpweVdGVzNnWnltdEpjUEhNbndCV1NVdmZ5WUJYc2ZQYmc3NkhoVGdUbkNWQXpMVTNDeTFLdTd4NGphRXZnZzVIRFdULVhmZ1o2YkRnbnZreS15U0lYcXd5XzRGMGR6SjJWbXZfbk82NE1OQVE?oc=5",
-      "source": "CiberCuba",
-      "category": "World",
-      "publishedAt": "2026-11-28T02:35:42Z"
-    },
-    {
-      "id": "8150d3d44610b3f427a2",
-      "title": "International & World News – 28 November 2026 - Saachi Baat",
-      "description": "International & World News – 28 November 2026 Saachi Baat",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNlBzTDNsc3pFLTdKXzhDbTAwS3VfVHJsQkN0dVE3eEp2Q2hQbEV6bl9TWEhpTDhFT2JSYU9ibUIzWVFCcFhjUWRLWmxUendaQ2ptQ25CVmpVNEJiRzNSTm1NQ0R1dXM1a0FzaVBERWhZMTdqZHRSbkV3WUZ5QndrUjZ0YzlMN2duamtmTQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNlBzTDNsc3pFLTdKXzhDbTAwS3VfVHJsQkN0dVE3eEp2Q2hQbEV6bl9TWEhpTDhFT2JSYU9ibUIzWVFCcFhjUWRLWmxUendaQ2ptQ25CVmpVNEJiRzNSTm1NQ0R1dXM1a0FzaVBERWhZMTdqZHRSbkV3WUZ5QndrUjZ0YzlMN2duamtmTQ?oc=5",
-      "source": "Saachi Baat",
-      "category": "World",
-      "publishedAt": "2026-11-28T01:52:23Z"
     }
   ],
-  "lastUpdated": "2026-12-04T22:07:13Z",
-  "updatedAt": "2026-12-04T22:07:13Z"
+  "lastUpdated": "2026-12-05T03:45:19Z",
+  "updatedAt": "2026-12-05T03:45:19Z"
 }
