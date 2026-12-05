@@ -240,37 +240,144 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-05T13:05:30Z",
-    "lastSuccessfulRun": "2026-12-05T13:05:30Z",
-    "lastUpdated": "2026-12-05T13:05:30Z",
-    "articlesAdded": 5,
+    "lastRun": "2026-12-05T21:25:41Z",
+    "lastSuccessfulRun": "2026-12-05T21:25:41Z",
+    "lastUpdated": "2026-12-05T21:25:41Z",
+    "articlesAdded": 12,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 23,
+    "duplicatesRemoved": 21,
     "failedSources": [],
     "newArticleIds": [
-      "9fe727e80207361c4ee5",
-      "445454586f04f3c335bc",
-      "10dcecc011e631621f34",
-      "ea78b50384396fa8f30e",
-      "dc63615bfa8dca6dc21a"
+      "8dc393eeecaafea6ec02",
+      "95c959c9e2e1901b9009",
+      "7fa382eec9729976de03",
+      "2e0056a9e8ec395115be",
+      "172d90c760cc83d21d7c",
+      "650c9249ca6ea3c54215",
+      "515d445fd92f58170bf9",
+      "922449b012fa84a3d757",
+      "8253b7a25273a7f69668",
+      "cf007b418b8dea73f122",
+      "8fa09883833b415d70ce",
+      "6114b83337f7c2980957"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 15,
+    "articlesRemoved": 11,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 206,
+    "totalArticles": 207,
     "categories": {
-      "World": 155,
-      "India": 10,
+      "World": 154,
+      "India": 11,
       "Technology": 11,
-      "Environment": 17,
+      "Environment": 18,
       "Disaster": 13
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "8dc393eeecaafea6ec02",
+      "title": "Yannis Economides & Vasilis Bisbikis On Confronting The Crisis Of The Western World In Their Greek Oscar Entry ‘Broken Vein’ – Contenders International - Yahoo News UK",
+      "description": "Yannis Economides & Vasilis Bisbikis On Confronting The Crisis Of The Western World In Their Greek Oscar Entry ‘Broken Vein’ – Contenders International Yahoo News UK",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMEJ4djhiUW9zTTVMNFJfRzBiUTVEVHNqVGo3bzRJRmIyQXhaQTQ2U1ZTMFlyVWR6Zmk1S1ZIbWh1VUtPVVR5YWtEU1dmS2hnVkhCLVFlQlpsd2R1M0Z2VHFNNEtWTm5jR3AxUG05U3hNYlBEZXE2cVZObFBZN3lVbjhZWk05eVQza3YzM3FGTVc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMEJ4djhiUW9zTTVMNFJfRzBiUTVEVHNqVGo3bzRJRmIyQXhaQTQ2U1ZTMFlyVWR6Zmk1S1ZIbWh1VUtPVVR5YWtEU1dmS2hnVkhCLVFlQlpsd2R1M0Z2VHFNNEtWTm5jR3AxUG05U3hNYlBEZXE2cVZObFBZN3lVbjhZWk05eVQza3YzM3FGTVc?oc=5",
+      "source": "Yahoo News UK",
+      "category": "World",
+      "publishedAt": "2026-12-05T20:15:00Z"
+    },
+    {
+      "id": "95c959c9e2e1901b9009",
+      "title": "International roundup: Mead on target as England secure World Cup qualification - Manchester City FC",
+      "description": "International roundup: Mead on target as England secure World Cup qualification Manchester City FC",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNElfZ3dQUHgtMm05SWkzZkZGOUxUR1E3UHMtcTVQUUpIM2lRQjhiSTFIVnd4R0lMV2NOMGZneG1EUWM1eUJFMExHTjhIOWpaSmZfYS1FYU0zTHZrTFRrbmFVNTRxOVJTa0FtVU5iemg0d3lWMVpPaldUUXRMNEF0Tko3SmFrY2F0RFotR2hiQWlUUVZObUtFZjNxenJaOXFFWVBkNV9VV2JDa0dmdFJV?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNElfZ3dQUHgtMm05SWkzZkZGOUxUR1E3UHMtcTVQUUpIM2lRQjhiSTFIVnd4R0lMV2NOMGZneG1EUWM1eUJFMExHTjhIOWpaSmZfYS1FYU0zTHZrTFRrbmFVNTRxOVJTa0FtVU5iemg0d3lWMVpPaldUUXRMNEF0Tko3SmFrY2F0RFotR2hiQWlUUVZObUtFZjNxenJaOXFFWVBkNV9VV2JDa0dmdFJV?oc=5",
+      "source": "Manchester City FC",
+      "category": "World",
+      "publishedAt": "2026-12-05T19:45:00Z"
+    },
+    {
+      "id": "7fa382eec9729976de03",
+      "title": "Opinion: The view of climate change from Savoonga brings with it a call to action - Anchorage Daily News",
+      "description": "Opinion: The view of climate change from Savoonga brings with it a call to action Anchorage Daily News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeml2YnV2LXZYdjFDa2I3NFVodlp4SEVENkNpRl9neFBfdFFTNE14d3dyUkFicG1KWjBQakRTS24xQjRkWFBJSjgtclJiSU9GVkc0emlWaGVmRUdJMzBOSVRKR1NEX0VyWkU1VXgxVzFHcE15OUxWSEtwd0RjMWhEQ3U2SHF2NXRLakJYaVZiLV9SMy02WWlmd2JxdWxraFNYS0tWVHd0ZjlQQmlxaWRSc3JNdm5OM3VYTXc2QUh3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeml2YnV2LXZYdjFDa2I3NFVodlp4SEVENkNpRl9neFBfdFFTNE14d3dyUkFicG1KWjBQakRTS24xQjRkWFBJSjgtclJiSU9GVkc0emlWaGVmRUdJMzBOSVRKR1NEX0VyWkU1VXgxVzFHcE15OUxWSEtwd0RjMWhEQ3U2SHF2NXRLakJYaVZiLV9SMy02WWlmd2JxdWxraFNYS0tWVHd0ZjlQQmlxaWRSc3JNdm5OM3VYTXc2QUh3?oc=5",
+      "source": "Anchorage Daily News",
+      "category": "Environment",
+      "publishedAt": "2026-12-05T17:32:58Z"
+    },
+    {
+      "id": "2e0056a9e8ec395115be",
+      "title": "‘Gugu’s World’ Director Allan Deberton On Telling A Story About Family & Queer Identity – Contenders International - Yahoo News UK",
+      "description": "‘Gugu’s World’ Director Allan Deberton On Telling A Story About Family & Queer Identity – Contenders International Yahoo News UK",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbnFrVkV4Q0RvMms3UUdQSktGTlBXMERXR2RRZUQzZmNYcGdINGFlUEpMVkpKODZFV3NEVk1Dc1VyRzRxSWtMQ09IXzBLZXpLLUZ4UFA4OTVDQUR3YnVoc0hDVkp3eE1VYmxjNEVmamNLQnQ2VExwS0lmcVBYRVJscw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbnFrVkV4Q0RvMms3UUdQSktGTlBXMERXR2RRZUQzZmNYcGdINGFlUEpMVkpKODZFV3NEVk1Dc1VyRzRxSWtMQ09IXzBLZXpLLUZ4UFA4OTVDQUR3YnVoc0hDVkp3eE1VYmxjNEVmamNLQnQ2VExwS0lmcVBYRVJscw?oc=5",
+      "source": "Yahoo News UK",
+      "category": "World",
+      "publishedAt": "2026-12-05T17:30:00Z"
+    },
+    {
+      "id": "172d90c760cc83d21d7c",
+      "title": "Contenders Film International 2026 Movie Lineup - Deadline",
+      "description": "Contenders Film International 2026 Movie Lineup Deadline",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTWlIQjlmakpuOTJaNnhRa0NSQTRjTVptUUN4SzY0QjVNNFNoUXctbGxENmQyTXFJbDVYOTlmYmtSZUJRQUZiRDlKZW9RNkpGUjhHVTZQMFRtaThuS2hSUDNkSDNaTEdlQWowYS1kenFVM1NDNVFfM05aYktVVnBHVzhXaUNIZ3hFbnc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTWlIQjlmakpuOTJaNnhRa0NSQTRjTVptUUN4SzY0QjVNNFNoUXctbGxENmQyTXFJbDVYOTlmYmtSZUJRQUZiRDlKZW9RNkpGUjhHVTZQMFRtaThuS2hSUDNkSDNaTEdlQWowYS1kenFVM1NDNVFfM05aYktVVnBHVzhXaUNIZ3hFbnc?oc=5",
+      "source": "Deadline",
+      "category": "World",
+      "publishedAt": "2026-12-05T16:45:00Z"
+    },
+    {
+      "id": "650c9249ca6ea3c54215",
+      "title": "International Bazaar: A charitable trip around the world in Kirchberg - RTL Today",
+      "description": "International Bazaar: A charitable trip around the world in Kirchberg RTL Today",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWThFTHBVTnZQZnlfVUR3bVZIdGl4VUpqQUgydElwWGpvZXF6QmUxSnh3TkhCcTZqRUZJdHlNVHZ0Q29MS3ZsZzBSTU8zOG82Yll0WHBiQkVMU1pGc1R1TmVwWWJDekRqRVZpQkcwQ2ZCNHc0VkFxYVVGdnlra05wYlB3SnpiclYzemsxdlZUcUVHTmFHbXJZQjd3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWThFTHBVTnZQZnlfVUR3bVZIdGl4VUpqQUgydElwWGpvZXF6QmUxSnh3TkhCcTZqRUZJdHlNVHZ0Q29MS3ZsZzBSTU8zOG82Yll0WHBiQkVMU1pGc1R1TmVwWWJDekRqRVZpQkcwQ2ZCNHc0VkFxYVVGdnlra05wYlB3SnpiclYzemsxdlZUcUVHTmFHbXJZQjd3?oc=5",
+      "source": "RTL Today",
+      "category": "World",
+      "publishedAt": "2026-12-05T16:17:45Z"
+    },
+    {
+      "id": "515d445fd92f58170bf9",
+      "title": "International Human Rights Day: World youth leaders call for respect for elderly church, peace activist’s rights - BusinessMirror",
+      "description": "International Human Rights Day: World youth leaders call for respect for elderly church, peace activist’s rights BusinessMirror",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdmp4anlKVDdvTElQczBmRExmam5ZdktaaUVYamlGX1puNHo2aUhlUUdUOFE0MnF2eGNUbXUyNEVyNjVQZ1RVSmYwb0Z2ZnNibUJwWmRTYmNMZFo5TVZCWE1tZU9HVEFUWXhtbEJLU2xrUFI3SVl3anZOcGdvMVMzS0V1TmY1YTRkSkkzYUE2UGVYMFVmS1dZMGVYcDNhaU92TWZIQVRaUHJwSTQ3ZlJITnJqd09zSmNSVnZqOXlnRFNiQnhTOHhuZy1PSGN4ZXJ6QlFnV1UwWnMzQW5wRHRxc1JNQXJ0QQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdmp4anlKVDdvTElQczBmRExmam5ZdktaaUVYamlGX1puNHo2aUhlUUdUOFE0MnF2eGNUbXUyNEVyNjVQZ1RVSmYwb0Z2ZnNibUJwWmRTYmNMZFo5TVZCWE1tZU9HVEFUWXhtbEJLU2xrUFI3SVl3anZOcGdvMVMzS0V1TmY1YTRkSkkzYUE2UGVYMFVmS1dZMGVYcDNhaU92TWZIQVRaUHJwSTQ3ZlJITnJqd09zSmNSVnZqOXlnRFNiQnhTOHhuZy1PSGN4ZXJ6QlFnV1UwWnMzQW5wRHRxc1JNQXJ0QQ?oc=5",
+      "source": "BusinessMirror",
+      "category": "World",
+      "publishedAt": "2026-12-05T16:02:00Z"
+    },
+    {
+      "id": "922449b012fa84a3d757",
+      "title": "UP plans infrastructure overhaul of rural government schools under G-RAM-G Mission | Hindustan Times - Hindustan Times",
+      "description": "UP plans infrastructure overhaul of rural government schools under G-RAM-G Mission | Hindustan Times Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaTZNT3NrNkJhNHNDV0oyY1VuaG1YZFJINVRFQUJSb1ptcGxsaGxqYmlsQTZzLXBpUE53VGJPZ2pXaUV0WnFTZWUtX3Z3MU1OMlYxMHVHQXlwSERna3RBdHdBWGZMSGNvS0hULXRjc2VXVkxhRTZ6QU5LY2RnYmpuUjJpUUI5TDlYMldiYTh5cVhJV2xqTjFJMFpCd3JNY2dzejJ0UWtELU0zMmRFNzdIT2E4T2thME9oVHp1eW5rVFRneTgyRVNuQTRVMjNxdDF1a2F2T1FCN0laYnBDUV9JUjFidFh2c1V4VlHSAe8BQVVfeXFMUEl5RTRub3FndjAyUG1Ebm1zWDhSVnlncy03a2xOT3dRVEVIX0wyT1QyMDR1T0M4LTBsOWpiNThLQS1MX0Z5M1o3d3VtenotXzYwaV9EemxWdEZkYVpsdkVRYTRISy1hSVRJY3otb0NUa3g5LTQ3UU15amhrc2lQREZCYUoxbFVBOUVrMkJ4ZVJscmxZVVp3eTA3VmJJNHpHWkVOT3hNdWFlWXZHcUt2QzhWVG5GM2FibFNaTHBIUnZYTUlELVpZS0praTdSZ2ZZa0Jlc0ZVOEtuam43UnAzd2IydU0tS3dPcUU2U0FoRUE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaTZNT3NrNkJhNHNDV0oyY1VuaG1YZFJINVRFQUJSb1ptcGxsaGxqYmlsQTZzLXBpUE53VGJPZ2pXaUV0WnFTZWUtX3Z3MU1OMlYxMHVHQXlwSERna3RBdHdBWGZMSGNvS0hULXRjc2VXVkxhRTZ6QU5LY2RnYmpuUjJpUUI5TDlYMldiYTh5cVhJV2xqTjFJMFpCd3JNY2dzejJ0UWtELU0zMmRFNzdIT2E4T2thME9oVHp1eW5rVFRneTgyRVNuQTRVMjNxdDF1a2F2T1FCN0laYnBDUV9JUjFidFh2c1V4VlHSAe8BQVVfeXFMUEl5RTRub3FndjAyUG1Ebm1zWDhSVnlncy03a2xOT3dRVEVIX0wyT1QyMDR1T0M4LTBsOWpiNThLQS1MX0Z5M1o3d3VtenotXzYwaV9EemxWdEZkYVpsdkVRYTRISy1hSVRJY3otb0NUa3g5LTQ3UU15amhrc2lQREZCYUoxbFVBOUVrMkJ4ZVJscmxZVVp3eTA3VmJJNHpHWkVOT3hNdWFlWXZHcUt2QzhWVG5GM2FibFNaTHBIUnZYTUlELVpZS0praTdSZ2ZZa0Jlc0ZVOEtuam43UnAzd2IydU0tS3dPcUU2U0FoRUE?oc=5",
+      "source": "Hindustan Times",
+      "category": "India",
+      "publishedAt": "2026-12-05T14:17:19Z"
+    },
+    {
+      "id": "8253b7a25273a7f69668",
+      "title": "Bazar International welcomes the world to Luxembourg this weekend - Luxembourg Times",
+      "description": "Bazar International welcomes the world to Luxembourg this weekend Luxembourg Times",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMDQ3eGU3TWpldFNDZVBoVzRZMzVWcWhnZ0JIUXRfWGJhdlY4NGJYRkoxZHVrY0QyT0RGTnJQMWdUY1dzekxRenZzbWRZZUh2X0RoMkdUNDNoZDdWVXhVUDBnODVaNzl0SHAyekRJb3R0bW1IdjlXNkVFNlVpQWxtbnJOU2NhQzMxSENyT2kxOFktRXlrMHlUbzAybms5M2twbHdZY3gzTUJBSlY3REJrWFdpdV9nZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMDQ3eGU3TWpldFNDZVBoVzRZMzVWcWhnZ0JIUXRfWGJhdlY4NGJYRkoxZHVrY0QyT0RGTnJQMWdUY1dzekxRenZzbWRZZUh2X0RoMkdUNDNoZDdWVXhVUDBnODVaNzl0SHAyekRJb3R0bW1IdjlXNkVFNlVpQWxtbnJOU2NhQzMxSENyT2kxOFktRXlrMHlUbzAybms5M2twbHdZY3gzTUJBSlY3REJrWFdpdV9nZw?oc=5",
+      "source": "Luxembourg Times",
+      "category": "World",
+      "publishedAt": "2026-12-05T14:00:00Z"
+    },
+    {
+      "id": "cf007b418b8dea73f122",
+      "title": "Nora Fatehi releases new international single 'Our Little World' with Moroccan music producer... - Moneycontrol.com",
+      "description": "Nora Fatehi releases new international single 'Our Little World' with Moroccan music producer... Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRVVlRnA2RkhGYkFXTm16X1dKRndYbXJLUThrb2tEQXZsWTd4RERlT0tpWkNpZ2JvbUpmYWhyNVZoZGRTRFVZdnd3TWkza0ttQVRRNngwa1Y0UGpNU2VJaUZwaFRBNDZ2TFllVUIwd1RuVmRGRVBzdmI1TElTZ0VESkdTbXItQV93S0tTSnE0RWtHRTdvczc5QVhNTzVzcG1IMm0wMGo1UUk5czZvX0lsNmZhQjl4cTMtekVidGlmZDktNEdwbEpzN1FUcWJ3NFU2V09QN3ZpUWllNHFwUHNvVm5hN1ZHWXFacmpfdkZwdmVBRWRZZ3fSAfsBQVVfeXFMTUU4S0xQa1UzRGVNekxuM0Nhb1BpMWRneUJBZmh5YTloWi1wSDBRN0dVVXFkekRBcWM1a3c1WGlIcTBhbXN6ZDNDUDExOG1zSG0xMHhWeEF5X0lQZ0FjZHh2bDZwRG52aW9IaWdJMmNrYVFwdzdsZlE2LTQ1NkMyOFo4M1ZiMFZ1QVIzYTdxZVZQTVJLVm9obVpYbHlDVkNYNkhtcFowU0NRbjJpMzd1cnhRYkZLVlNCU0djSWdpUGJPbS1jdU51M0wwYTF3Rk5JZGtXeTFPWFAtXzRJVjV4OUpYbmJmUjNkRnpIUlc4Vmw5ZS00MU9iaHZ4NEE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRVVlRnA2RkhGYkFXTm16X1dKRndYbXJLUThrb2tEQXZsWTd4RERlT0tpWkNpZ2JvbUpmYWhyNVZoZGRTRFVZdnd3TWkza0ttQVRRNngwa1Y0UGpNU2VJaUZwaFRBNDZ2TFllVUIwd1RuVmRGRVBzdmI1TElTZ0VESkdTbXItQV93S0tTSnE0RWtHRTdvczc5QVhNTzVzcG1IMm0wMGo1UUk5czZvX0lsNmZhQjl4cTMtekVidGlmZDktNEdwbEpzN1FUcWJ3NFU2V09QN3ZpUWllNHFwUHNvVm5hN1ZHWXFacmpfdkZwdmVBRWRZZ3fSAfsBQVVfeXFMTUU4S0xQa1UzRGVNekxuM0Nhb1BpMWRneUJBZmh5YTloWi1wSDBRN0dVVXFkekRBcWM1a3c1WGlIcTBhbXN6ZDNDUDExOG1zSG0xMHhWeEF5X0lQZ0FjZHh2bDZwRG52aW9IaWdJMmNrYVFwdzdsZlE2LTQ1NkMyOFo4M1ZiMFZ1QVIzYTdxZVZQTVJLVm9obVpYbHlDVkNYNkhtcFowU0NRbjJpMzd1cnhRYkZLVlNCU0djSWdpUGJPbS1jdU51M0wwYTF3Rk5JZGtXeTFPWFAtXzRJVjV4OUpYbmJmUjNkRnpIUlc4Vmw5ZS00MU9iaHZ4NEE?oc=5",
+      "source": "Moneycontrol.com",
+      "category": "World",
+      "publishedAt": "2026-12-05T13:30:47Z"
+    },
     {
       "id": "9fe727e80207361c4ee5",
       "title": "Militants seize 30 hostages including Australians in Pakistan mine attack - International - World - Ahram Online",
@@ -770,6 +877,26 @@
       "source": "Vietnam.vn",
       "category": "Technology",
       "publishedAt": "2026-12-03T14:48:44Z"
+    },
+    {
+      "id": "8fa09883833b415d70ce",
+      "title": "Air quality - UNEP - UN Environment Programme",
+      "description": "Air quality UNEP - UN Environment Programme",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kem1WbDg1YThUazFFVmhuTlhPMDB1SzhaM3ZPVDFnWEJNMGZvdXdWY0szaXBCd0l1YnNZby1GbGtueTJENV8wNnNERjZVdVdXdEJhVG9hZm5udw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kem1WbDg1YThUazFFVmhuTlhPMDB1SzhaM3ZPVDFnWEJNMGZvdXdWY0szaXBCd0l1YnNZby1GbGtueTJENV8wNnNERjZVdVdXdEJhVG9hZm5udw?oc=5",
+      "source": "UNEP - UN Environment Programme",
+      "category": "Environment",
+      "publishedAt": "2026-12-03T13:08:31Z"
+    },
+    {
+      "id": "6114b83337f7c2980957",
+      "title": "Cities - UNEP - UN Environment Programme",
+      "description": "Cities UNEP - UN Environment Programme",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnVE5rbl92d2tIR2JKd1E1MnAyd0xta0J0LUNDY0lMZmloTjRZb2hfVm1FVWdBTzNXbjlDUDZ0WFl3cGkycHBfZDNBQnRDMUxqaVlr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnVE5rbl92d2tIR2JKd1E1MnAyd0xta0J0LUNDY0lMZmloTjRZb2hfVm1FVWdBTzNXbjlDUDZ0WFl3cGkycHBfZDNBQnRDMUxqaVlr?oc=5",
+      "source": "UNEP - UN Environment Programme",
+      "category": "Environment",
+      "publishedAt": "2026-12-03T13:08:31Z"
     },
     {
       "id": "36a611d48e64263e4226",
@@ -2220,118 +2347,8 @@
       "source": "SSBCrack",
       "category": "Disaster",
       "publishedAt": "2026-11-28T22:05:16Z"
-    },
-    {
-      "id": "e3638962867166843901",
-      "title": "Argentina's bid to stop UK oil activity near Falklands rejected by international court | Hindustan Times - Hindustan Times",
-      "description": "Argentina's bid to stop UK oil activity near Falklands rejected by international court | Hindustan Times Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTGtWMHljbVhoU3lzSkFQa0JqOV9DZ2JFNE1KNGNMWktkVHhzMWEzTExPcHpTRjZsQTRtU0ZMWFBUeUJ1dXBLVEVlWUJkRU4yRm5hN3JPUm1yMnhxUUtReWI1VEN0TkVGU2F3Qmdld2pwcW9Kek54dkNzWUptWmthMHl1cWFNTlVXVUlCRHFpeUdqWXB1N0dkaTlYTlRrS09yVENUc2taelplOUMtWG4yOHRONXdYWU5RNDQxNkVsanUzZkduT2VVUVctX1BIUC1ONE5MODlLUVhITWhxclBSUnlib0U3Mlh2Z2V3UdIB8gFBVV95cUxOLXNkNHlQdHRWc0p3U3FsRUR4NDNqUVUyTUxjOTFOcS1lMVlOOGtBcVBud0hjWEpIdF9jZmhhaEZFVEdwSmlKdFNDR1lMbHExWWlybEx4N3J5LUpJajZPQy1wVHo3aS1GamJ1SHFiUjVYanZBRk94YzMwakFLdEMyOUJoM09sVW5qQ1FxYkozOWtrb0RuaS1faG9LdHR0SWNLbjFZVzROUW5oejVsUkt2djZkYmdyM0w4WHlUc3RDWnJYek5LUkdSbm1FWTh3bW01Zm1wZDlQcXVkZnBweUd6YTBuODhIcWJNSmMySE1SaEloQQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTGtWMHljbVhoU3lzSkFQa0JqOV9DZ2JFNE1KNGNMWktkVHhzMWEzTExPcHpTRjZsQTRtU0ZMWFBUeUJ1dXBLVEVlWUJkRU4yRm5hN3JPUm1yMnhxUUtReWI1VEN0TkVGU2F3Qmdld2pwcW9Kek54dkNzWUptWmthMHl1cWFNTlVXVUlCRHFpeUdqWXB1N0dkaTlYTlRrS09yVENUc2taelplOUMtWG4yOHRONXdYWU5RNDQxNkVsanUzZkduT2VVUVctX1BIUC1ONE5MODlLUVhITWhxclBSUnlib0U3Mlh2Z2V3UdIB8gFBVV95cUxOLXNkNHlQdHRWc0p3U3FsRUR4NDNqUVUyTUxjOTFOcS1lMVlOOGtBcVBud0hjWEpIdF9jZmhhaEZFVEdwSmlKdFNDR1lMbHExWWlybEx4N3J5LUpJajZPQy1wVHo3aS1GamJ1SHFiUjVYanZBRk94YzMwakFLdEMyOUJoM09sVW5qQ1FxYkozOWtrb0RuaS1faG9LdHR0SWNLbjFZVzROUW5oejVsUkt2djZkYmdyM0w4WHlUc3RDWnJYek5LUkdSbm1FWTh3bW01Zm1wZDlQcXVkZnBweUd6YTBuODhIcWJNSmMySE1SaEloQQ?oc=5",
-      "source": "Hindustan Times",
-      "category": "World",
-      "publishedAt": "2026-11-28T20:55:01Z"
-    },
-    {
-      "id": "efad75ada3b23f263d83",
-      "title": "Emirates Arabian Horse Society maintains international presence at World Arabian Horse Championship Paris - www.wam.ae",
-      "description": "Emirates Arabian Horse Society maintains international presence at World Arabian Horse Championship Paris www.wam.ae",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRXFDNXQ3UkdnUU5sZXU1RkpYcEZmYWFENkVOdnBfVHl6NnY5U1doTlBKV3VvYlpqeDR5V1Z6MGt4QnFHcDUyc3VqTHFuRTBSREpsRjAwanZaQVNJYl9DcVRZWHFGUEVGVTNVS0hlN2hKOWlDanNBQmwxa3RHNHNxRVZmNEk?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRXFDNXQ3UkdnUU5sZXU1RkpYcEZmYWFENkVOdnBfVHl6NnY5U1doTlBKV3VvYlpqeDR5V1Z6MGt4QnFHcDUyc3VqTHFuRTBSREpsRjAwanZaQVNJYl9DcVRZWHFGUEVGVTNVS0hlN2hKOWlDanNBQmwxa3RHNHNxRVZmNEk?oc=5",
-      "source": "www.wam.ae",
-      "category": "World",
-      "publishedAt": "2026-11-28T20:30:04Z"
-    },
-    {
-      "id": "671eea04e5d7f30eb0e8",
-      "title": "Oceans and forests have absorbed roughly half our carbon emissions for decades, slowing climate change – but can they keep it up? - Japan Today",
-      "description": "Oceans and forests have absorbed roughly half our carbon emissions for decades, slowing climate change – but can they keep it up? Japan Today",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNNzNfVDgzUmxnekc3c3ZQQ0pmM18tdDIxekZUbWt2N1pjSmxXbFBkUnBZdFdmVGVMazVpOXdSa0o2OGxZUzRvdmVtQUJkMkhibTBTYzRoT1lmUnJxbDhEal9GcC1FZHdOMUtlQS1LQW50c1BBX3NMYVRsbjlIMmpfeERLb3NfN0FlSTZyYldTdmNaVS1OWEJVRUZfd2tuQi1NaHBCeHF0RFBZaUJfODJNWVU2dnIwR2xOMUxWbW5PSWx5bno1N3drbUU4cEp6bWRvTjdpUG5NTzlkOFI1U2xlTllvOTJEUUZDZWxNbTliRi16RjF6blNBQmY3Wmp2eGYwWlpnZW1yOGdSdTZiS0VZTjlUR3U3alk?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNNzNfVDgzUmxnekc3c3ZQQ0pmM18tdDIxekZUbWt2N1pjSmxXbFBkUnBZdFdmVGVMazVpOXdSa0o2OGxZUzRvdmVtQUJkMkhibTBTYzRoT1lmUnJxbDhEal9GcC1FZHdOMUtlQS1LQW50c1BBX3NMYVRsbjlIMmpfeERLb3NfN0FlSTZyYldTdmNaVS1OWEJVRUZfd2tuQi1NaHBCeHF0RFBZaUJfODJNWVU2dnIwR2xOMUxWbW5PSWx5bno1N3drbUU4cEp6bWRvTjdpUG5NTzlkOFI1U2xlTllvOTJEUUZDZWxNbTliRi16RjF6blNBQmY3Wmp2eGYwWlpnZW1yOGdSdTZiS0VZTjlUR3U3alk?oc=5",
-      "source": "Japan Today",
-      "category": "Environment",
-      "publishedAt": "2026-11-28T20:05:00Z"
-    },
-    {
-      "id": "47f5727cbb7091e1143e",
-      "title": "International Court Rejects Argentina's Request to Block UK Oil Project in Falklands - Times Now",
-      "description": "International Court Rejects Argentina's Request to Block UK Oil Project in Falklands Times Now",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcjZFaVZ3aFZwcWlpUC1ldjVsOHBELXlWZ1NBYmRBQndBT2Fvb2IxREI5Qm1CcE1FTnNGMmFvclM1RjdKS2lrckt1V19URWxvY3V2VjRseHFNYXNRTFRXR1ZxMVJuZkM0bUF3aHp4eWp5S2w2ZGxGdlQ0YWVYUFEyaFF3b2Z5aF9SM0Y0M3hsTEpIX3hCOUdUaE51eUNBdWxxN2RubFBaVVpISEhocC1taTdsaUFqVmNFQU8xQ1hPbmNDaEczcnBSenlaYmZ0NHVpNnfSAdcBQVVfeXFMT3gtMDRkRFQ3ME1pT0lmYXJHMHhfaGRCbkctQXFvTUNYdjdyQXROcWREdzc0Yld1alFOWE5UREJyQ01obkFTakpCbXdUaV9VWDFHTnJaM285NEx6a0dGR0RIT0NHOFo5Q0REWXE4SVVNMWJpUEJQZmcyWTdHOC1Ya0piRTFReTh0VUhLX3BTTGFvY25ncmE4WFA0UFRVMUdyOGhsWmZfelRvMDBlS0dWN1dVRkVvdnFSdE9OSnlsSnFaR1BsYlExUHM1eUNWWlp0Y1laU2pCeWs?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcjZFaVZ3aFZwcWlpUC1ldjVsOHBELXlWZ1NBYmRBQndBT2Fvb2IxREI5Qm1CcE1FTnNGMmFvclM1RjdKS2lrckt1V19URWxvY3V2VjRseHFNYXNRTFRXR1ZxMVJuZkM0bUF3aHp4eWp5S2w2ZGxGdlQ0YWVYUFEyaFF3b2Z5aF9SM0Y0M3hsTEpIX3hCOUdUaE51eUNBdWxxN2RubFBaVVpISEhocC1taTdsaUFqVmNFQU8xQ1hPbmNDaEczcnBSenlaYmZ0NHVpNnfSAdcBQVVfeXFMT3gtMDRkRFQ3ME1pT0lmYXJHMHhfaGRCbkctQXFvTUNYdjdyQXROcWREdzc0Yld1alFOWE5UREJyQ01obkFTakpCbXdUaV9VWDFHTnJaM285NEx6a0dGR0RIT0NHOFo5Q0REWXE4SVVNMWJpUEJQZmcyWTdHOC1Ya0piRTFReTh0VUhLX3BTTGFvY25ncmE4WFA0UFRVMUdyOGhsWmZfelRvMDBlS0dWN1dVRkVvdnFSdE9OSnlsSnFaR1BsYlExUHM1eUNWWlp0Y1laU2pCeWs?oc=5",
-      "source": "Times Now",
-      "category": "World",
-      "publishedAt": "2026-11-28T18:08:45Z"
-    },
-    {
-      "id": "847abf24a808df8d2b1a",
-      "title": "World Aquatics moving 2 World Cup events out of Canada over stance on Russia, Belarus in international sports - CBC",
-      "description": "World Aquatics moving 2 World Cup events out of Canada over stance on Russia, Belarus in international sports CBC",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTHhBcE40UndqdmpRNmdYZmIxa1hxZVZWSUUtOFNFZzM3Nl9hbm03bzhUZWtzZU5vdjZDbmQtdHNWazJsX3lrUGhydFhISDY2LU9xWUFrRkxWUnRVZXIwSFNpSm9nOXd5U2kwelZWSjFRZkxNWGtwOFpfNnJGVmdmUGpuVzhBS3RHZUtKck15UDlPdWdtT2tKaEdKZWN3cG5QM2hCZ3hXSnJKbzlvMGxyRmdaMA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTHhBcE40UndqdmpRNmdYZmIxa1hxZVZWSUUtOFNFZzM3Nl9hbm03bzhUZWtzZU5vdjZDbmQtdHNWazJsX3lrUGhydFhISDY2LU9xWUFrRkxWUnRVZXIwSFNpSm9nOXd5U2kwelZWSjFRZkxNWGtwOFpfNnJGVmdmUGpuVzhBS3RHZUtKck15UDlPdWdtT2tKaEdKZWN3cG5QM2hCZ3hXSnJKbzlvMGxyRmdaMA?oc=5",
-      "source": "CBC",
-      "category": "World",
-      "publishedAt": "2026-11-28T17:45:43Z"
-    },
-    {
-      "id": "5c32cef221972754c317",
-      "title": "The Santa Fe Opera’s Co-Commission ‘Of One Blood’ Wins 2026 International Opera Award For Best World Premiere - Los Alamos Daily Post",
-      "description": "The Santa Fe Opera’s Co-Commission ‘Of One Blood’ Wins 2026 International Opera Award For Best World Premiere Los Alamos Daily Post",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOS0xnQTB2UGNkczZNeWQ2UkxGamx3Y1pqcjZpMldSdDB0clZjOU9oUE9teGJjSlk5dy14MVpvdGMxRVlRRTEwNS02dlJBYmhMRzhRdmxXdlRlVm5aYUlGT0NRUUpwUDJscUsyX1FWVTQ2T0YwUHFCM0Z5Vk51cWppcUNjUGxLOXEzM1lhMkhfRTFBYnZzc3Z3QXdWZGFabVdHcWFmS3pSY1NlR3hORllJSkR2Zl80SF9lQmlsZHE4M3RQQ0RHSjdWbG90NUN0SWx3bnphMDVLdVVGMWYtT3JnaGo2ZmFNSE9vb3VFdWU5dWI4SkZ2d1lLQURXSGI4Z3pNb2c?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOS0xnQTB2UGNkczZNeWQ2UkxGamx3Y1pqcjZpMldSdDB0clZjOU9oUE9teGJjSlk5dy14MVpvdGMxRVlRRTEwNS02dlJBYmhMRzhRdmxXdlRlVm5aYUlGT0NRUUpwUDJscUsyX1FWVTQ2T0YwUHFCM0Z5Vk51cWppcUNjUGxLOXEzM1lhMkhfRTFBYnZzc3Z3QXdWZGFabVdHcWFmS3pSY1NlR3hORllJSkR2Zl80SF9lQmlsZHE4M3RQQ0RHSjdWbG90NUN0SWx3bnphMDVLdVVGMWYtT3JnaGo2ZmFNSE9vb3VFdWU5dWI4SkZ2d1lLQURXSGI4Z3pNb2c?oc=5",
-      "source": "Los Alamos Daily Post",
-      "category": "World",
-      "publishedAt": "2026-11-28T16:47:00Z"
-    },
-    {
-      "id": "3a10d3630e5ceef92da0",
-      "title": "Towards a Child Marriage Free World by 2030: The World Unites to Mark the First International Day for the Elimination of Child, Early and Forced Marriage - PR Newswire",
-      "description": "Towards a Child Marriage Free World by 2030: The World Unites to Mark the First International Day for the Elimination of Child, Early and Forced Marriage PR Newswire",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQeDFtR2NRNk5RY1lKdW5KczlRUDVfNndVZ0h0Mkh1aHRPcGFtcFBNRDFzZ0RhMW9TVWJLU1NPdm5LUGdPRlJIZk42T0tyZG1wb2tHUURkbm5pZU03ZUtUVVFqcTA0YnBwbkxYV3JMd1I4cW5FdWxobWxnMW8zUlppZGZLSUV1aVczNnp0TVlQbnpmYkxRMkRMbHp4LXVhcHBtRFF2X1VVNmEzVUhSNVdQcDJnSFoxQXFjWUhTdVdZYjVERS1tcUtXam5rYjFUUjQ3ZVJMNkdCZVhzbEhQS3hEYW8yRnNPTFdsZFNnbHg5bEpzaVNoRnZSOWhTM0UyUHFoUUVOX21uS2FFbDlUNEl1NXNEUlI5WTRSYUNORlpHbVVseXFHbWQza1NRdFhoZ25P?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQeDFtR2NRNk5RY1lKdW5KczlRUDVfNndVZ0h0Mkh1aHRPcGFtcFBNRDFzZ0RhMW9TVWJLU1NPdm5LUGdPRlJIZk42T0tyZG1wb2tHUURkbm5pZU03ZUtUVVFqcTA0YnBwbkxYV3JMd1I4cW5FdWxobWxnMW8zUlppZGZLSUV1aVczNnp0TVlQbnpmYkxRMkRMbHp4LXVhcHBtRFF2X1VVNmEzVUhSNVdQcDJnSFoxQXFjWUhTdVdZYjVERS1tcUtXam5rYjFUUjQ3ZVJMNkdCZVhzbEhQS3hEYW8yRnNPTFdsZFNnbHg5bEpzaVNoRnZSOWhTM0UyUHFoUUVOX21uS2FFbDlUNEl1NXNEUlI5WTRSYUNORlpHbVVseXFHbWQza1NRdFhoZ25P?oc=5",
-      "source": "PR Newswire",
-      "category": "World",
-      "publishedAt": "2026-11-28T14:43:00Z"
-    },
-    {
-      "id": "7dfd6ee766096faa89e7",
-      "title": "Towards a Child Marriage Free World by 2030: The World Unites to Mark the First International Day for the Elimination of Child, Early and Forced Marriage - Morningstar",
-      "description": "Towards a Child Marriage Free World by 2030: The World Unites to Mark the First International Day for the Elimination of Child, Early and Forced Marriage Morningstar",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxONVNub1pzcU50NXFnc2huRHRndExUUE5YQnBiS1d2SzA0RzJSblMxT0lxTmpULXhUNzI2cDJZUE8zWXBDRk1uRzF6RGNiN0J2UXpiaFZpRk9uQ0FuMnUzeWNncV9DTFdUS29SOVQ1UC1WNE5uM2wxLUtWLUpmRkJvREQtaFlqb0xnNzRqYm4yV3ItVHdzeW9mZzhxY0lveUpxTzNieUh0c19PTXpnOXlqUnRic1FZeUloRXhGWVFSaFd5M0w3SHRHak1Md0FkcC1CeFlNci1qbmM2cDcyNUw4NC10d0F6MFU4cU9na3JwN2dwV1ZVcnd2aHd0MEdVeXM5TXZDSEJ2NXpYU2x5R3NldFJrSzRLXzBCZGk5eU1XS1ZSVzNmQjZEaWpXQVJsaXc5ekJSNTB6cw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxONVNub1pzcU50NXFnc2huRHRndExUUE5YQnBiS1d2SzA0RzJSblMxT0lxTmpULXhUNzI2cDJZUE8zWXBDRk1uRzF6RGNiN0J2UXpiaFZpRk9uQ0FuMnUzeWNncV9DTFdUS29SOVQ1UC1WNE5uM2wxLUtWLUpmRkJvREQtaFlqb0xnNzRqYm4yV3ItVHdzeW9mZzhxY0lveUpxTzNieUh0c19PTXpnOXlqUnRic1FZeUloRXhGWVFSaFd5M0w3SHRHak1Md0FkcC1CeFlNci1qbmM2cDcyNUw4NC10d0F6MFU4cU9na3JwN2dwV1ZVcnd2aHd0MEdVeXM5TXZDSEJ2NXpYU2x5R3NldFJrSzRLXzBCZGk5eU1XS1ZSVzNmQjZEaWpXQVJsaXc5ekJSNTB6cw?oc=5",
-      "source": "Morningstar",
-      "category": "World",
-      "publishedAt": "2026-11-28T14:43:00Z"
-    },
-    {
-      "id": "e1c6dc569bc950c67876",
-      "title": "Syed Modi India International 2026 badminton: Tanvi Sharma makes second BWF World Tour final of the year - Olympics",
-      "description": "Syed Modi India International 2026 badminton: Tanvi Sharma makes second BWF World Tour final of the year Olympics",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNVN1bUtJNUhDYzM2WVRxREZfZm1ndFJxdElUNlp5U1YzcHlaSFlJczZDMHVaemZ3NHEzUjg0LUxWYVZ6YnQtT29jTXNBTjNQOE9PYm00b0p0N3U3QTJrV3dzWV9yZncxRHZIOWxTTFdaTk1iTGpJMHNCbk00dDJNc25fY0tTNWdEQ0hQNVhaUUJqNjVSbzlmaVNvcFFZd2VidzBRN3J3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNVN1bUtJNUhDYzM2WVRxREZfZm1ndFJxdElUNlp5U1YzcHlaSFlJczZDMHVaemZ3NHEzUjg0LUxWYVZ6YnQtT29jTXNBTjNQOE9PYm00b0p0N3U3QTJrV3dzWV9yZncxRHZIOWxTTFdaTk1iTGpJMHNCbk00dDJNc25fY0tTNWdEQ0hQNVhaUUJqNjVSbzlmaVNvcFFZd2VidzBRN3J3?oc=5",
-      "source": "Olympics",
-      "category": "World",
-      "publishedAt": "2026-11-28T14:14:00Z"
-    },
-    {
-      "id": "f10d8d28eee8dd6089b0",
-      "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll - UN News",
-      "description": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll UN News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UbkZWWmo1Q3hhZzlOd3BMdFpUSVQxNnBzWllvX25jeU1jVGd5dDNBQ0t5cHpfSm5fX29wWGN2aGRkSWZYQlNuVjZoSS1SOWlTMVJ1NVotNA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UbkZWWmo1Q3hhZzlOd3BMdFpUSVQxNnBzWllvX25jeU1jVGd5dDNBQ0t5cHpfSm5fX29wWGN2aGRkSWZYQlNuVjZoSS1SOWlTMVJ1NVotNA?oc=5",
-      "source": "UN News",
-      "category": "Environment",
-      "publishedAt": "2026-11-28T14:00:00Z"
-    },
-    {
-      "id": "cc8aacf2efd38e2c3588",
-      "title": "Turkiye’s foreign minister urges Muslim world to help shape emerging international order - Middle East Monitor",
-      "description": "Turkiye’s foreign minister urges Muslim world to help shape emerging international order Middle East Monitor",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWTA2ZWVicDR2U2hEZU8zRjZCU21pQXVMRXh1bmxuNjJuYm1qZnhxMjd5V3BPem9hVk01VmY0dnRNM3BYMHFXZ3NCZDdWcXVfS3RCNU16TVdYZHdIbjAweVJwNE5TX0V0NGZBdFlZVngtLXJzeDRzYmh5ektLNmpxT1J6Vy1WSTdWS1ZxN3g5MGdUTVZYOWw5Zy1zMEdxNTBXSWZScDZjcTdUMzN5RnV3cE91eUJHR2xCREdrLXdCNTI5NFhiSGkwVklmZ9IB0AFBVV95cUxQMjdyOTJETkk2eXF1LVRmaDRNcHYyZDUwbmlWREV2Tk5ncEszbDJ6NUpwdTYwRGtaY0VGcHRSMHhScDhyekRLX1IyS3VKc2czYVdPZHhBOUt2eXFBdWo1NXZyUDlXdnM5dUI1N1cwQjMwcDRsOS03NEhMaUhnOFY3enczX25QUGpXbkRFYS1Vd3dIdmZNSlpMVUYyQWpBd2FGUlU2XzYxOTMyNHExRHRfbjY4cHpTZFhEZzRYejVseGtKNGZfbmpyVmdTbGhKb2Q2?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWTA2ZWVicDR2U2hEZU8zRjZCU21pQXVMRXh1bmxuNjJuYm1qZnhxMjd5V3BPem9hVk01VmY0dnRNM3BYMHFXZ3NCZDdWcXVfS3RCNU16TVdYZHdIbjAweVJwNE5TX0V0NGZBdFlZVngtLXJzeDRzYmh5ektLNmpxT1J6Vy1WSTdWS1ZxN3g5MGdUTVZYOWw5Zy1zMEdxNTBXSWZScDZjcTdUMzN5RnV3cE91eUJHR2xCREdrLXdCNTI5NFhiSGkwVklmZ9IB0AFBVV95cUxQMjdyOTJETkk2eXF1LVRmaDRNcHYyZDUwbmlWREV2Tk5ncEszbDJ6NUpwdTYwRGtaY0VGcHRSMHhScDhyekRLX1IyS3VKc2czYVdPZHhBOUt2eXFBdWo1NXZyUDlXdnM5dUI1N1cwQjMwcDRsOS03NEhMaUhnOFY3enczX25QUGpXbkRFYS1Vd3dIdmZNSlpMVUYyQWpBd2FGUlU2XzYxOTMyNHExRHRfbjY4cHpTZFhEZzRYejVseGtKNGZfbmpyVmdTbGhKb2Q2?oc=5",
-      "source": "Middle East Monitor",
-      "category": "World",
-      "publishedAt": "2026-11-28T13:42:00Z"
     }
   ],
-  "lastUpdated": "2026-12-05T13:05:30Z",
-  "updatedAt": "2026-12-05T13:05:30Z"
+  "lastUpdated": "2026-12-05T21:25:41Z",
+  "updatedAt": "2026-12-05T21:25:41Z"
 }
