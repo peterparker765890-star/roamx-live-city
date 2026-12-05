@@ -240,40 +240,57 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-05T03:45:19Z",
-    "lastSuccessfulRun": "2026-12-05T03:45:19Z",
-    "lastUpdated": "2026-12-05T03:45:19Z",
-    "articlesAdded": 8,
+    "lastRun": "2026-12-05T13:05:30Z",
+    "lastSuccessfulRun": "2026-12-05T13:05:30Z",
+    "lastUpdated": "2026-12-05T13:05:30Z",
+    "articlesAdded": 5,
     "articlesUpdated": 0,
     "duplicatesRemoved": 23,
     "failedSources": [],
     "newArticleIds": [
-      "68ddfd1bf4db15a3e723",
-      "5d2ee70497dc86c1fc64",
-      "d9b9b72bef9ff9245cb2",
-      "df7427122fff41677ee8",
-      "89847c6489d1493ec435",
-      "77c3f06b38bbccb3dd43",
-      "acd2baee3bb11fe971ea",
-      "d9db16dc7b60457c674c"
+      "9fe727e80207361c4ee5",
+      "445454586f04f3c335bc",
+      "10dcecc011e631621f34",
+      "ea78b50384396fa8f30e",
+      "dc63615bfa8dca6dc21a"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 2,
+    "articlesRemoved": 15,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 216,
+    "totalArticles": 206,
     "categories": {
-      "World": 160,
-      "India": 12,
+      "World": 155,
+      "India": 10,
       "Technology": 11,
-      "Environment": 16,
-      "Disaster": 17
+      "Environment": 17,
+      "Disaster": 13
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "9fe727e80207361c4ee5",
+      "title": "Militants seize 30 hostages including Australians in Pakistan mine attack - International - World - Ahram Online",
+      "description": "Militants seize 30 hostages including Australians in Pakistan mine attack - International - World Ahram Online",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMWx1bDZwUEpWZUNxbGJJSVhxVzlNeTRVWWxJbGlOOW9IZEJFNHdxOUJFRlVxY3h0SDZnTVVXOE1FQURITlFBN3h4WkwwSE1kU3JfZVk1LUo3c1dwYzlMUEdaQ19JVC1TSkhRRVRQVDhDWFdEWGJzOTFkV29TOTNheGR6T1pLLUVvTHVuSHJnbFNabG9xZ3JESXYxejZNeDZzejdqdV9tQnlHRnM3S2pHTlR0S2Q1cENmcHB0TWhSTGwwc0h0THc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMWx1bDZwUEpWZUNxbGJJSVhxVzlNeTRVWWxJbGlOOW9IZEJFNHdxOUJFRlVxY3h0SDZnTVVXOE1FQURITlFBN3h4WkwwSE1kU3JfZVk1LUo3c1dwYzlMUEdaQ19JVC1TSkhRRVRQVDhDWFdEWGJzOTFkV29TOTNheGR6T1pLLUVvTHVuSHJnbFNabG9xZ3JESXYxejZNeDZzejdqdV9tQnlHRnM3S2pHTlR0S2Q1cENmcHB0TWhSTGwwc0h0THc?oc=5",
+      "source": "Ahram Online",
+      "category": "World",
+      "publishedAt": "2026-12-05T07:58:33Z"
+    },
+    {
+      "id": "445454586f04f3c335bc",
+      "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles - CNBC",
+      "description": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles CNBC",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQkFvV0VuZEEzeUtlX3YwREpqSllWeDlYdG56dTMxT28zX05mY0J5LVRFNXo1VHZrZFlZeVhLSUpXYU1KVHZDRThNMEVCekpoWmUxWjc3UzZnTmJWR0MzT3RYWnI3WjBTUTVHY3VoYnFhSDJZVFMtUWxSTFA0Z21CQ3JMOFfSAYoBQVVfeXFMTy1jWXBRMGhoVHFsa0NlZTFpQXpETGp2X0VMdXVjSjd2aGpUb3U3MWVINTgzQlBmZWNKdi0tQUUxQ0l6WmplVnRPcFZYV0ZSTDgzbjZuVzF2OTVDSzdLLWJOVFNlb3BNR0Q2Vmpad0p1Rm5kTTNfdjl6aWdjYjJnY3lHVFJnTFk5dkdR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQkFvV0VuZEEzeUtlX3YwREpqSllWeDlYdG56dTMxT28zX05mY0J5LVRFNXo1VHZrZFlZeVhLSUpXYU1KVHZDRThNMEVCekpoWmUxWjc3UzZnTmJWR0MzT3RYWnI3WjBTUTVHY3VoYnFhSDJZVFMtUWxSTFA0Z21CQ3JMOFfSAYoBQVVfeXFMTy1jWXBRMGhoVHFsa0NlZTFpQXpETGp2X0VMdXVjSjd2aGpUb3U3MWVINTgzQlBmZWNKdi0tQUUxQ0l6WmplVnRPcFZYV0ZSTDgzbjZuVzF2OTVDSzdLLWJOVFNlb3BNR0Q2Vmpad0p1Rm5kTTNfdjl6aWdjYjJnY3lHVFJnTFk5dkdR?oc=5",
+      "source": "CNBC",
+      "category": "Environment",
+      "publishedAt": "2026-12-05T06:00:01Z"
+    },
     {
       "id": "68ddfd1bf4db15a3e723",
       "title": "International students cook at Feast World Kitchen for a day to raise scholarship money - The Spokesman-Review",
@@ -345,6 +362,16 @@
       "publishedAt": "2026-12-04T17:49:12Z"
     },
     {
+      "id": "10dcecc011e631621f34",
+      "title": "Madagascar court issues international warrant for ex-president - Reuters",
+      "description": "Madagascar court issues international warrant for ex-president Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeXdsdVV2OUwwZmpwcXdlTTFrSElTZnJJVC1QMHlLcHRvcXl5Tmd6N1FhaDRfcy1JMlpkSWNnc2dHcXVmNFBlNUxkSENEMWNfWUVTcnoxV0pjUW9SZDdxdTdSLW1qd1p6R015b2xHQ05sRW9acFpxc2h4WTQtaW5uQWI2cEhhY2Z5N0xVSkF4N0JacjNrMlAyc3RuX3phbU5KTllIcmYzdkR2S2s?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeXdsdVV2OUwwZmpwcXdlTTFrSElTZnJJVC1QMHlLcHRvcXl5Tmd6N1FhaDRfcy1JMlpkSWNnc2dHcXVmNFBlNUxkSENEMWNfWUVTcnoxV0pjUW9SZDdxdTdSLW1qd1p6R015b2xHQ05sRW9acFpxc2h4WTQtaW5uQWI2cEhhY2Z5N0xVSkF4N0JacjNrMlAyc3RuX3phbU5KTllIcmYzdkR2S2s?oc=5",
+      "source": "Reuters",
+      "category": "World",
+      "publishedAt": "2026-12-04T17:45:43Z"
+    },
+    {
       "id": "b1a94e48013c2a49ef80",
       "title": "Madagascar Court Issues International Warrant for Ex-President - U.S. News & World Report",
       "description": "Madagascar Court Issues International Warrant for Ex-President U.S. News & World Report",
@@ -383,6 +410,16 @@
       "source": "Amnesty International",
       "category": "World",
       "publishedAt": "2026-12-04T15:22:11Z"
+    },
+    {
+      "id": "ea78b50384396fa8f30e",
+      "title": "Real or fake? The environmental cost of your Christmas tree - WRAL",
+      "description": "Real or fake? The environmental cost of your Christmas tree WRAL",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY3FSNG5aNVVpQjFfQS1CdUk1Q3JCajdJQ3pxMTRoT2Ytekx5a2Fqck5JVnNnZGhYUHZLcjV4bUlvV2szaTBpYUtRbWhFbTlVZ2gyeWRUZDVlNWtRMFhMeWZNeTJ3ZnFHbEt5NzhNOGhxeHB1Qmd3RXktcnkyX1RLWXJuXzRwV2xFUjF1UDFYWFdIc1VoXzVZM1pCdEM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY3FSNG5aNVVpQjFfQS1CdUk1Q3JCajdJQ3pxMTRoT2Ytekx5a2Fqck5JVnNnZGhYUHZLcjV4bUlvV2szaTBpYUtRbWhFbTlVZ2gyeWRUZDVlNWtRMFhMeWZNeTJ3ZnFHbEt5NzhNOGhxeHB1Qmd3RXktcnkyX1RLWXJuXzRwV2xFUjF1UDFYWFdIc1VoXzVZM1pCdEM?oc=5",
+      "source": "WRAL",
+      "category": "Environment",
+      "publishedAt": "2026-12-04T14:40:19Z"
     },
     {
       "id": "94a4408bd152bcd9f722",
@@ -461,6 +498,16 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWJPam54V1NMUXRISUdTb1FLY1B2RGNZVkp1eUI1ekV0RExTRFVEZEJleDZ4eFNkMU9HbnMyaTRhSzdWZEVIZi1GT1ZXdnV0eEpHMnp1dXA4YkNpTTBJTGxsQVdzX0FmaXZyOWctZEVBbS1Pc21XU0EwSTNXMzJrRm80VlhhNFRVY1BFVnB3c3BSWHFpQXpJY0hUNDFNekNjTTZVcEkzbXhDYVl5U3ZlUEZPNUgyQQ?oc=5",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWJPam54V1NMUXRISUdTb1FLY1B2RGNZVkp1eUI1ekV0RExTRFVEZEJleDZ4eFNkMU9HbnMyaTRhSzdWZEVIZi1GT1ZXdnV0eEpHMnp1dXA4YkNpTTBJTGxsQVdzX0FmaXZyOWctZEVBbS1Pc21XU0EwSTNXMzJrRm80VlhhNFRVY1BFVnB3c3BSWHFpQXpJY0hUNDFNekNjTTZVcEkzbXhDYVl5U3ZlUEZPNUgyQQ?oc=5",
       "source": "The Ocean Race",
+      "category": "World",
+      "publishedAt": "2026-12-04T08:00:00Z"
+    },
+    {
+      "id": "dc63615bfa8dca6dc21a",
+      "title": "World's Largest Wind-Powered RORO Delivered! YADA's System Integration Capability Wins International Recognition for LDA's Methanol Dual-Fuel Project - iMarine",
+      "description": "World's Largest Wind-Powered RORO Delivered! YADA's System Integration Capability Wins International Recognition for LDA's Methanol Dual-Fuel Project iMarine",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85M0F5TmpneU5Md1l0UjBXNVNXa0duU25faHlHX2dXd1Q0N1ZLckRGdG9BbzNZR3czN1B0RGwwMVRwY1B0MWVwNHZ6bzZFR3M?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85M0F5TmpneU5Md1l0UjBXNVNXa0duU25faHlHX2dXd1Q0N1ZLckRGdG9BbzNZR3czN1B0RGwwMVRwY1B0MWVwNHZ6bzZFR3M?oc=5",
+      "source": "iMarine",
       "category": "World",
       "publishedAt": "2026-12-04T08:00:00Z"
     },
@@ -2283,158 +2330,8 @@
       "source": "Middle East Monitor",
       "category": "World",
       "publishedAt": "2026-11-28T13:42:00Z"
-    },
-    {
-      "id": "88b1b1c9ad961b3451b1",
-      "title": "One of Earth’s most essential resources has been overlooked by international law - Earth.com",
-      "description": "One of Earth’s most essential resources has been overlooked by international law Earth.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU2hrRS1GWGZnU25NVkgzVU83MXFBUURBZ0ljdEVQenJWRmpUaGtyUjdxbDJONUVnWUh2UEk2eVJaNXV1ZXlDT3BDSFdudDJwMmQ4T2N4bzBpZElaenNETXZnM08zRU5ub1V3dEtaLVFvdkdlT01kWlB2Z0J0OXFVa0FKRFVwVzFEY1B4OFZEMGtYN0Vja0hoRzU3NjN1eUxsWWJ6TXhRVU1xNDJhMlF0ZE9MZUo?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU2hrRS1GWGZnU25NVkgzVU83MXFBUURBZ0ljdEVQenJWRmpUaGtyUjdxbDJONUVnWUh2UEk2eVJaNXV1ZXlDT3BDSFdudDJwMmQ4T2N4bzBpZElaenNETXZnM08zRU5ub1V3dEtaLVFvdkdlT01kWlB2Z0J0OXFVa0FKRFVwVzFEY1B4OFZEMGtYN0Vja0hoRzU3NjN1eUxsWWJ6TXhRVU1xNDJhMlF0ZE9MZUo?oc=5",
-      "source": "Earth.com",
-      "category": "World",
-      "publishedAt": "2026-11-28T12:46:00Z"
-    },
-    {
-      "id": "134537dc875a6b623370",
-      "title": "Argentina's Bid to Stop UK Oil Activity Near Falklands Rejected by International Court - U.S. News & World Report",
-      "description": "Argentina's Bid to Stop UK Oil Activity Near Falklands Rejected by International Court U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTmRzY0hOVGgwdDBzY1VWWlJoSUFNcUt1djBQT2tac0pYMTI1S2dRWERXbDZWZk9ENlVfVVE3ckNwY2Ezbk1yQ3VjNWllX0txekVtR0s4MFNpREtGeVh6a0l3SzNQVUdwNWlDa1RVdDNrM2JzYnAxUHZESGNDcjNPVkFvWjIwampLM2JnRHdyeHhmX3JXdnNHTDZsRUV4a1drRk0xdnY5YUF2R09sUkRFaDJubXNPcm1ldkNfQXJYcTg1RXVBOXBTbmJHRWVVa0FKX3BKU3BB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTmRzY0hOVGgwdDBzY1VWWlJoSUFNcUt1djBQT2tac0pYMTI1S2dRWERXbDZWZk9ENlVfVVE3ckNwY2Ezbk1yQ3VjNWllX0txekVtR0s4MFNpREtGeVh6a0l3SzNQVUdwNWlDa1RVdDNrM2JzYnAxUHZESGNDcjNPVkFvWjIwampLM2JnRHdyeHhmX3JXdnNHTDZsRUV4a1drRk0xdnY5YUF2R09sUkRFaDJubXNPcm1ldkNfQXJYcTg1RXVBOXBTbmJHRWVVa0FKX3BKU3BB?oc=5",
-      "source": "U.S. News & World Report",
-      "category": "World",
-      "publishedAt": "2026-11-28T12:23:00Z"
-    },
-    {
-      "id": "1758fba503d8f4b2f56c",
-      "title": "** 17th International Specialized Pre-Conference of 6th World Congress of Imam Reza (as)** - آستان نیوز",
-      "description": "** 17th International Specialized Pre-Conference of 6th World Congress of Imam Reza (as)** آستان نیوز",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd2JRelh2WFZ4ZGV1UXB6LVpSblhVUDRjdGs3NUxVajNScXVPTE91UE42MWZBQm5KcFdVU0F1czJqU3lObU5XSnlkQnU1b2U0dW9ub3RnZHFZSXB6NzNuTml2U3ZVMUhDNHhNc3pDZENmOHVHRHZmZlk4a2tCVHFZZm9NY0laLTZTYzU0LXlnOXVNbk1Hd2NHcXMxbFVVZ2E5T2otaVpPT2RvTS12X1RfVHFzMTh0MzJGZ1E?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd2JRelh2WFZ4ZGV1UXB6LVpSblhVUDRjdGs3NUxVajNScXVPTE91UE42MWZBQm5KcFdVU0F1czJqU3lObU5XSnlkQnU1b2U0dW9ub3RnZHFZSXB6NzNuTml2U3ZVMUhDNHhNc3pDZENmOHVHRHZmZlk4a2tCVHFZZm9NY0laLTZTYzU0LXlnOXVNbk1Hd2NHcXMxbFVVZ2E5T2otaVpPT2RvTS12X1RfVHFzMTh0MzJGZ1E?oc=5",
-      "source": "آستان نیوز",
-      "category": "World",
-      "publishedAt": "2026-11-28T11:54:49Z"
-    },
-    {
-      "id": "65a5b302de741cf8b38e",
-      "title": "Türkiye’s foreign minister urges Muslim world to help shape emerging international order - Anadolu Ajansı",
-      "description": "Türkiye’s foreign minister urges Muslim world to help shape emerging international order Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbmU0M25YSWszUE90SXFoaHFyTS00QVJNZFNMVnZreWdObC1ZQVUyZWxabUNOVGx2ck1XbndyX1EyNk5JcmNFaWJ5amxNSkZwZnFoUzVuTDJXUjJ2UzhQcFZwbUFUYi1VOU9QcmY3ZEdJTl9RS3pyYzlFeGxXM29RMTZKdFpDYmE3eDBOT1J6WklJYzJJWENPTThLNDMtQVlYYXhINlZlejdYNjVnZ0V4VS1tM2pyRzFOY1FOUXFLTnd0a2sweDRMdA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbmU0M25YSWszUE90SXFoaHFyTS00QVJNZFNMVnZreWdObC1ZQVUyZWxabUNOVGx2ck1XbndyX1EyNk5JcmNFaWJ5amxNSkZwZnFoUzVuTDJXUjJ2UzhQcFZwbUFUYi1VOU9QcmY3ZEdJTl9RS3pyYzlFeGxXM29RMTZKdFpDYmE3eDBOT1J6WklJYzJJWENPTThLNDMtQVlYYXhINlZlejdYNjVnZ0V4VS1tM2pyRzFOY1FOUXFLTnd0a2sweDRMdA?oc=5",
-      "source": "Anadolu Ajansı",
-      "category": "World",
-      "publishedAt": "2026-11-28T11:45:45Z"
-    },
-    {
-      "id": "bae7b164a257ac9fad8e",
-      "title": "** 17th International Pre-Conference of 6th World Congress of Imam Reza (as) Commences** - آستان نیوز",
-      "description": "** 17th International Pre-Conference of 6th World Congress of Imam Reza (as) Commences** آستان نیوز",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3FJMTFMUURrVHJqTjNuVHhKUlQzdkQxcUZDM09wTllSYmZlZ2J3SUlDVU1BZ1dKSzJheFRaRXc2azNrN08zMk9WNU5ybDBOdVEtZ3o0ZXBSaVMxaGNfLVlmbXZzQ0JQMlFIRzQ2QzU4a1lNUXBIeHBBVE1Va3ZUYlBWdjdtRVl4QVF2MUJCZ3g0ZmpKd0xKYTU4Sm82QkZ6UGtwRVhOWWZlVUFjQ0Q5U001TlhPRlk?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3FJMTFMUURrVHJqTjNuVHhKUlQzdkQxcUZDM09wTllSYmZlZ2J3SUlDVU1BZ1dKSzJheFRaRXc2azNrN08zMk9WNU5ybDBOdVEtZ3o0ZXBSaVMxaGNfLVlmbXZzQ0JQMlFIRzQ2QzU4a1lNUXBIeHBBVE1Va3ZUYlBWdjdtRVl4QVF2MUJCZ3g0ZmpKd0xKYTU4Sm82QkZ6UGtwRVhOWWZlVUFjQ0Q5U001TlhPRlk?oc=5",
-      "source": "آستان نیوز",
-      "category": "World",
-      "publishedAt": "2026-11-28T11:43:19Z"
-    },
-    {
-      "id": "d5569cf9d0d37e7b61bc",
-      "title": "How is China exploring space together with the world? - Awani International",
-      "description": "How is China exploring space together with the world? Awani International",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQajFDWXBqMWZlcmo5U2NkMTZfNDNvdjVUTUtFQVFhbGpHdm1PVlp6VzBVeEhUc1ZyblhSVjFIWlNVY19rQ3h1bHNyY0lsVE1UZTFULU5Nd0NjS3dEOFRCanZGcEFSR3NYNzVlVzZfcEl0SFA4NFVTTk1iSmRVVmZaN1JQZk5EMnNfRGRlLS1faWJ6azUyRl9zUA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQajFDWXBqMWZlcmo5U2NkMTZfNDNvdjVUTUtFQVFhbGpHdm1PVlp6VzBVeEhUc1ZyblhSVjFIWlNVY19rQ3h1bHNyY0lsVE1UZTFULU5Nd0NjS3dEOFRCanZGcEFSR3NYNzVlVzZfcEl0SFA4NFVTTk1iSmRVVmZaN1JQZk5EMnNfRGRlLS1faWJ6azUyRl9zUA?oc=5",
-      "source": "Awani International",
-      "category": "World",
-      "publishedAt": "2026-11-28T11:30:19Z"
-    },
-    {
-      "id": "8d46d23e12639bb4fb80",
-      "title": "Home heroes dominate at Jumping International Saint-Lô - World of Showjumping",
-      "description": "Home heroes dominate at Jumping International Saint-Lô World of Showjumping",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGFZdFZ5QWRLUVRTS2RXVTQzeG5rTkhGb29uNjU1VnZtZXRIdEpZSkIxSHhmWkZxMmdKWXNFXzRsLXFJQzdtYjMzc1g4eDh1a0pGRDJCeEhEMDhrWElmcjRSYU5VYTF0M0ptQ1lKbVFXM1FEb0ZXUF9rMDBnd2NBMlhHM3pQMGhOMWxEaWNsM3ppVnJGSXMycnA2Z282MWpIZXQwcnV0VE5ucG5CeDZVXw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGFZdFZ5QWRLUVRTS2RXVTQzeG5rTkhGb29uNjU1VnZtZXRIdEpZSkIxSHhmWkZxMmdKWXNFXzRsLXFJQzdtYjMzc1g4eDh1a0pGRDJCeEhEMDhrWElmcjRSYU5VYTF0M0ptQ1lKbVFXM1FEb0ZXUF9rMDBnd2NBMlhHM3pQMGhOMWxEaWNsM3ppVnJGSXMycnA2Z282MWpIZXQwcnV0VE5ucG5CeDZVXw?oc=5",
-      "source": "World of Showjumping",
-      "category": "World",
-      "publishedAt": "2026-11-28T11:25:54Z"
-    },
-    {
-      "id": "26acec6affb0e83a63e7",
-      "title": "SpaceX plans to launch a million new satellites – but their environmental impact has barely been assessed - The Conversation",
-      "description": "SpaceX plans to launch a million new satellites – but their environmental impact has barely been assessed The Conversation",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQWd6a1MtRG9xY1l4YUZZd1NFT1B0bXlRR3dPeW9QS2xkdkpFZ2tXenl0enlDRllnRVBSSDZ3ZGpvaE9kNnhaV291cHVPU0VuQks1VGJQVnhCSmY3eUpCRkJXbVdlQnBQSVpUdWdzelpoLUZpWkdEUTZWVnM1ZVlpMUp1aFhGekZxZV8zWkg2eVpUQk85aVZHX3BXSGJfZ2QwMWRraXdXRmdiRGxBUkIxZHRERm1QTmhMbGJyTXFCcy1QVWl5TFRYSVZUbDdlMUx5TmRSQw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQWd6a1MtRG9xY1l4YUZZd1NFT1B0bXlRR3dPeW9QS2xkdkpFZ2tXenl0enlDRllnRVBSSDZ3ZGpvaE9kNnhaV291cHVPU0VuQks1VGJQVnhCSmY3eUpCRkJXbVdlQnBQSVpUdWdzelpoLUZpWkdEUTZWVnM1ZVlpMUp1aFhGekZxZV8zWkg2eVpUQk85aVZHX3BXSGJfZ2QwMWRraXdXRmdiRGxBUkIxZHRERm1QTmhMbGJyTXFCcy1QVWl5TFRYSVZUbDdlMUx5TmRSQw?oc=5",
-      "source": "The Conversation",
-      "category": "Environment",
-      "publishedAt": "2026-11-28T10:44:20Z"
-    },
-    {
-      "id": "01f904ca8248e2dea610",
-      "title": "A sister stuck in Riyadh, a family waiting in India: The human cost of Saudi flight ban - The Times of India",
-      "description": "A sister stuck in Riyadh, a family waiting in India: The human cost of Saudi flight ban The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWFFYQ3BaamNLVndCczFvLW5vZ0VnRGVYbWxJdGIyeWt3blhjQnFtc0MwYWp4bzdHdkk5WkhPcnNONUhJNDFpTEFkRmQwQTRKa01ZV1VoV1lGem94Uk5ITnJIUC15aFhGb1RBelZiVmtac1JrLU43NFd3ZkhBZHUzanl0VkVJUXkxb250Ymo4WnJ6eElld0plWnFOZVhpaG14Nm9ocHVJc2REWHBuX0FULUJrWHJUUHlSampNQm1WNDdOWkQ5VFFpWEtnZHZMSTV1MlJIeDA1clpWU3htcE1oMlUwMG45UFkxV0NWdjJVWngyRU1GM3lPYg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWFFYQ3BaamNLVndCczFvLW5vZ0VnRGVYbWxJdGIyeWt3blhjQnFtc0MwYWp4bzdHdkk5WkhPcnNONUhJNDFpTEFkRmQwQTRKa01ZV1VoV1lGem94Uk5ITnJIUC15aFhGb1RBelZiVmtac1JrLU43NFd3ZkhBZHUzanl0VkVJUXkxb250Ymo4WnJ6eElld0plWnFOZVhpaG14Nm9ocHVJc2REWHBuX0FULUJrWHJUUHlSampNQm1WNDdOWkQ5VFFpWEtnZHZMSTV1MlJIeDA1clpWU3htcE1oMlUwMG45UFkxV0NWdjJVWngyRU1GM3lPYg?oc=5",
-      "source": "The Times of India",
-      "category": "India",
-      "publishedAt": "2026-11-28T10:19:00Z"
-    },
-    {
-      "id": "ea50a0b007673ada5c45",
-      "title": "Cleaning India’s air: Why retrofitting old diesel trucks must be a year-round national priority - ET Government",
-      "description": "Cleaning India’s air: Why retrofitting old diesel trucks must be a year-round national priority ET Government",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPN3h3TXQzeHhzOGU1UEVjVTVQZGNnWXdPQVA1d0dsSjRpLTZUWjNMaHZhQTFYR29vVlRiR2ZnMWFXT2tHOFotXzNpdXpBc0VHSjE0SDlwa3pnWlpiVUdoRVkzYlp1THpnc3R0V2U4Y1RRejhxX1VtUmo5Q000a2I4TUNGOHRUUUJrYk9Fb2NWNlRpZkFBZnFfSWJySlIyUGVNbUJDal9xUmFrQXozSC01NW5pZ1laT3BGQ2UwUGRDSzZLMEdDaHQ0TWxFUUxERFpKTENrOWo2M2NMNlEtQm9lQk5HQzhKZTJlcXhvYU5sdjdBbUNoTXfSAfsBQVVfeXFMT0lzV01rUUd5cTNMTmN6WnpvT3BrMXpQaHoyZVdDYXFxUUdGTVBGOE9sQTlVTjlhMnppcDRvdFhPSE1pUk5DZDJlMG9ZZHBRRkJmQW1HbUd3dUdRLV9wdE5FLVNmOFZIWjhKTWhVbmR3NF9qVGVoSXppV0pGaTRUcUh5N3RNeDFrU2lRY3JrQ2xJNW13WWwxaVFISm9vZWhmWURTb1V2dEt5a25VRXczUDc5SHRmeHowa3pzZzFsU2dtVnRVcUhVbjBWS0EzUXdTYVVERHlZZU9oWHE5eEFic0ZEekdlbFdPM3g0Z3JFenNjaVFQa1Jqcm0wSXM?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPN3h3TXQzeHhzOGU1UEVjVTVQZGNnWXdPQVA1d0dsSjRpLTZUWjNMaHZhQTFYR29vVlRiR2ZnMWFXT2tHOFotXzNpdXpBc0VHSjE0SDlwa3pnWlpiVUdoRVkzYlp1THpnc3R0V2U4Y1RRejhxX1VtUmo5Q000a2I4TUNGOHRUUUJrYk9Fb2NWNlRpZkFBZnFfSWJySlIyUGVNbUJDal9xUmFrQXozSC01NW5pZ1laT3BGQ2UwUGRDSzZLMEdDaHQ0TWxFUUxERFpKTENrOWo2M2NMNlEtQm9lQk5HQzhKZTJlcXhvYU5sdjdBbUNoTXfSAfsBQVVfeXFMT0lzV01rUUd5cTNMTmN6WnpvT3BrMXpQaHoyZVdDYXFxUUdGTVBGOE9sQTlVTjlhMnppcDRvdFhPSE1pUk5DZDJlMG9ZZHBRRkJmQW1HbUd3dUdRLV9wdE5FLVNmOFZIWjhKTWhVbmR3NF9qVGVoSXppV0pGaTRUcUh5N3RNeDFrU2lRY3JrQ2xJNW13WWwxaVFISm9vZWhmWURTb1V2dEt5a25VRXczUDc5SHRmeHowa3pzZzFsU2dtVnRVcUhVbjBWS0EzUXdTYVVERHlZZU9oWHE5eEFic0ZEekdlbFdPM3g0Z3JFenNjaVFQa1Jqcm0wSXM?oc=5",
-      "source": "ET Government",
-      "category": "India",
-      "publishedAt": "2026-11-28T09:28:44Z"
-    },
-    {
-      "id": "010081064a8f8f7ea1a0",
-      "title": "India key partner in shaping sustainable, secure world: Danish Foreign Minister - The Hawk",
-      "description": "India key partner in shaping sustainable, secure world: Danish Foreign Minister The Hawk",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNXFhYkdQbi1hYWpVZGo3RFhJR2pwV1d1bzU4amFtX2VTNlJ3TUdsNzR4aHBfXzFxV2kzTzlVRUVWY2MxNWoyRlp5SHlFc2VpZWRMVnAwck1wRlFjcjhUeGdMOW5YMmNVTlZNbDNWNnM1VFA0ZkhXMlNfbUJWWkFSaUJfSTQ1c0VnZTd1eE9MVjZOV2dIOWhJcE56TE40Y1ZfLWpDMlEyNGN2bEJ5UmJ1UEpQRmFLUGY2Y0llc05fLTZhSDBkOVlpWg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNXFhYkdQbi1hYWpVZGo3RFhJR2pwV1d1bzU4amFtX2VTNlJ3TUdsNzR4aHBfXzFxV2kzTzlVRUVWY2MxNWoyRlp5SHlFc2VpZWRMVnAwck1wRlFjcjhUeGdMOW5YMmNVTlZNbDNWNnM1VFA0ZkhXMlNfbUJWWkFSaUJfSTQ1c0VnZTd1eE9MVjZOV2dIOWhJcE56TE40Y1ZfLWpDMlEyNGN2bEJ5UmJ1UEpQRmFLUGY2Y0llc05fLTZhSDBkOVlpWg?oc=5",
-      "source": "The Hawk",
-      "category": "World",
-      "publishedAt": "2026-11-28T08:28:29Z"
-    },
-    {
-      "id": "76b8ab6e61aab78670b1",
-      "title": "Earthquakes, Tornadoes, and Wildfires | All About Natural Disasters - Britannica",
-      "description": "Earthquakes, Tornadoes, and Wildfires | All About Natural Disasters Britannica",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wUHFYY0N5Z2lqd1FjLVpmRzhvM1FKNGhXbGc0Wm41bjE1bnI1YmdtVmtDS3IwQVJGb1E2eGh6bllWM0hDVU9BbHB1RzBFclZRVXNZbGpjYzl3QWJPMVczSTMyLXdsMVJqTDZMNWtVTTRnMmM?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wUHFYY0N5Z2lqd1FjLVpmRzhvM1FKNGhXbGc0Wm41bjE1bnI1YmdtVmtDS3IwQVJGb1E2eGh6bllWM0hDVU9BbHB1RzBFclZRVXNZbGpjYzl3QWJPMVczSTMyLXdsMVJqTDZMNWtVTTRnMmM?oc=5",
-      "source": "Britannica",
-      "category": "Disaster",
-      "publishedAt": "2026-11-28T08:00:00Z"
-    },
-    {
-      "id": "27cccfeb5e7c302d80c6",
-      "title": "Final spring deluge delivers storms and flood warnings - https://aapnews.aap.com.au/",
-      "description": "Final spring deluge delivers storms and flood warnings https://aapnews.aap.com.au/",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUlRakpobmloSU1zUFRFdVhVLVdUbWI2LWZFUU5neVVkcXNHc0RpOFQxQTVhNU9jYW5lVVllSk1taU5JWjZ4eEVSTDFmZlhKeFpodGJnWk9CdGhaSlB6Smo1SV9JRVViOHVOWWJxaDVHaWRwdG9ZR0c4bmI4SWlUM0VQanRPVmhnZ0Q2Sm5DMA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUlRakpobmloSU1zUFRFdVhVLVdUbWI2LWZFUU5neVVkcXNHc0RpOFQxQTVhNU9jYW5lVVllSk1taU5JWjZ4eEVSTDFmZlhKeFpodGJnWk9CdGhaSlB6Smo1SV9JRVViOHVOWWJxaDVHaWRwdG9ZR0c4bmI4SWlUM0VQanRPVmhnZ0Q2Sm5DMA?oc=5",
-      "source": "https://aapnews.aap.com.au/",
-      "category": "Disaster",
-      "publishedAt": "2026-11-28T07:24:35Z"
-    },
-    {
-      "id": "c44e1e4b6951c508e6a7",
-      "title": "Australia’s east coast deluged by storms as roads flood and damaging winds forecast for NSW and Victoria - The Guardian",
-      "description": "Australia’s east coast deluged by storms as roads flood and damaging winds forecast for NSW and Victoria The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcmlBcUJ4dnRHUUt6MUc2Q2JJcDlFZEV0Z0VtSXNxTkxoVDR1dU1EbWxhUVVHSlE0Ynd4SlZNRlJpRnJWaDRFaWpua1pjSnk4dkNPSlhYS0gtNGFUa3RubHUzQ2RGbmlwaEhvWjhIQWFFdWJUcUtTRmhFUmJ4S2hrSms4TEk4SmoxTDVQRlZTMUx2N3ZOeGhpeVZrR3NnMEgyTnZqSm9IOHNGeDQ2bE9DWU9TZkE3cVdDVE90RlgydlFGUGRQUkVlUGpjdHFKcXdjYl9SZmxoOFpxdzRhM29Rbm02dlhQWEdsS0hDazhJVQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcmlBcUJ4dnRHUUt6MUc2Q2JJcDlFZEV0Z0VtSXNxTkxoVDR1dU1EbWxhUVVHSlE0Ynd4SlZNRlJpRnJWaDRFaWpua1pjSnk4dkNPSlhYS0gtNGFUa3RubHUzQ2RGbmlwaEhvWjhIQWFFdWJUcUtTRmhFUmJ4S2hrSms4TEk4SmoxTDVQRlZTMUx2N3ZOeGhpeVZrR3NnMEgyTnZqSm9IOHNGeDQ2bE9DWU9TZkE3cVdDVE90RlgydlFGUGRQUkVlUGpjdHFKcXdjYl9SZmxoOFpxdzRhM29Rbm02dlhQWEdsS0hDazhJVQ?oc=5",
-      "source": "The Guardian",
-      "category": "Disaster",
-      "publishedAt": "2026-11-28T06:19:00Z"
-    },
-    {
-      "id": "c0df818bde2f881a3628",
-      "title": "Final spring deluge delivers storms and flood warnings - Canberra CityNews",
-      "description": "Final spring deluge delivers storms and flood warnings Canberra CityNews",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcWhZbDhuOHVNRlpuOUtQQ3ZGVGNHd2pfbloxSjFiM1ZBNjU3aVpyeG9udnlETnpfbUZyM1ZEeFMtOVJhM1pvYnFUb1dvdXducEVkRnBPVDExOWNZdTVpNHJMV2IyWG90OGU0dWtTbDRqemV0TkJINUtnc1BJakVmcUdQRXZiU09Kei1lQg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcWhZbDhuOHVNRlpuOUtQQ3ZGVGNHd2pfbloxSjFiM1ZBNjU3aVpyeG9udnlETnpfbUZyM1ZEeFMtOVJhM1pvYnFUb1dvdXducEVkRnBPVDExOWNZdTVpNHJMV2IyWG90OGU0dWtTbDRqemV0TkJINUtnc1BJakVmcUdQRXZiU09Kei1lQg?oc=5",
-      "source": "Canberra CityNews",
-      "category": "Disaster",
-      "publishedAt": "2026-11-28T05:28:59Z"
     }
   ],
-  "lastUpdated": "2026-12-05T03:45:19Z",
-  "updatedAt": "2026-12-05T03:45:19Z"
+  "lastUpdated": "2026-12-05T13:05:30Z",
+  "updatedAt": "2026-12-05T13:05:30Z"
 }
