@@ -240,36 +240,132 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-06T11:34:38Z",
-    "lastSuccessfulRun": "2026-12-06T11:34:38Z",
-    "lastUpdated": "2026-12-06T11:34:38Z",
-    "articlesAdded": 4,
+    "lastRun": "2026-12-06T20:05:32Z",
+    "lastSuccessfulRun": "2026-12-06T20:05:32Z",
+    "lastUpdated": "2026-12-06T20:05:32Z",
+    "articlesAdded": 10,
     "articlesUpdated": 0,
     "duplicatesRemoved": 24,
     "failedSources": [],
     "newArticleIds": [
-      "1ea46a5d4d871b3df31a",
-      "2b32732667bb7a63b3ef",
-      "0b9d071bffc4b74635ea",
-      "dcc6b721efc1bd3451f8"
+      "c9674c2fa27ad478976d",
+      "ba7f3da8c80c53df04f3",
+      "b5886551b2f12fe5ec46",
+      "bb5a6256c89413ca47dc",
+      "19557512e7cb55741590",
+      "9dd6fa4ae0bddaabd8aa",
+      "3dde1886a44d49130b37",
+      "493cddcea792dee79376",
+      "1ac6ced17187517a8a26",
+      "a4bd12dada1b33f4e163"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 5,
+    "articlesRemoved": 11,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 199,
+    "totalArticles": 198,
     "categories": {
-      "World": 146,
+      "World": 145,
       "India": 11,
-      "Technology": 11,
+      "Technology": 12,
       "Environment": 19,
-      "Disaster": 12
+      "Disaster": 11
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "c9674c2fa27ad478976d",
+      "title": "Yalakwa Chani Zambia Airport Corporation? Kenneth Kaunda International Airport in Lusaka, Zambia, was voted the Best Airport in Africa (in the International Airport category) at the World Luxury Awards. ●Recognition: Named continent winner in the Internati - Facebook",
+      "description": "Yalakwa Chani Zambia Airport Corporation? Kenneth Kaunda International Airport in Lusaka, Zambia, was voted the Best Airport in Africa (in the International Airport category) at the World Luxury Awards. ●Recognition: Named continent winner in the Internati Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQd0Vtd0NTSXBhUmxTZWxJQ1hESGFrVGd0WmM5cGtXT0p1cWtwMW9pLWVXc2l0b3NwbXpDOTBpYTJfWFNNUHZ6dmpoQWtUc2xmNURRcHEzMjgyUkFJdFpFVjZBZjlwSlM5dmpJaW1ObWpKSERUUE1uYzRiX2ZBMXFTUmxGV29aQWFCaDVnNF8xeWZQZlE0bVVIc1ZIZ3YwMUJuY2NnT2x3ZDB6WkIxamk5dlVmUG1mRHRmSTNqNTc0TjdHcUlReFVBa3BZUzR0b3J2UmxOVDFJVFlJSXpPMXRadGpiMA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQd0Vtd0NTSXBhUmxTZWxJQ1hESGFrVGd0WmM5cGtXT0p1cWtwMW9pLWVXc2l0b3NwbXpDOTBpYTJfWFNNUHZ6dmpoQWtUc2xmNURRcHEzMjgyUkFJdFpFVjZBZjlwSlM5dmpJaW1ObWpKSERUUE1uYzRiX2ZBMXFTUmxGV29aQWFCaDVnNF8xeWZQZlE0bVVIc1ZIZ3YwMUJuY2NnT2x3ZDB6WkIxamk5dlVmUG1mRHRmSTNqNTc0TjdHcUlReFVBa3BZUzR0b3J2UmxOVDFJVFlJSXpPMXRadGpiMA?oc=5",
+      "source": "Facebook",
+      "category": "World",
+      "publishedAt": "2026-12-06T18:33:31Z"
+    },
+    {
+      "id": "ba7f3da8c80c53df04f3",
+      "title": "Cam McEvoy Adds 50 Free SCM World Title to Resume; Now Holds Gold From Nearly All Major International Competition - SwimSwam",
+      "description": "Cam McEvoy Adds 50 Free SCM World Title to Resume; Now Holds Gold From Nearly All Major International Competition SwimSwam",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVE1jQ08zS1ZodTlvTEwxUzRTZURrdGR6dTl2Zi1DUkxpMUZheDNMbVlvWWNZRHpydXd2QzNyZnRZVGFlV091NV9HVjhFUWpGSDk4SklNMDFqeE51QV8yd0hUTk9JQUVGSTNLMzByQnRvU3d1SzNOdlM1VGN1eWszT1hMLU1QY3RIUjQ2S1pjRkoyWGM1eXc5TVpWaWNFbklibUowUFFzWTRXeWdFVFBOdHRLTEhLV0VoemVtelhlUDMwZlBDZVN5NEROYl8ydjg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVE1jQ08zS1ZodTlvTEwxUzRTZURrdGR6dTl2Zi1DUkxpMUZheDNMbVlvWWNZRHpydXd2QzNyZnRZVGFlV091NV9HVjhFUWpGSDk4SklNMDFqeE51QV8yd0hUTk9JQUVGSTNLMzByQnRvU3d1SzNOdlM1VGN1eWszT1hMLU1QY3RIUjQ2S1pjRkoyWGM1eXc5TVpWaWNFbklibUowUFFzWTRXeWdFVFBOdHRLTEhLV0VoemVtelhlUDMwZlBDZVN5NEROYl8ydjg?oc=5",
+      "source": "SwimSwam",
+      "category": "World",
+      "publishedAt": "2026-12-06T17:59:31Z"
+    },
+    {
+      "id": "b5886551b2f12fe5ec46",
+      "title": "International News for December 2026 - Materials Recycling World",
+      "description": "International News for December 2026 Materials Recycling World",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcE93Z2JyQVk1UFR5TzkxUmwxVWtsOEN5eDN4QWpGczNoRnZMMmF1dXliMVV4ZGtuellQRHo1ZHdNZFlLeVBqRF9OUXNwblN4YjluTnI1cHdzaEQyQ2pKeU0tOGt0Tm9FY0F4VVJmVm1HbXc5YXJFaWxQMEkzSnhlQw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcE93Z2JyQVk1UFR5TzkxUmwxVWtsOEN5eDN4QWpGczNoRnZMMmF1dXliMVV4ZGtuellQRHo1ZHdNZFlLeVBqRF9OUXNwblN4YjluTnI1cHdzaEQyQ2pKeU0tOGt0Tm9FY0F4VVJmVm1HbXc5YXJFaWxQMEkzSnhlQw?oc=5",
+      "source": "Materials Recycling World",
+      "category": "World",
+      "publishedAt": "2026-12-06T17:49:28Z"
+    },
+    {
+      "id": "bb5a6256c89413ca47dc",
+      "title": "Here Are the Results From the 2026 California International Marathon - Runner's World",
+      "description": "Here Are the Results From the 2026 California International Marathon Runner's World",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ2JCbG0tUjdaUWdUMTNkQ1JOSlpaYllZSVp1RG1wOTNVU205SVJmVndOQmVJUVA4eG10TXh3NDVIODhkbGs1LTkzelV6WGhva1RxR2pGQmFCSkxZUTBFX3VxWHZZaDJEc0lIRmVVM21ERndhT09sNkxydXFDdUUzaWMwTVZkVmxTVWNQcVEwOUZCOTdpSHdTcWowQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ2JCbG0tUjdaUWdUMTNkQ1JOSlpaYllZSVp1RG1wOTNVU205SVJmVndOQmVJUVA4eG10TXh3NDVIODhkbGs1LTkzelV6WGhva1RxR2pGQmFCSkxZUTBFX3VxWHZZaDJEc0lIRmVVM21ERndhT09sNkxydXFDdUUzaWMwTVZkVmxTVWNQcVEwOUZCOTdpSHdTcWowQQ?oc=5",
+      "source": "Runner's World",
+      "category": "World",
+      "publishedAt": "2026-12-06T17:26:00Z"
+    },
+    {
+      "id": "19557512e7cb55741590",
+      "title": "Bogota Named Best International Dining Destination at 2026 Hotel & Mantel Awards - ColombiaOne.com",
+      "description": "Bogota Named Best International Dining Destination at 2026 Hotel & Mantel Awards ColombiaOne.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ0lzRWNIMVZ1MDE4T2FQR3AyWTltbHI0MTNDQVd2VEhBUEhsMFh1M0daSFUzdnF6VUZ2bjJPLUpBZTRnbFh1UzVxNVJNV0U5MkdUMGhRdmlkQ1FYQ2JVRElDWFltcW54eXRtcE1kWjh4NEQwMkMtYkxkcFNZdXVWRXhVV1d2TjdJ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ0lzRWNIMVZ1MDE4T2FQR3AyWTltbHI0MTNDQVd2VEhBUEhsMFh1M0daSFUzdnF6VUZ2bjJPLUpBZTRnbFh1UzVxNVJNV0U5MkdUMGhRdmlkQ1FYQ2JVRElDWFltcW54eXRtcE1kWjh4NEQwMkMtYkxkcFNZdXVWRXhVV1d2TjdJ?oc=5",
+      "source": "ColombiaOne.com",
+      "category": "World",
+      "publishedAt": "2026-12-06T17:03:00Z"
+    },
+    {
+      "id": "9dd6fa4ae0bddaabd8aa",
+      "title": "School Assembly News Headlines (December 7): Top National, International News - NDTV",
+      "description": "School Assembly News Headlines (December 7): Top National, International News NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0hWZlV4WHYxdE91QlMxRVBraFZlWVFNeEFWemlzZXlQaWNWd2Vydk9xR0hyVC1jeGJINGZEUEFmcFB0YmxOTnMwTVMzZ3RKMXdxeERZT0poS09TWC16NVBpaXlkWFh5aDJ4SjBBeVEyTmZLMnpEOVBKWWRrcVRYT1kxeWhsYWFZb0NzRmVWb2YtVmxWalJOdElTeGJkQTFuc0dhQ3ZjRlZFdEI2MXR4ejI2b9IBuwFBVV95cUxNTTBSZG1lZ3E0OEV2TEM2LXFMUVdEcnIzX2h4YThyWU5oTWJoLVpEcWxMRWxNSHY2a2lqNnMwZEpaTkEza2RhM0ZrRmItV0hNbEdQOThhZzR0RzNnUWhnUmJ3S0xKbmxUZGRjbFFranR4RGR6eTRUcW1ITWpZN0ZRd1NVQ3F6NUlYOC1nY21LdTQydjRxSjhWRE5rNjZLdXlQSkxWVERLcGJTX3ZqeFFEdWlVUGlja1VUY25r?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0hWZlV4WHYxdE91QlMxRVBraFZlWVFNeEFWemlzZXlQaWNWd2Vydk9xR0hyVC1jeGJINGZEUEFmcFB0YmxOTnMwTVMzZ3RKMXdxeERZT0poS09TWC16NVBpaXlkWFh5aDJ4SjBBeVEyTmZLMnpEOVBKWWRrcVRYT1kxeWhsYWFZb0NzRmVWb2YtVmxWalJOdElTeGJkQTFuc0dhQ3ZjRlZFdEI2MXR4ejI2b9IBuwFBVV95cUxNTTBSZG1lZ3E0OEV2TEM2LXFMUVdEcnIzX2h4YThyWU5oTWJoLVpEcWxMRWxNSHY2a2lqNnMwZEpaTkEza2RhM0ZrRmItV0hNbEdQOThhZzR0RzNnUWhnUmJ3S0xKbmxUZGRjbFFranR4RGR6eTRUcW1ITWpZN0ZRd1NVQ3F6NUlYOC1nY21LdTQydjRxSjhWRE5rNjZLdXlQSkxWVERLcGJTX3ZqeFFEdWlVUGlja1VUY25r?oc=5",
+      "source": "NDTV",
+      "category": "World",
+      "publishedAt": "2026-12-06T14:16:01Z"
+    },
+    {
+      "id": "3dde1886a44d49130b37",
+      "title": "Women | Italy qualify for the 2027 World Cup: How the Bianconere fared on international duty - Juventus.com",
+      "description": "Women | Italy qualify for the 2027 World Cup: How the Bianconere fared on international duty Juventus.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMkREbWY1YzZfU204NktKdmVpRnNGRUZtZ0MyUFF1d1BSUkVWM1ppdXZsX1p2dEJnRmJvWGVBTjBORVMydWZQcTJJTXR6TkVsdnV6THQtZlVHVXRMaEk3aWJsU3pwcXcxbHFWalpfTDlNRjg1UFJBZmZka01jRko5cHRlOGdnbUpDdzFWdy10T0lZM2JzQTJnVkdHLUdxVnh4Ry1xTlA2Sm5yZ2ZVZGlFZk40cTRNa0lESXhIbkx3Q1A5Q1BHSUFFenBhUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMkREbWY1YzZfU204NktKdmVpRnNGRUZtZ0MyUFF1d1BSUkVWM1ppdXZsX1p2dEJnRmJvWGVBTjBORVMydWZQcTJJTXR6TkVsdnV6THQtZlVHVXRMaEk3aWJsU3pwcXcxbHFWalpfTDlNRjg1UFJBZmZka01jRko5cHRlOGdnbUpDdzFWdy10T0lZM2JzQTJnVkdHLUdxVnh4Ry1xTlA2Sm5yZ2ZVZGlFZk40cTRNa0lESXhIbkx3Q1A5Q1BHSUFFenBhUQ?oc=5",
+      "source": "Juventus.com",
+      "category": "World",
+      "publishedAt": "2026-12-06T12:55:36Z"
+    },
+    {
+      "id": "493cddcea792dee79376",
+      "title": "Vietnamese bodybuilder Pham Van Mach crowned world champion at 50 - VnExpress International",
+      "description": "Vietnamese bodybuilder Pham Van Mach crowned world champion at 50 VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbkd5aWdkd0N5UGpsRzV4MlYwTTBybV9kV1RMY3RUaGd4QXhQVHNIZGVCV1hkbDFBMGl5aURzQWlPay1hYmM3MDFFT2ZocTZ5VFk4UmVYVTZTNllVTjhpa195Q05ESHRzM1B5OHRzTUdsdE1CbVpLZG5CdnBxcFp2eEtBUHJHUEFyazlHQzBTSDdjNDhaeGdwdGZsSHhYQzVsajlodWlRaTF5V3NGSnUwcUxBVEQ3YkV0bWY2RDk2SFRPZTNLWlE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbkd5aWdkd0N5UGpsRzV4MlYwTTBybV9kV1RMY3RUaGd4QXhQVHNIZGVCV1hkbDFBMGl5aURzQWlPay1hYmM3MDFFT2ZocTZ5VFk4UmVYVTZTNllVTjhpa195Q05ESHRzM1B5OHRzTUdsdE1CbVpLZG5CdnBxcFp2eEtBUHJHUEFyazlHQzBTSDdjNDhaeGdwdGZsSHhYQzVsajlodWlRaTF5V3NGSnUwcUxBVEQ3YkV0bWY2RDk2SFRPZTNLWlE?oc=5",
+      "source": "VnExpress International",
+      "category": "World",
+      "publishedAt": "2026-12-06T12:43:36Z"
+    },
+    {
+      "id": "1ac6ced17187517a8a26",
+      "title": "UNESCO’s activity “Asia Pacific Regional Capacity Building on Management for World Heritage Sites – From Theory to Practice” was held in Macao gathering international experts and participants to explore new practices in cultural heritage conservation - 澳門特別行政區政府入口網站",
+      "description": "UNESCO’s activity “Asia Pacific Regional Capacity Building on Management for World Heritage Sites – From Theory to Practice” was held in Macao gathering international experts and participants to explore new practices in cultural heritage conservation 澳門特別行政區政府入口網站",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1mdVJuenFjLXBOYmlQNVBHN1kyQkJCYjdJX2gzdEJ3NjNFSEZCalFvZjRQdEd6S0NCX2dpbDdvb2pjVWNxa0FKbHBn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1mdVJuenFjLXBOYmlQNVBHN1kyQkJCYjdJX2gzdEJ3NjNFSEZCalFvZjRQdEd6S0NCX2dpbDdvb2pjVWNxa0FKbHBn?oc=5",
+      "source": "澳門特別行政區政府入口網站",
+      "category": "World",
+      "publishedAt": "2026-12-06T11:20:00Z"
+    },
     {
       "id": "1ea46a5d4d871b3df31a",
       "title": "Du Plessis: Jansen has put value on international cricket and ODI World Cup - Cricinfo",
@@ -661,6 +757,16 @@
       "publishedAt": "2026-12-04T07:23:51Z"
     },
     {
+      "id": "dcc6b721efc1bd3451f8",
+      "title": "Ocean, seas and coasts - UNEP - UN Environment Programme",
+      "description": "Ocean, seas and coasts UNEP - UN Environment Programme",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rRlp2eHoyd3hCUlppUHBpRURZUU5ENEVzM3lzeUtUM055cmlaWXU5NFRjdDNSTkZhZHcxS2lGWWFyMUtSNUJPQ0lTdkRSeWt6U25vRV92SUk1VkZwOGx4UTJWR0NvaWc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rRlp2eHoyd3hCUlppUHBpRURZUU5ENEVzM3lzeUtUM055cmlaWXU5NFRjdDNSTkZhZHcxS2lGWWFyMUtSNUJPQ0lTdkRSeWt6U25vRV92SUk1VkZwOGx4UTJWR0NvaWc?oc=5",
+      "source": "UNEP - UN Environment Programme",
+      "category": "Environment",
+      "publishedAt": "2026-12-04T06:03:16Z"
+    },
+    {
       "id": "1ec780a78bbe16670a4d",
       "title": "World Vision International Nepal: Social Accountability - Capacity Statement | 2026 - ReliefWeb",
       "description": "World Vision International Nepal: Social Accountability - Capacity Statement | 2026 ReliefWeb",
@@ -931,16 +1037,6 @@
       "publishedAt": "2026-12-03T13:08:31Z"
     },
     {
-      "id": "dcc6b721efc1bd3451f8",
-      "title": "Ocean, seas and coasts - UNEP - UN Environment Programme",
-      "description": "Ocean, seas and coasts UNEP - UN Environment Programme",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rRlp2eHoyd3hCUlppUHBpRURZUU5ENEVzM3lzeUtUM055cmlaWXU5NFRjdDNSTkZhZHcxS2lGWWFyMUtSNUJPQ0lTdkRSeWt6U25vRV92SUk1VkZwOGx4UTJWR0NvaWc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rRlp2eHoyd3hCUlppUHBpRURZUU5ENEVzM3lzeUtUM055cmlaWXU5NFRjdDNSTkZhZHcxS2lGWWFyMUtSNUJPQ0lTdkRSeWt6U25vRV92SUk1VkZwOGx4UTJWR0NvaWc?oc=5",
-      "source": "UNEP - UN Environment Programme",
-      "category": "Environment",
-      "publishedAt": "2026-12-03T13:08:31Z"
-    },
-    {
       "id": "36a611d48e64263e4226",
       "title": "NHL, Fisher Investments agree to international partnership - NHL.com",
       "description": "NHL, Fisher Investments agree to international partnership NHL.com",
@@ -1109,6 +1205,16 @@
       "source": "Olive Oil Times",
       "category": "World",
       "publishedAt": "2026-12-02T14:08:54Z"
+    },
+    {
+      "id": "a4bd12dada1b33f4e163",
+      "title": "Mvera smart city project under forensic audit - Nation Online",
+      "description": "Mvera smart city project under forensic audit Nation Online",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UcjhFMks4Y1k2Q21TVU5Vb0xFYTh4azVobkF4cmtpNjEyNlMtZE0wYmlaY0hnQ1hDbmgtQWRzQ0NKZjAyaF84R0lTY1FGQjAzMmN3bjBDREhaY005Tm9TZEJnanladFF1bHA4VFo0X29CcGFJOEE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UcjhFMks4Y1k2Q21TVU5Vb0xFYTh4azVobkF4cmtpNjEyNlMtZE0wYmlaY0hnQ1hDbmgtQWRzQ0NKZjAyaF84R0lTY1FGQjAzMmN3bjBDREhaY005Tm9TZEJnanladFF1bHA4VFo0X29CcGFJOEE?oc=5",
+      "source": "Nation Online",
+      "category": "Technology",
+      "publishedAt": "2026-12-02T13:35:06Z"
     },
     {
       "id": "2f3fedb543448d90b75b",
@@ -2149,118 +2255,8 @@
       "source": "Reuters",
       "category": "World",
       "publishedAt": "2026-11-29T20:24:00Z"
-    },
-    {
-      "id": "1505e67c628e7364bfdb",
-      "title": "Evacuation warnings issued for L.A. County burn areas ahead of significant storm - KTLA",
-      "description": "Evacuation warnings issued for L.A. County burn areas ahead of significant storm KTLA",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRDljUDhXMzQwRUZudWpjQ2ZVaGNrTVpXdUNJdlFTREpOb2tnalEydUl2N0x6S0FsUExlcWs5M1RYeTMwYmhsOWhpN0l4ZFVGVThJRGRRbVREMk9WNnJ2OGR1OE42UFlPZVJObUVVRGo3ZVJRV05iekxSc3lwVlFVYUhpb1FnLVJpcjJ0RmNFVFZ4aHVBZkN1LXRZUUJQYU01MzRMa04yOHU5ZFpxRWFVTHFMc9IBuAFBVV95cUxPbm5KeGZhRkEycHB3aEdiQk52WVNDcWc0a1lHT0tQSVlWZzZhVzNxNkNINlFlc0R0NVpUWGhYZDJweS11X1h5RFVTZ2lOZVJmNW8yWnNKZFhxUThMNDJFU2tMVGNOSGxJQktLQUlkWEJOdWUteFhGNk5vZjdsb0VKN2Zrdk04QUpkUW81Mi1oVGxRT2swMS1nUm5RXzh5emZETGtjeDh5bHBydnhpWGFpOXVMaEVnV2tF?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRDljUDhXMzQwRUZudWpjQ2ZVaGNrTVpXdUNJdlFTREpOb2tnalEydUl2N0x6S0FsUExlcWs5M1RYeTMwYmhsOWhpN0l4ZFVGVThJRGRRbVREMk9WNnJ2OGR1OE42UFlPZVJObUVVRGo3ZVJRV05iekxSc3lwVlFVYUhpb1FnLVJpcjJ0RmNFVFZ4aHVBZkN1LXRZUUJQYU01MzRMa04yOHU5ZFpxRWFVTHFMc9IBuAFBVV95cUxPbm5KeGZhRkEycHB3aEdiQk52WVNDcWc0a1lHT0tQSVlWZzZhVzNxNkNINlFlc0R0NVpUWGhYZDJweS11X1h5RFVTZ2lOZVJmNW8yWnNKZFhxUThMNDJFU2tMVGNOSGxJQktLQUlkWEJOdWUteFhGNk5vZjdsb0VKN2Zrdk04QUpkUW81Mi1oVGxRT2swMS1nUm5RXzh5emZETGtjeDh5bHBydnhpWGFpOXVMaEVnV2tF?oc=5",
-      "source": "KTLA",
-      "category": "Disaster",
-      "publishedAt": "2026-11-29T19:14:58Z"
-    },
-    {
-      "id": "fd33ae044213087a86f3",
-      "title": "On International Day of Solidarity with Palestine the international community cannot allow the world to turn a blind eye – Ó Laoghaire - sinnfein.ie",
-      "description": "On International Day of Solidarity with Palestine the international community cannot allow the world to turn a blind eye – Ó Laoghaire sinnfein.ie",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWldDVlByRFJrRXZjYkhZWlB6NG9xcERILVMzQkIyMTdfSndHWDM3a3JRZXhFNllKbTdCUTlnemNZdTJVZFM1Z2V0dVJPTERVQUNjUzV1ekUwSUM0MmsxV0VYcjNlVzNKOHlJRlNvVTY0NjhGRWliOEdYYnZnWWpUUXJoM0swdHg3R1FhZnpBRTVwb2Y2bkNGT0VMWndYV3FJYUlmSFNCTjRiNW5lYWhvYXZoVnp0cklqZm02aU5wY0oxUkFIS19tRUhMUWt3d0tmN3h0bFZXMjMtem9xUHE1eFdISi1ldmw4MkZTQklCbw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWldDVlByRFJrRXZjYkhZWlB6NG9xcERILVMzQkIyMTdfSndHWDM3a3JRZXhFNllKbTdCUTlnemNZdTJVZFM1Z2V0dVJPTERVQUNjUzV1ekUwSUM0MmsxV0VYcjNlVzNKOHlJRlNvVTY0NjhGRWliOEdYYnZnWWpUUXJoM0swdHg3R1FhZnpBRTVwb2Y2bkNGT0VMWndYV3FJYUlmSFNCTjRiNW5lYWhvYXZoVnp0cklqZm02aU5wY0oxUkFIS19tRUhMUWt3d0tmN3h0bFZXMjMtem9xUHE1eFdISi1ldmw4MkZTQklCbw?oc=5",
-      "source": "sinnfein.ie",
-      "category": "World",
-      "publishedAt": "2026-11-29T18:35:56Z"
-    },
-    {
-      "id": "8e9ded52494dfbe06a01",
-      "title": "Ex-Philippine President Duterte's trial opens at International Criminal Court over drug crackdown - News4JAX",
-      "description": "Ex-Philippine President Duterte's trial opens at International Criminal Court over drug crackdown News4JAX",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOalhYUmVFQlhRVE0yWVdWVG5XZUZ0MEZudUIyYl84dFlyUWRySmItZHhkdmZCbUZUd3hPMWNLS3dwdm5mVDJrVGpsRUc4NTJKQjVZODJQNU56THhDN2RtWHlOb3lTSGx6TmVsRDR6cEExMEw3ZjQydUZZRTRoa1hkd1RZbjBLXzFmek45eUVTMXpNT2hzM1Bvc25RdTluRC1sQmY4S0NYMk40NWFGeFdVNUtaN2VrQWhBU0ZqakFZelJJY0dDTGtiQWEzR2o3MHQtWTVfa25TUDBjSXR6?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOalhYUmVFQlhRVE0yWVdWVG5XZUZ0MEZudUIyYl84dFlyUWRySmItZHhkdmZCbUZUd3hPMWNLS3dwdm5mVDJrVGpsRUc4NTJKQjVZODJQNU56THhDN2RtWHlOb3lTSGx6TmVsRDR6cEExMEw3ZjQydUZZRTRoa1hkd1RZbjBLXzFmek45eUVTMXpNT2hzM1Bvc25RdTluRC1sQmY4S0NYMk40NWFGeFdVNUtaN2VrQWhBU0ZqakFZelJJY0dDTGtiQWEzR2o3MHQtWTVfa25TUDBjSXR6?oc=5",
-      "source": "News4JAX",
-      "category": "World",
-      "publishedAt": "2026-11-29T18:19:03Z"
-    },
-    {
-      "id": "6c06e5eaa9871b632e7e",
-      "title": "Ex-Philippine President Duterte's Trial Opens at International Criminal Court Over Drug Crackdown - U.S. News & World Report",
-      "description": "Ex-Philippine President Duterte's Trial Opens at International Criminal Court Over Drug Crackdown U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORGlsRm5hbUd3ckxYbklHTGl5U0xXNFo3OHc2T2VEVnVkLXY1WnZCdEZVaks3aHQzLVg1dFNRbUkxdFh1LXhpdi1XbTU3ZVFYM3ptVWgwRGNaTWlCUEdRRUswUU94SndTVGxzZ0ZiR2ZyMzM0NzZpcFhHYkxnQ21kalZJZUk5a0VsdjhNWlBMcVNkN181VElvRS1lZW5GellQbTF6dTBZT056cERnOE91dHdJTExfTy1lODBKa1cxVGFuWTdEX3dQZ0F5ZWNSMVVKMFlSSld3VUxISkJhMjdnbkpGbEM?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORGlsRm5hbUd3ckxYbklHTGl5U0xXNFo3OHc2T2VEVnVkLXY1WnZCdEZVaks3aHQzLVg1dFNRbUkxdFh1LXhpdi1XbTU3ZVFYM3ptVWgwRGNaTWlCUEdRRUswUU94SndTVGxzZ0ZiR2ZyMzM0NzZpcFhHYkxnQ21kalZJZUk5a0VsdjhNWlBMcVNkN181VElvRS1lZW5GellQbTF6dTBZT056cERnOE91dHdJTExfTy1lODBKa1cxVGFuWTdEX3dQZ0F5ZWNSMVVKMFlSSld3VUxISkJhMjdnbkpGbEM?oc=5",
-      "source": "U.S. News & World Report",
-      "category": "World",
-      "publishedAt": "2026-11-29T18:19:00Z"
-    },
-    {
-      "id": "edde1c4cf50e9dc43073",
-      "title": "Swiss voters back easing arms export restrictions, testing country's neutrality tradition - International - World - Ahram Online",
-      "description": "Swiss voters back easing arms export restrictions, testing country's neutrality tradition - International - World Ahram Online",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUkRpNEVxUGxNYU1HbEl4bWduMnpFSGM1TE1qMDFqY09vMnpoaDI4M283NThTTDZEWUl2dUhlN0ttbGVDM3ZpaE5oSUJBVUQ3b0JoM28yREkzSnpOOTdjYXBXUmNIRkRzblNpMXQtWlU4RXV1ZUw4RHZYZ0FhVnRsOUp6V3ZSMVl3bzJheUR1TkVFbmh1UTMyRU9BTEoxZ0RyQ2FTVFE4VWpTb1hXNDlTRTBR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUkRpNEVxUGxNYU1HbEl4bWduMnpFSGM1TE1qMDFqY09vMnpoaDI4M283NThTTDZEWUl2dUhlN0ttbGVDM3ZpaE5oSUJBVUQ3b0JoM28yREkzSnpOOTdjYXBXUmNIRkRzblNpMXQtWlU4RXV1ZUw4RHZYZ0FhVnRsOUp6V3ZSMVl3bzJheUR1TkVFbmh1UTMyRU9BTEoxZ0RyQ2FTVFE4VWpTb1hXNDlTRTBR?oc=5",
-      "source": "Ahram Online",
-      "category": "World",
-      "publishedAt": "2026-11-29T15:13:58Z"
-    },
-    {
-      "id": "bff283980fb579c7a29f",
-      "title": "Zunyi Hosts 2026 \"China's Development: An Opportunity for a Colorful World\" International Exchange Week - PR Newswire",
-      "description": "Zunyi Hosts 2026 \"China's Development: An Opportunity for a Colorful World\" International Exchange Week PR Newswire",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU1FFay1FNW1vOE9kMjM1TlZwRnRlNHlRSklLWDlTSG4weWtXOUpDYkRBT3diQkZiYnExQ2tGSnlmc2pNdEVCNXZiQzJJM2puSEJaTWVvbS1QTkVlWnZyX3FpVnhzZ1dpS0FrT1J2SmwxMXM0NW05aGg0WjlRQ3V5YmNZR3o1YXFiZFowa2V0anFqMlVuVTNvU3ZiTWh5WlloclduOFc1eWxNTXE2ZzF0TDBPcnVXU21pZ24xbVU5elM1WHVqeVZib29NVERuRkpIeUw3OUZPbEhHTUlQRlRZYnNuRUNQV2xQUVNZ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU1FFay1FNW1vOE9kMjM1TlZwRnRlNHlRSklLWDlTSG4weWtXOUpDYkRBT3diQkZiYnExQ2tGSnlmc2pNdEVCNXZiQzJJM2puSEJaTWVvbS1QTkVlWnZyX3FpVnhzZ1dpS0FrT1J2SmwxMXM0NW05aGg0WjlRQ3V5YmNZR3o1YXFiZFowa2V0anFqMlVuVTNvU3ZiTWh5WlloclduOFc1eWxNTXE2ZzF0TDBPcnVXU21pZ24xbVU5elM1WHVqeVZib29NVERuRkpIeUw3OUZPbEhHTUlQRlRZYnNuRUNQV2xQUVNZ?oc=5",
-      "source": "PR Newswire",
-      "category": "World",
-      "publishedAt": "2026-11-29T14:45:00Z"
-    },
-    {
-      "id": "97ee8f0b3c4358a7e07a",
-      "title": "The United Nations Environment Programme in Nairobi, Kenya - E-International Relations",
-      "description": "The United Nations Environment Programme in Nairobi, Kenya E-International Relations",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4SUFHbWUzeHVfcXNyeWRRSDU4NmttOW9ZZk94dEhaaWgxUVBUMkdJN0EzbGZ2V0Z3VXZhUld1Sjl5UU9lTk1TT08zRWFrOVdrT2RQempiMF9sVlZzNjdoY2VPeVNSbW5hQmQxb2VOa0w?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4SUFHbWUzeHVfcXNyeWRRSDU4NmttOW9ZZk94dEhaaWgxUVBUMkdJN0EzbGZ2V0Z3VXZhUld1Sjl5UU9lTk1TT08zRWFrOVdrT2RQempiMF9sVlZzNjdoY2VPeVNSbW5hQmQxb2VOa0w?oc=5",
-      "source": "E-International Relations",
-      "category": "World",
-      "publishedAt": "2026-11-29T14:42:28Z"
-    },
-    {
-      "id": "8b8e944e68629368dfaf",
-      "title": "'Disappointed' Meghan Markle won't return to Britain after Christmas in California - The News International",
-      "description": "'Disappointed' Meghan Markle won't return to Britain after Christmas in California The News International",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVM5RzFST2M1N3VvQjdpQXVNcldYekQ1aFROVWpwcU1VOEZDaERMR3RMT3J2a3VwcW9WaUFWWWpNeTJUNFo1R1lLMEQxbE9WLXZHZDFUcFJnNDFCUDA2RU9oZzZxTWg2Z3lBWVMzcUF0VkF5VDJmdHVTRktyT0E3Mm93T0ZqWHZYaXV3YTlDS1p2azh3VmI4VlJrTlBibk9WS01mYXRKaWE5QmpBajFDQlIwR2FPSkxHZ0twcXVR0gG6AUFVX3lxTE1JVDEtUUlWcFN2bHRISUluREFtdl9ZN01OSFpYYXVYTXcxWEZWMWM3dEFkYkE4X0NQUENFWWpfaVA5ckYzaGwtOFRSenU5UnBYVm45NTVRNzRDa3loc0tsaEhDd3pSekNYYWxndFVGMUZuMDdGeUhLdEF6cm5TMlhYSW56MDMyeHZjc0xYUWNHOFl1S3Azd0s5LVBuMUFLT09qTVAzbEpVZTNJeno4V21DeFBKSHl4Z0I2dw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVM5RzFST2M1N3VvQjdpQXVNcldYekQ1aFROVWpwcU1VOEZDaERMR3RMT3J2a3VwcW9WaUFWWWpNeTJUNFo1R1lLMEQxbE9WLXZHZDFUcFJnNDFCUDA2RU9oZzZxTWg2Z3lBWVMzcUF0VkF5VDJmdHVTRktyT0E3Mm93T0ZqWHZYaXV3YTlDS1p2azh3VmI4VlJrTlBibk9WS01mYXRKaWE5QmpBajFDQlIwR2FPSkxHZ0twcXVR0gG6AUFVX3lxTE1JVDEtUUlWcFN2bHRISUluREFtdl9ZN01OSFpYYXVYTXcxWEZWMWM3dEFkYkE4X0NQUENFWWpfaVA5ckYzaGwtOFRSenU5UnBYVm45NTVRNzRDa3loc0tsaEhDd3pSekNYYWxndFVGMUZuMDdGeUhLdEF6cm5TMlhYSW56MDMyeHZjc0xYUWNHOFl1S3Azd0s5LVBuMUFLT09qTVAzbEpVZTNJeno4V21DeFBKSHl4Z0I2dw?oc=5",
-      "source": "The News International",
-      "category": "World",
-      "publishedAt": "2026-11-29T13:22:00Z"
-    },
-    {
-      "id": "61d828a882374685eea0",
-      "title": "Zunyi Hosts 2026 “China’s Development: An Opportunity for a Colorful World” International Exchange Week - News-Press NOW",
-      "description": "Zunyi Hosts 2026 “China’s Development: An Opportunity for a Colorful World” International Exchange Week News-Press NOW",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOUVlXNUloVWlmT1BaRnhFOE5zeVlpbHNQc0JXSDAtakc2ZmZ2VTRSOHF5V1JDd3RPYXFQMnpSX1paSklvZEoyMWdUU1JaN2VEMk9qYzU2blBWNHk5Rk51S2xKT0syTWs1NG16OVlwVzNIOF9BRmRHWWotbXN4cmVubzNJN25sSGFkV0otOFN0Vm5NMnJMMjU5cmlvc0FwdlUtelI4bnRON3dJekxOaWJsNGFyelMwZXVzX1lmMnpHNDRjbzNQZUVicVJNS1AyZ3FrYTVxYk9DX3ZvNFNzMXhvZTM1ZDNZbnZoQVM4Y3JFb2h2Y2F5b2c2a19OdnpmN3ZHRHpFdkJQQmlGNUFOWk4zeEVmN1M4Qko2Tjl1ckZ5eDRNLTg3dmkwUEozVm54RVZo?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOUVlXNUloVWlmT1BaRnhFOE5zeVlpbHNQc0JXSDAtakc2ZmZ2VTRSOHF5V1JDd3RPYXFQMnpSX1paSklvZEoyMWdUU1JaN2VEMk9qYzU2blBWNHk5Rk51S2xKT0syTWs1NG16OVlwVzNIOF9BRmRHWWotbXN4cmVubzNJN25sSGFkV0otOFN0Vm5NMnJMMjU5cmlvc0FwdlUtelI4bnRON3dJekxOaWJsNGFyelMwZXVzX1lmMnpHNDRjbzNQZUVicVJNS1AyZ3FrYTVxYk9DX3ZvNFNzMXhvZTM1ZDNZbnZoQVM4Y3JFb2h2Y2F5b2c2a19OdnpmN3ZHRHpFdkJQQmlGNUFOWk4zeEVmN1M4Qko2Tjl1ckZ5eDRNLTg3dmkwUEozVm54RVZo?oc=5",
-      "source": "News-Press NOW",
-      "category": "World",
-      "publishedAt": "2026-11-29T12:45:10Z"
-    },
-    {
-      "id": "cd402dcbdab355645536",
-      "title": "Zunyi Hosts 2026 “China’s Development: An Opportunity for a Colorful World” International Exchange Week - Business Wire",
-      "description": "Zunyi Hosts 2026 “China’s Development: An Opportunity for a Colorful World” International Exchange Week Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTWg3NnNuczNfNS1CREQ5YmtqWXBiSUR1Y0lvbXo5Y1JONDktamRQeEtxZXpqSEIyZXAzcF9VV2daNUlodVdLeTZOb1hNRzhGUmNCUGZfQTRMeVdtaHBLT3dxNnZaVmhZX3htNG9xNFUwOVFTTjZmZ0RwRVV1Zm05elRFTlM1TXhiZTFtVGR0RzVhQ1hmWFg2VUtBTFZaYjY1bUwxNzNrVi1ycHlLVlY0Q1IzTXNOZkZVZGlpTmRGZkhaVFlBSHhOZ3RBaXViTGF4ak03dmJUeFJKQ3FIWUthNjM0N2k4YzJmclhKVA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTWg3NnNuczNfNS1CREQ5YmtqWXBiSUR1Y0lvbXo5Y1JONDktamRQeEtxZXpqSEIyZXAzcF9VV2daNUlodVdLeTZOb1hNRzhGUmNCUGZfQTRMeVdtaHBLT3dxNnZaVmhZX3htNG9xNFUwOVFTTjZmZ0RwRVV1Zm05elRFTlM1TXhiZTFtVGR0RzVhQ1hmWFg2VUtBTFZaYjY1bUwxNzNrVi1ycHlLVlY0Q1IzTXNOZkZVZGlpTmRGZkhaVFlBSHhOZ3RBaXViTGF4ak03dmJUeFJKQ3FIWUthNjM0N2k4YzJmclhKVA?oc=5",
-      "source": "Business Wire",
-      "category": "World",
-      "publishedAt": "2026-11-29T12:43:00Z"
-    },
-    {
-      "id": "551ab710708d3c4fe487",
-      "title": "School assembly news headlines for November 30, 2026: Top India, International, Sports and Business news - Education Times",
-      "description": "School assembly news headlines for November 30, 2026: Top India, International, Sports and Business news Education Times",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRVdMakpvX1MwR0VralNrZW5WdXMwejh3b1ZsRE9nWllXcXZNa3FiWlBLSTVpUm14Uk1DcVEtUWVqcVdmR3VweUpTMk82amVOUDZCdE1nOTJXazVQM2dZQnlFZ1JINkVaSXl4MDNkN1F3dFFqMS1uY2F3YjI0YmJGUjZ5SG5HMWpOUmI5S1Y3bGN0NWV6X0RuVTBsdV9LRE1WWmVHckxsTjhfZmJ1LWVFZ3ZaNjdNbndCR1AyYXExTnNKeElMWE10NktWdDExQkwxTDk3VThMd044MVVTd1NuWjluY3Nsczg0NUp5NEEtZ044R0tz?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRVdMakpvX1MwR0VralNrZW5WdXMwejh3b1ZsRE9nWllXcXZNa3FiWlBLSTVpUm14Uk1DcVEtUWVqcVdmR3VweUpTMk82amVOUDZCdE1nOTJXazVQM2dZQnlFZ1JINkVaSXl4MDNkN1F3dFFqMS1uY2F3YjI0YmJGUjZ5SG5HMWpOUmI5S1Y3bGN0NWV6X0RuVTBsdV9LRE1WWmVHckxsTjhfZmJ1LWVFZ3ZaNjdNbndCR1AyYXExTnNKeElMWE10NktWdDExQkwxTDk3VThMd044MVVTd1NuWjluY3Nsczg0NUp5NEEtZ044R0tz?oc=5",
-      "source": "Education Times",
-      "category": "World",
-      "publishedAt": "2026-11-29T11:41:00Z"
     }
   ],
-  "lastUpdated": "2026-12-06T11:34:38Z",
-  "updatedAt": "2026-12-06T11:34:38Z"
+  "lastUpdated": "2026-12-06T20:05:32Z",
+  "updatedAt": "2026-12-06T20:05:32Z"
 }
