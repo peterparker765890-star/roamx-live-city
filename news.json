@@ -240,44 +240,53 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-05T21:25:41Z",
-    "lastSuccessfulRun": "2026-12-05T21:25:41Z",
-    "lastUpdated": "2026-12-05T21:25:41Z",
-    "articlesAdded": 12,
+    "lastRun": "2026-12-06T02:38:09Z",
+    "lastSuccessfulRun": "2026-12-06T02:38:09Z",
+    "lastUpdated": "2026-12-06T02:38:09Z",
+    "articlesAdded": 1,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 21,
+    "duplicatesRemoved": 31,
     "failedSources": [],
     "newArticleIds": [
-      "8dc393eeecaafea6ec02",
-      "95c959c9e2e1901b9009",
-      "7fa382eec9729976de03",
-      "2e0056a9e8ec395115be",
-      "172d90c760cc83d21d7c",
-      "650c9249ca6ea3c54215",
-      "515d445fd92f58170bf9",
-      "922449b012fa84a3d757",
-      "8253b7a25273a7f69668",
-      "cf007b418b8dea73f122",
-      "8fa09883833b415d70ce",
-      "6114b83337f7c2980957"
+      "3edf3624114edf73cba8"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 11,
+    "articlesRemoved": 8,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 207,
+    "totalArticles": 200,
     "categories": {
-      "World": 154,
+      "World": 148,
       "India": 11,
       "Technology": 11,
       "Environment": 18,
-      "Disaster": 13
+      "Disaster": 12
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "3edf3624114edf73cba8",
+      "title": "Ottawa announces $900K for international sporting events, including World Juniors in Alberta - WestCentralOnline",
+      "description": "Ottawa announces $900K for international sporting events, including World Juniors in Alberta WestCentralOnline",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObGc0SjNUVGM5dDVqTVdKYzQtbjVrcmJLTnVvZmRseUdNeUdQUXMxMXVsSG9OMExfNkFPdE1QRjkwNkZwR2YwUW95ZERPeGlDQTZIVTBDa1FQbzBvd3NOOFNMa3JobGF6ampuc3dPMWpQU3lYZW41ZVVrbEp1aFFmV2lLUkVfRl9LUVB2RlotLS1iakc3cmFKYndwMHYwSzNXVUtTdUlQTW9NSDQtUUp6dnJpMWluYTN4ZWppdVJiUHNXMU9kTHJHS1M3dFduUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObGc0SjNUVGM5dDVqTVdKYzQtbjVrcmJLTnVvZmRseUdNeUdQUXMxMXVsSG9OMExfNkFPdE1QRjkwNkZwR2YwUW95ZERPeGlDQTZIVTBDa1FQbzBvd3NOOFNMa3JobGF6ampuc3dPMWpQU3lYZW41ZVVrbEp1aFFmV2lLUkVfRl9LUVB2RlotLS1iakc3cmFKYndwMHYwSzNXVUtTdUlQTW9NSDQtUUp6dnJpMWluYTN4ZWppdVJiUHNXMU9kTHJHS1M3dFduUQ?oc=5",
+      "source": "WestCentralOnline",
+      "category": "World",
+      "publishedAt": "2026-12-05T22:01:45Z"
+    },
+    {
+      "id": "8253b7a25273a7f69668",
+      "title": "Bazar International welcomes the world to Luxembourg this weekend - Luxembourg Times",
+      "description": "Bazar International welcomes the world to Luxembourg this weekend Luxembourg Times",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMDQ3eGU3TWpldFNDZVBoVzRZMzVWcWhnZ0JIUXRfWGJhdlY4NGJYRkoxZHVrY0QyT0RGTnJQMWdUY1dzekxRenZzbWRZZUh2X0RoMkdUNDNoZDdWVXhVUDBnODVaNzl0SHAyekRJb3R0bW1IdjlXNkVFNlVpQWxtbnJOU2NhQzMxSENyT2kxOFktRXlrMHlUbzAybms5M2twbHdZY3gzTUJBSlY3REJrWFdpdV9nZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMDQ3eGU3TWpldFNDZVBoVzRZMzVWcWhnZ0JIUXRfWGJhdlY4NGJYRkoxZHVrY0QyT0RGTnJQMWdUY1dzekxRenZzbWRZZUh2X0RoMkdUNDNoZDdWVXhVUDBnODVaNzl0SHAyekRJb3R0bW1IdjlXNkVFNlVpQWxtbnJOU2NhQzMxSENyT2kxOFktRXlrMHlUbzAybms5M2twbHdZY3gzTUJBSlY3REJrWFdpdV9nZw?oc=5",
+      "source": "Luxembourg Times",
+      "category": "World",
+      "publishedAt": "2026-12-05T22:00:00Z"
+    },
     {
       "id": "8dc393eeecaafea6ec02",
       "title": "Yannis Economides & Vasilis Bisbikis On Confronting The Crisis Of The Western World In Their Greek Oscar Entry ‘Broken Vein’ – Contenders International - Yahoo News UK",
@@ -357,16 +366,6 @@
       "source": "Hindustan Times",
       "category": "India",
       "publishedAt": "2026-12-05T14:17:19Z"
-    },
-    {
-      "id": "8253b7a25273a7f69668",
-      "title": "Bazar International welcomes the world to Luxembourg this weekend - Luxembourg Times",
-      "description": "Bazar International welcomes the world to Luxembourg this weekend Luxembourg Times",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMDQ3eGU3TWpldFNDZVBoVzRZMzVWcWhnZ0JIUXRfWGJhdlY4NGJYRkoxZHVrY0QyT0RGTnJQMWdUY1dzekxRenZzbWRZZUh2X0RoMkdUNDNoZDdWVXhVUDBnODVaNzl0SHAyekRJb3R0bW1IdjlXNkVFNlVpQWxtbnJOU2NhQzMxSENyT2kxOFktRXlrMHlUbzAybms5M2twbHdZY3gzTUJBSlY3REJrWFdpdV9nZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMDQ3eGU3TWpldFNDZVBoVzRZMzVWcWhnZ0JIUXRfWGJhdlY4NGJYRkoxZHVrY0QyT0RGTnJQMWdUY1dzekxRenZzbWRZZUh2X0RoMkdUNDNoZDdWVXhVUDBnODVaNzl0SHAyekRJb3R0bW1IdjlXNkVFNlVpQWxtbnJOU2NhQzMxSENyT2kxOFktRXlrMHlUbzAybms5M2twbHdZY3gzTUJBSlY3REJrWFdpdV9nZw?oc=5",
-      "source": "Luxembourg Times",
-      "category": "World",
-      "publishedAt": "2026-12-05T14:00:00Z"
     },
     {
       "id": "cf007b418b8dea73f122",
@@ -2267,88 +2266,8 @@
       "source": "The Economic Times",
       "category": "World",
       "publishedAt": "2026-11-29T04:21:25Z"
-    },
-    {
-      "id": "f27f8f22f465814e6352",
-      "title": "Live: Football Ferns v Philippines - international football - Stuff",
-      "description": "Live: Football Ferns v Philippines - international football Stuff",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcHJQSkxnb0MtdDRNYng1OExma3JIb0pibjExNmZfbUJ2ZUxOdzJqVnM4SUotb2k4MDJrdmdFYkxWR2ppTEhyM0ZWazJLdFN2UlZ3VDNoZDFvaXVZS25Gcjc3QVNxaUhCd3pBZDN0TzRtelU1aU44cVZSaVl0Wk1WZ2ZobnhCNjNtblFwb3JHaEZDTmFSeEo1ZnF4Qk0?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcHJQSkxnb0MtdDRNYng1OExma3JIb0pibjExNmZfbUJ2ZUxOdzJqVnM4SUotb2k4MDJrdmdFYkxWR2ppTEhyM0ZWazJLdFN2UlZ3VDNoZDFvaXVZS25Gcjc3QVNxaUhCd3pBZDN0TzRtelU1aU44cVZSaVl0Wk1WZ2ZobnhCNjNtblFwb3JHaEZDTmFSeEo1ZnF4Qk0?oc=5",
-      "source": "Stuff",
-      "category": "World",
-      "publishedAt": "2026-11-29T02:30:00Z"
-    },
-    {
-      "id": "b90e075f26bfaface0b0",
-      "title": "Argentina's bid to block Falklands oil drilling rejected by international court | World News - Hindustan Times",
-      "description": "Argentina's bid to block Falklands oil drilling rejected by international court | World News Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPY21nTHY4RHdDeVFfT2hQY1pzRzRQSEc0dE5BaGR5S1Uzb2s1bkV4VlNVbUEzclE3NkdLWDFvaGZYZE9uTXdibUdWVEtNOGlmQ0dJV3EtS1hRTVZiTElmQnpwUWxHSmdjb0lzSl9GQWI0V19DUEJRTmlWa2NuOS1iOVYzRGdqektHYkRRQjR2UkRWcHRpMUFqTXp6MG1aeE1BN2M1U1VJajZjazF2b1BRRGJGZUtVRjZ0c1pVQ0RUZU8ySm81d2xodlJvQ0JfWWlFVGtUeFRHZGzSAd4BQVVfeXFMTk9Iam9IYTYzOHV3Z2VjXzRFWW5tM2txRTVuMVJtRmZ1MHBvSW9qVU9CQUpabzE5Ukh1Q0lGUjBsZlk5Sm9NZVBQR2RVSkl4UldVN0NnaHlmSjQwdjBscThVTi1KODA2a0l1VjRQeFV3aGxabGtMTDQ0NmdZQm10LVlxaGg2M3pRXzJCYUpUc2V5WUNmY1V1ZnhhekdYbkxkQXEzOS1fWEVmUVN4Z0d0SXItNzZYYzNteXZidWx5U0F6ajJBM3FRRlMzVUJ0MnlwT05jZnFuVEhiWHZVU0F3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPY21nTHY4RHdDeVFfT2hQY1pzRzRQSEc0dE5BaGR5S1Uzb2s1bkV4VlNVbUEzclE3NkdLWDFvaGZYZE9uTXdibUdWVEtNOGlmQ0dJV3EtS1hRTVZiTElmQnpwUWxHSmdjb0lzSl9GQWI0V19DUEJRTmlWa2NuOS1iOVYzRGdqektHYkRRQjR2UkRWcHRpMUFqTXp6MG1aeE1BN2M1U1VJajZjazF2b1BRRGJGZUtVRjZ0c1pVQ0RUZU8ySm81d2xodlJvQ0JfWWlFVGtUeFRHZGzSAd4BQVVfeXFMTk9Iam9IYTYzOHV3Z2VjXzRFWW5tM2txRTVuMVJtRmZ1MHBvSW9qVU9CQUpabzE5Ukh1Q0lGUjBsZlk5Sm9NZVBQR2RVSkl4UldVN0NnaHlmSjQwdjBscThVTi1KODA2a0l1VjRQeFV3aGxabGtMTDQ0NmdZQm10LVlxaGg2M3pRXzJCYUpUc2V5WUNmY1V1ZnhhekdYbkxkQXEzOS1fWEVmUVN4Z0d0SXItNzZYYzNteXZidWx5U0F6ajJBM3FRRlMzVUJ0MnlwT05jZnFuVEhiWHZVU0F3?oc=5",
-      "source": "Hindustan Times",
-      "category": "World",
-      "publishedAt": "2026-11-29T02:11:46Z"
-    },
-    {
-      "id": "c90fb811cbb3029bfdba",
-      "title": "International & World News – 29 November 2026 - Saachi Baat",
-      "description": "International & World News – 29 November 2026 Saachi Baat",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUVN4MjhGbjlFdTRXX19ZM1hvb0RRY2VZdGduQnM3dzFvcnUyZlZzTUVQX1dqQjNKQmVQUlJjYlJMXzN3RkpLXzkzZE9BX3hIM3RrVkZ0VzZMU3c0dWpURlI1bW40dkktckhWdjR1OG5OMWdURmd0RFFEc2VpUEFMcTRxNGVsS2tQVUNwOQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUVN4MjhGbjlFdTRXX19ZM1hvb0RRY2VZdGduQnM3dzFvcnUyZlZzTUVQX1dqQjNKQmVQUlJjYlJMXzN3RkpLXzkzZE9BX3hIM3RrVkZ0VzZMU3c0dWpURlI1bW40dkktckhWdjR1OG5OMWdURmd0RFFEc2VpUEFMcTRxNGVsS2tQVUNwOQ?oc=5",
-      "source": "Saachi Baat",
-      "category": "World",
-      "publishedAt": "2026-11-29T02:00:28Z"
-    },
-    {
-      "id": "f353de71125cf49c3107",
-      "title": "Gingerbread World International Art Festival held in St. Petersburg, Russia - Xinhua",
-      "description": "Gingerbread World International Art Festival held in St. Petersburg, Russia Xinhua",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNm00TzV4ajVkanFoVmZpS3FyUGExa3VuYW5uRGVfUFhXUFZWSW45aHVLZEUxb2c4WUFfOHZacmdXQ0hkWTl3NWtxaXpiOUpxaU9mQkQtcXY4bnJfelFoYlY5S1N5LWg2LVpibjVVbDZ3d2RyRC10Z2lrOC1RRl9yVjV4dmRxQQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNm00TzV4ajVkanFoVmZpS3FyUGExa3VuYW5uRGVfUFhXUFZWSW45aHVLZEUxb2c4WUFfOHZacmdXQ0hkWTl3NWtxaXpiOUpxaU9mQkQtcXY4bnJfelFoYlY5S1N5LWg2LVpibjVVbDZ3d2RyRC10Z2lrOC1RRl9yVjV4dmRxQQ?oc=5",
-      "source": "Xinhua",
-      "category": "World",
-      "publishedAt": "2026-11-28T23:18:58Z"
-    },
-    {
-      "id": "a1415a5b01e16caefe1b",
-      "title": "International courts play a role in divided world - The Star",
-      "description": "International courts play a role in divided world The Star",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbjQxTHFKOWtoeHQxR09JcXhveDh0TGcwZ2xyVG95Unp6MU16VnhnYmxNWDVJejNQRlhMR2dfRW9RenlJVk81VzFVQTJZRlJTeUxidDJPY3h2TDhWREpObzBSUFVqMVJ4bzVNWmI0cXE0MHgtaFgyeFlaSlhNZG9xd2tIdGkxanFpeXhxenBkUl9QZzFqMkUxcVZCNjBOREE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbjQxTHFKOWtoeHQxR09JcXhveDh0TGcwZ2xyVG95Unp6MU16VnhnYmxNWDVJejNQRlhMR2dfRW9RenlJVk81VzFVQTJZRlJTeUxidDJPY3h2TDhWREpObzBSUFVqMVJ4bzVNWmI0cXE0MHgtaFgyeFlaSlhNZG9xd2tIdGkxanFpeXhxenBkUl9QZzFqMkUxcVZCNjBOREE?oc=5",
-      "source": "The Star",
-      "category": "World",
-      "publishedAt": "2026-11-28T23:05:35Z"
-    },
-    {
-      "id": "339fa9fa3c2f14f075cd",
-      "title": "Ho Chi Minh City surpasses Bangkok, Hong Kong in list of world's 20 best shopping cities - VnExpress International",
-      "description": "Ho Chi Minh City surpasses Bangkok, Hong Kong in list of world's 20 best shopping cities VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTHpwTWxOMmlzWFZoX1dTRUh2N2ZINzZSMVd4QTJLRHM3TTYybTFwbUtHcTE4dXVzNWZvemRLa0cyRmlUT2xwcURKWVk4ZlFZcFFzbVNoTzdWUERRWWY5MklpWElBRzZ1dktGNVRlaXIzVzQ2QXRvZmNKRlRNNkEyaEMzbTkwd19CNWM5WE5HSlZOdDNkQ3p6U3FCZmJUNGVLU2lWcWZGSjAwQWk5MWJNX2NLTjVEODlQNjdGZjUyZ2VzV0ZXU1A2QklFM2pDbEdwRGd2WnZJejhEdFk?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTHpwTWxOMmlzWFZoX1dTRUh2N2ZINzZSMVd4QTJLRHM3TTYybTFwbUtHcTE4dXVzNWZvemRLa0cyRmlUT2xwcURKWVk4ZlFZcFFzbVNoTzdWUERRWWY5MklpWElBRzZ1dktGNVRlaXIzVzQ2QXRvZmNKRlRNNkEyaEMzbTkwd19CNWM5WE5HSlZOdDNkQ3p6U3FCZmJUNGVLU2lWcWZGSjAwQWk5MWJNX2NLTjVEODlQNjdGZjUyZ2VzV0ZXU1A2QklFM2pDbEdwRGd2WnZJejhEdFk?oc=5",
-      "source": "VnExpress International",
-      "category": "World",
-      "publishedAt": "2026-11-28T23:00:00Z"
-    },
-    {
-      "id": "87be427f53c7cffd8fe7",
-      "title": "Argentina’s bid to stop U.K. oil activity near Falklands rejected by international court - CTV News",
-      "description": "Argentina’s bid to stop U.K. oil activity near Falklands rejected by international court CTV News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQlJ0U2tyWkhqWnRyUER1VjlBeUhVOERtU2RKUk42b1ZQdG02a0FhV2htbmlaT0I0MGFINDYyOEJLY2piT2RCTk9IRHhBRS1ZTFpfS1JQNDVxVWZKdDZqTUs1bWdJbDJVMVM3Q3NmZlNrNTFVVm9IZDFzbURLRXdMVWZlb0xnZnA4b21tT2w3N2Y1N2FxWDFTRktZNnlYS3F6MkV0MVduRnZyNTV1SDg0dEZRdEdwLWRpZWZvQnI3clQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQlJ0U2tyWkhqWnRyUER1VjlBeUhVOERtU2RKUk42b1ZQdG02a0FhV2htbmlaT0I0MGFINDYyOEJLY2piT2RCTk9IRHhBRS1ZTFpfS1JQNDVxVWZKdDZqTUs1bWdJbDJVMVM3Q3NmZlNrNTFVVm9IZDFzbURLRXdMVWZlb0xnZnA4b21tT2w3N2Y1N2FxWDFTRktZNnlYS3F6MkV0MVduRnZyNTV1SDg0dEZRdEdwLWRpZWZvQnI3clQ?oc=5",
-      "source": "CTV News",
-      "category": "World",
-      "publishedAt": "2026-11-28T22:51:11Z"
-    },
-    {
-      "id": "8269b0d3e766bd22dfe0",
-      "title": "Flooding and severe storms bring traffic to a halt across eastern Australia during record-wet spring - SSBCrack",
-      "description": "Flooding and severe storms bring traffic to a halt across eastern Australia during record-wet spring SSBCrack",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWURMUlJadDNpWkZJbmRVUUtsMjRBaU92ZV9obHF1N005V0lLRFN4VW9HYjU5aHVyQzdEakNiVWtPbUZtMUh2R1YxdGJRYmxJOHpGM0F2b3IyOGsxc0F2dGJKcmxSWkNocUFnVGV6bVdJeTJvLVFwS1BLMXk0RzE5VWtXT05yN3NERDhUZHBVSTZCcUJhT2wwak1xeWFyYmljZmxQcFNaTXJpdGlRa3c3cTlya0c4azd2dFB6QkR4T1JGNHAydUE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWURMUlJadDNpWkZJbmRVUUtsMjRBaU92ZV9obHF1N005V0lLRFN4VW9HYjU5aHVyQzdEakNiVWtPbUZtMUh2R1YxdGJRYmxJOHpGM0F2b3IyOGsxc0F2dGJKcmxSWkNocUFnVGV6bVdJeTJvLVFwS1BLMXk0RzE5VWtXT05yN3NERDhUZHBVSTZCcUJhT2wwak1xeWFyYmljZmxQcFNaTXJpdGlRa3c3cTlya0c4azd2dFB6QkR4T1JGNHAydUE?oc=5",
-      "source": "SSBCrack",
-      "category": "Disaster",
-      "publishedAt": "2026-11-28T22:05:16Z"
     }
   ],
-  "lastUpdated": "2026-12-05T21:25:41Z",
-  "updatedAt": "2026-12-05T21:25:41Z"
+  "lastUpdated": "2026-12-06T02:38:09Z",
+  "updatedAt": "2026-12-06T02:38:09Z"
 }
