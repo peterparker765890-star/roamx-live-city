@@ -240,33 +240,66 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-06T02:38:09Z",
-    "lastSuccessfulRun": "2026-12-06T02:38:09Z",
-    "lastUpdated": "2026-12-06T02:38:09Z",
-    "articlesAdded": 1,
+    "lastRun": "2026-12-06T11:34:38Z",
+    "lastSuccessfulRun": "2026-12-06T11:34:38Z",
+    "lastUpdated": "2026-12-06T11:34:38Z",
+    "articlesAdded": 4,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 31,
+    "duplicatesRemoved": 24,
     "failedSources": [],
     "newArticleIds": [
-      "3edf3624114edf73cba8"
+      "1ea46a5d4d871b3df31a",
+      "2b32732667bb7a63b3ef",
+      "0b9d071bffc4b74635ea",
+      "dcc6b721efc1bd3451f8"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 8,
+    "articlesRemoved": 5,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 200,
+    "totalArticles": 199,
     "categories": {
-      "World": 148,
+      "World": 146,
       "India": 11,
       "Technology": 11,
-      "Environment": 18,
+      "Environment": 19,
       "Disaster": 12
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "1ea46a5d4d871b3df31a",
+      "title": "Du Plessis: Jansen has put value on international cricket and ODI World Cup - Cricinfo",
+      "description": "Du Plessis: Jansen has put value on international cricket and ODI World Cup Cricinfo",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa3dCOUlXYzdhUWlxVTM5YUVNamZ2Tk9YY3pqNnNSQkRJZEpVVlRDWG55bG5QTS1OZThJQVgtZEJNTEFaMWJ2ZUd0TlY5REVPR2Z3eldoNlNNRmdTTVE5QmxwLWw3cW9FajdTWkVSNHdoMXotRENoM0xEN0RCR3F0SDc2MTVIc0RzUEowNmc1RDVMS1JjNHd4Tl84MFBBUUlnem5TbWNzT0tzcFVoTzJxY1VqSmpRWEZ3Y1I0RDNCUGPSAdIBQVVfeXFMTXI4MS1hNU9oUnVySlY5YjRIMGxGNlRqSEFGekxfeWpUcFZyVzJoZi1xQlZFWVdUUTlPMHBqLV9tQWJGQzZMQ2lEOF9KekhGYzhKOHdHNVVVX3hsMUk5cGtVdDFRV1FPNld0eU1WbF92THNPNTlYY3lpNXI3Z1FGMGtvd1ZkaV9HUWxfdHZ6RVF0aGxyaGdKcFg3OUpkX0g4QmVYZkFNVzc0MGtWNXdNdmtGNko1Z3ZiSXBSS05yNUh1b1VNY1lSOGhPRlRZeE16VmRR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa3dCOUlXYzdhUWlxVTM5YUVNamZ2Tk9YY3pqNnNSQkRJZEpVVlRDWG55bG5QTS1OZThJQVgtZEJNTEFaMWJ2ZUd0TlY5REVPR2Z3eldoNlNNRmdTTVE5QmxwLWw3cW9FajdTWkVSNHdoMXotRENoM0xEN0RCR3F0SDc2MTVIc0RzUEowNmc1RDVMS1JjNHd4Tl84MFBBUUlnem5TbWNzT0tzcFVoTzJxY1VqSmpRWEZ3Y1I0RDNCUGPSAdIBQVVfeXFMTXI4MS1hNU9oUnVySlY5YjRIMGxGNlRqSEFGekxfeWpUcFZyVzJoZi1xQlZFWVdUUTlPMHBqLV9tQWJGQzZMQ2lEOF9KekhGYzhKOHdHNVVVX3hsMUk5cGtVdDFRV1FPNld0eU1WbF92THNPNTlYY3lpNXI3Z1FGMGtvd1ZkaV9HUWxfdHZ6RVF0aGxyaGdKcFg3OUpkX0g4QmVYZkFNVzc0MGtWNXdNdmtGNko1Z3ZiSXBSS05yNUh1b1VNY1lSOGhPRlRZeE16VmRR?oc=5",
+      "source": "Cricinfo",
+      "category": "World",
+      "publishedAt": "2026-12-06T09:03:00Z"
+    },
+    {
+      "id": "2b32732667bb7a63b3ef",
+      "title": "International lawmakers in Jerusalem to defend Israel on global stage - JNS",
+      "description": "International lawmakers in Jerusalem to defend Israel on global stage JNS",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY2hSaEh4NGlIQzM3SXZIaGY5VGpzME4wUG9wVVBOVGZ2XzF2R3Z1UkxuUTI0QWFMX2RMR3JtN0FNOUtUSU5kek5OTmliWlhBb0d0N05CTktxMzJacTlmMWw0a2JWY2diMHBpU1phdnJTTEFZVU1UQkVWTEtLQTJldkNWUEk2SFE3ZW9CdzV3UnVMeFFzRXlESzhxbXgyTW45cW9OblNJT1pDUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY2hSaEh4NGlIQzM3SXZIaGY5VGpzME4wUG9wVVBOVGZ2XzF2R3Z1UkxuUTI0QWFMX2RMR3JtN0FNOUtUSU5kek5OTmliWlhBb0d0N05CTktxMzJacTlmMWw0a2JWY2diMHBpU1phdnJTTEFZVU1UQkVWTEtLQTJldkNWUEk2SFE3ZW9CdzV3UnVMeFFzRXlESzhxbXgyTW45cW9OblNJT1pDUQ?oc=5",
+      "source": "JNS",
+      "category": "World",
+      "publishedAt": "2026-12-06T08:46:42Z"
+    },
+    {
+      "id": "0b9d071bffc4b74635ea",
+      "title": "24th Doha Forum brings world leaders together in Qatar - Myanmar International TV",
+      "description": "24th Doha Forum brings world leaders together in Qatar Myanmar International TV",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdThJTXM1T1hmdXFHZWc3dE1rRVJrdEw3QnFraFlfMFRURGVDTHlzZF9rZXFhSFg2Um5PM21idHVwZG9ldGtQaUVWcjRyQWRuSDlFNl9aY2JnWDE4bUdnbi1zTFpyWk5nX19pT0pCUEFOTGF1YlBiNm1XMXV2SHpjT3M4UDZ2cHVUSDN3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdThJTXM1T1hmdXFHZWc3dE1rRVJrdEw3QnFraFlfMFRURGVDTHlzZF9rZXFhSFg2Um5PM21idHVwZG9ldGtQaUVWcjRyQWRuSDlFNl9aY2JnWDE4bUdnbi1zTFpyWk5nX19pT0pCUEFOTGF1YlBiNm1XMXV2SHpjT3M4UDZ2cHVUSDN3?oc=5",
+      "source": "Myanmar International TV",
+      "category": "World",
+      "publishedAt": "2026-12-06T05:20:33Z"
+    },
     {
       "id": "3edf3624114edf73cba8",
       "title": "Ottawa announces $900K for international sporting events, including World Juniors in Alberta - WestCentralOnline",
@@ -315,7 +348,7 @@
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeml2YnV2LXZYdjFDa2I3NFVodlp4SEVENkNpRl9neFBfdFFTNE14d3dyUkFicG1KWjBQakRTS24xQjRkWFBJSjgtclJiSU9GVkc0emlWaGVmRUdJMzBOSVRKR1NEX0VyWkU1VXgxVzFHcE15OUxWSEtwd0RjMWhEQ3U2SHF2NXRLakJYaVZiLV9SMy02WWlmd2JxdWxraFNYS0tWVHd0ZjlQQmlxaWRSc3JNdm5OM3VYTXc2QUh3?oc=5",
       "source": "Anchorage Daily News",
       "category": "Environment",
-      "publishedAt": "2026-12-05T17:32:58Z"
+      "publishedAt": "2026-12-05T18:19:48Z"
     },
     {
       "id": "2e0056a9e8ec395115be",
@@ -893,6 +926,16 @@
       "description": "Cities UNEP - UN Environment Programme",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnVE5rbl92d2tIR2JKd1E1MnAyd0xta0J0LUNDY0lMZmloTjRZb2hfVm1FVWdBTzNXbjlDUDZ0WFl3cGkycHBfZDNBQnRDMUxqaVlr?oc=5",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnVE5rbl92d2tIR2JKd1E1MnAyd0xta0J0LUNDY0lMZmloTjRZb2hfVm1FVWdBTzNXbjlDUDZ0WFl3cGkycHBfZDNBQnRDMUxqaVlr?oc=5",
+      "source": "UNEP - UN Environment Programme",
+      "category": "Environment",
+      "publishedAt": "2026-12-03T13:08:31Z"
+    },
+    {
+      "id": "dcc6b721efc1bd3451f8",
+      "title": "Ocean, seas and coasts - UNEP - UN Environment Programme",
+      "description": "Ocean, seas and coasts UNEP - UN Environment Programme",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rRlp2eHoyd3hCUlppUHBpRURZUU5ENEVzM3lzeUtUM055cmlaWXU5NFRjdDNSTkZhZHcxS2lGWWFyMUtSNUJPQ0lTdkRSeWt6U25vRV92SUk1VkZwOGx4UTJWR0NvaWc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rRlp2eHoyd3hCUlppUHBpRURZUU5ENEVzM3lzeUtUM055cmlaWXU5NFRjdDNSTkZhZHcxS2lGWWFyMUtSNUJPQ0lTdkRSeWt6U25vRV92SUk1VkZwOGx4UTJWR0NvaWc?oc=5",
       "source": "UNEP - UN Environment Programme",
       "category": "Environment",
       "publishedAt": "2026-12-03T13:08:31Z"
@@ -2216,58 +2259,8 @@
       "source": "Education Times",
       "category": "World",
       "publishedAt": "2026-11-29T11:41:00Z"
-    },
-    {
-      "id": "8903d0a4406a9fb661f4",
-      "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - The Economic Times",
-      "description": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbmF4YV94dHdoQ3hHbE9BT1dpQ094VWhQM2JOZHZJWGpmRjVaeE94SkdYaS0xVTd1WEM4amJRZHhNd1JuXzY5M3k2VW1FSFA5UXcxeXZLM3BjZEdyc1Jod25kWE1WSk1Vdlo5X1A2MXlwMU9LSGh6bjhJUnpzVzZCakFZV2VuSVFtNDBJSkpRazgtMmNQVS15bG1ZR0QwRmI3LTV6dUVEVTBla3V6NDczY08tVmpma0lPOW9nSDJkS2F1c2lIZ3FTUll3bXg5YXc4S3BFSmFiUlZNN0FKdzJ6WDJpS3RuNVVzeWFZbHV1OFIyT1FaX2dfVFFoMmk1YlFLS3Fz0gGIAkFVX3lxTE1zMnp4d0FoSGNMQjFqMkhaWnpsc2NEeHItcmNuTXJSNG8xQVVQX3kwQ3lBQjloNUhxQ1ZzbV93R1ctajhwLUdoQjNNZjN4U29zMmY2VnRCdk13YkVmdkFKR00tRDdTMkdsanB3cFI3cl9Wblo2WDlxTnlEN0w5Vm94dkhzMnFDNGFLMngzLVpUWkUwTE5EN3hZQ28ySjVJRlpqWEJsWDBLZUxUUTdpVWk0Mkk0YnFNcmlGendMRmtzci15bG5taWVuVVlIYk1WVDhZUjFJRHEtMkk0a2duTU1iamdXdFpkX2VKMGttbVVRaUxwenBYSHFWbW9SRUtpTWlvSWdXNy0wYQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbmF4YV94dHdoQ3hHbE9BT1dpQ094VWhQM2JOZHZJWGpmRjVaeE94SkdYaS0xVTd1WEM4amJRZHhNd1JuXzY5M3k2VW1FSFA5UXcxeXZLM3BjZEdyc1Jod25kWE1WSk1Vdlo5X1A2MXlwMU9LSGh6bjhJUnpzVzZCakFZV2VuSVFtNDBJSkpRazgtMmNQVS15bG1ZR0QwRmI3LTV6dUVEVTBla3V6NDczY08tVmpma0lPOW9nSDJkS2F1c2lIZ3FTUll3bXg5YXc4S3BFSmFiUlZNN0FKdzJ6WDJpS3RuNVVzeWFZbHV1OFIyT1FaX2dfVFFoMmk1YlFLS3Fz0gGIAkFVX3lxTE1zMnp4d0FoSGNMQjFqMkhaWnpsc2NEeHItcmNuTXJSNG8xQVVQX3kwQ3lBQjloNUhxQ1ZzbV93R1ctajhwLUdoQjNNZjN4U29zMmY2VnRCdk13YkVmdkFKR00tRDdTMkdsanB3cFI3cl9Wblo2WDlxTnlEN0w5Vm94dkhzMnFDNGFLMngzLVpUWkUwTE5EN3hZQ28ySjVJRlpqWEJsWDBLZUxUUTdpVWk0Mkk0YnFNcmlGendMRmtzci15bG5taWVuVVlIYk1WVDhZUjFJRHEtMkk0a2duTU1iamdXdFpkX2VKMGttbVVRaUxwenBYSHFWbW9SRUtpTWlvSWdXNy0wYQ?oc=5",
-      "source": "The Economic Times",
-      "category": "World",
-      "publishedAt": "2026-11-29T10:50:12Z"
-    },
-    {
-      "id": "2d1d811a1b5d6ac5c65d",
-      "title": "Chandigarh has biggest golfing talent, but needs sponsors to host international tournaments: Kapil Dev - The Indian Express",
-      "description": "Chandigarh has biggest golfing talent, but needs sponsors to host international tournaments: Kapil Dev The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRzF3QjlhYmJpeUc2MGJWYWdkS0k4NnljMmJ5NHg2M3BPMGx5MjVIZzN0Qm5rNTl5NFhGZm9pdkJwbzBLeGVudjhnZ3oxcVRGd2haMi1aeWtCUkhIdU9MQ2NZa01Kbm81eVlBV0FEa2c5R0ZkTnFKcTZJLXhYNHhWRjdmVFRWQkJuZmVUSzRfbEFwendpekJWTjltbDc4TTBKSU13bzJpb0t6VXVXM1EwLV9TOGd4Q3FNNG8yWXFLbjhFTjdyWklKekpn0gHQAUFVX3lxTFBZU2tKakhYLWxLb2QtZERYcFBQMTI1ZXhGVl9JSnpvek00YXBQTGZqY0h0ZHZENElZSURkVlFRUTZxemlSUnZhTnNzR3RuN2E2dEUyWTVNT2pMY2ZVV1dtUngtTEtFR1ZDSlhVZExEN3JkcktZWlRyLURTa2lyekNWOUctRDZKemZqQTEzYTB3ZDg2eGwyU1VDLXpteG9HajE0VENUMVQyMXJMdHc1bzFyY1VyN3JLY2VhdXctM0RoeFMwOUZVUlQ1ZDdyOTdCbTg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRzF3QjlhYmJpeUc2MGJWYWdkS0k4NnljMmJ5NHg2M3BPMGx5MjVIZzN0Qm5rNTl5NFhGZm9pdkJwbzBLeGVudjhnZ3oxcVRGd2haMi1aeWtCUkhIdU9MQ2NZa01Kbm81eVlBV0FEa2c5R0ZkTnFKcTZJLXhYNHhWRjdmVFRWQkJuZmVUSzRfbEFwendpekJWTjltbDc4TTBKSU13bzJpb0t6VXVXM1EwLV9TOGd4Q3FNNG8yWXFLbjhFTjdyWklKekpn0gHQAUFVX3lxTFBZU2tKakhYLWxLb2QtZERYcFBQMTI1ZXhGVl9JSnpvek00YXBQTGZqY0h0ZHZENElZSURkVlFRUTZxemlSUnZhTnNzR3RuN2E2dEUyWTVNT2pMY2ZVV1dtUngtTEtFR1ZDSlhVZExEN3JkcktZWlRyLURTa2lyekNWOUctRDZKemZqQTEzYTB3ZDg2eGwyU1VDLXpteG9HajE0VENUMVQyMXJMdHc1bzFyY1VyN3JLY2VhdXctM0RoeFMwOUZVUlQ1ZDdyOTdCbTg?oc=5",
-      "source": "The Indian Express",
-      "category": "World",
-      "publishedAt": "2026-11-29T08:32:17Z"
-    },
-    {
-      "id": "f4c362db3c086a5ff135",
-      "title": "Yee Hern-Vannee crowned champions at Syed Modi International - NST Online",
-      "description": "Yee Hern-Vannee crowned champions at Syed Modi International NST Online",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQUlTOGtmQXRNN2llRTljdjNHM3NXNDVVcXEycXNDNFl1a0JDa2pDcWczdlBaRWdGS29FVWtwVDkxZ1RiYzNMNzZybWpnbXJ0eXFmQmEybFA0YVlqci1UZ1hJTlBmcGhhcG83WFBCNmJpWTdSRUlwRk5oTWRIcDB2MWQ0bU5MWWlyV3kza1hpNDR4RzZadGFjS0ZqUnVmM2taZjNhOGlsalpZSGhSMC1GUU9OY9IBuAFBVV95cUxON2g4TXBkeDFDY1djcFNpYUxGWlBkWThFOExXMHpNT3pQS1VueXJHbnd4d1hMZ29PcDZDcl9xVDNJMHRFTGwzdUlmeTZLaUlBOVZEVWdHbFhIQWVIVDgtV2xxSm5kNzNZWVdhM1ExRC1fcE5Hb05nOHN0b0N6Rmtya3djeDRFWDN2TmxDOWp0OVpESGFlc2FZa2xOMzBOelVMbEx2MVJhOE5KSEFkelBycWMxbW1rc1ZR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQUlTOGtmQXRNN2llRTljdjNHM3NXNDVVcXEycXNDNFl1a0JDa2pDcWczdlBaRWdGS29FVWtwVDkxZ1RiYzNMNzZybWpnbXJ0eXFmQmEybFA0YVlqci1UZ1hJTlBmcGhhcG83WFBCNmJpWTdSRUlwRk5oTWRIcDB2MWQ0bU5MWWlyV3kza1hpNDR4RzZadGFjS0ZqUnVmM2taZjNhOGlsalpZSGhSMC1GUU9OY9IBuAFBVV95cUxON2g4TXBkeDFDY1djcFNpYUxGWlBkWThFOExXMHpNT3pQS1VueXJHbnd4d1hMZ29PcDZDcl9xVDNJMHRFTGwzdUlmeTZLaUlBOVZEVWdHbFhIQWVIVDgtV2xxSm5kNzNZWVdhM1ExRC1fcE5Hb05nOHN0b0N6Rmtya3djeDRFWDN2TmxDOWp0OVpESGFlc2FZa2xOMzBOelVMbEx2MVJhOE5KSEFkelBycWMxbW1rc1ZR?oc=5",
-      "source": "NST Online",
-      "category": "World",
-      "publishedAt": "2026-11-29T07:18:08Z"
-    },
-    {
-      "id": "25cea9f7a7ec769e086d",
-      "title": "South Korea’s KHNP considers Hyundai and Samsung for Czech nuclear plant — Radio Prague International - UA.NEWS",
-      "description": "South Korea’s KHNP considers Hyundai and Samsung for Czech nuclear plant — Radio Prague International UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWEZqaDhuc1NvSEE1N0hlNFFSRER0cnNOeDYwZ0NzbTRONmFDeDJtaHdjMVpYVmUxUVE4dkN2YW1tZ29jckdpeU5zc21HcklqclJtZ1VTTElIbkh5VGNTUXo2WlpjaWpPLWdoZ0RSMmk2U0ViRVRPMGR2V3VYS2RjSmVpSUtsdnlISmxlRnRQVndwd0c4RUxOcl84cHotZVFvM1dZWFNKYWZQT2JBUFphOS1yQU5TSzd4MkVfRUZwNFcwdFpPYmE2cER3VUF2MjM1TkVQcW8za24?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWEZqaDhuc1NvSEE1N0hlNFFSRER0cnNOeDYwZ0NzbTRONmFDeDJtaHdjMVpYVmUxUVE4dkN2YW1tZ29jckdpeU5zc21HcklqclJtZ1VTTElIbkh5VGNTUXo2WlpjaWpPLWdoZ0RSMmk2U0ViRVRPMGR2V3VYS2RjSmVpSUtsdnlISmxlRnRQVndwd0c4RUxOcl84cHotZVFvM1dZWFNKYWZQT2JBUFphOS1yQU5TSzd4MkVfRUZwNFcwdFpPYmE2cER3VUF2MjM1TkVQcW8za24?oc=5",
-      "source": "UA.NEWS",
-      "category": "World",
-      "publishedAt": "2026-11-29T07:02:43Z"
-    },
-    {
-      "id": "947b05273357875acaef",
-      "title": "Rodrigo Duterte Trial: Former Philippine President faces ICC charges over drug war killings, could face li - The Economic Times",
-      "description": "Rodrigo Duterte Trial: Former Philippine President faces ICC charges over drug war killings, could face li The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQRmR0N2U0emdlUWpwVFZQOGd4S2w0ajJ5VVQ0NDFDU25DVFdBdnhfUEVTSUZOLU5KVl9CVmlGNlJFaDBqVFJVVmM3NHJYdEROQkdiUzF3SXFxZXplS3k1dUxYb3BadnRkVjE5YzIyOGVzQ1VyMzVaTHBnb2dZN0swNjFTZEJHeGFwdzJQTjRpUHB1M01LT3V2dkpaVElQUHgyN2FzUHA4U1FHWUVpaGlWWmRXR1JZMmxlWVVoYy11enpOWjNoLUFtNlNSbWw5SDEybDRtZ0RISHE2Z3hFNkJ5eFZFUjNKakhjR1NveGxmR0R5OVRtdGxrdWtrUmY2b0xQV0MtdFNxSTBxYWluWjkzelYzZTlkSU02NldnSm4zLVF6bXdCOF9KeHRpa9IBsAJBVV95cUxNcVRMaEY0RExLN0hMZGtQc1RzcDQwU0pndlprb05vbXdWS19UOWpKUE9LdGpoMFhqdGxqdHpOWWRmZ05NOHIxOGRoRjRteEIwRkxsTWpla1BrNTlzMVFJNi1CSWxHZEJqZm5PVFg5Wk9YOWNiWnE1WEJDZjY3ZjBJUW1DZHR1WU9iQkc2MmszREFBd0E3dE43emNEaXNXcmREZVlNRHRxLXFjVnRObk5WTW1ROGJfT293Z0lHcGhhNTlJVHZ3eXVJYkpzT2Q3ZWVhZU5YVTh3MGk5VTFUcWotNUdtRzFBdW5NNmhVQnNheExHT1hDZXlURkRBdl9QckhYQ29wbWRSNGtMNjRzM21ma2hxUGFCTGU2cmpaczJuWEd0ZUpJb1BaTmMyV2sxR2o4?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQRmR0N2U0emdlUWpwVFZQOGd4S2w0ajJ5VVQ0NDFDU25DVFdBdnhfUEVTSUZOLU5KVl9CVmlGNlJFaDBqVFJVVmM3NHJYdEROQkdiUzF3SXFxZXplS3k1dUxYb3BadnRkVjE5YzIyOGVzQ1VyMzVaTHBnb2dZN0swNjFTZEJHeGFwdzJQTjRpUHB1M01LT3V2dkpaVElQUHgyN2FzUHA4U1FHWUVpaGlWWmRXR1JZMmxlWVVoYy11enpOWjNoLUFtNlNSbWw5SDEybDRtZ0RISHE2Z3hFNkJ5eFZFUjNKakhjR1NveGxmR0R5OVRtdGxrdWtrUmY2b0xQV0MtdFNxSTBxYWluWjkzelYzZTlkSU02NldnSm4zLVF6bXdCOF9KeHRpa9IBsAJBVV95cUxNcVRMaEY0RExLN0hMZGtQc1RzcDQwU0pndlprb05vbXdWS19UOWpKUE9LdGpoMFhqdGxqdHpOWWRmZ05NOHIxOGRoRjRteEIwRkxsTWpla1BrNTlzMVFJNi1CSWxHZEJqZm5PVFg5Wk9YOWNiWnE1WEJDZjY3ZjBJUW1DZHR1WU9iQkc2MmszREFBd0E3dE43emNEaXNXcmREZVlNRHRxLXFjVnRObk5WTW1ROGJfT293Z0lHcGhhNTlJVHZ3eXVJYkpzT2Q3ZWVhZU5YVTh3MGk5VTFUcWotNUdtRzFBdW5NNmhVQnNheExHT1hDZXlURkRBdl9QckhYQ29wbWRSNGtMNjRzM21ma2hxUGFCTGU2cmpaczJuWEd0ZUpJb1BaTmMyV2sxR2o4?oc=5",
-      "source": "The Economic Times",
-      "category": "World",
-      "publishedAt": "2026-11-29T04:21:25Z"
     }
   ],
-  "lastUpdated": "2026-12-06T02:38:09Z",
-  "updatedAt": "2026-12-06T02:38:09Z"
+  "lastUpdated": "2026-12-06T11:34:38Z",
+  "updatedAt": "2026-12-06T11:34:38Z"
 }
