@@ -240,42 +240,58 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-06T20:05:32Z",
-    "lastSuccessfulRun": "2026-12-06T20:05:32Z",
-    "lastUpdated": "2026-12-06T20:05:32Z",
-    "articlesAdded": 10,
+    "lastRun": "2026-12-07T01:59:42Z",
+    "lastSuccessfulRun": "2026-12-07T01:59:42Z",
+    "lastUpdated": "2026-12-07T01:59:42Z",
+    "articlesAdded": 6,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 24,
+    "duplicatesRemoved": 28,
     "failedSources": [],
     "newArticleIds": [
-      "c9674c2fa27ad478976d",
-      "ba7f3da8c80c53df04f3",
-      "b5886551b2f12fe5ec46",
-      "bb5a6256c89413ca47dc",
-      "19557512e7cb55741590",
-      "9dd6fa4ae0bddaabd8aa",
-      "3dde1886a44d49130b37",
-      "493cddcea792dee79376",
-      "1ac6ced17187517a8a26",
-      "a4bd12dada1b33f4e163"
+      "4eb9a20ba08c8edd6663",
+      "11c996f320bf266c4fa8",
+      "33b38c200b3a72fdebd8",
+      "dfc38d27d78f4b61bdb9",
+      "b41658bdf8785f1e4cb3",
+      "1e19dfab6448160828ad"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 11,
+    "articlesRemoved": 10,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 198,
+    "totalArticles": 194,
     "categories": {
-      "World": 145,
-      "India": 11,
+      "World": 144,
+      "India": 10,
       "Technology": 12,
       "Environment": 19,
-      "Disaster": 11
+      "Disaster": 9
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "4eb9a20ba08c8edd6663",
+      "title": "The 8th Hanoi International Film Festival: Contributing the finest elements to world cinema. - Vietnam.vn",
+      "description": "The 8th Hanoi International Film Festival: Contributing the finest elements to world cinema. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVDNldlg2ODhfbjROUXN2bkFoWHd1dktHcmRITFg0enJocEYxR1prc0ZRcU8tN3k1VmVSc1J3cFE0ekt1SjlGN0FKdldCQjJ6S2ZfRlNNNE9VYXdQaXEteFVFcW02aU5JR1o2WXYzd3hFTFZsNnYwYmhXUFFTMHFXZzJlS1BWbEJhWU45MVlrdkw4QmJKOGdoemh3YXFYMUtHbEdpVkVB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVDNldlg2ODhfbjROUXN2bkFoWHd1dktHcmRITFg0enJocEYxR1prc0ZRcU8tN3k1VmVSc1J3cFE0ekt1SjlGN0FKdldCQjJ6S2ZfRlNNNE9VYXdQaXEteFVFcW02aU5JR1o2WXYzd3hFTFZsNnYwYmhXUFFTMHFXZzJlS1BWbEJhWU45MVlrdkw4QmJKOGdoemh3YXFYMUtHbEdpVkVB?oc=5",
+      "source": "Vietnam.vn",
+      "category": "World",
+      "publishedAt": "2026-12-07T01:08:45Z"
+    },
+    {
+      "id": "11c996f320bf266c4fa8",
+      "title": "World Cup tickets booked: FCB Women shine on international stage - FC Bayern",
+      "description": "World Cup tickets booked: FCB Women shine on international stage FC Bayern",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1RzaWJ6c1Ezc3ZMYW5MeVhkZkZtVXdBeFZ2d3Z6RmQ5cFllcnY3bXpvWnRBSzRSMThmWFUyXy1qM0NFNFFCWXY1QjVBeEY4aThSR1VxNVpnZ2g1eW1IdGtBQ29nbkFJYlExRmRBVEV3d0xKbm9KMzZBY01ZN0tULTVjdkFEUndORFFFelYzQ3NORkFQcldULU4yb1Zoc0ZtdmFzckZSc21RSjFj?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1RzaWJ6c1Ezc3ZMYW5MeVhkZkZtVXdBeFZ2d3Z6RmQ5cFllcnY3bXpvWnRBSzRSMThmWFUyXy1qM0NFNFFCWXY1QjVBeEY4aThSR1VxNVpnZ2g1eW1IdGtBQ29nbkFJYlExRmRBVEV3d0xKbm9KMzZBY01ZN0tULTVjdkFEUndORFFFelYzQ3NORkFQcldULU4yb1Zoc0ZtdmFzckZSc21RSjFj?oc=5",
+      "source": "FC Bayern",
+      "category": "World",
+      "publishedAt": "2026-12-07T00:42:18Z"
+    },
     {
       "id": "c9674c2fa27ad478976d",
       "title": "Yalakwa Chani Zambia Airport Corporation? Kenneth Kaunda International Airport in Lusaka, Zambia, was voted the Best Airport in Africa (in the International Airport category) at the World Luxury Awards. ●Recognition: Named continent winner in the Internati - Facebook",
@@ -287,6 +303,16 @@
       "publishedAt": "2026-12-06T18:33:31Z"
     },
     {
+      "id": "b5886551b2f12fe5ec46",
+      "title": "International News for December 2026 - Materials Recycling World",
+      "description": "International News for December 2026 Materials Recycling World",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcE93Z2JyQVk1UFR5TzkxUmwxVWtsOEN5eDN4QWpGczNoRnZMMmF1dXliMVV4ZGtuellQRHo1ZHdNZFlLeVBqRF9OUXNwblN4YjluTnI1cHdzaEQyQ2pKeU0tOGt0Tm9FY0F4VVJmVm1HbXc5YXJFaWxQMEkzSnhlQw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcE93Z2JyQVk1UFR5TzkxUmwxVWtsOEN5eDN4QWpGczNoRnZMMmF1dXliMVV4ZGtuellQRHo1ZHdNZFlLeVBqRF9OUXNwblN4YjluTnI1cHdzaEQyQ2pKeU0tOGt0Tm9FY0F4VVJmVm1HbXc5YXJFaWxQMEkzSnhlQw?oc=5",
+      "source": "Materials Recycling World",
+      "category": "World",
+      "publishedAt": "2026-12-06T18:03:54Z"
+    },
+    {
       "id": "ba7f3da8c80c53df04f3",
       "title": "Cam McEvoy Adds 50 Free SCM World Title to Resume; Now Holds Gold From Nearly All Major International Competition - SwimSwam",
       "description": "Cam McEvoy Adds 50 Free SCM World Title to Resume; Now Holds Gold From Nearly All Major International Competition SwimSwam",
@@ -295,16 +321,6 @@
       "source": "SwimSwam",
       "category": "World",
       "publishedAt": "2026-12-06T17:59:31Z"
-    },
-    {
-      "id": "b5886551b2f12fe5ec46",
-      "title": "International News for December 2026 - Materials Recycling World",
-      "description": "International News for December 2026 Materials Recycling World",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcE93Z2JyQVk1UFR5TzkxUmwxVWtsOEN5eDN4QWpGczNoRnZMMmF1dXliMVV4ZGtuellQRHo1ZHdNZFlLeVBqRF9OUXNwblN4YjluTnI1cHdzaEQyQ2pKeU0tOGt0Tm9FY0F4VVJmVm1HbXc5YXJFaWxQMEkzSnhlQw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcE93Z2JyQVk1UFR5TzkxUmwxVWtsOEN5eDN4QWpGczNoRnZMMmF1dXliMVV4ZGtuellQRHo1ZHdNZFlLeVBqRF9OUXNwblN4YjluTnI1cHdzaEQyQ2pKeU0tOGt0Tm9FY0F4VVJmVm1HbXc5YXJFaWxQMEkzSnhlQw?oc=5",
-      "source": "Materials Recycling World",
-      "category": "World",
-      "publishedAt": "2026-12-06T17:49:28Z"
     },
     {
       "id": "bb5a6256c89413ca47dc",
@@ -377,6 +393,26 @@
       "publishedAt": "2026-12-06T09:03:00Z"
     },
     {
+      "id": "33b38c200b3a72fdebd8",
+      "title": "Du Plessis: Jansen has put value on international cricket and ODI World Cup - ESPN",
+      "description": "Du Plessis: Jansen has put value on international cricket and ODI World Cup ESPN",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdGxsZ2RqaUdmU3BRV0JOODVLNTRhbHhtcFM0a2FiR21teUJJaFo5ZUU0c3hXUmFmbFB6M1ZVVnBCZlpESzNOLWhYS00xb1lZSHVRaVdLYVBoVWk1NjNPWUVEei1UcEhEQXJpekRMVThac1A1SWJLVUQ4cWFNd2pKMkZnUEU2cmtPUzI2QXhacXpiTjNGYWpYSThUaWVsLW94MkU4UUwydFlNRUxmR2cwMzZPZkZoWTFCc3FxZGhxNA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdGxsZ2RqaUdmU3BRV0JOODVLNTRhbHhtcFM0a2FiR21teUJJaFo5ZUU0c3hXUmFmbFB6M1ZVVnBCZlpESzNOLWhYS00xb1lZSHVRaVdLYVBoVWk1NjNPWUVEei1UcEhEQXJpekRMVThac1A1SWJLVUQ4cWFNd2pKMkZnUEU2cmtPUzI2QXhacXpiTjNGYWpYSThUaWVsLW94MkU4UUwydFlNRUxmR2cwMzZPZkZoWTFCc3FxZGhxNA?oc=5",
+      "source": "ESPN",
+      "category": "World",
+      "publishedAt": "2026-12-06T09:03:00Z"
+    },
+    {
+      "id": "dfc38d27d78f4b61bdb9",
+      "title": "World Bank targets record $100 bln fund for poorest nations - SABC News",
+      "description": "World Bank targets record $100 bln fund for poorest nations SABC News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFVTRHlXQUU3a2pzSW1lSGEwSGVhWGRwY2RKNHBva3FzYUxrZjY3T2w2WlIwNnNmUU9mV21xNzFCckJqbFpuNFNTdlcyeE5kNEdHdFRpXy12OEtEbnIxTEZZb096Nk5VbTdlYjk4UzhuT3AtQWYyc0JodUdvbVhrRUhNZkU2U3JfTTRkS21LNmtGTjlMQjhtcA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFVTRHlXQUU3a2pzSW1lSGEwSGVhWGRwY2RKNHBva3FzYUxrZjY3T2w2WlIwNnNmUU9mV21xNzFCckJqbFpuNFNTdlcyeE5kNEdHdFRpXy12OEtEbnIxTEZZb096Nk5VbTdlYjk4UzhuT3AtQWYyc0JodUdvbVhrRUhNZkU2U3JfTTRkS21LNmtGTjlMQjhtcA?oc=5",
+      "source": "SABC News",
+      "category": "World",
+      "publishedAt": "2026-12-06T09:00:47Z"
+    },
+    {
       "id": "2b32732667bb7a63b3ef",
       "title": "International lawmakers in Jerusalem to defend Israel on global stage - JNS",
       "description": "International lawmakers in Jerusalem to defend Israel on global stage JNS",
@@ -385,6 +421,16 @@
       "source": "JNS",
       "category": "World",
       "publishedAt": "2026-12-06T08:46:42Z"
+    },
+    {
+      "id": "b41658bdf8785f1e4cb3",
+      "title": "International Judo Federation - IJF.org",
+      "description": "International Judo Federation IJF.org",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGx4bGNrejYwVXN3Z2syNHhPVGF2bU4wdm9jeUtWNHVmWC03Qmo1NXFEU2VYRWl4R2F3RWQwNUNuVFVLN2cwYUpPQ3BXRWRFVVZleG9KdUlaYWFfQnJJOXFzTTJiTEt3M2xGMW5ocjVOVjR2UUhSM1ljb2RndlBuQl9GOVNILTN1WF9tZ0hhSQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGx4bGNrejYwVXN3Z2syNHhPVGF2bU4wdm9jeUtWNHVmWC03Qmo1NXFEU2VYRWl4R2F3RWQwNUNuVFVLN2cwYUpPQ3BXRWRFVVZleG9KdUlaYWFfQnJJOXFzTTJiTEt3M2xGMW5ocjVOVjR2UUhSM1ljb2RndlBuQl9GOVNILTN1WF9tZ0hhSQ?oc=5",
+      "source": "IJF.org",
+      "category": "World",
+      "publishedAt": "2026-12-06T08:32:51Z"
     },
     {
       "id": "0b9d071bffc4b74635ea",
@@ -573,6 +619,16 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzNJaFlKSVhmS0s1N09uQ3ItbFNLRExRYWxLTGZKaG1ZZVZJUTBjby1qSHJtQl9QeGJaQVhoUEFqM0xLcnl6d2VUVlFTOEljdWotM3dIenhKaWNBWVlpUFNSSDRGMHR6bU5odEgxQVZ2SDhIb3ptSWN4aVpmVzdfdHhJdVRLODZnOGFjNURod1cwZGZXc3JJRzNFdE9JMzNuNVd2RzBycmR6VXI0Wnd5dW05WTMxSFNlSlBaOHppeVpaQQ?oc=5",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzNJaFlKSVhmS0s1N09uQ3ItbFNLRExRYWxLTGZKaG1ZZVZJUTBjby1qSHJtQl9QeGJaQVhoUEFqM0xLcnl6d2VUVlFTOEljdWotM3dIenhKaWNBWVlpUFNSSDRGMHR6bU5odEgxQVZ2SDhIb3ptSWN4aVpmVzdfdHhJdVRLODZnOGFjNURod1cwZGZXc3JJRzNFdE9JMzNuNVd2RzBycmR6VXI0Wnd5dW05WTMxSFNlSlBaOHppeVpaQQ?oc=5",
       "source": "WSLS",
+      "category": "World",
+      "publishedAt": "2026-12-04T19:55:12Z"
+    },
+    {
+      "id": "1e19dfab6448160828ad",
+      "title": "International force could enter Gaza in a month, Board of Peace head tells the AP - KSAT",
+      "description": "International force could enter Gaza in a month, Board of Peace head tells the AP KSAT",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcXQwMnZ3YWEtM1lvM3lOZDhLMGlidmRrQVd2LWVra2FDa0RRdHFOaUVVYWVJcmgwbmRLWlBBTXByRkNTYmxOVFVlZG1UX0dmTHFpdEJaOENFRlJPYXBYNl9GU1lGM3Rrb1k2N0NEWERWc1NYdUZLLVprT2FBeGE0NFkyUENrbktGM0dKU01ZZS0wcUJmRGQ1TThmT3ktd0JNNFgxUlpkZWE0R25Ma0ZHeTFfYmQ2akZHQ3l3cHZia1VXQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcXQwMnZ3YWEtM1lvM3lOZDhLMGlidmRrQVd2LWVra2FDa0RRdHFOaUVVYWVJcmgwbmRLWlBBTXByRkNTYmxOVFVlZG1UX0dmTHFpdEJaOENFRlJPYXBYNl9GU1lGM3Rrb1k2N0NEWERWc1NYdUZLLVprT2FBeGE0NFkyUENrbktGM0dKU01ZZS0wcUJmRGQ1TThmT3ktd0JNNFgxUlpkZWE0R25Ma0ZHeTFfYmQ2akZHQ3l3cHZia1VXQQ?oc=5",
+      "source": "KSAT",
       "category": "World",
       "publishedAt": "2026-12-04T19:55:12Z"
     },
@@ -2155,108 +2211,8 @@
       "source": "The Guardian",
       "category": "World",
       "publishedAt": "2026-11-30T02:30:00Z"
-    },
-    {
-      "id": "b87cef36a1e51445dc9d",
-      "title": "International Criminal Court Meets Under Cloud of US Sanctions - U.S. News & World Report",
-      "description": "International Criminal Court Meets Under Cloud of US Sanctions U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYnJYbFpmRmJobXo2bkhJVWpKd1RFQzNBQ052UHR0U2tzcDFjMV9oRVNCbnhVUW5BNEF3eGJPbDU3WXV1NzNYN0d1OFFVTDBoQjBZeEVCZldiOWIwTU9aeXYwa1lLQlF3WFM4SDhiaW5DTXZRSnFSaVItRFc0MUl2UHNkcXFHUkRTMlBMLTRoN1hRYkNCbG1QVmFacF9PN0MtbGF5eUhJYzQ5Qm9fN19rTW9qdFVBLUU?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYnJYbFpmRmJobXo2bkhJVWpKd1RFQzNBQ052UHR0U2tzcDFjMV9oRVNCbnhVUW5BNEF3eGJPbDU3WXV1NzNYN0d1OFFVTDBoQjBZeEVCZldiOWIwTU9aeXYwa1lLQlF3WFM4SDhiaW5DTXZRSnFSaVItRFc0MUl2UHNkcXFHUkRTMlBMLTRoN1hRYkNCbG1QVmFacF9PN0MtbGF5eUhJYzQ5Qm9fN19rTW9qdFVBLUU?oc=5",
-      "source": "U.S. News & World Report",
-      "category": "World",
-      "publishedAt": "2026-11-30T01:03:00Z"
-    },
-    {
-      "id": "67163f3437a81103ce94",
-      "title": "International Criminal Court meets under cloud of US sanctions - Reuters",
-      "description": "International Criminal Court meets under cloud of US sanctions Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWZoVlBJUld0YzhmdFpUX09oelRfdXRDcnRTZFFpTW9JQ0NfRG1ac1NyOVN2Q3hMaHdhSXlUNHpJdnJ5Z0ZfUFl3bTZhMDZpaDRYNGNOSGZNeE1hWXBYZFo5THZ5LWFESG1nWDNES1BaX0U1VW5WZklWQXh3SU4zN0JiUG1jQWxRQTQ2cmc0dmJMQ081azJ6c09iY01tWjlNVXk1Vm5fbDdWZ1ZncWZuX2h0NDY?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWZoVlBJUld0YzhmdFpUX09oelRfdXRDcnRTZFFpTW9JQ0NfRG1ac1NyOVN2Q3hMaHdhSXlUNHpJdnJ5Z0ZfUFl3bTZhMDZpaDRYNGNOSGZNeE1hWXBYZFo5THZ5LWFESG1nWDNES1BaX0U1VW5WZklWQXh3SU4zN0JiUG1jQWxRQTQ2cmc0dmJMQ081azJ6c09iY01tWjlNVXk1Vm5fbDdWZ1ZncWZuX2h0NDY?oc=5",
-      "source": "Reuters",
-      "category": "World",
-      "publishedAt": "2026-11-30T01:03:00Z"
-    },
-    {
-      "id": "0731ef425bb07e2a7850",
-      "title": "Ex-Philippine President Duterte's trial opens at International Criminal Court over drug crackdown - chronicleonline.com",
-      "description": "Ex-Philippine President Duterte's trial opens at International Criminal Court over drug crackdown chronicleonline.com",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNYk52RGVRNll6am1zRWFLblduN1pfS1dXamdaREk1Z1FHaC1YSFZ3T2FsaFR3cG1zQmpzQU9UWE85dXdNNE9lbFRpMENjcG9IWDg0d25EUWxqM1hreTdVc2ZsSnZ3SWJVYUZkdkkwQW13S1EzZ2l5X2wwa3QxcVQ1VFhyRHZPZTU4YVVDdmJwaWt6NDVPUk55amJjQTdhcExWVlF2ZHlzR25kZldFN0tqUDd5UzRCZVFGSHVQa3poaXZlTVcwazFXTVBuOW5vLXY3clRDMl91WDYtR2NmeFN5ZkN5dFhOZDlybEk5LTlwT2FiNml4cnBKcU9TbzhTN2NaaEphQ1hxOXNHbTFwS2xFOWdsTmduMEh1?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNYk52RGVRNll6am1zRWFLblduN1pfS1dXamdaREk1Z1FHaC1YSFZ3T2FsaFR3cG1zQmpzQU9UWE85dXdNNE9lbFRpMENjcG9IWDg0d25EUWxqM1hreTdVc2ZsSnZ3SWJVYUZkdkkwQW13S1EzZ2l5X2wwa3QxcVQ1VFhyRHZPZTU4YVVDdmJwaWt6NDVPUk55amJjQTdhcExWVlF2ZHlzR25kZldFN0tqUDd5UzRCZVFGSHVQa3poaXZlTVcwazFXTVBuOW5vLXY3clRDMl91WDYtR2NmeFN5ZkN5dFhOZDlybEk5LTlwT2FiNml4cnBKcU9TbzhTN2NaaEphQ1hxOXNHbTFwS2xFOWdsTmduMEh1?oc=5",
-      "source": "chronicleonline.com",
-      "category": "World",
-      "publishedAt": "2026-11-30T01:00:06Z"
-    },
-    {
-      "id": "c68e33f083e139a819ad",
-      "title": "Delhi must focus on both modern infrastructure, public well-being - The Indian Express",
-      "description": "Delhi must focus on both modern infrastructure, public well-being The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNay1wRS1Ga2w5bjhvcW5hY1U4endYYkI5NGYyNjcteDZwSzFpbzh0VkRYQ2hJemxjbVV6QWJjNVBJQ0xESHZZQUF5V3hXWFFjVWRmTmJveE9iTTRMYnU5Rm1laFhCNFBWYXVENktDMDY5anJwbzVPSFUybkJvdU9McTVtT1VEWWRESXpTeHQzVU9URDlJNHZkdHhVN1JKSERm0gGnAUFVX3lxTFA2MjRfVGhHY0Z1MnBxdFd5WHBPQnlJOW9qa2FOWkdzUU8wNk9ySWhSalhKTmsxc090VFBEckl4a3c5TGZ2TC1lZ3ROSl9lR2MtclFvTGgtUzQtUzZtblVmcTduVElnaTNvclNYRkJCenRTZ2NkTWc5Rjl1ZFF0TjFPYnhqSngtaTBDaVRqTExpMHZaMmloZDZRRmZtek12emE0MGZSb1ZV?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNay1wRS1Ga2w5bjhvcW5hY1U4endYYkI5NGYyNjcteDZwSzFpbzh0VkRYQ2hJemxjbVV6QWJjNVBJQ0xESHZZQUF5V3hXWFFjVWRmTmJveE9iTTRMYnU5Rm1laFhCNFBWYXVENktDMDY5anJwbzVPSFUybkJvdU9McTVtT1VEWWRESXpTeHQzVU9URDlJNHZkdHhVN1JKSERm0gGnAUFVX3lxTFA2MjRfVGhHY0Z1MnBxdFd5WHBPQnlJOW9qa2FOWkdzUU8wNk9ySWhSalhKTmsxc090VFBEckl4a3c5TGZ2TC1lZ3ROSl9lR2MtclFvTGgtUzQtUzZtblVmcTduVElnaTNvclNYRkJCenRTZ2NkTWc5Rjl1ZFF0TjFPYnhqSngtaTBDaVRqTExpMHZaMmloZDZRRmZtek12emE0MGZSb1ZV?oc=5",
-      "source": "The Indian Express",
-      "category": "India",
-      "publishedAt": "2026-11-30T00:58:35Z"
-    },
-    {
-      "id": "03719d6b8b6ba398b01a",
-      "title": "Israel Approves Pilot Deployment of International Stabilisation Force in Gaza - Times Now",
-      "description": "Israel Approves Pilot Deployment of International Stabilisation Force in Gaza Times Now",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaWZNNUQ1Q2QydFF3WUJxR2tKZjdwcDZWZmVGZ2xTRnU1dVA1TkJHdjB4QTUyN3hyTkM5bHhKRVNzYWxIczNkLV9GWDNMNEFjci1QNEE2ai1EblhaaVFyMjlnTjFBZE9PNFJVWkEtcGNVMFZlUFhtWjBhZUxlbEFCVDVoQ19JZDJmSXJPRjFBWTNlWllnNkJ2ZWVYRHNYbXpGT21CX2dTVk1rSHRISW02Y2g4NWhPRDNfcmRyRDhOVnNORjkxTm5rT29R0gHPAUFVX3lxTE4yRUtDc0dtdU5YU0pFNWZvalYzNHhaUFlZb3RFZ01ubm1wOWdyLW9YM2VWUDZsV1dTcUtNQ0xKQlo3VlhURHdNa3VFaG9rQUE4TEdsaDVyS2FQS2hqSGJyUHFiU21uSXZjSHNINDNESUZoV1hJN3NyY1k0eWVxQXhIeEg5S0E5WmZOOUZKclBSdjFRWjRXRjZWcDVfQTB3Q2dUQlBlaTFzU05sSS0zcTZIVXdTRW1oNXpaUFNjekZCMndJODJNbi1VT2xkSEQ3RQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaWZNNUQ1Q2QydFF3WUJxR2tKZjdwcDZWZmVGZ2xTRnU1dVA1TkJHdjB4QTUyN3hyTkM5bHhKRVNzYWxIczNkLV9GWDNMNEFjci1QNEE2ai1EblhaaVFyMjlnTjFBZE9PNFJVWkEtcGNVMFZlUFhtWjBhZUxlbEFCVDVoQ19JZDJmSXJPRjFBWTNlWllnNkJ2ZWVYRHNYbXpGT21CX2dTVk1rSHRISW02Y2g4NWhPRDNfcmRyRDhOVnNORjkxTm5rT29R0gHPAUFVX3lxTE4yRUtDc0dtdU5YU0pFNWZvalYzNHhaUFlZb3RFZ01ubm1wOWdyLW9YM2VWUDZsV1dTcUtNQ0xKQlo3VlhURHdNa3VFaG9rQUE4TEdsaDVyS2FQS2hqSGJyUHFiU21uSXZjSHNINDNESUZoV1hJN3NyY1k0eWVxQXhIeEg5S0E5WmZOOUZKclBSdjFRWjRXRjZWcDVfQTB3Q2dUQlBlaTFzU05sSS0zcTZIVXdTRW1oNXpaUFNjekZCMndJODJNbi1VT2xkSEQ3RQ?oc=5",
-      "source": "Times Now",
-      "category": "World",
-      "publishedAt": "2026-11-29T23:55:30Z"
-    },
-    {
-      "id": "60d7d46470dc5b31f17d",
-      "title": "Los Angeles flood watch issued as mudslide risks rise and winds reach 60 mph - Beinsure",
-      "description": "Los Angeles flood watch issued as mudslide risks rise and winds reach 60 mph Beinsure",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90T1pkbi00WEwzcjB2Z0xJSWE4TU05THZNTmNGZjRrMlZqNHlfVG1QTHZObmM4d3YtWng2Yy14azJiTms3anYxWlFNX3RmbWNvdS1wN3Z3YWdfR3dBSXV6YVkzbHJWOTdF?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90T1pkbi00WEwzcjB2Z0xJSWE4TU05THZNTmNGZjRrMlZqNHlfVG1QTHZObmM4d3YtWng2Yy14azJiTms3anYxWlFNX3RmbWNvdS1wN3Z3YWdfR3dBSXV6YVkzbHJWOTdF?oc=5",
-      "source": "Beinsure",
-      "category": "Disaster",
-      "publishedAt": "2026-11-29T21:18:36Z"
-    },
-    {
-      "id": "545812a4a73d31d3e810",
-      "title": "Flood watch issued for Southern California as heavy rain threatens LA - Beinsure",
-      "description": "Flood watch issued for Southern California as heavy rain threatens LA Beinsure",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV2dmaTByRGNVZDl6QUpLN0QwQW9PekJtWDBra21Oa3JCanpHR1ZKbTZTZmkxRGNTdUliSm53eENqQUZOTUZjOUphRTNHNzVZS2RVd1Ryb3RtSjRVQ1ZZNmJzSTg4el91UTBQeno4SHBCQ2dIUjhlVmJVMHJ5Wnl3a0lfYk5FNkpQS2hPem5YUFgyd3B3R0RkM2RKSnA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV2dmaTByRGNVZDl6QUpLN0QwQW9PekJtWDBra21Oa3JCanpHR1ZKbTZTZmkxRGNTdUliSm53eENqQUZOTUZjOUphRTNHNzVZS2RVd1Ryb3RtSjRVQ1ZZNmJzSTg4el91UTBQeno4SHBCQ2dIUjhlVmJVMHJ5Wnl3a0lfYk5FNkpQS2hPem5YUFgyd3B3R0RkM2RKSnA?oc=5",
-      "source": "Beinsure",
-      "category": "Disaster",
-      "publishedAt": "2026-11-29T21:10:02Z"
-    },
-    {
-      "id": "df6a80bc42ac0da6c09a",
-      "title": "The International Criminal Court came up short in vetting judicial candidates, AP reporting finds - PBS",
-      "description": "The International Criminal Court came up short in vetting judicial candidates, AP reporting finds PBS",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRHhsTGsxc3ZjX2ZzOHNMREMwZFYtZVIwSjJlN1lidWxyY1hYZnFXSGVWYjFlRlIyOUJWQ0kwaWIzN2FrRloxdlVtbXBfVzFiUnB2cC1fTEVhTEtKVmRkTG41Qzk4VW1ySlN5VmNoWFFnMjd6ZVJUcUh3OG95QnlRVUE1WFA0OHM0Qm0tN0NyZlVHQjRvT0RadTJjX0NmNGxqVlRNVzJjcjljQWlFdnpXTFd4QVl1cVRwX2FMY1F6dDJJVTlpUGNRdk51NNIB0AFBVV95cUxPQzFNWnViMGRsZVo3bWlmcUgtMVlTanRkbG1tTU8xZUNwclpKR3dtbEN2ZURjNi0xLW1HcUpBQXJjY2xnWDJyTkNNMDdWdmV2VmtpcXdSME4yNVExS0xNRjFSUi1Lbl9ZMUNLajBoVE1JbzFUY1J2X3NfaGR5WEt1cVNHYzI2cHB1cFRVZkp4eVN1bXVrUHp2U1FSemV1SGxPbll4TlRBMHdOQllrQmlSamM1dW92bVpQcDFEc0tpUnVULTVGUWtQTFNKUmFVVWZ0?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRHhsTGsxc3ZjX2ZzOHNMREMwZFYtZVIwSjJlN1lidWxyY1hYZnFXSGVWYjFlRlIyOUJWQ0kwaWIzN2FrRloxdlVtbXBfVzFiUnB2cC1fTEVhTEtKVmRkTG41Qzk4VW1ySlN5VmNoWFFnMjd6ZVJUcUh3OG95QnlRVUE1WFA0OHM0Qm0tN0NyZlVHQjRvT0RadTJjX0NmNGxqVlRNVzJjcjljQWlFdnpXTFd4QVl1cVRwX2FMY1F6dDJJVTlpUGNRdk51NNIB0AFBVV95cUxPQzFNWnViMGRsZVo3bWlmcUgtMVlTanRkbG1tTU8xZUNwclpKR3dtbEN2ZURjNi0xLW1HcUpBQXJjY2xnWDJyTkNNMDdWdmV2VmtpcXdSME4yNVExS0xNRjFSUi1Lbl9ZMUNLajBoVE1JbzFUY1J2X3NfaGR5WEt1cVNHYzI2cHB1cFRVZkp4eVN1bXVrUHp2U1FSemV1SGxPbll4TlRBMHdOQllrQmlSamM1dW92bVpQcDFEc0tpUnVULTVGUWtQTFNKUmFVVWZ0?oc=5",
-      "source": "PBS",
-      "category": "World",
-      "publishedAt": "2026-11-29T20:38:13Z"
-    },
-    {
-      "id": "a6d4c87ca01bfb646829",
-      "title": "Israel Approves Limited International Stabilization Force Mission to Enter Gaza - U.S. News & World Report",
-      "description": "Israel Approves Limited International Stabilization Force Mission to Enter Gaza U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUFBacThNU2NJUEJkWEFXYXdPbllzX1ZBYTBwX3pQeVlxMVE4dzl0VUFaUlF5RnlWUlNPWngwRnBEZ3lFRWJHTWFQLXNrMmh5TFdNaVItcFdPMVdkZzVpUWZWNUNtdWZiTUhMX0VWN2ZDdEswVGtqWTFCVzFKcnpoUjJJekE0YUU3dFQxeTV0c0szUjluOVd6Y2NwQVRVSmxybFoxYnpFcFRsSWZ5amNBSGJVbEdjUDBpS1RwRnV5TFdJV2FncjJIbV83R3YyVm1UT3FhbEo3YkN0RUU?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUFBacThNU2NJUEJkWEFXYXdPbllzX1ZBYTBwX3pQeVlxMVE4dzl0VUFaUlF5RnlWUlNPWngwRnBEZ3lFRWJHTWFQLXNrMmh5TFdNaVItcFdPMVdkZzVpUWZWNUNtdWZiTUhMX0VWN2ZDdEswVGtqWTFCVzFKcnpoUjJJekE0YUU3dFQxeTV0c0szUjluOVd6Y2NwQVRVSmxybFoxYnpFcFRsSWZ5amNBSGJVbEdjUDBpS1RwRnV5TFdJV2FncjJIbV83R3YyVm1UT3FhbEo3YkN0RUU?oc=5",
-      "source": "U.S. News & World Report",
-      "category": "World",
-      "publishedAt": "2026-11-29T20:24:00Z"
-    },
-    {
-      "id": "d713a7b8edd688d671c0",
-      "title": "Israel approves limited International Stabilization Force mission to enter Gaza - Reuters",
-      "description": "Israel approves limited International Stabilization Force mission to enter Gaza Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX2dHc0E4MEpMM0thcDdIVGNuRmZ5aU9VaW1zTzVheWhpaGhnUHdxS2U0QWtTYm0xT1RQLWFVZlVwOW5rMkRld05EeW9teFN4dXJ4VEM2ZkVyS3NOaldwTE83NjVENzYtY1dmMk1uQW5NRFVqWFNaelNoeWRrM20wX21rU3BpWWdmRWNNTTZxY1ZUTkJTZktSWk1JWWl1eUUyczJGa1pzZm1wZnhEb1FLQi15dUZZczROMWg1a25FRWpQR2ppUHljeVdR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX2dHc0E4MEpMM0thcDdIVGNuRmZ5aU9VaW1zTzVheWhpaGhnUHdxS2U0QWtTYm0xT1RQLWFVZlVwOW5rMkRld05EeW9teFN4dXJ4VEM2ZkVyS3NOaldwTE83NjVENzYtY1dmMk1uQW5NRFVqWFNaelNoeWRrM20wX21rU3BpWWdmRWNNTTZxY1ZUTkJTZktSWk1JWWl1eUUyczJGa1pzZm1wZnhEb1FLQi15dUZZczROMWg1a25FRWpQR2ppUHljeVdR?oc=5",
-      "source": "Reuters",
-      "category": "World",
-      "publishedAt": "2026-11-29T20:24:00Z"
     }
   ],
-  "lastUpdated": "2026-12-06T20:05:32Z",
-  "updatedAt": "2026-12-06T20:05:32Z"
+  "lastUpdated": "2026-12-07T01:59:42Z",
+  "updatedAt": "2026-12-07T01:59:42Z"
 }
