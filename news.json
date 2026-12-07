@@ -240,38 +240,110 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-07T01:59:42Z",
-    "lastSuccessfulRun": "2026-12-07T01:59:42Z",
-    "lastUpdated": "2026-12-07T01:59:42Z",
-    "articlesAdded": 6,
+    "lastRun": "2026-12-07T11:23:04Z",
+    "lastSuccessfulRun": "2026-12-07T11:23:04Z",
+    "lastUpdated": "2026-12-07T11:23:04Z",
+    "articlesAdded": 8,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 28,
+    "duplicatesRemoved": 19,
     "failedSources": [],
     "newArticleIds": [
-      "4eb9a20ba08c8edd6663",
-      "11c996f320bf266c4fa8",
-      "33b38c200b3a72fdebd8",
-      "dfc38d27d78f4b61bdb9",
-      "b41658bdf8785f1e4cb3",
-      "1e19dfab6448160828ad"
+      "c2da0f36ab893bb65b8d",
+      "2c9ab246b08942bc8025",
+      "a8b9ae76a5d893a160e9",
+      "0b9649b37862a4c8de87",
+      "ef866db77fca501b2ddb",
+      "39654bdb5cedfdbf7d11",
+      "9856c6b92e10dac9acc9",
+      "7e2409fc6a86c616006f"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 10,
+    "articlesRemoved": 21,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 194,
+    "totalArticles": 181,
     "categories": {
-      "World": 144,
-      "India": 10,
+      "World": 133,
+      "India": 9,
       "Technology": 12,
-      "Environment": 19,
+      "Environment": 18,
       "Disaster": 9
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "c2da0f36ab893bb65b8d",
+      "title": "The World Wants to Defend Itself Against Attacks on International Law at the Conference - blue News",
+      "description": "The World Wants to Defend Itself Against Attacks on International Law at the Conference blue News",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNEpzUHRvYk54MVdGSTZFVG4wZ3A2akpkclJDT1dSano4VXJhY2RSaGJJV2JLRkNZVER5S1lmYWRVVG94OExGRXBlMUhpZUI1MnlEajdxcnRyTmpYQldjS19QV0FUODV0R3hMZlBQeUQtN2h1UV8xalZEczFzOTc3bHBVRGswbXlfcXVaOURiRDdHbmpJOVpqQV8yaGVHMHYtQjNWTlNwUmp1R1VZUDFlb1BnQkVWcHF3d0V6WGhkT3l5TW1fMnZnVA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNEpzUHRvYk54MVdGSTZFVG4wZ3A2akpkclJDT1dSano4VXJhY2RSaGJJV2JLRkNZVER5S1lmYWRVVG94OExGRXBlMUhpZUI1MnlEajdxcnRyTmpYQldjS19QV0FUODV0R3hMZlBQeUQtN2h1UV8xalZEczFzOTc3bHBVRGswbXlfcXVaOURiRDdHbmpJOVpqQV8yaGVHMHYtQjNWTlNwUmp1R1VZUDFlb1BnQkVWcHF3d0V6WGhkT3l5TW1fMnZnVA?oc=5",
+      "source": "blue News",
+      "category": "World",
+      "publishedAt": "2026-12-07T09:57:52Z"
+    },
+    {
+      "id": "2c9ab246b08942bc8025",
+      "title": "Malaysia resumes search for missing flight MH370 - International - World - Ahram Online",
+      "description": "Malaysia resumes search for missing flight MH370 - International - World Ahram Online",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVExKa2lGa3E1cmFGRTdKQnJ4ODViRy1YWHF6Wmlod0dWUzZTRDcwdnM1N2xId2Q3djItV1RQRnhyOE9oWVpOUFNkRnoxc3Z4cWN5aXRUMVVfMjNmNGtSTXRsQlJzMTJOTTJKQW9SS3NxWUttUUJEMzR4czY1Z1Q5REVNQXcwQmFxMGNiM01QUnN2RWY3bFh4Y1Jrcl9pcy1RZUJ4X0tvWFJKbUNMTnUxekw4OUJubDktOERyS3M2Y1E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVExKa2lGa3E1cmFGRTdKQnJ4ODViRy1YWHF6Wmlod0dWUzZTRDcwdnM1N2xId2Q3djItV1RQRnhyOE9oWVpOUFNkRnoxc3Z4cWN5aXRUMVVfMjNmNGtSTXRsQlJzMTJOTTJKQW9SS3NxWUttUUJEMzR4czY1Z1Q5REVNQXcwQmFxMGNiM01QUnN2RWY3bFh4Y1Jrcl9pcy1RZUJ4X0tvWFJKbUNMTnUxekw4OUJubDktOERyS3M2Y1E?oc=5",
+      "source": "Ahram Online",
+      "category": "World",
+      "publishedAt": "2026-12-07T09:33:44Z"
+    },
+    {
+      "id": "a8b9ae76a5d893a160e9",
+      "title": "‘Pak promoting extremism’: JSMM chairman seeks international probe into military's alleged militant links - The Times of India",
+      "description": "‘Pak promoting extremism’: JSMM chairman seeks international probe into military's alleged militant links The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNQlRSYVY1SkFfTi1oSnlSVTVRTjhWQjladW5jZ1gwcks0ZmE4VmxjeFlQT2lyY25iZzB1bmdUQzY5REtCc2w5Z2xYcWVGTVgxNVk1RXlzLWtuWlJVek1UUEdET2VpNmV6ZjMxV1U4Q3lNR3RPY2toZ1lDR2NJNzNHTklyTGVrZWdqWW5uOWdKd0xvc1ZvQW1KVFpRZG1sNUthbW5SbkdqRU1Ra3RpcUszMjlaa3AxV3IteFVrTnRXZWtxNklRbzlLMEdEcF85VWo1S0Q2VHEwWXl3TVdBZXFjRDRoVXM3b2hVbE01RjlDMHd5YXhjVDJXU2dkMHRfSkRoYWhmdW5DdUstd9IBjwJBVV95cUxPOHdpSnFzeHlCX0dpZGpGa0hKYXZOMkYxU0ZIcGVrQjE5VFY1OGVTRnVTaU9GeGRleUQxWjhYUnJVZUVJb19tdHg3dktpYXNfaUFKWlJBMVdERC1DeXJ3d2xNbXRsc1YwTko0U1lUNVBtcU5FcmZsNGxlMlBnR1gwT3pSYmVVMFo5Z2xpZlFqLUs2V3ZPSS1WU2hiZUZ2MjR4MEc3QVdkNVNaRENZLU84VGxLVmZUTzVpcEFIZURCX1VDRkFDRm9HVXVxWDNxU2pmejh5ZTZrem1ycVVlNDBZblZ6dF9lQXpucFBQa25yc1lnQkMzUWhoalRLaDFlU1N1VnZrYWZNd2FFb0huU1A0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNQlRSYVY1SkFfTi1oSnlSVTVRTjhWQjladW5jZ1gwcks0ZmE4VmxjeFlQT2lyY25iZzB1bmdUQzY5REtCc2w5Z2xYcWVGTVgxNVk1RXlzLWtuWlJVek1UUEdET2VpNmV6ZjMxV1U4Q3lNR3RPY2toZ1lDR2NJNzNHTklyTGVrZWdqWW5uOWdKd0xvc1ZvQW1KVFpRZG1sNUthbW5SbkdqRU1Ra3RpcUszMjlaa3AxV3IteFVrTnRXZWtxNklRbzlLMEdEcF85VWo1S0Q2VHEwWXl3TVdBZXFjRDRoVXM3b2hVbE01RjlDMHd5YXhjVDJXU2dkMHRfSkRoYWhmdW5DdUstd9IBjwJBVV95cUxPOHdpSnFzeHlCX0dpZGpGa0hKYXZOMkYxU0ZIcGVrQjE5VFY1OGVTRnVTaU9GeGRleUQxWjhYUnJVZUVJb19tdHg3dktpYXNfaUFKWlJBMVdERC1DeXJ3d2xNbXRsc1YwTko0U1lUNVBtcU5FcmZsNGxlMlBnR1gwT3pSYmVVMFo5Z2xpZlFqLUs2V3ZPSS1WU2hiZUZ2MjR4MEc3QVdkNVNaRENZLU84VGxLVmZUTzVpcEFIZURCX1VDRkFDRm9HVXVxWDNxU2pmejh5ZTZrem1ycVVlNDBZblZ6dF9lQXpucFBQa25yc1lnQkMzUWhoalRLaDFlU1N1VnZrYWZNd2FFb0huU1A0?oc=5",
+      "source": "The Times of India",
+      "category": "World",
+      "publishedAt": "2026-12-07T07:15:00Z"
+    },
+    {
+      "id": "11c996f320bf266c4fa8",
+      "title": "World Cup tickets booked: FCB Women shine on international stage - FC Bayern",
+      "description": "World Cup tickets booked: FCB Women shine on international stage FC Bayern",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1RzaWJ6c1Ezc3ZMYW5MeVhkZkZtVXdBeFZ2d3Z6RmQ5cFllcnY3bXpvWnRBSzRSMThmWFUyXy1qM0NFNFFCWXY1QjVBeEY4aThSR1VxNVpnZ2g1eW1IdGtBQ29nbkFJYlExRmRBVEV3d0xKbm9KMzZBY01ZN0tULTVjdkFEUndORFFFelYzQ3NORkFQcldULU4yb1Zoc0ZtdmFzckZSc21RSjFj?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1RzaWJ6c1Ezc3ZMYW5MeVhkZkZtVXdBeFZ2d3Z6RmQ5cFllcnY3bXpvWnRBSzRSMThmWFUyXy1qM0NFNFFCWXY1QjVBeEY4aThSR1VxNVpnZ2g1eW1IdGtBQ29nbkFJYlExRmRBVEV3d0xKbm9KMzZBY01ZN0tULTVjdkFEUndORFFFelYzQ3NORkFQcldULU4yb1Zoc0ZtdmFzckZSc21RSjFj?oc=5",
+      "source": "FC Bayern",
+      "category": "World",
+      "publishedAt": "2026-12-07T05:41:32Z"
+    },
+    {
+      "id": "0b9649b37862a4c8de87",
+      "title": "Taiwan’s International Boat Show Shows Why Taiwan Is Now Making The World’s Best Customisable Superyachts - SMBtech",
+      "description": "Taiwan’s International Boat Show Shows Why Taiwan Is Now Making The World’s Best Customisable Superyachts SMBtech",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYjNFNW5tcFExRThFRWdVT1BnYnV1QW9PV1NPTGdNYXZVV2IxaUJjWUlITUsxSFgtWWxjU0xpa1dscTRqSnVsNml2UWdLbEREbWwxVEZjYURqbWJsbFF6ZGdxYkFFYWpnMnAzSUo3eTM5UFVxNFJ3TFh6SDFPV016SkhyRk5rb05fWnN0bjNEdzhQSzc0clFiUU5qNThhYUZjWWdZRTdzcng0dURWdjM1U19kc2RjN1VpU202c3Fka3dyXzg4Qmc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYjNFNW5tcFExRThFRWdVT1BnYnV1QW9PV1NPTGdNYXZVV2IxaUJjWUlITUsxSFgtWWxjU0xpa1dscTRqSnVsNml2UWdLbEREbWwxVEZjYURqbWJsbFF6ZGdxYkFFYWpnMnAzSUo3eTM5UFVxNFJ3TFh6SDFPV016SkhyRk5rb05fWnN0bjNEdzhQSzc0clFiUU5qNThhYUZjWWdZRTdzcng0dURWdjM1U19kc2RjN1VpU202c3Fka3dyXzg4Qmc?oc=5",
+      "source": "SMBtech",
+      "category": "World",
+      "publishedAt": "2026-12-07T05:29:02Z"
+    },
+    {
+      "id": "ef866db77fca501b2ddb",
+      "title": "[World Class] Sejong University chief seeks to redefine Korea's approach to international students - The Korea Herald",
+      "description": "[World Class] Sejong University chief seeks to redefine Korea's approach to international students The Korea Herald",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02RDZ1aUFSSEFxSkdSWnVhM2xmZUtkZWwteDBRTGxrbnhFNDFreUgyczNFVGZjMFVVOFJTVmQyalZabWNnQkN1UF8tbk5Ma19BRUtKUGZyOA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02RDZ1aUFSSEFxSkdSWnVhM2xmZUtkZWwteDBRTGxrbnhFNDFreUgyczNFVGZjMFVVOFJTVmQyalZabWNnQkN1UF8tbk5Ma19BRUtKUGZyOA?oc=5",
+      "source": "The Korea Herald",
+      "category": "World",
+      "publishedAt": "2026-12-07T05:22:29Z"
+    },
+    {
+      "id": "39654bdb5cedfdbf7d11",
+      "title": "China completes testing of world's fastest bullet train - VnExpress International",
+      "description": "China completes testing of world's fastest bullet train VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONmQ4VjM3RUxJSzdPU05vNnEtWUlyUEFmNUtSZkluMnJYU29DendmVm1wS2E0OTR0NWx3U19uMWtlTk9yYmtfdng1XzlsMVYySG5LWjhMZnc1d1ltcVBIZzZDTVFycW51aTF6OWVpYXBKWXFkZy1DV1hDOUotTGVWc2w0YTNvSVpqM2xZcnBGMEJ3SUlBNHI3VTVleFVPRnZvc29UR0g2Si1oNjkyMDRsSTR3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONmQ4VjM3RUxJSzdPU05vNnEtWUlyUEFmNUtSZkluMnJYU29DendmVm1wS2E0OTR0NWx3U19uMWtlTk9yYmtfdng1XzlsMVYySG5LWjhMZnc1d1ltcVBIZzZDTVFycW51aTF6OWVpYXBKWXFkZy1DV1hDOUotTGVWc2w0YTNvSVpqM2xZcnBGMEJ3SUlBNHI3VTVleFVPRnZvc29UR0g2Si1oNjkyMDRsSTR3?oc=5",
+      "source": "VnExpress International",
+      "category": "World",
+      "publishedAt": "2026-12-07T03:25:15Z"
+    },
     {
       "id": "4eb9a20ba08c8edd6663",
       "title": "The 8th Hanoi International Film Festival: Contributing the finest elements to world cinema. - Vietnam.vn",
@@ -283,14 +355,14 @@
       "publishedAt": "2026-12-07T01:08:45Z"
     },
     {
-      "id": "11c996f320bf266c4fa8",
-      "title": "World Cup tickets booked: FCB Women shine on international stage - FC Bayern",
-      "description": "World Cup tickets booked: FCB Women shine on international stage FC Bayern",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1RzaWJ6c1Ezc3ZMYW5MeVhkZkZtVXdBeFZ2d3Z6RmQ5cFllcnY3bXpvWnRBSzRSMThmWFUyXy1qM0NFNFFCWXY1QjVBeEY4aThSR1VxNVpnZ2g1eW1IdGtBQ29nbkFJYlExRmRBVEV3d0xKbm9KMzZBY01ZN0tULTVjdkFEUndORFFFelYzQ3NORkFQcldULU4yb1Zoc0ZtdmFzckZSc21RSjFj?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1RzaWJ6c1Ezc3ZMYW5MeVhkZkZtVXdBeFZ2d3Z6RmQ5cFllcnY3bXpvWnRBSzRSMThmWFUyXy1qM0NFNFFCWXY1QjVBeEY4aThSR1VxNVpnZ2g1eW1IdGtBQ29nbkFJYlExRmRBVEV3d0xKbm9KMzZBY01ZN0tULTVjdkFEUndORFFFelYzQ3NORkFQcldULU4yb1Zoc0ZtdmFzckZSc21RSjFj?oc=5",
-      "source": "FC Bayern",
+      "id": "9856c6b92e10dac9acc9",
+      "title": "Young martial artists honoured by Waterford Mayorafter international success - waterford-news.ie",
+      "description": "Young martial artists honoured by Waterford Mayorafter international success waterford-news.ie",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVWkwbGNacUN4TWFiRDg5WlU2UXVCSmNWTy1wY0dwSjNROUlYdUR4SHg5U05kUWtsQUx1R3NjblgxR3pPLTJpZFVRQ0tiTHdDUlRkeFRFTUhucWRmMUZOcHVXOXdNNXlDdnpoamVXYlMzeG5LRm5TbUhwS1BrSnBDVlFobEYwVnN3bF9ENzRQWlBMY0V4bzR0YUROaExRUkZETktFMk00TFhfVXMzdEdxd3I5ZWpRTkRMZi1xeVZLc2Y1TmlGNUFfRTZ3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVWkwbGNacUN4TWFiRDg5WlU2UXVCSmNWTy1wY0dwSjNROUlYdUR4SHg5U05kUWtsQUx1R3NjblgxR3pPLTJpZFVRQ0tiTHdDUlRkeFRFTUhucWRmMUZOcHVXOXdNNXlDdnpoamVXYlMzeG5LRm5TbUhwS1BrSnBDVlFobEYwVnN3bF9ENzRQWlBMY0V4bzR0YUROaExRUkZETktFMk00TFhfVXMzdEdxd3I5ZWpRTkRMZi1xeVZLc2Y1TmlGNUFfRTZ3?oc=5",
+      "source": "waterford-news.ie",
       "category": "World",
-      "publishedAt": "2026-12-07T00:42:18Z"
+      "publishedAt": "2026-12-06T21:08:21Z"
     },
     {
       "id": "c9674c2fa27ad478976d",
@@ -821,6 +893,16 @@
       "source": "UNEP - UN Environment Programme",
       "category": "Environment",
       "publishedAt": "2026-12-04T06:03:16Z"
+    },
+    {
+      "id": "7e2409fc6a86c616006f",
+      "title": "Driving Progress Through Funding for Climate Action and Environmental Sustainability - fundsforNGOs - Grants and Resources for Sustainability",
+      "description": "Driving Progress Through Funding for Climate Action and Environmental Sustainability fundsforNGOs - Grants and Resources for Sustainability",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXFFT0hpbWcxdFppNUw3c2ZSV2pOUFFiVFhwLXJUcUNsY2dNVUkwd2RxSnVVcEJQYnJvcTQ3cW1lQWRyem4xbHd4TE84YUpzbjJMNUpxUWQycGRMd2gwMjFBYWxxNlpiZWpmdHdmTTRaSm9UVjNTWXBRTFVjZjVETTVBRGI5eGQ0SXdyd1JpRXdqRGhWcXRSRTJqa254dFRQR0VWMXpMbFlZSXUtLVBmWlRqUVhFcElWbEVhY0otMU_SAcYBQVVfeXFMTm1OOEZxamhhdWpjVTAzTFJmbVk2VnNTUzFfdnZJV1Q3dUNoY2s2S295WWhTXzkxMTlSSTZCS3FtUFJ4enVHQUw1S2stV3Y5ZGYtQ2FNT3Z6WWNUWVM2a3NHdHA1OHBXRkpCY0Z3TGswdVlzZDJ1TmZYNGhnZ181bXhCaWNpREI1RHNDS3dMTXRYR3M3OWZ0ZjJsS2I0cU41WHZ2cGNDcEZVN2xNUkZ4NkhLRzEtMVJobGMwOEV3VURmeFF1ZzFn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXFFT0hpbWcxdFppNUw3c2ZSV2pOUFFiVFhwLXJUcUNsY2dNVUkwd2RxSnVVcEJQYnJvcTQ3cW1lQWRyem4xbHd4TE84YUpzbjJMNUpxUWQycGRMd2gwMjFBYWxxNlpiZWpmdHdmTTRaSm9UVjNTWXBRTFVjZjVETTVBRGI5eGQ0SXdyd1JpRXdqRGhWcXRSRTJqa254dFRQR0VWMXpMbFlZSXUtLVBmWlRqUVhFcElWbEVhY0otMU_SAcYBQVVfeXFMTm1OOEZxamhhdWpjVTAzTFJmbVk2VnNTUzFfdnZJV1Q3dUNoY2s2S295WWhTXzkxMTlSSTZCS3FtUFJ4enVHQUw1S2stV3Y5ZGYtQ2FNT3Z6WWNUWVM2a3NHdHA1OHBXRkpCY0Z3TGswdVlzZDJ1TmZYNGhnZ181bXhCaWNpREI1RHNDS3dMTXRYR3M3OWZ0ZjJsS2I0cU41WHZ2cGNDcEZVN2xNUkZ4NkhLRzEtMVJobGMwOEV3VURmeFF1ZzFn?oc=5",
+      "source": "fundsforNGOs - Grants and Resources for Sustainability",
+      "category": "Environment",
+      "publishedAt": "2026-12-04T05:38:42Z"
     },
     {
       "id": "1ec780a78bbe16670a4d",
@@ -2001,218 +2083,8 @@
       "source": "WV News",
       "category": "World",
       "publishedAt": "2026-11-30T11:44:58Z"
-    },
-    {
-      "id": "11e1a508fb780294aeae",
-      "title": "Philippines International Court Duterte - WV News",
-      "description": "Philippines International Court Duterte WV News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbm5POHV0SHY1RkVVVGEwLVZUYk9LLWZ1ckdweGxMWkZPTEZUX0NmeDVkWE5hWDIxMzhvOV9QdlFVX2ZzeXpEcm9qR0UzanBHLUU3R1I3SGlXSEZSTzZYeUlqeDRxTjhsMXRxdDgyVDlxelpMWWd3N3Zsbk9NWnh6WHRnZFVtSmhTeDlQcWlDZFdsWE1jZWg2ZTlkaUJtUGpyazlBNHg2LTI2UW9SQ2Jkcy15azdEY0VETHFab1FuOW5EYU0?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbm5POHV0SHY1RkVVVGEwLVZUYk9LLWZ1ckdweGxMWkZPTEZUX0NmeDVkWE5hWDIxMzhvOV9QdlFVX2ZzeXpEcm9qR0UzanBHLUU3R1I3SGlXSEZSTzZYeUlqeDRxTjhsMXRxdDgyVDlxelpMWWd3N3Zsbk9NWnh6WHRnZFVtSmhTeDlQcWlDZFdsWE1jZWg2ZTlkaUJtUGpyazlBNHg2LTI2UW9SQ2Jkcy15azdEY0VETHFab1FuOW5EYU0?oc=5",
-      "source": "WV News",
-      "category": "World",
-      "publishedAt": "2026-11-30T10:57:13Z"
-    },
-    {
-      "id": "f8cb36683ad9ec1685e4",
-      "title": "Philippines International Court Duterte - chronicleonline.com",
-      "description": "Philippines International Court Duterte chronicleonline.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbWwtLWU5ZUd1blNRSi0xYzJGenR5WDg3eHdEUUtvMFVqVk9BSzZSeG5lc0VERXEyZk53YjVVVk5rLXY3Zms2SnlJdWdoMkFmRmFJSkdUbzg3VnBoNWIyZDhLRnZndmY4YUtJVjc5ZUNZOTN5S19Ha1hRT1VnSnc5Rk9sN3RwWmRQQmt4U2NqZE1tbHgydWVCbHdXZjhhQTljZ1Fici1iSC1LYW13aExkY1ZNWkNIQjk5Q3lXdTVLc3FtVWNpMTVEdFNB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbWwtLWU5ZUd1blNRSi0xYzJGenR5WDg3eHdEUUtvMFVqVk9BSzZSeG5lc0VERXEyZk53YjVVVk5rLXY3Zms2SnlJdWdoMkFmRmFJSkdUbzg3VnBoNWIyZDhLRnZndmY4YUtJVjc5ZUNZOTN5S19Ha1hRT1VnSnc5Rk9sN3RwWmRQQmt4U2NqZE1tbHgydWVCbHdXZjhhQTljZ1Fici1iSC1LYW13aExkY1ZNWkNIQjk5Q3lXdTVLc3FtVWNpMTVEdFNB?oc=5",
-      "source": "chronicleonline.com",
-      "category": "World",
-      "publishedAt": "2026-11-30T10:44:35Z"
-    },
-    {
-      "id": "15072866a95292fdd7f9",
-      "title": "EU International Court Duterte - chronicleonline.com",
-      "description": "EU International Court Duterte chronicleonline.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMEVEdkZwYlFNUHpJUzJfRF9xMUxqa3l4bkg1U0dJZzJtUlhvRUdsb3BSa1JIcGp6aERfTGgwdEl0M0JrdVJld0p4Nko2ZGlieFBiNkZqZTdmaTVSYnJOWWxDTmRnenN6VGZsYldzZ1VGQjVaTGlYeDJETDhQQ2pPNVBQa1dFWUpwa3psQXhveDNQS3pfaXZxaF9yUnI1TnFwYW8yWnVfdzNvMk8yM2VyMURoa0lSQzZCRlhHSUdB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMEVEdkZwYlFNUHpJUzJfRF9xMUxqa3l4bkg1U0dJZzJtUlhvRUdsb3BSa1JIcGp6aERfTGgwdEl0M0JrdVJld0p4Nko2ZGlieFBiNkZqZTdmaTVSYnJOWWxDTmRnenN6VGZsYldzZ1VGQjVaTGlYeDJETDhQQ2pPNVBQa1dFWUpwa3psQXhveDNQS3pfaXZxaF9yUnI1TnFwYW8yWnVfdzNvMk8yM2VyMURoa0lSQzZCRlhHSUdB?oc=5",
-      "source": "chronicleonline.com",
-      "category": "World",
-      "publishedAt": "2026-11-30T10:24:25Z"
-    },
-    {
-      "id": "9c51ac4dca424ab0ab24",
-      "title": "Ray Chang: “That’s what makes international baseball so exciting” - World Baseball Softball Confederation (WBSC)",
-      "description": "Ray Chang: “That’s what makes international baseball so exciting” World Baseball Softball Confederation (WBSC)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcE9lNEdvb09GbDNfeDBraUhkQjVNM1JuNldMMGFGeDJPU2JCdHpUMEpxMFAzbTNXdnBoX3RFYTJSODYtMjkyZnllZkYxVWdFUnkxY1hudVFsaW94RW81TXBkSE5VMVBoZ3VpTHNQSmg0S2ZveFVWWTFkaFd4SzhFdk8yZm9QX0dQTUc0c1pDTVZhbnRE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcE9lNEdvb09GbDNfeDBraUhkQjVNM1JuNldMMGFGeDJPU2JCdHpUMEpxMFAzbTNXdnBoX3RFYTJSODYtMjkyZnllZkYxVWdFUnkxY1hudVFsaW94RW81TXBkSE5VMVBoZ3VpTHNQSmg0S2ZveFVWWTFkaFd4SzhFdk8yZm9QX0dQTUc0c1pDTVZhbnRE?oc=5",
-      "source": "World Baseball Softball Confederation (WBSC)",
-      "category": "World",
-      "publishedAt": "2026-11-30T10:19:06Z"
-    },
-    {
-      "id": "3e2bacaf50f56a87b473",
-      "title": "Climate change, human activity are making the world’s lakes more alike - Down To Earth",
-      "description": "Climate change, human activity are making the world’s lakes more alike Down To Earth",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGhBMHNDUEdmYkk4R2h0cEdRcFNSSE9Ta0lMUGk4TGMtVmI3QzVqZ3NNU3F6SXBaSkpfU3UwbUd1dXNDQjlMRFBsaFZ4eHUxckM5cHJ2MWJ6ME1ScGp0QW1Lc0V6NTlCNHFLbjl5dHRPblFUeHptanpwMlhYOV9FODJqcVotS1kwR0JCa0VkazlwOXJseFJQd2g3Sk1TQV80dy1BaTM0eGhXTE0wb3pzM2ZVMjfSAcIBQVVfeXFMUEN5bHBQa0pGRzFOUUNGbGphNDNnV2wxdXVlNF9JUGROSnZxN29zSVB4YVNvalRYTnhCZERkZXdxcWZ4U0JYVUVUTlAxSXR6X1RUTzBsM3JSa3J1M1FKc1pyUnBHay1udkpOWksyVW83OHVJamxHV3hGVFdBMjNwblh6NTlkWW1reTNuazJJb0o4MWxwSTJVX2MtNnVrU09wMVdabzk2QVZsa1dsaEFpRmJVQnptcVRTd1ZaTnlWZ1dXb2c?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGhBMHNDUEdmYkk4R2h0cEdRcFNSSE9Ta0lMUGk4TGMtVmI3QzVqZ3NNU3F6SXBaSkpfU3UwbUd1dXNDQjlMRFBsaFZ4eHUxckM5cHJ2MWJ6ME1ScGp0QW1Lc0V6NTlCNHFLbjl5dHRPblFUeHptanpwMlhYOV9FODJqcVotS1kwR0JCa0VkazlwOXJseFJQd2g3Sk1TQV80dy1BaTM0eGhXTE0wb3pzM2ZVMjfSAcIBQVVfeXFMUEN5bHBQa0pGRzFOUUNGbGphNDNnV2wxdXVlNF9JUGROSnZxN29zSVB4YVNvalRYTnhCZERkZXdxcWZ4U0JYVUVUTlAxSXR6X1RUTzBsM3JSa3J1M1FKc1pyUnBHay1udkpOWksyVW83OHVJamxHV3hGVFdBMjNwblh6NTlkWW1reTNuazJJb0o4MWxwSTJVX2MtNnVrU09wMVdabzk2QVZsa1dsaEFpRmJVQnptcVRTd1ZaTnlWZ1dXb2c?oc=5",
-      "source": "Down To Earth",
-      "category": "Environment",
-      "publishedAt": "2026-11-30T10:06:40Z"
-    },
-    {
-      "id": "226a4ffc0359ab10483a",
-      "title": "Former Philippine leader Rodrigo Duterte pleads not guilty at International Criminal Court to crimes against humanity - Irish Independent",
-      "description": "Former Philippine leader Rodrigo Duterte pleads not guilty at International Criminal Court to crimes against humanity Irish Independent",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNV2ZaQlV0d0J3ZkJnM09fS3JJTTlYVlRTejV2Y3RVZlpzQkpKUjQwRU5rbmMxVVhScVlpNHV0OWZKZGNCZGhoazlycHB6WGNMLW9yTldZZDVjV2xDNXN6Ylg3Y21IcFoycmRmLVZkTUg4akNKNE1nZVpodm0tZHBKcXFHUTZodTV6QXJ4dWtLS2s1WGxscXoxY2RsM184ajhDYU94WThxTmFFdXNVLUNKcUV1aFRzOXRBckdJSktLSFAtMXBFcGJwbVJQam0tcThoS3BTZlVVNkFlNVJXSnlrUTRuRTBnTlREMTNPZFlrVUF1NW9lWXdFdnktQk13SlhSUHc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNV2ZaQlV0d0J3ZkJnM09fS3JJTTlYVlRTejV2Y3RVZlpzQkpKUjQwRU5rbmMxVVhScVlpNHV0OWZKZGNCZGhoazlycHB6WGNMLW9yTldZZDVjV2xDNXN6Ylg3Y21IcFoycmRmLVZkTUg4akNKNE1nZVpodm0tZHBKcXFHUTZodTV6QXJ4dWtLS2s1WGxscXoxY2RsM184ajhDYU94WThxTmFFdXNVLUNKcUV1aFRzOXRBckdJSktLSFAtMXBFcGJwbVJQam0tcThoS3BTZlVVNkFlNVJXSnlrUTRuRTBnTlREMTNPZFlrVUF1NW9lWXdFdnktQk13SlhSUHc?oc=5",
-      "source": "Irish Independent",
-      "category": "World",
-      "publishedAt": "2026-11-30T09:40:00Z"
-    },
-    {
-      "id": "5872ed478fd2955410e6",
-      "title": "Dubai International retains world's busiest international airport ranking, with 9.5 million seats scheduled for December - Emirates 24|7",
-      "description": "Dubai International retains world's busiest international airport ranking, with 9.5 million seats scheduled for December Emirates 24|7",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNXUxZEtJb1l4Xy1GZ2xtNGlEMnJtMV9TVHNUS3AzcElrSnVHc0daMGIwVzM2aGRuaEtsTzBPeGpicEZYXy1vcHNOMng2emRwajV6cGxfUEhqUmRScU92NGFpSDctMkNxNHNHWkE5Rkc1MlduXy1mNGd5aVhnUjZJMER6YVB6eE00UGw2X2VrWjJqclJjb2h6LVlSeFpzb3JkMEVZcHo1YTgyb0ZhQ0VuSy1DTmRhTEpSTFliVUhfQU5XR3o0MEVDWXVMM1FxZG9jQUwycGVISkpYb0cxZ0psaW5BWlZrSm41Z0VnaHdwNXPSAYsCQVVfeXFMT2JDdHh3dGNhQzFvZkJxQlNxNW8tMkhmTDZXcmNYcm81LWppZlA1dWpGV2k1VjNaVVpoSkgyXzhYZ2ltanVpSUpReEVSbDFBNFNsZDBpOGI5ekVSakp4ckxlN0s3YXFiVVpTalg4MEdVUTF2Y3ZlbDRKaDdiUEFCYjY3SlFMT0pIVFY4YmxXbmQ5dTlQNTUwWmV3VlBCRUg5M25RVXl4TUFhM1prWG5NU21ra2tyY0l0S0ZGamt6REc3bV9TUkE3bUxhaEMtOVVwWndnTFRycHVGZG1YaUpYUTFaNDhadnNLLVF2M1NaNWJibE1ieXdpUzV5a0tBNm93Y0hHbzVWRUtXc2RV?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNXUxZEtJb1l4Xy1GZ2xtNGlEMnJtMV9TVHNUS3AzcElrSnVHc0daMGIwVzM2aGRuaEtsTzBPeGpicEZYXy1vcHNOMng2emRwajV6cGxfUEhqUmRScU92NGFpSDctMkNxNHNHWkE5Rkc1MlduXy1mNGd5aVhnUjZJMER6YVB6eE00UGw2X2VrWjJqclJjb2h6LVlSeFpzb3JkMEVZcHo1YTgyb0ZhQ0VuSy1DTmRhTEpSTFliVUhfQU5XR3o0MEVDWXVMM1FxZG9jQUwycGVISkpYb0cxZ0psaW5BWlZrSm41Z0VnaHdwNXPSAYsCQVVfeXFMT2JDdHh3dGNhQzFvZkJxQlNxNW8tMkhmTDZXcmNYcm81LWppZlA1dWpGV2k1VjNaVVpoSkgyXzhYZ2ltanVpSUpReEVSbDFBNFNsZDBpOGI5ekVSakp4ckxlN0s3YXFiVVpTalg4MEdVUTF2Y3ZlbDRKaDdiUEFCYjY3SlFMT0pIVFY4YmxXbmQ5dTlQNTUwWmV3VlBCRUg5M25RVXl4TUFhM1prWG5NU21ra2tyY0l0S0ZGamt6REc3bV9TUkE3bUxhaEMtOVVwWndnTFRycHVGZG1YaUpYUTFaNDhadnNLLVF2M1NaNWJibE1ieXdpUzV5a0tBNm93Y0hHbzVWRUtXc2RV?oc=5",
-      "source": "Emirates 24|7",
-      "category": "World",
-      "publishedAt": "2026-11-30T09:31:00Z"
-    },
-    {
-      "id": "2e79bf9e99b809ead124",
-      "title": "Ex-Philippines President Rodrigo Duterte pleads not guilty to crimes against humanity at International Criminal Court - KTVN",
-      "description": "Ex-Philippines President Rodrigo Duterte pleads not guilty to crimes against humanity at International Criminal Court KTVN",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPVXNXY1B2cFR2eHpVZzNaUnVqT0ltcnRIdlB3UTVhV2g2TFdTeFRGdUZNSXQteVlMWUFYd3BzZ3dYQ3R1eDZQU3RFRDFXejJWVlA4OFk4bncyVnlmOWoteWJ4R2hEQzZBVDI1VDRvRlRFTFVmMlZ3TXlCTkU0RXRyZXEwQjFnN0c2NzNXc1RZbnUyajZxeERZWjVLQmVESk8tWFh3UEtfODAwQkg0a3Q0cWdTVk50NmJfa2EtM2pBMEZBNDBEd20tdENHdFF3cXBPS3ozblhWRGdnWDI4YW4zX0JLR2hSR3ZWNVRManA2QjZ0djVnTXhCWTVzLWtBMVE4T0c3YkxwdTNIVzJrNy1wOFBpRVd2d2o1VEgwdWhrOA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPVXNXY1B2cFR2eHpVZzNaUnVqT0ltcnRIdlB3UTVhV2g2TFdTeFRGdUZNSXQteVlMWUFYd3BzZ3dYQ3R1eDZQU3RFRDFXejJWVlA4OFk4bncyVnlmOWoteWJ4R2hEQzZBVDI1VDRvRlRFTFVmMlZ3TXlCTkU0RXRyZXEwQjFnN0c2NzNXc1RZbnUyajZxeERZWjVLQmVESk8tWFh3UEtfODAwQkg0a3Q0cWdTVk50NmJfa2EtM2pBMEZBNDBEd20tdENHdFF3cXBPS3ozblhWRGdnWDI4YW4zX0JLR2hSR3ZWNVRManA2QjZ0djVnTXhCWTVzLWtBMVE4T0c3YkxwdTNIVzJrNy1wOFBpRVd2d2o1VEgwdWhrOA?oc=5",
-      "source": "KTVN",
-      "category": "World",
-      "publishedAt": "2026-11-30T09:16:39Z"
-    },
-    {
-      "id": "0629bfd82ff5b0e2b6ac",
-      "title": "Ex-Philippine President Duterte's trial opens at International Criminal Court over drug crackdown - thecanadianpressnews.ca",
-      "description": "Ex-Philippine President Duterte's trial opens at International Criminal Court over drug crackdown thecanadianpressnews.ca",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQOEpLUkp5QmppaVlrZXlsNUgwR3N5NjhhU3RtRnFRNFVnUG5PRFhUUFRmZm1Ca29mcGNMOWd2cmxJUVZVLXpRYUZzMmZUZ09Hd3A3X0oyMDhBYnBtUWJ5QkttWDU4TnJKdlJQYkFaSzdBODduQ0Nxd2ljTmNTcl9ycW13cHQ0SFJxUlNUb0JlN3VEZnp1MGJpYldQYzd6MUVLeUtKX3ZiQU1YaC0xN1BJMWtBa2xZcUxWWGJPWHZFbGxhS1lxMjFGQWg5QzR2emF2LUpzeEs3ckxmajRkV1FoZENaak9HQXVzYnprRFNSZm9XV2hRdDFPU253d3NkYkpuUEdPM05KeEJmcTctVjYxUDc3VkVrZ2s?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQOEpLUkp5QmppaVlrZXlsNUgwR3N5NjhhU3RtRnFRNFVnUG5PRFhUUFRmZm1Ca29mcGNMOWd2cmxJUVZVLXpRYUZzMmZUZ09Hd3A3X0oyMDhBYnBtUWJ5QkttWDU4TnJKdlJQYkFaSzdBODduQ0Nxd2ljTmNTcl9ycW13cHQ0SFJxUlNUb0JlN3VEZnp1MGJpYldQYzd6MUVLeUtKX3ZiQU1YaC0xN1BJMWtBa2xZcUxWWGJPWHZFbGxhS1lxMjFGQWg5QzR2emF2LUpzeEs3ckxmajRkV1FoZENaak9HQXVzYnprRFNSZm9XV2hRdDFPU253d3NkYkpuUEdPM05KeEJmcTctVjYxUDc3VkVrZ2s?oc=5",
-      "source": "thecanadianpressnews.ca",
-      "category": "World",
-      "publishedAt": "2026-11-30T09:09:11Z"
-    },
-    {
-      "id": "89205a4b8095c64d3196",
-      "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’ - The Guardian",
-      "description": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’ The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVWNXSlFJV2ZVOWI1M2hfZGxTblBTMHFwcUU1QU82UHJNRHlmTnpKWG9rX05iX0dTbGJQalhrcVh3T1BrVjY5WU1HbEdXVGRxcllVMTdrTnFoZEtob2I4NXRoaWNkZjZuUWFRckRjY0M4SFllWWVacUZaeDhpdkRDNnNaTFpfUG9YSnVmR1ItVGZ5Q002RTN0YnRSUGFNU3ZwbnpvdTUzdTV5ZDkySnJyTG1SR3N2a2czbGhj?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVWNXSlFJV2ZVOWI1M2hfZGxTblBTMHFwcUU1QU82UHJNRHlmTnpKWG9rX05iX0dTbGJQalhrcVh3T1BrVjY5WU1HbEdXVGRxcllVMTdrTnFoZEtob2I4NXRoaWNkZjZuUWFRckRjY0M4SFllWWVacUZaeDhpdkRDNnNaTFpfUG9YSnVmR1ItVGZ5Q002RTN0YnRSUGFNU3ZwbnpvdTUzdTV5ZDkySnJyTG1SR3N2a2czbGhj?oc=5",
-      "source": "The Guardian",
-      "category": "World",
-      "publishedAt": "2026-11-30T09:09:00Z"
-    },
-    {
-      "id": "faf75b82ad40c899339a",
-      "title": "Israel approves pilot international force in Gaza to disarm Hamas - News9live",
-      "description": "Israel approves pilot international force in Gaza to disarm Hamas News9live",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZHNsbmhHb2pmOGRndFY3WUxaWXNwWHlSaEY2eVF6eVQ2V0xwbEYzNU9QVExRQ0xsZUpPendjMHdDTlJubUFPYXJ5SnhVbC1vckZ6ODFoVUFSS3dMWXVmVkRfLWlkUGxHYkFHVUVDMFo1b1BsNmtMREJ6VWJINmVYRG9hNjBFNW4tV0ZSY1FOa1JFRE15bUI5NzlnbUxXZXFaeW5nX2t6TFrSAa4BQVVfeXFMTWtrejBER3BhWngzZzlQUGh1QTlQazNYcjVjbEYxY0taZGNQdDhVV3U1eEUwY2c2czJMbTdXTU9lQURoMWthbEhjRjFsR0tiZFA5VkpTbW9HaXpIUW5WSGo2MTVsQm1uNmRRZ19UQ1N0VzdNRk9JSWIxZWx5UnZYZzlzOXNpRU16Mi1jdTlEemswV1RhVE5RSmlBbEVhTnR2YnFwcjJSZ2NzQWdUTTBn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZHNsbmhHb2pmOGRndFY3WUxaWXNwWHlSaEY2eVF6eVQ2V0xwbEYzNU9QVExRQ0xsZUpPendjMHdDTlJubUFPYXJ5SnhVbC1vckZ6ODFoVUFSS3dMWXVmVkRfLWlkUGxHYkFHVUVDMFo1b1BsNmtMREJ6VWJINmVYRG9hNjBFNW4tV0ZSY1FOa1JFRE15bUI5NzlnbUxXZXFaeW5nX2t6TFrSAa4BQVVfeXFMTWtrejBER3BhWngzZzlQUGh1QTlQazNYcjVjbEYxY0taZGNQdDhVV3U1eEUwY2c2czJMbTdXTU9lQURoMWthbEhjRjFsR0tiZFA5VkpTbW9HaXpIUW5WSGo2MTVsQm1uNmRRZ19UQ1N0VzdNRk9JSWIxZWx5UnZYZzlzOXNpRU16Mi1jdTlEemswV1RhVE5RSmlBbEVhTnR2YnFwcjJSZ2NzQWdUTTBn?oc=5",
-      "source": "News9live",
-      "category": "World",
-      "publishedAt": "2026-11-30T08:08:00Z"
-    },
-    {
-      "id": "8c6d32121e8864476cc0",
-      "title": "Exploring cultures with USF international student groups - University of South Florida",
-      "description": "Exploring cultures with USF international student groups University of South Florida",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CSTJabm9sVWlRX0pSdjVtT0FTMkV2RXVmVnJEcW42RWljVVFCbmo2dVpBd1ZvZURpVHJxSzlHbkk5NmZaTi1uZWRCdlZlZ1JuMnEzS254V3llSzY2dm1KUHlsTU1oVmR5bFc5ak5wbw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CSTJabm9sVWlRX0pSdjVtT0FTMkV2RXVmVnJEcW42RWljVVFCbmo2dVpBd1ZvZURpVHJxSzlHbkk5NmZaTi1uZWRCdlZlZ1JuMnEzS254V3llSzY2dm1KUHlsTU1oVmR5bFc5ak5wbw?oc=5",
-      "source": "University of South Florida",
-      "category": "World",
-      "publishedAt": "2026-11-30T08:00:00Z"
-    },
-    {
-      "id": "2527d264fbe30314b2ca",
-      "title": "Israel to allow first batch of international peacekeepers into Gaza - Business Standard",
-      "description": "Israel to allow first batch of international peacekeepers into Gaza Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQlg1S01faVNKcllJYWtTRHVPbXlSNkwzT1ZwQzhSS1B6S2w1UTdNbmR3TzJ1RzBudDlrU2xkMEJFRkpqb3NSTUJ0N3FNU2hTUzd5a3VFRExjSlNCNDE1UFQ1ZG1YMm9QR3FFU0tzbVdqRmE2ZnVwbi1lRXNQRnYzYm1QZ2RMVmtidndhSlJuNVN4U25aUnlycU5wQS1iX0pidGhEczY3aUVKWGt1a2x1aF94bUVfc2psNmdKQmFDYmJoZGs2UHd2TVE2dXLSAdIBQVVfeXFMTWZsajh6UW1ack1aUi1BY1VJQUswUFFFTnhPQjgtaFlsa1Z5QjlwYnAwejVUdjlCYVFJSTZFOEt5Y0pVV3NkLVdzMmhXeFhHUWlCLVNSVG1CUDNWNWR4Wm9admpJakI5RXlCdWZNSWRqcVJYWW82VFd5TWhCZjBrbmF2cFNGLTJfYmZXbFJQRXBnRzdHNDRYN3VFc2VqckNZclkyVDAxRlFZWG5FNFZlZzJpRkp1WE1ZeFVHZ19XSmxJTDBaYjZVLVVnd2t6RW1OWEpR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQlg1S01faVNKcllJYWtTRHVPbXlSNkwzT1ZwQzhSS1B6S2w1UTdNbmR3TzJ1RzBudDlrU2xkMEJFRkpqb3NSTUJ0N3FNU2hTUzd5a3VFRExjSlNCNDE1UFQ1ZG1YMm9QR3FFU0tzbVdqRmE2ZnVwbi1lRXNQRnYzYm1QZ2RMVmtidndhSlJuNVN4U25aUnlycU5wQS1iX0pidGhEczY3aUVKWGt1a2x1aF94bUVfc2psNmdKQmFDYmJoZGs2UHd2TVE2dXLSAdIBQVVfeXFMTWZsajh6UW1ack1aUi1BY1VJQUswUFFFTnhPQjgtaFlsa1Z5QjlwYnAwejVUdjlCYVFJSTZFOEt5Y0pVV3NkLVdzMmhXeFhHUWlCLVNSVG1CUDNWNWR4Wm9admpJakI5RXlCdWZNSWRqcVJYWW82VFd5TWhCZjBrbmF2cFNGLTJfYmZXbFJQRXBnRzdHNDRYN3VFc2VqckNZclkyVDAxRlFZWG5FNFZlZzJpRkp1WE1ZeFVHZ19XSmxJTDBaYjZVLVVnd2t6RW1OWEpR?oc=5",
-      "source": "Business Standard",
-      "category": "World",
-      "publishedAt": "2026-11-30T07:42:53Z"
-    },
-    {
-      "id": "6abc2a4fb4cc2379eabc",
-      "title": "World rail contract news round-up - Railway Gazette International",
-      "description": "World rail contract news round-up Railway Gazette International",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNXdELV9BNGVjVVllWGg4eWxYMzBtQ2Rnc1JrTnE4ajhES0Q4RmJkY1dWNUs4WFFaQ01TREt2Y0l4ZXlVUlFSbGgxam1JUUZSUlhaa2IwX05ua1Q3a1dpQnJCakstQmlfSHdUN1YzUEJYMmNHS1h2ZnowQ1pCMl9TZ2pOTTdZX2NGMXFV?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNXdELV9BNGVjVVllWGg4eWxYMzBtQ2Rnc1JrTnE4ajhES0Q4RmJkY1dWNUs4WFFaQ01TREt2Y0l4ZXlVUlFSbGgxam1JUUZSUlhaa2IwX05ua1Q3a1dpQnJCakstQmlfSHdUN1YzUEJYMmNHS1h2ZnowQ1pCMl9TZ2pOTTdZX2NGMXFV?oc=5",
-      "source": "Railway Gazette International",
-      "category": "World",
-      "publishedAt": "2026-11-30T06:05:48Z"
-    },
-    {
-      "id": "6dc145d3b8ada3f4ad2e",
-      "title": "19th Municipalika 2026 Gains Strong Government and Industry Support bringing India's Urban Ecosystem Together - ANI News",
-      "description": "19th Municipalika 2026 Gains Strong Government and Industry Support bringing India's Urban Ecosystem Together ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNnRDTEI2VjJmX2otbWdCYm9xaG5rSmlxdkdrZl9sSDZETU1zNEktbW1hRERRbEdFU0dSVTFjSDVxSjhTcVBhQVQ0b3lIbmhZaE43UXRCRFBsaXMxbFVsdkp4dGJINkpDT2xKNDJaTkpvUnFrUDFiVWRoSDBZNFktSmstWXdLYnpfUnNYaTZqbW8xUnNpWUFwY0g4bktsQUFVcDhxempfNzU5X3RRa0E3Z1BONzI0YTBtRk5weDE0d3pXRXppcEthdWtocXBwdkJWc2RwUEZDaFVjdGJzR3lMb3JsUWtYQmQ1U1Nnb1FPU1c?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNnRDTEI2VjJmX2otbWdCYm9xaG5rSmlxdkdrZl9sSDZETU1zNEktbW1hRERRbEdFU0dSVTFjSDVxSjhTcVBhQVQ0b3lIbmhZaE43UXRCRFBsaXMxbFVsdkp4dGJINkpDT2xKNDJaTkpvUnFrUDFiVWRoSDBZNFktSmstWXdLYnpfUnNYaTZqbW8xUnNpWUFwY0g4bktsQUFVcDhxempfNzU5X3RRa0E3Z1BONzI0YTBtRk5weDE0d3pXRXppcEthdWtocXBwdkJWc2RwUEZDaFVjdGJzR3lMb3JsUWtYQmQ1U1Nnb1FPU1c?oc=5",
-      "source": "ANI News",
-      "category": "India",
-      "publishedAt": "2026-11-30T04:44:00Z"
-    },
-    {
-      "id": "2b103739f3a8900dcda6",
-      "title": "Metropolis commits to include climate change topics in school curriculum - OnlineKhabar English News",
-      "description": "Metropolis commits to include climate change topics in school curriculum OnlineKhabar English News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzTWhDSUQ0ODl5NTRPMDN4eS1aTThmMjlpU3pXd1A4bGNUYXNueVAtNE9vQUJlaHZsR2ZhRnFqZmc1ZlVuVGl4TG5lWWJ6U1JTTFl4cXgxSjNjZWgzZWp1V1NyV1NXQTdUTjE5WmdOTmdWR3hqaHlvdUNRcGs5QQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzTWhDSUQ0ODl5NTRPMDN4eS1aTThmMjlpU3pXd1A4bGNUYXNueVAtNE9vQUJlaHZsR2ZhRnFqZmc1ZlVuVGl4TG5lWWJ6U1JTTFl4cXgxSjNjZWgzZWp1V1NyV1NXQTdUTjE5WmdOTmdWR3hqaHlvdUNRcGs5QQ?oc=5",
-      "source": "OnlineKhabar English News",
-      "category": "Environment",
-      "publishedAt": "2026-11-30T03:53:04Z"
-    },
-    {
-      "id": "eeabd80be1c75a68dab8",
-      "title": "International & World News – 30 November 2026 - Saachi Baat",
-      "description": "International & World News – 30 November 2026 Saachi Baat",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSDFHVjcyRHZGV2pTbUFqdzRZQ1AweHpuUFlkbXJMSGpLS2V6VUxXOVRzTm5yWlNsbDQ4OFBfUXdrMHNBbnFXNlBLWUczZkZlTi1XN0ZqQVNObjVseWZpN1JOUWNwRS14MDBkLTZtdzdFVlNVVzY1U2pEVWlMZzhMaGx2dXVVQktFREotYQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSDFHVjcyRHZGV2pTbUFqdzRZQ1AweHpuUFlkbXJMSGpLS2V6VUxXOVRzTm5yWlNsbDQ4OFBfUXdrMHNBbnFXNlBLWUczZkZlTi1XN0ZqQVNObjVseWZpN1JOUWNwRS14MDBkLTZtdzdFVlNVVzY1U2pEVWlMZzhMaGx2dXVVQktFREotYQ?oc=5",
-      "source": "Saachi Baat",
-      "category": "World",
-      "publishedAt": "2026-11-30T03:41:10Z"
-    },
-    {
-      "id": "4c3b5278c591e4821fef",
-      "title": "Israel to allow an initial trial of international force into Gaza - Gulf Daily News (Bahrain)",
-      "description": "Israel to allow an initial trial of international force into Gaza Gulf Daily News (Bahrain)",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbGt0MnlkWDJBSTl3TzdBRTNQa2pUanBLa09PYzh4bkEtMkJvTTYzTi1WNGt0dEdVbkZIRDBFa3I0OXpUX01fNnltUXNCUVdmRGphdDRrTG1TRDQwMWloVGNONlpXVmFMclpVRE9xRG9GTnlWQnNYX1hPOW1vQWVtaE1PSU9mWEpRUHdJTWNpVThiNDlXaHk2SW92aTAwUjVJclh3bERUV2FKbTA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbGt0MnlkWDJBSTl3TzdBRTNQa2pUanBLa09PYzh4bkEtMkJvTTYzTi1WNGt0dEdVbkZIRDBFa3I0OXpUX01fNnltUXNCUVdmRGphdDRrTG1TRDQwMWloVGNONlpXVmFMclpVRE9xRG9GTnlWQnNYX1hPOW1vQWVtaE1PSU9mWEpRUHdJTWNpVThiNDlXaHk2SW92aTAwUjVJclh3bERUV2FKbTA?oc=5",
-      "source": "Gulf Daily News (Bahrain)",
-      "category": "World",
-      "publishedAt": "2026-11-30T03:17:20Z"
-    },
-    {
-      "id": "3a453ce387b7560f07a3",
-      "title": "Israel Approves Initial Deployment Of International Stabilization Force In Gaza - NDTV",
-      "description": "Israel Approves Initial Deployment Of International Stabilization Force In Gaza NDTV",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSzJyMHUwa19RQTJfeGRzaTQzSlNBTWFSUUNrUHJkUGVoalQ0UlN2ck9odjdRT25SMF90U05jelpaS3dJYjVuNU9KSXp1cXFVcnoyRnpwZUtLVWVCMnJocEVyY3ZQWjFEVXE2XzFadGpDdmhLbmYzSUlmZFNXRkFsU3dkekk5dy1PVHpTVEM4bmdHVmNid1V3X3BGejFJS3dKNmNaWmU5N0J2NkNLejl6Y3FrWS1ka0tNRFh5V09qbTRFbERTZjA0VXRXTWhidWtiZVHSAdoBQVVfeXFMTVVCcXJXUEZPc2Jkd0RiSGtNY3VkcmM2UFpXTE9Vd2R4cE1xemNWVzI2LWxmODE1emhydXZMc1hNMjcyeGd3dlA5MXlIVnZlZTM4bGE1Ny1DZFM0Q0NYY3l5UktVRkU2ak9GV1F1V0dtV0w5QUhQQjhCRWxaT1NjSGxlaHktTHgwdk1ObVBfcnhsRUVCSWlBb0d3SHJVM2Y5dkxOekxZR2pUVUhkeGlmWmNocGZDLU5DeHJsUW5GS21JVHVYdVhhOFBFTlBxQ1IxTkJEZy1CdnpEcGc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSzJyMHUwa19RQTJfeGRzaTQzSlNBTWFSUUNrUHJkUGVoalQ0UlN2ck9odjdRT25SMF90U05jelpaS3dJYjVuNU9KSXp1cXFVcnoyRnpwZUtLVWVCMnJocEVyY3ZQWjFEVXE2XzFadGpDdmhLbmYzSUlmZFNXRkFsU3dkekk5dy1PVHpTVEM4bmdHVmNid1V3X3BGejFJS3dKNmNaWmU5N0J2NkNLejl6Y3FrWS1ka0tNRFh5V09qbTRFbERTZjA0VXRXTWhidWtiZVHSAdoBQVVfeXFMTVVCcXJXUEZPc2Jkd0RiSGtNY3VkcmM2UFpXTE9Vd2R4cE1xemNWVzI2LWxmODE1emhydXZMc1hNMjcyeGd3dlA5MXlIVnZlZTM4bGE1Ny1DZFM0Q0NYY3l5UktVRkU2ak9GV1F1V0dtV0w5QUhQQjhCRWxaT1NjSGxlaHktTHgwdk1ObVBfcnhsRUVCSWlBb0d3SHJVM2Y5dkxOekxZR2pUVUhkeGlmWmNocGZDLU5DeHJsUW5GS21JVHVYdVhhOFBFTlBxQ1IxTkJEZy1CdnpEcGc?oc=5",
-      "source": "NDTV",
-      "category": "World",
-      "publishedAt": "2026-11-30T02:48:22Z"
-    },
-    {
-      "id": "c7524619f7bc6e93a714",
-      "title": "SpaceX Falcon 9 Launches Cygnus XL With 11,000 Pounds of Cargo for International Space Station - Republic World",
-      "description": "SpaceX Falcon 9 Launches Cygnus XL With 11,000 Pounds of Cargo for International Space Station Republic World",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPakZaYmsxb1dvR05hNWQyTlVyM0dJQk9xUjRaa3BmQnRxVGR4TjBla2pwNmhpanFNYXRaTF9ESTNKNnEtMDdrQy1CMlFPUWlWcGNvaS0wSFYyemViZ25PVUJldTR2Ym9WNmUyX1FsLXR5TW5pbFp6Vld3V192bUxSbUE1UnFEU1U0YTJDcVVhSUkyWFZyeUphMzlXME1Tb1BlVFRxbms0TEdsV1plMndXMDdscU9fcVNoQXJzYVZvT0RpUzNaLVlZaVdnUDJkZDJtd1NjcDV4QVduSVdycDJmS3lfRdIB6AFBVV95cUxQMDJRblVYLU1ORTROTDNUeWJSczNuNW0wMnltQnVNN3k5QnhxR1J6QVZnelRXSkg2RlhYbGpTanNMelc5Z3Jkem82d053Z053b3BzTWt4N3QwR0pDZWhsX2FmOGNHQWpCWWxQZkRmbXpjVlRfT0VVcmFJeGZ3SUMwOTFZWGNISHhjSlJaR3lna0pTWmNXV1dqQXdoRndWRmNOZDlMRUZSUnBSdmVweXlBc3NNODJOTWhNMWJuOXY0bEhPS0E4ZDRPajh2X1lxdjBQSXotZGJrTGtaNVNLSUlUVl9yMGd4c2Fk?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPakZaYmsxb1dvR05hNWQyTlVyM0dJQk9xUjRaa3BmQnRxVGR4TjBla2pwNmhpanFNYXRaTF9ESTNKNnEtMDdrQy1CMlFPUWlWcGNvaS0wSFYyemViZ25PVUJldTR2Ym9WNmUyX1FsLXR5TW5pbFp6Vld3V192bUxSbUE1UnFEU1U0YTJDcVVhSUkyWFZyeUphMzlXME1Tb1BlVFRxbms0TEdsV1plMndXMDdscU9fcVNoQXJzYVZvT0RpUzNaLVlZaVdnUDJkZDJtd1NjcDV4QVduSVdycDJmS3lfRdIB6AFBVV95cUxQMDJRblVYLU1ORTROTDNUeWJSczNuNW0wMnltQnVNN3k5QnhxR1J6QVZnelRXSkg2RlhYbGpTanNMelc5Z3Jkem82d053Z053b3BzTWt4N3QwR0pDZWhsX2FmOGNHQWpCWWxQZkRmbXpjVlRfT0VVcmFJeGZ3SUMwOTFZWGNISHhjSlJaR3lna0pTWmNXV1dqQXdoRndWRmNOZDlMRUZSUnBSdmVweXlBc3NNODJOTWhNMWJuOXY0bEhPS0E4ZDRPajh2X1lxdjBQSXotZGJrTGtaNVNLSUlUVl9yMGd4c2Fk?oc=5",
-      "source": "Republic World",
-      "category": "World",
-      "publishedAt": "2026-11-30T02:37:16Z"
-    },
-    {
-      "id": "f9bc795902280223fcd9",
-      "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges - The Guardian",
-      "description": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb1JLX01wTmN4RUtqN01Zb0FnLV9hdUJnOGJEeFktTWNjX2NHRHpyVTV6WUVWbjFCRU5OSUI3M2NFNXF3OWU0bHF1UGRFTlF1UnczdjZ0YXYxUTV1UWxFNmdOb3JFVThUb1FNTmt2T2tqWklPN1NTLWtKWUUxNGdyLTdBRU1lRmp6YTR5UFNHNjJCclFrQnV6UjRTZlR3SXBlQXV0Y0VzbkRoSVJtSmIteWFVRVdBZEFQdS1qRnUzNlg0UlNkbGZuWUdsZi1YZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb1JLX01wTmN4RUtqN01Zb0FnLV9hdUJnOGJEeFktTWNjX2NHRHpyVTV6WUVWbjFCRU5OSUI3M2NFNXF3OWU0bHF1UGRFTlF1UnczdjZ0YXYxUTV1UWxFNmdOb3JFVThUb1FNTmt2T2tqWklPN1NTLWtKWUUxNGdyLTdBRU1lRmp6YTR5UFNHNjJCclFrQnV6UjRTZlR3SXBlQXV0Y0VzbkRoSVJtSmIteWFVRVdBZEFQdS1qRnUzNlg0UlNkbGZuWUdsZi1YZw?oc=5",
-      "source": "The Guardian",
-      "category": "World",
-      "publishedAt": "2026-11-30T02:30:00Z"
     }
   ],
-  "lastUpdated": "2026-12-07T01:59:42Z",
-  "updatedAt": "2026-12-07T01:59:42Z"
+  "lastUpdated": "2026-12-07T11:23:04Z",
+  "updatedAt": "2026-12-07T11:23:04Z"
 }
