@@ -240,54 +240,189 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-08T00:42:23Z",
-    "lastSuccessfulRun": "2026-12-08T00:42:23Z",
-    "lastUpdated": "2026-12-08T00:42:23Z",
-    "articlesAdded": 22,
+    "lastRun": "2026-12-08T11:44:17Z",
+    "lastSuccessfulRun": "2026-12-08T11:44:17Z",
+    "lastUpdated": "2026-12-08T11:44:17Z",
+    "articlesAdded": 17,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 11,
+    "duplicatesRemoved": 19,
     "failedSources": [],
     "newArticleIds": [
-      "0a23972f5ab5bac7bd08",
-      "6f9638e589c705f36c7f",
-      "dfb85adc86ed16053fea",
-      "f5c1a44e0574c88f8e9b",
-      "fed5d2392c44f95642e0",
-      "45175a672107ffb7abdb",
-      "6dcb7873ac30d57bbf16",
-      "c76e32cc066aaf4eebf8",
-      "057202b5250228d532de",
-      "04832768549d6f505948",
-      "fea5619d708cfc930ad6",
-      "012a0e4dd674d2aa4ad3",
-      "3f5696172cc7bb62a393",
-      "21bd1739875828277af5",
-      "fda53eaa35e9c84d97b7",
-      "7f94ca1c4ff0cb7f81c2",
-      "3507012bc7c034fe223d",
-      "790ad38afc4ce537d2b7",
-      "cac95befbf409273a63d",
-      "825cbfd7d25450871517",
-      "e9fdd344d76593c9f561",
-      "3d221a9ef532add50472"
+      "a968e29cdb5139626d1e",
+      "b2a07075596a06750160",
+      "07c364831ccecbf7157d",
+      "5d6c1baa9a85b8e47d56",
+      "ec628d2844f366bcb01f",
+      "4d542c3e44f6a3351704",
+      "7091d8c903cb16317103",
+      "097484a858cd54df53f6",
+      "74209dc6993c9c35451b",
+      "a9c46c7562509af4e1e8",
+      "d043697bd7c2c5899ad1",
+      "bd0f6890d64eae48bcbd",
+      "99dc80725788eebf663d",
+      "29735323633507b1553e",
+      "ee06253ffcec3a22e92d",
+      "370765f1e168c65398b7",
+      "50a62a38838babf77042"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 18,
+    "articlesRemoved": 17,
     "successfulSources": 9
   },
   "statistics": {
     "totalArticles": 185,
     "categories": {
-      "World": 135,
-      "India": 9,
-      "Technology": 13,
-      "Environment": 20,
-      "Disaster": 8
+      "World": 137,
+      "India": 8,
+      "Technology": 12,
+      "Environment": 21,
+      "Disaster": 7
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "a968e29cdb5139626d1e",
+      "title": "the world commemorated the International Day for the Abolition of Slavery. Ramaphosa said it was an occasion to reflect on one of the darkest chapters in human history and on a legacy that continues t - taungdailynews.com",
+      "description": "the world commemorated the International Day for the Abolition of Slavery. Ramaphosa said it was an occasion to reflect on one of the darkest chapters in human history and on a legacy that continues t taungdailynews.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPdlpPMUlXWGd4U0JxNWczUkFrcUNBLXMtclhVc09aRF9rRklnRTgwMmN6SE4waV9WWTBqRkF5emdZcDd6TjI3emZhLUhMcERaNldPLW04aVhHaERDTGI0TE44SGtZMGs3MXR0QnNiY3FiZXdUM3haNklMUHJUc3BZYWdxZGVGZF80blJuTkhxMmRxeUJYTGxVblhUSmdKUXVEYjY5OThKeDZoOWNSS2p4V25FbG00Q3RmRHN0WUlCVy1OX2VjdlVyemVkbktXc2w4YmlaekExWjNIcjlzU1NTTXI5dTlrT2t4Z0ZFT1pfRU5XWkh3WGZobjRrZGlXXzlILXVlN2NtX2k5TjQySWQxdWMxbldzRkpuUUhnZmNYQmpya0NSVktQQXlXUW9LX19aUWo5TjdSTXZSUU0tOTVwRzN1RHEwYktvOGtnWnFheFc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPdlpPMUlXWGd4U0JxNWczUkFrcUNBLXMtclhVc09aRF9rRklnRTgwMmN6SE4waV9WWTBqRkF5emdZcDd6TjI3emZhLUhMcERaNldPLW04aVhHaERDTGI0TE44SGtZMGs3MXR0QnNiY3FiZXdUM3haNklMUHJUc3BZYWdxZGVGZF80blJuTkhxMmRxeUJYTGxVblhUSmdKUXVEYjY5OThKeDZoOWNSS2p4V25FbG00Q3RmRHN0WUlCVy1OX2VjdlVyemVkbktXc2w4YmlaekExWjNIcjlzU1NTTXI5dTlrT2t4Z0ZFT1pfRU5XWkh3WGZobjRrZGlXXzlILXVlN2NtX2k5TjQySWQxdWMxbldzRkpuUUhnZmNYQmpya0NSVktQQXlXUW9LX19aUWo5TjdSTXZSUU0tOTVwRzN1RHEwYktvOGtnWnFheFc?oc=5",
+      "source": "taungdailynews.com",
+      "category": "World",
+      "publishedAt": "2026-12-08T10:34:56Z"
+    },
+    {
+      "id": "b2a07075596a06750160",
+      "title": "SOFT IN A SPICY WORLD to Present Songs at 2026 International Human Rights Art Festival in New York - BroadwayWorld",
+      "description": "SOFT IN A SPICY WORLD to Present Songs at 2026 International Human Rights Art Festival in New York BroadwayWorld",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMEtFYXRobkY0VGdVQmkzcldwSlI0ZU9ldXNSd2JBZHh1VXZmemFtRnYyeE5qX0VheEo0T25uLVVsdzZ2bEdYa2x3S18wV1p6MDNIdEMzT1c4eDRCTFBHUTl0ZWlkZzhGSi1BeGRIVjFaeE1YMjAtLVdlYW1IOG1MRDItQ2p5bHZXRGxsNEhpOFhYUWtWbG83dml2emlNc3VueHdiX1VnVkhYSnVLdDJhS25qWnQxRHh0bklIVklYUldleXk0eEFzQ1ZhQ1hvNHFTR3hlX29ITHF1bHZwRHc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMEtFYXRobkY0VGdVQmkzcldwSlI0ZU9ldXNSd2JBZHh1VXZmemFtRnYyeE5qX0VheEo0T25uLVVsdzZ2bEdYa2x3S18wV1p6MDNIdEMzT1c4eDRCTFBHUTl0ZWlkZzhGSi1BeGRIVjFaeE1YMjAtLVdlYW1IOG1MRDItQ2p5bHZXRGxsNEhpOFhYUWtWbG83dml2emlNc3VueHdiX1VnVkhYSnVLdDJhS25qWnQxRHh0bklIVklYUldleXk0eEFzQ1ZhQ1hvNHFTR3hlX29ITHF1bHZwRHc?oc=5",
+      "source": "BroadwayWorld",
+      "category": "World",
+      "publishedAt": "2026-12-08T10:05:21Z"
+    },
+    {
+      "id": "07c364831ccecbf7157d",
+      "title": "Egypt warns Sudan border escalation threatens regional, international peace - Yeni Safak English",
+      "description": "Egypt warns Sudan border escalation threatens regional, international peace Yeni Safak English",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeWtzTW1ZWnpBLUJVNlNPWVNGa1oyMUxFZmJZVFZ0bkp6clNLaWhNdUI3dlhLQVVXUGtoQWlnem9Ea0V1WVd3a09iXzdtN2NsU0FkQlhXOEQwOHBvLWs3ZHBSYlduQXJmNEhmQVl0QWZyR0FTbDNNWWdKOUxaV1B2LTlIU0dTTV9yYjI3bXhON0ZiU01VNEdGUWZSekFNWnZuUEJDYW04X1dyZVVMTEtBa1QzYw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeWtzTW1ZWnpBLUJVNlNPWVNGa1oyMUxFZmJZVFZ0bkp6clNLaWhNdUI3dlhLQVVXUGtoQWlnem9Ea0V1WVd3a09iXzdtN2NsU0FkQlhXOEQwOHBvLWs3ZHBSYlduQXJmNEhmQVl0QWZyR0FTbDNNWWdKOUxaV1B2LTlIU0dTTV9yYjI3bXhON0ZiU01VNEdGUWZSekFNWnZuUEJDYW04X1dyZVVMTEtBa1QzYw?oc=5",
+      "source": "Yeni Safak English",
+      "category": "World",
+      "publishedAt": "2026-12-08T09:23:06Z"
+    },
+    {
+      "id": "5d6c1baa9a85b8e47d56",
+      "title": "World-renowned International Baccalaureate recognises Ellesmere College’s commitment to excellence as school celebrates 20 Years of IB success - UK News Group",
+      "description": "World-renowned International Baccalaureate recognises Ellesmere College’s commitment to excellence as school celebrates 20 Years of IB success UK News Group",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNd2lqa2h3V3BzcTRET0ZMRE1meVZYd1k3UW9peFlab05jNFhLb2FhYmYzc2t2ZlptWVZlcURfMko4RlNiVVQwVndkbkVpc3FNa0VOWkVLWVR1Vmp0bjFVQklKNUYyM1BaTk9fSUZrSzdnRFlFVXhjd1ZWeWx0X1hnNDVITWQxWDBKRV82cTM5ZDBoVHdnR284MGRuVVBxLWd0LUhuLS1zeUVJLTVOYVcxU09oQWlEQWxOVEFnZkxJTGpoLXRNNURoVlFVNlF0dFVBNU1KVlhjaGJFZmRGMUczclVXZ3dLZzlrZWd0c0ZiYS1qOFZISTBwNkRyYVRKaVBDcEE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNd2lqa2h3V3BzcTRET0ZMRE1meVZYd1k3UW9peFlab05jNFhLb2FhYmYzc2t2ZlptWVZlcURfMko4RlNiVVQwVndkbkVpc3FNa0VOWkVLWVR1Vmp0bjFVQklKNUYyM1BaTk9fSUZrSzdnRFlFVXhjd1ZWeWx0X1hnNDVITWQxWDBKRV82cTM5ZDBoVHdnR284MGRuVVBxLWd0LUhuLS1zeUVJLTVOYVcxU09oQWlEQWxOVEFnZkxJTGpoLXRNNURoVlFVNlF0dFVBNU1KVlhjaGJFZmRGMUczclVXZ3dLZzlrZWd0c0ZiYS1qOFZISTBwNkRyYVRKaVBDcEE?oc=5",
+      "source": "UK News Group",
+      "category": "World",
+      "publishedAt": "2026-12-08T09:09:51Z"
+    },
+    {
+      "id": "ec628d2844f366bcb01f",
+      "title": "Citi survey: 63.5% of mid-sized firms explore international expansion - Trend News Agency",
+      "description": "Citi survey: 63.5% of mid-sized firms explore international expansion Trend News Agency",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mTl9mX0R3R2k5Q2ctNUg1Q3dTMmVVYjlHWjRKWUpqOGdOWmNmMmFqYndUWVNIYXprMDNvX0RYRVZHeDQ2VXJzUTVMWE5lVnlL?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mTl9mX0R3R2k5Q2ctNUg1Q3dTMmVVYjlHWjRKWUpqOGdOWmNmMmFqYndUWVNIYXprMDNvX0RYRVZHeDQ2VXJzUTVMWE5lVnlL?oc=5",
+      "source": "Trend News Agency",
+      "category": "World",
+      "publishedAt": "2026-12-08T08:51:02Z"
+    },
+    {
+      "id": "4d542c3e44f6a3351704",
+      "title": "World Vision International Nepal marks 25 years of service to children - OnlineKhabar English News",
+      "description": "World Vision International Nepal marks 25 years of service to children OnlineKhabar English News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRWE9ZS29jU0VyQzZqSkVBYmliRTVnU2Y2QWhRanB0Rlc4Slp1STV6blJoWV9mYkQ2aEhRVFlURDNRcGxzckROOXZMT3p6eEd6ZDcxZENSMnZaOWlrcVBsNmtIanpVa1AyU2s4d1lwUk95N0tjVW9pRTF3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRWE9ZS29jU0VyQzZqSkVBYmliRTVnU2Y2QWhRanB0Rlc4Slp1STV6blJoWV9mYkQ2aEhRVFlURDNRcGxzckROOXZMT3p6eEd6ZDcxZENSMnZaOWlrcVBsNmtIanpVa1AyU2s4d1lwUk95N0tjVW9pRTF3?oc=5",
+      "source": "OnlineKhabar English News",
+      "category": "World",
+      "publishedAt": "2026-12-08T08:07:51Z"
+    },
+    {
+      "id": "7091d8c903cb16317103",
+      "title": "Laurene Powell Jobs to spend $3.4 billion fighting climate change as other billionaires pull back - Fortune",
+      "description": "Laurene Powell Jobs to spend $3.4 billion fighting climate change as other billionaires pull back Fortune",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeTJEZ1ZQSzAwVkZrNHJ5YUZIN3dWdFEwVlVwSWd4Q1UzRlBLNzYzQTlVV0pMZUluVUozQ0hjcEVIMXZwU2czMmhMdV9GX2xJT3RQTF8zNDdsSGhJdnRHY2RrVFM4Y29wWkstaGZyV1NDQm5jSTBXbkpweXRsMnRJTDlGZV96azB3RVJ0OTBSMjVlRk9GMElaTHBmdEV3MlRzbElPdnNiSlNzMXBod2xiaGFEd0Njdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeTJEZ1ZQSzAwVkZrNHJ5YUZIN3dWdFEwVlVwSWd4Q1UzRlBLNzYzQTlVV0pMZUluVUozQ0hjcEVIMXZwU2czMmhMdV9GX2xJT3RQTF8zNDdsSGhJdnRHY2RrVFM4Y29wWkstaGZyV1NDQm5jSTBXbkpweXRsMnRJTDlGZV96azB3RVJ0OTBSMjVlRk9GMElaTHBmdEV3MlRzbElPdnNiSlNzMXBod2xiaGFEd0Njdw?oc=5",
+      "source": "Fortune",
+      "category": "Environment",
+      "publishedAt": "2026-12-08T07:57:00Z"
+    },
+    {
+      "id": "097484a858cd54df53f6",
+      "title": "British and German International Canoes head for World Championship in Australia - Sail-World.com",
+      "description": "British and German International Canoes head for World Championship in Australia Sail-World.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbGNhY3dNaUtuNm1kTEwyUVppRkg0NzNWVTJWQll6Y1VVSmQwaFQwS2piVGl0WFNGbkFsOTlEZVNYVWxCMk9XdlBSOWw0UEx6N1pGY0J4UUxGV3lnajVaZmZBQUQzYXBSYTRtWmlwUjhqVUJwaWFTaE1wWDA4M0tWN2N3cXR0Q00?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbGNhY3dNaUtuNm1kTEwyUVppRkg0NzNWVTJWQll6Y1VVSmQwaFQwS2piVGl0WFNGbkFsOTlEZVNYVWxCMk9XdlBSOWw0UEx6N1pGY0J4UUxGV3lnajVaZmZBQUQzYXBSYTRtWmlwUjhqVUJwaWFTaE1wWDA4M0tWN2N3cXR0Q00?oc=5",
+      "source": "Sail-World.com",
+      "category": "World",
+      "publishedAt": "2026-12-08T07:43:00Z"
+    },
+    {
+      "id": "74209dc6993c9c35451b",
+      "title": "Oman Advances in Key International Indices, Enters World’s Top 40 in Economic Freedom - Fana News -",
+      "description": "Oman Advances in Key International Indices, Enters World’s Top 40 in Economic Freedom Fana News -",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLTJvbnB1d3ZvOEdyVXhUTF9VX2pSWkdnbXpiRWZDd1N4bWxrMjZiSkQ0dEhTV1hjTFNMTmNWX0hJWnp1TmQtRnZQdFhHazQ2a2dIS3hJLXJtY1hDbkxDMS12SnBHa1JDWmlaOWU2Zy1tME5XTVBMN3FyMnRpMkpnbUwwdmNEYTFpa3B2R1NJYzR1a3hYcHQ1dUN5QkVhb3E4RkRlQ29ZX2NQUUhRWlUxZlNuamU1SkpsQTdPRXBR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLTJvbnB1d3ZvOEdyVXhUTF9VX2pSWkdnbXpiRWZDd1N4bWxrMjZiSkQ0dEhTV1hjTFNMTmNWX0hJWnp1TmQtRnZQdFhHazQ2a2dIS3hJLXJtY1hDbkxDMS12SnBHa1JDWmlaOWU2Zy1tME5XTVBMN3FyMnRpMkpnbUwwdmNEYTFpa3B2R1NJYzR1a3hYcHQ1dUN5QkVhb3E4RkRlQ29ZX2NQUUhRWlUxZlNuamU1SkpsQTdPRXBR?oc=5",
+      "source": "Fana News -",
+      "category": "World",
+      "publishedAt": "2026-12-08T07:36:45Z"
+    },
+    {
+      "id": "a9c46c7562509af4e1e8",
+      "title": "Bangkok Airways : Celebrates International Civil Aviation Day Connecting the World Today, Advancing Sustainable Aviation for Tomorrow - www.marketscreener.com",
+      "description": "Bangkok Airways : Celebrates International Civil Aviation Day Connecting the World Today, Advancing Sustainable Aviation for Tomorrow www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUFpIUnJnWUN3WmswaWhTeDV1ZXROd2dheWNSYkpRZVMwM01FQ0NuNEJ5M0RQRFA5MDJtYnBQS3o0eTRBVVR6dl9vRjVlWnlYamxKTFRIWDRWWklsN0liamJ3ajllamRlX2QzS1ZJSUZ3cXlxYWkyampsTi11eVU3M0szcHlQNm9lMXE1Z3lvbWl0cjFIQ1BzVnBGZlRCcm83eHR1SDBiNThEVlhrZUhBMktkMFZpaFpCRWdpSFhubDdRZHZRcWZiUGxMYW9CUXhZYkpwdnRFaTZ3cWJHc2hyZmFiTQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUFpIUnJnWUN3WmswaWhTeDV1ZXROd2dheWNSYkpRZVMwM01FQ0NuNEJ5M0RQRFA5MDJtYnBQS3o0eTRBVVR6dl9vRjVlWnlYamxKTFRIWDRWWklsN0liamJ3ajllamRlX2QzS1ZJSUZ3cXlxYWkyampsTi11eVU3M0szcHlQNm9lMXE1Z3lvbWl0cjFIQ1BzVnBGZlRCcm83eHR1SDBiNThEVlhrZUhBMktkMFZpaFpCRWdpSFhubDdRZHZRcWZiUGxMYW9CUXhZYkpwdnRFaTZ3cWJHc2hyZmFiTQ?oc=5",
+      "source": "www.marketscreener.com",
+      "category": "World",
+      "publishedAt": "2026-12-08T07:26:05Z"
+    },
+    {
+      "id": "d043697bd7c2c5899ad1",
+      "title": "Japan's first female PM Takaichi named world's most powerful woman - VnExpress International",
+      "description": "Japan's first female PM Takaichi named world's most powerful woman VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmVfMFdONk5STGJjQkszYThSdG1aQUdEQVdZa2R3QmxYVVB2cW1mTF9IWm1QcVBBcEJRT0IwZS1neEt6a0hKMFdtNzFEclZINjQyQkEwRUJKNzdXNW43Q3hKcG43Q0ZVRVExQVhrQVhOMVJqcXcyWTZtZWloVi0tYzJDV0s3RjhibmYtSUZVV2l0d1h1aEE1NGIzYmxxT1plaWxfcmo3MUFIRk1EQ044Uy05Yw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmVfMFdONk5STGJjQkszYThSdG1aQUdEQVdZa2R3QmxYVVB2cW1mTF9IWm1QcVBBcEJRT0IwZS1neEt6a0hKMFdtNzFEclZINjQyQkEwRUJKNzdXNW43Q3hKcG43Q0ZVRVExQVhrQVhOMVJqcXcyWTZtZWloVi0tYzJDV0s3RjhibmYtSUZVV2l0d1h1aEE1NGIzYmxxT1plaWxfcmo3MUFIRk1EQ044Uy05Yw?oc=5",
+      "source": "VnExpress International",
+      "category": "World",
+      "publishedAt": "2026-12-08T06:15:27Z"
+    },
+    {
+      "id": "dcc6b721efc1bd3451f8",
+      "title": "Ocean, seas and coasts - UNEP - UN Environment Programme",
+      "description": "Ocean, seas and coasts UNEP - UN Environment Programme",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rRlp2eHoyd3hCUlppUHBpRURZUU5ENEVzM3lzeUtUM055cmlaWXU5NFRjdDNSTkZhZHcxS2lGWWFyMUtSNUJPQ0lTdkRSeWt6U25vRV92SUk1VkZwOGx4UTJWR0NvaWc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rRlp2eHoyd3hCUlppUHBpRURZUU5ENEVzM3lzeUtUM055cmlaWXU5NFRjdDNSTkZhZHcxS2lGWWFyMUtSNUJPQ0lTdkRSeWt6U25vRV92SUk1VkZwOGx4UTJWR0NvaWc?oc=5",
+      "source": "UNEP - UN Environment Programme",
+      "category": "Environment",
+      "publishedAt": "2026-12-08T05:38:37Z"
+    },
+    {
+      "id": "bd0f6890d64eae48bcbd",
+      "title": "Asia dominates list of world's safest places - VnExpress International",
+      "description": "Asia dominates list of world's safest places VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeFBmdTF3eUdUSHNFWEI5cHEzYm5ZOVVFRGVoWS1Sd21WSHNJUWduajNGS0lEcmhfTGZpTlUyMkpGbE1pcENPSmMtN241b1RyRGMzUTl1YkxZQV9SM19JZ283ckM5bWtKdEpGelIxZUFFUHlWWmhTdmNQQ0NXMHEweGVJS3I5TUtINXl2eUp1ZHpEWHplckE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeFBmdTF3eUdUSHNFWEI5cHEzYm5ZOVVFRGVoWS1Sd21WSHNJUWduajNGS0lEcmhfTGZpTlUyMkpGbE1pcENPSmMtN241b1RyRGMzUTl1YkxZQV9SM19JZ283ckM5bWtKdEpGelIxZUFFUHlWWmhTdmNQQ0NXMHEweGVJS3I5TUtINXl2eUp1ZHpEWHplckE?oc=5",
+      "source": "VnExpress International",
+      "category": "World",
+      "publishedAt": "2026-12-08T04:01:06Z"
+    },
+    {
+      "id": "99dc80725788eebf663d",
+      "title": "Outgoing UN Secretary-General António Guterres must root for a world without WMD and roguish behaviour - Awani International",
+      "description": "Outgoing UN Secretary-General António Guterres must root for a world without WMD and roguish behaviour Awani International",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR1MxVGp2a3I4X3JpYWhqNnVYWGswcXFQRmtvemlOYlZIRnFVTzhCSFdGOGdaazJCNHVTSTg1WFVkVGJvV3dMVjJsXy11SHVBeEh0bXJaRWgtQzVHNjFJcnNtR0pVLU80TEFCZHU1bEZ2bEx1RG9TYUF0VlBFdVl5ZUlZUGRQN0VPcXJBV21ld0hWY010aDd1MndXVmhpU2ZLcG8ydEFxckNiU1VGdzJlTjNOSGtralZPTnY2U3YzSzRjU0ZfY1ktb25sUk5PLVQ3UExOYUQ4QnNqZ2M3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR1MxVGp2a3I4X3JpYWhqNnVYWGswcXFQRmtvemlOYlZIRnFVTzhCSFdGOGdaazJCNHVTSTg1WFVkVGJvV3dMVjJsXy11SHVBeEh0bXJaRWgtQzVHNjFJcnNtR0pVLU80TEFCZHU1bEZ2bEx1RG9TYUF0VlBFdVl5ZUlZUGRQN0VPcXJBV21ld0hWY010aDd1MndXVmhpU2ZLcG8ydEFxckNiU1VGdzJlTjNOSGtralZPTnY2U3YzSzRjU0ZfY1ktb25sUk5PLVQ3UExOYUQ4QnNqZ2M3?oc=5",
+      "source": "Awani International",
+      "category": "World",
+      "publishedAt": "2026-12-08T02:46:18Z"
+    },
     {
       "id": "0a23972f5ab5bac7bd08",
       "title": "International conservative alliance adopts South Korea court resolution - upi",
@@ -359,6 +494,16 @@
       "publishedAt": "2026-12-07T19:13:08Z"
     },
     {
+      "id": "29735323633507b1553e",
+      "title": "WA heatwave intensifies as severe storms threaten Perth and south-west communities - News24",
+      "description": "WA heatwave intensifies as severe storms threaten Perth and south-west communities News24",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbTBfZWVMaGpPLXIwdUdnOEpxRnNNa0kxa2hDOTFfMlRIYzR1TlVVNWFvZHVUaDRVZlpjWk4wZVpacllrbmh2cklDeHpPZ1MzRWJDQ3ZOVkpCLW1XS0daWXVJWGJZODIzdDVRVmVNNW1oaXNwdGN2TXE5QWVoaDFqS2JjOEJBOWlJZHFjQWtrQXpNbW9fMDNQclNNWEpEVTA5TEVIWXMyRTNhSThKVWIxZ0NaenZZWEJHejNuTXVHRjJCcjNkY0daWS1jczZ5V0JycFVDWUthQkI3SWExbVF0MkY3M0IzSk0zRVBoR1NvckJlYVRkWHlj0gH8AUFVX3lxTE5VQloyLXJ5R1ZfRjgxNW1sUUJqMkZQbk9yV2d6d3NHVWEyejRpM0NoWElNRXlkM001Tkh2d3lJODZabE1WNzZYYlR1ZTFVRnVYS05GZ0stZzRKZU1UZ1NmSWxYR1FMYjBQaUYtcFhYTzZNZ2Qya3lXNjNZMzBwdjkxM1FyNWFYcEZiLW41T09ROGFxbWR5LXhxOTRjSFBqNm5Ydi0xc204OXgzTFI0alJIRjdjWDVaN193X3pkd3ZxbjFDbHRzbUJXZnhJY0E1cTJwaEp5U29XRTlyNUVLZThJYXk0V0JGY1NQUzZ6Q3NMeDQzcGFtbGdFRzRjWQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbTBfZWVMaGpPLXIwdUdnOEpxRnNNa0kxa2hDOTFfMlRIYzR1TlVVNWFvZHVUaDRVZlpjWk4wZVpacllrbmh2cklDeHpPZ1MzRWJDQ3ZOVkpCLW1XS0daWXVJWGJZODIzdDVRVmVNNW1oaXNwdGN2TXE5QWVoaDFqS2JjOEJBOWlJZHFjQWtrQXpNbW9fMDNQclNNWEpEVTA5TEVIWXMyRTNhSThKVWIxZ0NaenZZWEJHejNuTXVHRjJCcjNkY0daWS1jczZ5V0JycFVDWUthQkI3SWExbVF0MkY3M0IzSk0zRVBoR1NvckJlYVRkWHlj0gH8AUFVX3lxTE5VQloyLXJ5R1ZfRjgxNW1sUUJqMkZQbk9yV2d6d3NHVWEyejRpM0NoWElNRXlkM001Tkh2d3lJODZabE1WNzZYYlR1ZTFVRnVYS05GZ0stZzRKZU1UZ1NmSWxYR1FMYjBQaUYtcFhYTzZNZ2Qya3lXNjNZMzBwdjkxM1FyNWFYcEZiLW41T09ROGFxbWR5LXhxOTRjSFBqNm5Ydi0xc204OXgzTFI0alJIRjdjWDVaN193X3pkd3ZxbjFDbHRzbUJXZnhJY0E1cTJwaEp5U29XRTlyNUVLZThJYXk0V0JGY1NQUzZ6Q3NMeDQzcGFtbGdFRzRjWQ?oc=5",
+      "source": "News24",
+      "category": "Disaster",
+      "publishedAt": "2026-12-07T18:04:10Z"
+    },
+    {
       "id": "c76e32cc066aaf4eebf8",
       "title": "FSU researcher contributes to global entrepreneurship policy discussions in Paris - Florida State University News",
       "description": "FSU researcher contributes to global entrepreneurship policy discussions in Paris Florida State University News",
@@ -377,6 +522,16 @@
       "source": "International Bobsleigh & Skeleton Federation: IBSF",
       "category": "World",
       "publishedAt": "2026-12-07T16:36:12Z"
+    },
+    {
+      "id": "ee06253ffcec3a22e92d",
+      "title": "Why climate change keeps taking a back seat to other issues - The Conversation",
+      "description": "Why climate change keeps taking a back seat to other issues The Conversation",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUpGa2pFbkxqbEtpdFZoTjlxQzljdUFDQTRjSUVJbGFBQkliWXZGaklmOVZKR0ppNFBlYmJRbXhtZ0RJSEpEdDFWZFRXbHRQQzJPZXFNV29KNXNYdDZGQ2o1NVllcXBxOHZZT3BtVkhsRFVTRXh0bU4zRDdzbmRBS2psUk1pWDBfY29ITlgybm1PTE40NExZdkJR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUpGa2pFbkxqbEtpdFZoTjlxQzljdUFDQTRjSUVJbGFBQkliWXZGaklmOVZKR0ppNFBlYmJRbXhtZ0RJSEpEdDFWZFRXbHRQQzJPZXFNV29KNXNYdDZGQ2o1NVllcXBxOHZZT3BtVkhsRFVTRXh0bU4zRDdzbmRBS2psUk1pWDBfY29ITlgybm1PTE40NExZdkJR?oc=5",
+      "source": "The Conversation",
+      "category": "Environment",
+      "publishedAt": "2026-12-07T16:23:18Z"
     },
     {
       "id": "04832768549d6f505948",
@@ -409,6 +564,16 @@
       "publishedAt": "2026-12-07T13:03:36Z"
     },
     {
+      "id": "11c996f320bf266c4fa8",
+      "title": "World Cup tickets booked: FCB Women shine on international stage - FC Bayern",
+      "description": "World Cup tickets booked: FCB Women shine on international stage FC Bayern",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1RzaWJ6c1Ezc3ZMYW5MeVhkZkZtVXdBeFZ2d3Z6RmQ5cFllcnY3bXpvWnRBSzRSMThmWFUyXy1qM0NFNFFCWXY1QjVBeEY4aThSR1VxNVpnZ2g1eW1IdGtBQ29nbkFJYlExRmRBVEV3d0xKbm9KMzZBY01ZN0tULTVjdkFEUndORFFFelYzQ3NORkFQcldULU4yb1Zoc0ZtdmFzckZSc21RSjFj?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1RzaWJ6c1Ezc3ZMYW5MeVhkZkZtVXdBeFZ2d3Z6RmQ5cFllcnY3bXpvWnRBSzRSMThmWFUyXy1qM0NFNFFCWXY1QjVBeEY4aThSR1VxNVpnZ2g1eW1IdGtBQ29nbkFJYlExRmRBVEV3d0xKbm9KMzZBY01ZN0tULTVjdkFEUndORFFFelYzQ3NORkFQcldULU4yb1Zoc0ZtdmFzckZSc21RSjFj?oc=5",
+      "source": "FC Bayern",
+      "category": "World",
+      "publishedAt": "2026-12-07T13:00:00Z"
+    },
+    {
       "id": "3f5696172cc7bb62a393",
       "title": "Guterres: International humanitarian law under serious attack worldwide - UN News",
       "description": "Guterres: International humanitarian law under serious attack worldwide UN News",
@@ -417,6 +582,16 @@
       "source": "UN News",
       "category": "World",
       "publishedAt": "2026-12-07T12:18:58Z"
+    },
+    {
+      "id": "370765f1e168c65398b7",
+      "title": "Is there a BOM storm warning for Brisbane tonight? Yes: damaging winds and heavy rain on Monday night - Nacionale",
+      "description": "Is there a BOM storm warning for Brisbane tonight? Yes: damaging winds and heavy rain on Monday night Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPenVMMTBZWmxDMVluWGR6d2cydkJrY0tEdlByYXYxRUw4eGNCdWd6bmo5VDltSzRnRFltTWNLMFhZT3h3Q1JXUTZxZ3JYc1JpTHNCbTJQVEJtek10bkZ5Q0FuUHJPa3o1QjhEaG5xNlRPUzRYNmlVbGphZ0V5YUlLUThYMm5GS04tdlJod2pwc0xELUF4MEpCVFZWZXNubHFfZFhmZzJ4bTBQTl9ZTzFvZTg1eVlCVW9tZmc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPenVMMTBZWmxDMVluWGR6d2cydkJrY0tEdlByYXYxRUw4eGNCdWd6bmo5VDltSzRnRFltTWNLMFhZT3h3Q1JXUTZxZ3JYc1JpTHNCbTJQVEJtek10bkZ5Q0FuUHJPa3o1QjhEaG5xNlRPUzRYNmlVbGphZ0V5YUlLUThYMm5GS04tdlJod2pwc0xELUF4MEpCVFZWZXNubHFfZFhmZzJ4bTBQTl9ZTzFvZTg1eVlCVW9tZmc?oc=5",
+      "source": "Nacionale",
+      "category": "Disaster",
+      "publishedAt": "2026-12-07T11:50:31Z"
     },
     {
       "id": "21bd1739875828277af5",
@@ -509,14 +684,14 @@
       "publishedAt": "2026-12-07T07:15:00Z"
     },
     {
-      "id": "11c996f320bf266c4fa8",
-      "title": "World Cup tickets booked: FCB Women shine on international stage - FC Bayern",
-      "description": "World Cup tickets booked: FCB Women shine on international stage FC Bayern",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1RzaWJ6c1Ezc3ZMYW5MeVhkZkZtVXdBeFZ2d3Z6RmQ5cFllcnY3bXpvWnRBSzRSMThmWFUyXy1qM0NFNFFCWXY1QjVBeEY4aThSR1VxNVpnZ2g1eW1IdGtBQ29nbkFJYlExRmRBVEV3d0xKbm9KMzZBY01ZN0tULTVjdkFEUndORFFFelYzQ3NORkFQcldULU4yb1Zoc0ZtdmFzckZSc21RSjFj?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1RzaWJ6c1Ezc3ZMYW5MeVhkZkZtVXdBeFZ2d3Z6RmQ5cFllcnY3bXpvWnRBSzRSMThmWFUyXy1qM0NFNFFCWXY1QjVBeEY4aThSR1VxNVpnZ2g1eW1IdGtBQ29nbkFJYlExRmRBVEV3d0xKbm9KMzZBY01ZN0tULTVjdkFEUndORFFFelYzQ3NORkFQcldULU4yb1Zoc0ZtdmFzckZSc21RSjFj?oc=5",
-      "source": "FC Bayern",
-      "category": "World",
-      "publishedAt": "2026-12-07T05:41:32Z"
+      "id": "50a62a38838babf77042",
+      "title": "Thunderstorms to batter Perth and WA as heatwave continues - PerthNow",
+      "description": "Thunderstorms to batter Perth and WA as heatwave continues PerthNow",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV3FMd2FlTTZ4azdySWZyQmdoVWdjVHlGbUZJem1GREZZd0NPME82RlZDWXh5Vl9HUDgxTmdfRmxoZ21Qbm9Oblc2S0hyaC0wblQtU2NsZXNxY21ZWURyOGVwMmt1X0QyZ0lwY0JvbmtwcFY0bUZnd0VENEw1cVdzTG9qbTc1aXpCQjdPNVFiLTh1UFNMTUZXa21lSnRuVU90bW9FWm85eUUyQl83YnczUUJlSVdXemZXTGszTGdjX3MtUXR1bG1JX2VsdlBNZmdsT2hWdGVqangzNWhoWnFVRDZOeVRtdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV3FMd2FlTTZ4azdySWZyQmdoVWdjVHlGbUZJem1GREZZd0NPME82RlZDWXh5Vl9HUDgxTmdfRmxoZ21Qbm9Oblc2S0hyaC0wblQtU2NsZXNxY21ZWURyOGVwMmt1X0QyZ0lwY0JvbmtwcFY0bUZnd0VENEw1cVdzTG9qbTc1aXpCQjdPNVFiLTh1UFNMTUZXa21lSnRuVU90bW9FWm85eUUyQl83YnczUUJlSVdXemZXTGszTGdjX3MtUXR1bG1JX2VsdlBNZmdsT2hWdGVqangzNWhoWnFVRDZOeVRtdw?oc=5",
+      "source": "PerthNow",
+      "category": "Disaster",
+      "publishedAt": "2026-12-07T06:06:00Z"
     },
     {
       "id": "0b9649b37862a4c8de87",
@@ -1117,16 +1292,6 @@
       "source": "TV5 Kapatid Network",
       "category": "World",
       "publishedAt": "2026-12-04T07:23:51Z"
-    },
-    {
-      "id": "dcc6b721efc1bd3451f8",
-      "title": "Ocean, seas and coasts - UNEP - UN Environment Programme",
-      "description": "Ocean, seas and coasts UNEP - UN Environment Programme",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rRlp2eHoyd3hCUlppUHBpRURZUU5ENEVzM3lzeUtUM055cmlaWXU5NFRjdDNSTkZhZHcxS2lGWWFyMUtSNUJPQ0lTdkRSeWt6U25vRV92SUk1VkZwOGx4UTJWR0NvaWc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rRlp2eHoyd3hCUlppUHBpRURZUU5ENEVzM3lzeUtUM055cmlaWXU5NFRjdDNSTkZhZHcxS2lGWWFyMUtSNUJPQ0lTdkRSeWt6U25vRV92SUk1VkZwOGx4UTJWR0NvaWc?oc=5",
-      "source": "UNEP - UN Environment Programme",
-      "category": "Environment",
-      "publishedAt": "2026-12-04T06:03:16Z"
     },
     {
       "id": "7e2409fc6a86c616006f",
@@ -1967,178 +2132,8 @@
       "source": "Inside Ecology",
       "category": "Environment",
       "publishedAt": "2026-12-01T12:42:31Z"
-    },
-    {
-      "id": "2de6ffe5be6567a9ff8a",
-      "title": "Duterte defence tells International Criminal Court drug war killings aren't crimes against humanity - Stuff",
-      "description": "Duterte defence tells International Criminal Court drug war killings aren't crimes against humanity Stuff",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU0E5d1pJcF9tOU9OZDVWbGlqVGppQ1VsZEhrdzdia01pamxFN1VLT1FOU0wzWDRaSlVkdzM3ZmNqbll1dEE5TW9KY3VWNFVOSzA5V3dRaGxFNmJQQmo1V295Z1p1d0JJUkNleFFiRjJGamRZSDllY3JWX0xtZVpfZmE3OGVzZzVzRWRqZVJiN2R2emRNUEtWZlVFdlBKUkFhdXpjakctcw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU0E5d1pJcF9tOU9OZDVWbGlqVGppQ1VsZEhrdzdia01pamxFN1VLT1FOU0wzWDRaSlVkdzM3ZmNqbll1dEE5TW9KY3VWNFVOSzA5V3dRaGxFNmJQQmo1V295Z1p1d0JJUkNleFFiRjJGamRZSDllY3JWX0xtZVpfZmE3OGVzZzVzRWRqZVJiN2R2emRNUEtWZlVFdlBKUkFhdXpjakctcw?oc=5",
-      "source": "Stuff",
-      "category": "World",
-      "publishedAt": "2026-12-01T11:22:54Z"
-    },
-    {
-      "id": "4ea8c1031c3a51d74ca5",
-      "title": "Los Angeles braces for 'life-threatening' storms and flash floods - BBC",
-      "description": "Los Angeles braces for 'life-threatening' storms and flash floods BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CTDJUaS0td181Yms2b29tYmV1ZjFzRUZaeThiWXU5cWRqRUhLX3Q5d0dCeG1JVjNLb1o3YklwNjRBVUFfSFFYdDkzRWhwMDdpeU9Wa183TmZNNkk?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CTDJUaS0td181Yms2b29tYmV1ZjFzRUZaeThiWXU5cWRqRUhLX3Q5d0dCeG1JVjNLb1o3YklwNjRBVUFfSFFYdDkzRWhwMDdpeU9Wa183TmZNNkk?oc=5",
-      "source": "BBC",
-      "category": "Disaster",
-      "publishedAt": "2026-12-01T11:19:10Z"
-    },
-    {
-      "id": "cd4f86d3094a1b3ef8cd",
-      "title": "World-Class Taxes, Third-World Commutes: Why India's Urban Infrastructure Is Failing Its Citizens - Dainik Jagran MP CG",
-      "description": "World-Class Taxes, Third-World Commutes: Why India's Urban Infrastructure Is Failing Its Citizens Dainik Jagran MP CG",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSUNuMlJmV2NrSUlzRlpHZDNJaVFzSmM1OWRvVkpaUVVfMjR1NVpPdW8zNm5UcVhlWFV5SEd1Z042SE1xb180cGRuWjhwVWt6UjJYV3hUWkt3VmF6QXNyZWZ3U3VfUHhWTDdXS3k0enREcVpOaG9Ga2Z6X2NKVmpmcFVyZ1dZam5ac3RtS2ctcG9ESlJDN21oSzlTTkpsOGpDbDcwLWNGaEZkMjRiV21IdG95TWFQUGFwOWc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSUNuMlJmV2NrSUlzRlpHZDNJaVFzSmM1OWRvVkpaUVVfMjR1NVpPdW8zNm5UcVhlWFV5SEd1Z042SE1xb180cGRuWjhwVWt6UjJYV3hUWkt3VmF6QXNyZWZ3U3VfUHhWTDdXS3k0enREcVpOaG9Ga2Z6X2NKVmpmcFVyZ1dZam5ac3RtS2ctcG9ESlJDN21oSzlTTkpsOGpDbDcwLWNGaEZkMjRiV21IdG95TWFQUGFwOWc?oc=5",
-      "source": "Dainik Jagran MP CG",
-      "category": "India",
-      "publishedAt": "2026-12-01T11:17:57Z"
-    },
-    {
-      "id": "5b5b4d3e57e2a3e0cebf",
-      "title": "Duterte defense tells International Criminal Court drug war killings aren't crimes against humanity - News4JAX",
-      "description": "Duterte defense tells International Criminal Court drug war killings aren't crimes against humanity News4JAX",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOc2hkQ2g5TWJfTWpzbHR1S2NvalNKa2IyTUFWOEJraEllY2pGUURvU1BoM1RvRmh4aGN3TmctV0F0cnVZWmtWOVhEV1o3VTFpMVluV25oRlZ4TktTTzA4YWtvU3NxNUJaeHVEM3pvc3h3MnN4U2dreWRTX25rZlRIUlEtNjEwMU9wSVIwMzl2UDBUcEdIbU9YSFo2c0pJOXlhWDh5Q3JBM3pNWU83NGpNdkw0NHFaRDJ6OTdINmdobWVrTF8xd0c1OGMtb2hqdUtYeG5TLWNRcFdnSW5KN1ZV?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOc2hkQ2g5TWJfTWpzbHR1S2NvalNKa2IyTUFWOEJraEllY2pGUURvU1BoM1RvRmh4aGN3TmctV0F0cnVZWmtWOVhEV1o3VTFpMVluV25oRlZ4TktTTzA4YWtvU3NxNUJaeHVEM3pvc3h3MnN4U2dreWRTX25rZlRIUlEtNjEwMU9wSVIwMzl2UDBUcEdIbU9YSFo2c0pJOXlhWDh5Q3JBM3pNWU83NGpNdkw0NHFaRDJ6OTdINmdobWVrTF8xd0c1OGMtb2hqdUtYeG5TLWNRcFdnSW5KN1ZV?oc=5",
-      "source": "News4JAX",
-      "category": "World",
-      "publishedAt": "2026-12-01T10:56:31Z"
-    },
-    {
-      "id": "2df2594045c30acb6c0f",
-      "title": "Long Beach weather: After wildfires and earthquake, Los Angeles braces for rare tornado; mayor asks reside - The Economic Times",
-      "description": "Long Beach weather: After wildfires and earthquake, Los Angeles braces for rare tornado; mayor asks reside The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOcEktM1dJdkJGa2d3TWJDYUxBemFOUkx6WTVMNlc3cDBWYXV6bjR5NmZxX1lQWEdRNUF1YnY4d3pOUkN6d25lZWMySXl5NUZObU9vVDkzMEYxZjFOMUpqZXJmQ1BFUVpPWF9GeGNQSkJSU2JScUEzcy1nSE1IVXpZSGNvaHR5R2hWMFNaLVRXYVRXQXA5U2h4WTVPU3F3MzlQcXd1WkFOakpVMXpiMjFLYU9fVC1GN1lDS2tCZ2hGWC0xVk5KVGZwWVN5eTJHXzNydFdpTFJUYW15a191ZS1BQVlxaUxsc3lhQXVJZmdZSU1IOWR4MUw3cWtwQUdnUFRja280cURDOFJkbklJX3E4aTlfaE1pMWNybHQ1b0N0Q1lUTXc4NGYyNlNudG55NUR4a0lqTXhjUlBWSmgzWlhVYXVycWdlQdIBywJBVV95cUxQVGFSU1g1eTBBX041TEtScWN5ZXJXVXNXWUtzNUxfSWhUTnc2Z1ZpTWRudnVMMmwyUEhnRWxzeDVHMUg5c1p0R3VDUUxPZlI3R29Nc2NGaG1zbk5HeWRaWTB4YnNWczlYbVRybjdTSm1tX3MxZDZzMUlpemJDbUxvQXB6NWFwQ3BaSTJ2czdfb0V0ak9oTWFHdUc3RnB3WW13YTlGdndna0xRMjNJOE5TWnFEVnh1N3hEbDNDZE9DNnRuNmNmeFRpd2VrZi1hak1GeW9WUmdONE1RLXhpdDM1NGxGUGNYMWVJVmhFdlFVN0x6YkxRazFfX0ZXcTIyZHI3MEtvbTRiYU1OSlNpYXdWVEpFTWpLamp5RjZhSnZ1cUMyVW5mVnlMam9heUhXVDBIU0RtRjlpdC1vWGhVNzRGSVdQLVIxdUN6cTNN?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOcEktM1dJdkJGa2d3TWJDYUxBemFOUkx6WTVMNlc3cDBWYXV6bjR5NmZxX1lQWEdRNUF1YnY4d3pOUkN6d25lZWMySXl5NUZObU9vVDkzMEYxZjFOMUpqZXJmQ1BFUVpPWF9GeGNQSkJSU2JScUEzcy1nSE1IVXpZSGNvaHR5R2hWMFNaLVRXYVRXQXA5U2h4WTVPU3F3MzlQcXd1WkFOakpVMXpiMjFLYU9fVC1GN1lDS2tCZ2hGWC0xVk5KVGZwWVN5eTJHXzNydFdpTFJUYW15a191ZS1BQVlxaUxsc3lhQXVJZmdZSU1IOWR4MUw3cWtwQUdnUFRja280cURDOFJkbklJX3E4aTlfaE1pMWNybHQ1b0N0Q1lUTXc4NGYyNlNudG55NUR4a0lqTXhjUlBWSmgzWlhVYXVycWdlQdIBywJBVV95cUxQVGFSU1g1eTBBX041TEtScWN5ZXJXVXNXWUtzNUxfSWhUTnc2Z1ZpTWRudnVMMmwyUEhnRWxzeDVHMUg5c1p0R3VDUUxPZlI3R29Nc2NGaG1zbk5HeWRaWTB4YnNWczlYbVRybjdTSm1tX3MxZDZzMUlpemJDbUxvQXB6NWFwQ3BaSTJ2czdfb0V0ak9oTWFHdUc3RnB3WW13YTlGdndna0xRMjNJOE5TWnFEVnh1N3hEbDNDZE9DNnRuNmNmeFRpd2VrZi1hak1GeW9WUmdONE1RLXhpdDM1NGxGUGNYMWVJVmhFdlFVN0x6YkxRazFfX0ZXcTIyZHI3MEtvbTRiYU1OSlNpYXdWVEpFTWpLamp5RjZhSnZ1cUMyVW5mVnlMam9heUhXVDBIU0RtRjlpdC1vWGhVNzRGSVdQLVIxdUN6cTNN?oc=5",
-      "source": "The Economic Times",
-      "category": "Disaster",
-      "publishedAt": "2026-12-01T10:56:10Z"
-    },
-    {
-      "id": "d3845e75cc00b8da2274",
-      "title": "Duterte Defense Tells International Criminal Court Drug War Killings Aren't Crimes Against Humanity - U.S. News & World Report",
-      "description": "Duterte Defense Tells International Criminal Court Drug War Killings Aren't Crimes Against Humanity U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQclJ2VlpISDItVHRsaFBZbEE0cFJoX0ZmMzRqVk1WZUQyNlh3dGpIV2ZlSEtPT1ROTEZQei1ybU1sTEVpQVMteEkxamxWUTNPeEY0bEZyT3V6dFQ5LVBFMElTekRXSWdqa196Sy11M18weTZncGlwc2txODZ6cklRS1YwcTlEbkd4cjZydUdETk5ndXdBM0dHd21qZjV1akVWSGVLS1ZEM3hkZnEwWldEdldwTmVqbmJtZU9VY3F0dXI5MHhiMDBnT1B3ODFWUVhYX2lqTzlfX0tDdndGY2RlWXBWVU53N2M?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQclJ2VlpISDItVHRsaFBZbEE0cFJoX0ZmMzRqVk1WZUQyNlh3dGpIV2ZlSEtPT1ROTEZQei1ybU1sTEVpQVMteEkxamxWUTNPeEY0bEZyT3V6dFQ5LVBFMElTekRXSWdqa196Sy11M18weTZncGlwc2txODZ6cklRS1YwcTlEbkd4cjZydUdETk5ndXdBM0dHd21qZjV1akVWSGVLS1ZEM3hkZnEwWldEdldwTmVqbmJtZU9VY3F0dXI5MHhiMDBnT1B3ODFWUVhYX2lqTzlfX0tDdndGY2RlWXBWVU53N2M?oc=5",
-      "source": "U.S. News & World Report",
-      "category": "World",
-      "publishedAt": "2026-12-01T10:56:00Z"
-    },
-    {
-      "id": "afa64883242e04fa0941",
-      "title": "World AIDS Day 2026: Ending HIV and AIDS Requires Strong Public Health Systems - Public Services International",
-      "description": "World AIDS Day 2026: Ending HIV and AIDS Requires Strong Public Health Systems Public Services International",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQak52dkRPdy1jaWpuWm5wQXY2d3NBcC1NOGlYcHpuVmh5dnAzR1IwZGpUQldMdlh3OWNjWDhhM1BaRVlLU25kbjZaLVY4ZHJ6YVo1aTFvMHd6RGRDdXRVRGF1a0NnXzRnNU1KYWZFeTlub3otYnFneUFWRlZud243N3JJMjJ1RzdldmRGZXA3SzQtbnNkdnBVQXdhWWRUbEVZZVd2Q2RldVpLLW5Ecjk1bm5UVUJQcUtvSWppWHI2VFJwdnh1c1VqU0dYa3hvSjdzMWgzYy01TXlRbGMxV1RXVQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQak52dkRPdy1jaWpuWm5wQXY2d3NBcC1NOGlYcHpuVmh5dnAzR1IwZGpUQldMdlh3OWNjWDhhM1BaRVlLU25kbjZaLVY4ZHJ6YVo1aTFvMHd6RGRDdXRVRGF1a0NnXzRnNU1KYWZFeTlub3otYnFneUFWRlZud243N3JJMjJ1RzdldmRGZXA3SzQtbnNkdnBVQXdhWWRUbEVZZVd2Q2RldVpLLW5Ecjk1bm5UVUJQcUtvSWppWHI2VFJwdnh1c1VqU0dYa3hvSjdzMWgzYy01TXlRbGMxV1RXVQ?oc=5",
-      "source": "Public Services International",
-      "category": "World",
-      "publishedAt": "2026-12-01T10:11:16Z"
-    },
-    {
-      "id": "2e9ab3abda475c89a348",
-      "title": "Innovation, Research & Smart Cities: December 2026 Funding Opportunities (18 new opportunities) - Substack",
-      "description": "Innovation, Research & Smart Cities: December 2026 Funding Opportunities (18 new opportunities) Substack",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbEdQQTgzT2RXYUx6Smw2RXZ6UUJrZmFaaWR3ZlhpeENsZU1OVUQ5YUY1V0N5b1Vua01zMV9zMWdCVmMzVEY4ZEx6TURjcGlsWEc2RHhGM1o5c3pJOXQySFM1RkxTTmdIQzFfNEVCdUpGM2xaNThGVVdYVURmc3Eta2duRQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbEdQQTgzT2RXYUx6Smw2RXZ6UUJrZmFaaWR3ZlhpeENsZU1OVUQ5YUY1V0N5b1Vua01zMV9zMWdCVmMzVEY4ZEx6TURjcGlsWEc2RHhGM1o5c3pJOXQySFM1RkxTTmdIQzFfNEVCdUpGM2xaNThGVVdYVURmc3Eta2duRQ?oc=5",
-      "source": "Substack",
-      "category": "Technology",
-      "publishedAt": "2026-12-01T08:44:43Z"
-    },
-    {
-      "id": "3ad65c4ee82c33408048",
-      "title": "California on High Alert! Rare Flood Risk and Powerful Earthquakes Raise Concerns - Howl.Link",
-      "description": "California on High Alert! Rare Flood Risk and Powerful Earthquakes Raise Concerns Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Xc0xIc3Z0ZjQ0UVlZN1JhYUdCaXJvLXlNOU51Uk94RnhrSGpOaXp0UDFXTzU4SkxHelVJ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Xc0xIc3Z0ZjQ0UVlZN1JhYUdCaXJvLXlNOU51Uk94RnhrSGpOaXp0UDFXTzU4SkxHelVJ?oc=5",
-      "source": "Howl.Link",
-      "category": "Disaster",
-      "publishedAt": "2026-12-01T07:19:55Z"
-    },
-    {
-      "id": "d3aa9881798bc235799a",
-      "title": "“We are building Dominica’s international airport to open our country to the world”: Dr. Roosevelt Skerrit - Associates Times",
-      "description": "“We are building Dominica’s international airport to open our country to the world”: Dr. Roosevelt Skerrit Associates Times",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb2JYTS1mY3JkWUhaYWdWMm95WUtLcjR1czBBRWxtMVBmWlJRNW4xXzNMUVNpTmNMa0phbmJ6V0s3N3pWLTZYT1ZiZ01oM0Y3Ql9oQUpHLV9ZVTRrMncxWFg0WjdMbnFZXzJVS3F1dmhIUG1aMzNYeWc3VmFrS3JNbzI0UFV1c1BfX0l5ZnFOZ2NnZm40eGJDdlQ0R2NiNzBUek54NHhfTWg0eF9OaE5NWWlxbE56Ukc0dnBESUFLSHVmSDlyT0tBZzNrTjMwMDA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb2JYTS1mY3JkWUhaYWdWMm95WUtLcjR1czBBRWxtMVBmWlJRNW4xXzNMUVNpTmNMa0phbmJ6V0s3N3pWLTZYT1ZiZ01oM0Y3Ql9oQUpHLV9ZVTRrMncxWFg0WjdMbnFZXzJVS3F1dmhIUG1aMzNYeWc3VmFrS3JNbzI0UFV1c1BfX0l5ZnFOZ2NnZm40eGJDdlQ0R2NiNzBUek54NHhfTWg0eF9OaE5NWWlxbE56Ukc0dnBESUFLSHVmSDlyT0tBZzNrTjMwMDA?oc=5",
-      "source": "Associates Times",
-      "category": "World",
-      "publishedAt": "2026-12-01T05:42:10Z"
-    },
-    {
-      "id": "9a18d23785f0d2f7e3cc",
-      "title": "International Experts gather in Pretoria for the Inaugural Symposium on Sustainable Food Systems and the Launch of the World Food Academy - UNU | United Nations University",
-      "description": "International Experts gather in Pretoria for the Inaugural Symposium on Sustainable Food Systems and the Launch of the World Food Academy UNU | United Nations University",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOWJSSUsxeVRtcGtBYmxFeVJ3bDRVNXRoa2FLSFpFME5MaWI2RE1hRGwzN1p4NkRrZW9zOGxERVA3cTlSOUF5cTlIZVlCamk3TFAzQTc1OVg2ZmFYWEp3LXhfNF92bHpOMmFRT2ZOUGlXUWFiVHVfam9FT09xN1k3NVQxWjQwTlNzRlJ4TzVFRzNlVVB3dDJZaGNaV0p4UXlfX2ozMWlEQWxwQVJEeXJ3Y0hVWQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOWJSSUsxeVRtcGtBYmxFeVJ3bDRVNXRoa2FLSFpFME5MaWI2RE1hRGwzN1p4NkRrZW9zOGxERVA3cTlSOUF5cTlIZVlCamk3TFAzQTc1OVg2ZmFYWEp3LXhfNF92bHpOMmFRT2ZOUGlXUWFiVHVfam9FT09xN1k3NVQxWjQwTlNzRlJ4TzVFRzNlVVB3dDJZaGNaV0p4UXlfX2ozMWlEQWxwQVJEeXJ3Y0hVWQ?oc=5",
-      "source": "UNU | United Nations University",
-      "category": "World",
-      "publishedAt": "2026-12-01T05:30:00Z"
-    },
-    {
-      "id": "f566604945f50835b6bd",
-      "title": "Evacuations Begin As Powerful Storm Threatens Southern California - WE News English",
-      "description": "Evacuations Begin As Powerful Storm Threatens Southern California WE News English",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV0pIQ0FVQnNsSjRfTGJ4cHBic1pJMW9BT1RuemNtLTRiZjVPR3kzSUVDWEF5XzZYdWtnTHdRS2lKVmtJSk9vVkswaWd0RFlwOWhhaDZ5ZGNwdlVPNUtKUkNtVUROVU95SElIMTB4TXhFejd0OWZUWmJGSDVrUWVfaGR6T0lJVlV4OGxlaUFIMXpicHAxdG5F?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV0pIQ0FVQnNsSjRfTGJ4cHBic1pJMW9BT1RuemNtLTRiZjVPR3kzSUVDWEF5XzZYdWtnTHdRS2lKVmtJSk9vVkswaWd0RFlwOWhhaDZ5ZGNwdlVPNUtKUkNtVUROVU95SElIMTB4TXhFejd0OWZUWmJGSDVrUWVfaGR6T0lJVlV4OGxlaUFIMXpicHAxdG5F?oc=5",
-      "source": "WE News English",
-      "category": "Disaster",
-      "publishedAt": "2026-12-01T04:41:58Z"
-    },
-    {
-      "id": "028e1445ee5be66a41d6",
-      "title": "SM Lok Yuk to represent Malaysia at the World Robot Olympiad International Final 2026 - Newswav",
-      "description": "SM Lok Yuk to represent Malaysia at the World Robot Olympiad International Final 2026 Newswav",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOFRXaV9jRHQtZHdHOXJURGJZWnFDSjlKVXBhT3hyQlJhUU9lS0s4MFI3LXZZaGdtOGpUbU1NRGhaeUxYZG9CTEpxQktQT2JRWm5sYVpVTnc4VURoMnZyek9VS2RTMVZ6aS11Z2wzd1FFMzBQeVdHckVoYTh5eU5sZW5SM1FfbzMtSzFWanpYUkoxbkNrX2xPWThqQS00QWczc3hYbWE4UlZKZU9xUzl0T29RSkd3UQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOFRXaV9jRHQtZHdHOXJURGJZWnFDSjlKVXBhT3hyQlJhUU9lS0s4MFI3LXZZaGdtOGpUbU1NRGhaeUxYZG9CTEpxQktQT2JRWm5sYVpVTnc4VURoMnZyek9VS2RTMVZ6aS11Z2wzd1FFMzBQeVdHckVoYTh5eU5sZW5SM1FfbzMtSzFWanpYUkoxbkNrX2xPWThqQS00QWczc3hYbWE4UlZKZU9xUzl0T29RSkd3UQ?oc=5",
-      "source": "Newswav",
-      "category": "World",
-      "publishedAt": "2026-12-01T04:25:17Z"
-    },
-    {
-      "id": "c207bc26ade85986e2a7",
-      "title": "International & World News – 01 December 2026 - Saachi Baat",
-      "description": "International & World News – 01 December 2026 Saachi Baat",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYm9fcEowTjZCQ2VxY2Ywdjl5RzZ4U3pVSkRkbVpDbTJpWW40dHIyeFY0TWFKR21DMHZ5SmJ6aVFnWmVjUkQ0Rmk1MElMR1NZOG95U0ZlZUNGUTY4YXhlcEE1NXFEdlNkMV8zejUwemxPSkdnOHZTMzcxSVhvTGVzUkRkZi1iZWsyanRfWg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYm9fcEowTjZCQ2VxY2Ywdjl5RzZ4U3pVSkRkbVpDbTJpWW40dHIyeFY0TWFKR21DMHZ5SmJ6aVFnWmVjUkQ0Rmk1MElMR1NZOG95U0ZlZUNGUTY4YXhlcEE1NXFEdlNkMV8zejUwemxPSkdnOHZTMzcxSVhvTGVzUkRkZi1iZWsyanRfWg?oc=5",
-      "source": "Saachi Baat",
-      "category": "World",
-      "publishedAt": "2026-12-01T04:04:45Z"
-    },
-    {
-      "id": "4a3ac21322271d9e2d22",
-      "title": "The Sustainability That Survives Is The One That Makes Money - Forbes",
-      "description": "The Sustainability That Survives Is The One That Makes Money Forbes",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYS1kcVg0UnBBRzVmcWJULXRMVjRKcC1uY1hoRUhkR1hNb2NyYzdIdWdRQTdmVEpzVWxFS0VXRVRwX1Q3bTZsbzNaQ3JYRGNQNmF6ZE1mcXFMSWRpRFk3LWhPWFhSN19CNGFNMDc5SlR2SGhUT1FnQ1NYQXdvbEw4clFyWHR1MlZhMTh4V0hsYjJXVEFfX1JFTjlpb3JDVkZ2alU2LUVxekloaHNuakdHUHdZcw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYS1kcVg0UnBBRzVmcWJULXRMVjRKcC1uY1hoRUhkR1hNb2NyYzdIdWdRQTdmVEpzVWxFS0VXRVRwX1Q3bTZsbzNaQ3JYRGNQNmF6ZE1mcXFMSWRpRFk3LWhPWFhSN19CNGFNMDc5SlR2SGhUT1FnQ1NYQXdvbEw4clFyWHR1MlZhMTh4V0hsYjJXVEFfX1JFTjlpb3JDVkZ2alU2LUVxekloaHNuakdHUHdZcw?oc=5",
-      "source": "Forbes",
-      "category": "Environment",
-      "publishedAt": "2026-12-01T03:50:40Z"
-    },
-    {
-      "id": "0cb241657601c2c61230",
-      "title": "EU International Court Duterte - Columbia Missourian",
-      "description": "EU International Court Duterte Columbia Missourian",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMy15ZEl0bG5kZjJZcFFlZmZPVXpaVWxnODFjM3BSU3Vib0c0YVJTZnVXVUFDamlBakMyV2VkUHlhVmJaVTJyRkdnZGtxS3o4QkdQdV9KZ0R2Rmg1X1hMSzhkRk56cHowZHpnUUdSYnhVbEtFc08tX1ZXTlZ6WGctNUlSUnFkaWRZR3ZTYlJ4X2g1XzFXSmJpUEh3UE1DWWJUN3IwSG5mZmNTb2RWMVYtbkRNa0lTYWoyM2c2OFRKSGpFNmI4R19yQjhiYw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMy15ZEl0bG5kZjJZcFFlZmZPVXpaVWxnODFjM3BSU3Vib0c0YVJTZnVXVUFDamlBakMyV2VkUHlhVmJaVTJyRkdnZGtxS3o4QkdQdV9KZ0R2Rmg1X1hMSzhkRk56cHowZHpnUUdSYnhVbEtFc08tX1ZXTlZ6WGctNUlSUnFkaWRZR3ZTYlJ4X2g1XzFXSmJpUEh3UE1DWWJUN3IwSG5mZmNTb2RWMVYtbkRNa0lTYWoyM2c2OFRKSGpFNmI4R19yQjhiYw?oc=5",
-      "source": "Columbia Missourian",
-      "category": "World",
-      "publishedAt": "2026-12-01T01:10:43Z"
-    },
-    {
-      "id": "c07aca3587f43f0ee9b4",
-      "title": "Philippines International Court Duterte - Columbia Missourian",
-      "description": "Philippines International Court Duterte Columbia Missourian",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOejlScEFQNFJKU0dlTGI1LVZFdjlKVjdDb0RyTDJZSGFiakhqUVJzV2xYVmF2SXk5cC1RSTBrMGI1Q09Uc3JCTEZPcklNY3kzLU5HT0dNVHFOZlZ0RmNNVkV4NVFmcGV2RlZtWDFIZXBad3JQalVtRXhKc3RaZlNhRzNlekR5N0x6Nmt1a1BBdVdBYzdWMTh1LVJjQThLTHZaRHl4d2owdFV4X2pwak5wMzB4OUFQYzFkQmNyU0FYR0pkQzlnNFMxeGo0OEM0OVpMLUc1ZnA5bw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOejlScEFQNFJKU0dlTGI1LVZFdjlKVjdDb0RyTDJZSGFiakhqUVJzV2xYVmF2SXk5cC1RSTBrMGI1Q09Uc3JCTEZPcklNY3kzLU5HT0dNVHFOZlZ0RmNNVkV4NVFmcGV2RlZtWDFIZXBad3JQalVtRXhKc3RaZlNhRzNlekR5N0x6Nmt1a1BBdVdBYzdWMTh1LVJjQThLTHZaRHl4d2owdFV4X2pwak5wMzB4OUFQYzFkQmNyU0FYR0pkQzlnNFMxeGo0OEM0OVpMLUc1ZnA5bw?oc=5",
-      "source": "Columbia Missourian",
-      "category": "World",
-      "publishedAt": "2026-12-01T01:10:40Z"
     }
   ],
-  "lastUpdated": "2026-12-08T00:42:23Z",
-  "updatedAt": "2026-12-08T00:42:23Z"
+  "lastUpdated": "2026-12-08T11:44:17Z",
+  "updatedAt": "2026-12-08T11:44:17Z"
 }
