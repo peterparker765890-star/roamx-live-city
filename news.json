@@ -240,49 +240,166 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-08T11:44:17Z",
-    "lastSuccessfulRun": "2026-12-08T11:44:17Z",
-    "lastUpdated": "2026-12-08T11:44:17Z",
-    "articlesAdded": 17,
+    "lastRun": "2026-12-08T23:19:10Z",
+    "lastSuccessfulRun": "2026-12-08T23:19:10Z",
+    "lastUpdated": "2026-12-08T23:19:10Z",
+    "articlesAdded": 14,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 19,
+    "duplicatesRemoved": 14,
     "failedSources": [],
     "newArticleIds": [
-      "a968e29cdb5139626d1e",
-      "b2a07075596a06750160",
-      "07c364831ccecbf7157d",
-      "5d6c1baa9a85b8e47d56",
-      "ec628d2844f366bcb01f",
-      "4d542c3e44f6a3351704",
-      "7091d8c903cb16317103",
-      "097484a858cd54df53f6",
-      "74209dc6993c9c35451b",
-      "a9c46c7562509af4e1e8",
-      "d043697bd7c2c5899ad1",
-      "bd0f6890d64eae48bcbd",
-      "99dc80725788eebf663d",
-      "29735323633507b1553e",
-      "ee06253ffcec3a22e92d",
-      "370765f1e168c65398b7",
-      "50a62a38838babf77042"
+      "b01ac001cf7b9d0fce20",
+      "cccfb7d6b0c627670842",
+      "62bd001a56326e602a16",
+      "a32b41c9e3006d699480",
+      "4b80199d554e47264d4c",
+      "848b264088e0a11b9e3e",
+      "1156c66fe7f36f951380",
+      "752679b9c43eaf8817e8",
+      "89fd99449866c2da379e",
+      "91992edafa4402de88a0",
+      "2bda090d74fb60754a4c",
+      "734c843cc6fdac0e659c",
+      "9bb5234ac53bb44fec4c",
+      "0a3d5d2dcab91c70924f"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 17,
+    "articlesRemoved": 20,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 185,
+    "totalArticles": 179,
     "categories": {
       "World": 137,
-      "India": 8,
-      "Technology": 12,
-      "Environment": 21,
+      "India": 7,
+      "Technology": 9,
+      "Environment": 19,
       "Disaster": 7
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "b01ac001cf7b9d0fce20",
+      "title": "Everywhere you can fly to from Canberra - ACT Government",
+      "description": "Everywhere you can fly to from Canberra ACT Government",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSVIxVzhFYUpmOG45bU5OWG9ZMnduUHRFOURlM0VnY0dtYjlnemZaeVBORlU3UVoyUmtVVFZnb2ZMTVRZaHFtVU1BVGVhS0kwcE93dUF2c0Rqbkk4cE83TGpLTTQ5eE5uYjRNVU11SzJpcDBIRUZhVVctS2dUSXBnSHJEQ0x3QUtBTDBpWllvV25iTGEwck5FWWtuUmx5TDQzZmR3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSVIxVzhFYUpmOG45bU5OWG9ZMnduUHRFOURlM0VnY0dtYjlnemZaeVBORlU3UVoyUmtVVFZnb2ZMTVRZaHFtVU1BVGVhS0kwcE93dUF2c0Rqbkk4cE83TGpLTTQ5eE5uYjRNVU11SzJpcDBIRUZhVVctS2dUSXBnSHJEQ0x3QUtBTDBpWllvV25iTGEwck5FWWtuUmx5TDQzZmR3?oc=5",
+      "source": "ACT Government",
+      "category": "World",
+      "publishedAt": "2026-12-08T22:55:50Z"
+    },
+    {
+      "id": "cccfb7d6b0c627670842",
+      "title": "TIMELESS ELEGANCE✨👑 Miss World 2013 Megan Young turned heads as she joined the judging panel for the Miss Grand International All Stars preliminary competition in Thailand last night, Dec. 8. 📸 Megan Young/Instagram Visit www.gmanetwork.com/news for more updates. - Facebook",
+      "description": "TIMELESS ELEGANCE✨👑 Miss World 2013 Megan Young turned heads as she joined the judging panel for the Miss Grand International All Stars preliminary competition in Thailand last night, Dec. 8. 📸 Megan Young/Instagram Visit www.gmanetwork.com/news for more updates. Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM0dpYTUwQk12X3BodVlYYXVTbHpGZU9sMkNFcnlXZGhFbVgzMUppWHpJTE81cWpHeGw5NjA2bjJsRmh2bV9pVFhZVVlULUptUlJVQXFycWg2QUNtUTBzUkVZdGp6eUx4aG9YYXliaUxyMUk1RlUweGkzTTRSQXF1eTgyUUJ5V2dzQVhXSnc4M1MzRktwdW5aVEJtVTJDYnRYNkIwTTRvZ2RtWmFZalFrSTNpci1lZmRYS2VpdlFTNmNka3Nzd0tNbUowTlJZeGVFSFZJ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM0dpYTUwQk12X3BodVlYYXVTbHpGZU9sMkNFcnlXZGhFbVgzMUppWHpJTE81cWpHeGw5NjA2bjJsRmh2bV9pVFhZVVlULUptUlJVQXFycWg2QUNtUTBzUkVZdGp6eUx4aG9YYXliaUxyMUk1RlUweGkzTTRSQXF1eTgyUUJ5V2dzQVhXSnc4M1MzRktwdW5aVEJtVTJDYnRYNkIwTTRvZ2RtWmFZalFrSTNpci1lZmRYS2VpdlFTNmNka3Nzd0tNbUowTlJZeGVFSFZJ?oc=5",
+      "source": "Facebook",
+      "category": "World",
+      "publishedAt": "2026-12-08T20:16:04Z"
+    },
+    {
+      "id": "62bd001a56326e602a16",
+      "title": "International Chef Exchange Connects Culinary Talent Around the World - Aramark",
+      "description": "International Chef Exchange Connects Culinary Talent Around the World Aramark",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9tRVpoVUNaeXE2NXBCMUxKejBZUVV6dmhZMXU1SmFsTXlfS0VvTFk4cFMya1prVFRxb0g2V25EeHZHR3hOajF1YTM2aURMRjQwQ09vNVhWalFWVlBiakhSS0N3RnM4ZzlBdk8xSWlBTU82RXB5MXhfc0hNSElORUpGZHBFUUZsNEFicGJlaXIxYVJnN01zNkFfNnh4a0pkaUlsQ1JOM2dHUzJBYkJ6TklnVjFJdEk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9tRVpoVUNaeXE2NXBCMUxKejBZUVV6dmhZMXU1SmFsTXlfS0VvTFk4cFMya1prVFRxb0g2V25EeHZHR3hOajF1YTM2aURMRjQwQ09vNVhWalFWVlBiakhSS0N3RnM4ZzlBdk8xSWlBTU82RXB5MXhfc0hNSElORUpGZHBFUUZsNEFicGJlaXIxYVJnN01zNkFfNnh4a0pkaUlsQ1JOM2dHUzJBYkJ6TklnVjFJdEk?oc=5",
+      "source": "Aramark",
+      "category": "World",
+      "publishedAt": "2026-12-08T19:30:00Z"
+    },
+    {
+      "id": "a32b41c9e3006d699480",
+      "title": "INTERNATIONAL WATCH | Whitehouse is World Cup bound! - Charlton Athletic Football Club",
+      "description": "INTERNATIONAL WATCH | Whitehouse is World Cup bound! Charlton Athletic Football Club",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZQjctZkFKeU1jWk9wY3RpMTRiZlhHbkp6TGV1YndyQktvWGxXTm5jV3ZpY2lDTGdqakZxNHhqdVRzNUw0ak9sRUdXQTlMZTdEWUpIR0t3V0M4dHZYUUVsNzR5N0MydGNDODhuWjZXcEVrWGktR09icmFvS3RjRU0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZQjctZkFKeU1jWk9wY3RpMTRiZlhHbkp6TGV1YndyQktvWGxXTm5jV3ZpY2lDTGdqakZxNHhqdVRzNUw0ak9sRUdXQTlMZTdEWUpIR0t3V0M4dHZYUUVsNzR5N0MydGNDODhuWjZXcEVrWGktR09icmFvS3RjRU0?oc=5",
+      "source": "Charlton Athletic Football Club",
+      "category": "World",
+      "publishedAt": "2026-12-08T19:25:54Z"
+    },
+    {
+      "id": "4b80199d554e47264d4c",
+      "title": "International Break Recap: 9 URFC Players Represented Respective Nations on the Global Stage During November FIFA International Window - Real Salt Lake",
+      "description": "International Break Recap: 9 URFC Players Represented Respective Nations on the Global Stage During November FIFA International Window Real Salt Lake",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMjNlXzFxTnJIWlNaVVpqN3V2RFZlazV6YlZnS0IyakJxNzNMWWZsd3BrUnlCQl9samQ2ZTNmNnZhNmpURGFPYmllcndXQVA3RXJjWTZZYXViQ25tTWRDenR4NGVBcjQ5LUs2bk1lZHZEMmJQaHZBV1FJaGJEUERMVWlCT1ZURnJJTkNXMTc5bUUwVnpTSHI0WE9mdnZKRm5FX0JRVS0tTGY0Z1JwUWwtbWxKQ2ZLNVRjRF9FRGE2ZS1NZUZpUzd3N09lVVZnZGJYOUJrbXp5SXlzN3JrdmNfcy16ay1DMFB6QzBVNkplODU5N0xPN0FCN0JkX1FsQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMjNlXzFxTnJIWlNaVVpqN3V2RFZlazV6YlZnS0IyakJxNzNMWWZsd3BrUnlCQl9samQ2ZTNmNnZhNmpURGFPYmllcndXQVA3RXJjWTZZYXViQ25tTWRDenR4NGVBcjQ5LUs2bk1lZHZEMmJQaHZBV1FJaGJEUERMVWlCT1ZURnJJTkNXMTc5bUUwVnpTSHI0WE9mdnZKRm5FX0JRVS0tTGY0Z1JwUWwtbWxKQ2ZLNVRjRF9FRGE2ZS1NZUZpUzd3N09lVVZnZGJYOUJrbXp5SXlzN3JrdmNfcy16ay1DMFB6QzBVNkplODU5N0xPN0FCN0JkX1FsQQ?oc=5",
+      "source": "Real Salt Lake",
+      "category": "World",
+      "publishedAt": "2026-12-08T19:19:50Z"
+    },
+    {
+      "id": "848b264088e0a11b9e3e",
+      "title": "'The old, safe Germany is back': Far-Right AfD makes history; first State Premier since World War II - The Economic Times",
+      "description": "'The old, safe Germany is back': Far-Right AfD makes history; first State Premier since World War II The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZVRabWxtcl9aTWpPNWxkMzU0QlFtTXppRUxTSzV6RjVZellVUDFiODUwdXpUdjY0a21zTThwSVJRcjJINFlHR1V6b3gxTEQzYWx0WWtKZ0drbHZnNUdyZWkzYk9xbk5fUi1aMjlGOV9XUXFVdWtGZWhvUWJtSGtFRlhCb2dyVEYtVzdfWHNmNGs0THpxS1pCYkVfZkc2UzU2dnAzYjVROHRONG5FaUhvby1LSDdQdjVWN1JHU1NzRUhjaDJzaS1saDM1dDBGb3IwUlFMNXhsUHJPNGtLNFpYajV2UXJOWjcyc3RpeTQ3NThsWExwSlMxMUJmbGJrQTlWN0xkQmZkQ3fSAY4CQVVfeXFMT2R6ZmlDZUNDVmxwYUI0Y05wVHFlWUxOdmpYRUc5NG1SUXI4Mm5vZ0h0Yk1MSzR2ZV9HNUF0WHpCWjN1VXY3SnRocEs2SGRzVWYyMmxpeVB3b0NvUHFJQ29ZZmJabUZ1NHRwM29jY1FZWjNwQzRacE9VRmQ2S1R4R0k3YTh4UFZ2Sm5mZVVqT2RVT3lYcFpZeEVpTUJ3ZWR1MUN6ZnN3RXNMVENYZVdlSjR3dlBHOHBzcVl4Sm9iVWluNDdRWW1sOFlhX3pmUGtUQ0lGQk5ncVRJbjU0Y1c4MHJPdUdySmlpU2h0Ym5XRVVJYjRTbURFMUVrVHB2RnJGcDc4cjUxcTJGajNsdGFR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZVRabWxtcl9aTWpPNWxkMzU0QlFtTXppRUxTSzV6RjVZellVUDFiODUwdXpUdjY0a21zTThwSVJRcjJINFlHR1V6b3gxTEQzYWx0WWtKZ0drbHZnNUdyZWkzYk9xbk5fUi1aMjlGOV9XUXFVdWtGZWhvUWJtSGtFRlhCb2dyVEYtVzdfWHNmNGs0THpxS1pCYkVfZkc2UzU2dnAzYjVROHRONG5FaUhvby1LSDdQdjVWN1JHU1NzRUhjaDJzaS1saDM1dDBGb3IwUlFMNXhsUHJPNGtLNFpYajV2UXJOWjcyc3RpeTQ3NThsWExwSlMxMUJmbGJrQTlWN0xkQmZkQ3fSAY4CQVVfeXFMT2R6ZmlDZUNDVmxwYUI0Y05wVHFlWUxOdmpYRUc5NG1SUXI4Mm5vZ0h0Yk1MSzR2ZV9HNUF0WHpCWjN1VXY3SnRocEs2SGRzVWYyMmxpeVB3b0NvUHFJQ29ZZmJabUZ1NHRwM29jY1FZWjNwQzRacE9VRmQ2S1R4R0k3YTh4UFZ2Sm5mZVVqT2RVT3lYcFpZeEVpTUJ3ZWR1MUN6ZnN3RXNMVENYZVdlSjR3dlBHOHBzcVl4Sm9iVWluNDdRWW1sOFlhX3pmUGtUQ0lGQk5ncVRJbjU0Y1c4MHJPdUdySmlpU2h0Ym5XRVVJYjRTbURFMUVrVHB2RnJGcDc4cjUxcTJGajNsdGFR?oc=5",
+      "source": "The Economic Times",
+      "category": "World",
+      "publishedAt": "2026-12-08T19:19:30Z"
+    },
+    {
+      "id": "1156c66fe7f36f951380",
+      "title": "Global debt hits record $372 trillion as AI, sovereigns compete for cash - The Economic Times",
+      "description": "Global debt hits record $372 trillion as AI, sovereigns compete for cash The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaWh6S2ZBR0lqTzJvWFB4S3FQdjkzck80eXp4QjBmU1I5NldPT1Baa1JKVTJsUDBnRGlPSm0taE9XbURiNHk0TThHSVg5Qmtqa3UtMjhTRnBwek9nekZTNnB0Qk56emw1cEpBX0FxTmhxUWQzaG5VV3FvRzNsU1lNYWJpR0lwNHAzM3dZX29xSTdVUEh4aDA3RWlDNVNGVXlvb2lESG52QWFzcWVfQkJYbUpRSWFqXzZSRHNtb05MNlNhbFZ1eGNhYXQwb3FzZzdwXzdScWFPWHp2MVI2N3hCdkl5VzJtektHeVHSAe8BQVVfeXFMTTNHSFItWDBfeHFYV0pnUzVYUi13ZXlxcjl3V05YQjNjVk9XdGotbWs4ZDRpTWlKeXVpcktpT0xrMkI5MFhHYTZfMUFDMTBGQ2lpVC0zdHFPWVJOWDNSZlNaT0xXbEdvWVJWZGhCWmpKaHlkMDBQc0hNOWpJWFJKT2xkaDVjSkotLXNwZUJHdkhGbEU5aGFQRXVrRXR1a3lsc0dGNmU2SXNPLTNhRjV3VW5jWlN4bG1MWDl6WG4xa19KR21rV1FIY0hUUHI0ZUNFN05aSF9PcC1aeXpCVUZsY2IxRTJXbUZnbEQ5VVlEVjg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaWh6S2ZBR0lqTzJvWFB4S3FQdjkzck80eXp4QjBmU1I5NldPT1Baa1JKVTJsUDBnRGlPSm0taE9XbURiNHk0TThHSVg5Qmtqa3UtMjhTRnBwek9nekZTNnB0Qk56emw1cEpBX0FxTmhxUWQzaG5VV3FvRzNsU1lNYWJpR0lwNHAzM3dZX29xSTdVUEh4aDA3RWlDNVNGVXlvb2lESG52QWFzcWVfQkJYbUpRSWFqXzZSRHNtb05MNlNhbFZ1eGNhYXQwb3FzZzdwXzdScWFPWHp2MVI2N3hCdkl5VzJtektHeVHSAe8BQVVfeXFMTTNHSFItWDBfeHFYV0pnUzVYUi13ZXlxcjl3V05YQjNjVk9XdGotbWs4ZDRpTWlKeXVpcktpT0xrMkI5MFhHYTZfMUFDMTBGQ2lpVC0zdHFPWVJOWDNSZlNaT0xXbEdvWVJWZGhCWmpKaHlkMDBQc0hNOWpJWFJKT2xkaDVjSkotLXNwZUJHdkhGbEU5aGFQRXVrRXR1a3lsc0dGNmU2SXNPLTNhRjV3VW5jWlN4bG1MWDl6WG4xa19KR21rV1FIY0hUUHI0ZUNFN05aSF9PcC1aeXpCVUZsY2IxRTJXbUZnbEQ5VVlEVjg?oc=5",
+      "source": "The Economic Times",
+      "category": "World",
+      "publishedAt": "2026-12-08T16:16:13Z"
+    },
+    {
+      "id": "752679b9c43eaf8817e8",
+      "title": "International reaction to AfD taking power in German eastern state - Reuters",
+      "description": "International reaction to AfD taking power in German eastern state Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGRCMUxxSGhPU2hiRnpLMUNuTHBMVjc1ZGxLNlp0dG05anRMeDVTOW13djhkeUIxSkU0N0ozd09jUHROU3FQYXYtNzZQWjFlWHhUZTE5NG84d09sbkxkR3RQNWJLbGF6WWlEWlBEdDJGSmlPQ0Mwd25pMWFtbDNlbjhrZ0VYQWM2R3lWcHNVT3lwVDNfTUtKYmRPNnNMZUJsNm1MSkVGZHp5T25CUFE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGRCMUxxSGhPU2hiRnpLMUNuTHBMVjc1ZGxLNlp0dG05anRMeDVTOW13djhkeUIxSkU0N0ozd09jUHROU3FQYXYtNzZQWjFlWHhUZTE5NG84d09sbkxkR3RQNWJLbGF6WWlEWlBEdDJGSmlPQ0Mwd25pMWFtbDNlbjhrZ0VYQWM2R3lWcHNVT3lwVDNfTUtKYmRPNnNMZUJsNm1MSkVGZHp5T25CUFE?oc=5",
+      "source": "Reuters",
+      "category": "World",
+      "publishedAt": "2026-12-08T15:07:28Z"
+    },
+    {
+      "id": "89fd99449866c2da379e",
+      "title": "Trinidad denies aircraft carrying Haitians to land at Piarco International Airport - Jamaica Gleaner",
+      "description": "Trinidad denies aircraft carrying Haitians to land at Piarco International Airport Jamaica Gleaner",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQU5kNG5uLTZWUGVDZ0dLZWtGWG5oejJPQ0ZHUXlxWFk2Rmp3T0RuNjBmUWVyODh3VGV4WW5WYkIza2EwOVk1YnM2RWtnczdOdFI1Z2lxbTE4THRBWGZIUnJuanpvNlRjbldsemRDdDJ1STVleHNzMlVZeUo3Q3JkSnFQUjIyN1ZMN3dNUXFGaWdVZWZTWXdaV202VHZibmFuTV9VbktVM2h2d0lLelhrV3p3UHlpWkRWZEt0bVBtZUY?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQU5kNG5uLTZWUGVDZ0dLZWtGWG5oejJPQ0ZHUXlxWFk2Rmp3T0RuNjBmUWVyODh3VGV4WW5WYkIza2EwOVk1YnM2RWtnczdOdFI1Z2lxbTE4THRBWGZIUnJuanpvNlRjbldsemRDdDJ1STVleHNzMlVZeUo3Q3JkSnFQUjIyN1ZMN3dNUXFGaWdVZWZTWXdaV202VHZibmFuTV9VbktVM2h2d0lLelhrV3p3UHlpWkRWZEt0bVBtZUY?oc=5",
+      "source": "Jamaica Gleaner",
+      "category": "World",
+      "publishedAt": "2026-12-08T14:57:01Z"
+    },
+    {
+      "id": "91992edafa4402de88a0",
+      "title": "17 years of research strengthen evidence that climate change harms human health - Phys.org",
+      "description": "17 years of research strengthen evidence that climate change harms human health Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTeURvY0QxUnl2Sy1ramlkWWVRSV94Q2ozVWJoaVFFbWF6X2dBVFdiSS1rNzJBS3dySU1VWEtJOTVZRWp4ZklEYmxSd2M2cjduZi0ybWFHM3V0dXVlS1p6eDd5aGlKcDlCZVlOR0hheUktZzI2YVJyNTl3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTeURvY0QxUnl2Sy1ramlkWWVRSV94Q2ozVWJoaVFFbWF6X2dBVFdiSS1rNzJBS3dySU1VWEtJOTVZRWp4ZklEYmxSd2M2cjduZi0ybWFHM3V0dXVlS1p6eDd5aGlKcDlCZVlOR0hheUktZzI2YVJyNTl3?oc=5",
+      "source": "Phys.org",
+      "category": "Environment",
+      "publishedAt": "2026-12-08T14:00:03Z"
+    },
+    {
+      "id": "2bda090d74fb60754a4c",
+      "title": "International Paper Completes Its DS Smith plc Spin-Off - Ink World Magazine -",
+      "description": "International Paper Completes Its DS Smith plc Spin-Off Ink World Magazine -",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUENXajItSldUa29RenYtRUY0c1BWMWZTSjZqZ2RGdkZiTGliWEtDYy1TMWxxQkk5dlFqRDJOZ1JXRUdfMkZXYlFvdXBBSkpmcHAyQVhIZ3hoTWhSVFFEVEZnXy14akJnOXJXV2hCZkg2c0xsX3dkcVE2cElQTl8waDdhb29WRTl0SlNtcDg0V252X0JZSlRFLTZBTXlva1UwcWxySkF3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUENXajItSldUa29RenYtRUY0c1BWMWZTSjZqZ2RGdkZiTGliWEtDYy1TMWxxQkk5dlFqRDJOZ1JXRUdfMkZXYlFvdXBBSkpmcHAyQVhIZ3hoTWhSVFFEVEZnXy14akJnOXJXV2hCZkg2c0xsX3dkcVE2cElQTl8waDdhb29WRTl0SlNtcDg0V252X0JZSlRFLTZBTXlva1UwcWxySkF3?oc=5",
+      "source": "Ink World Magazine -",
+      "category": "World",
+      "publishedAt": "2026-12-08T13:39:00Z"
+    },
+    {
+      "id": "734c843cc6fdac0e659c",
+      "title": "AfD forms Germany's first far-right state govt since World War II - RFI",
+      "description": "AfD forms Germany's first far-right state govt since World War II RFI",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdzFTbDk5d1FqTlFIWWVQbVZqYjZzTzZFMTNrT0Fmd2p2RW5Bc1RfYmdvVnVjMG55aVlEdEI1ekNTSkJzckpfMUY3QU0zUkpaOHozY2htZWlaMERwelZqRFlkS2w5S0pJVXJiUU1PblFLbW5tMUdPZ2ZKMzdnTmd4UXJDODV0dEE2c25WRHNQUGRMeFFtUVFDOENhNjVVX0taOXM2TGtEblp4QlBCT3Vr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdzFTbDk5d1FqTlFIWWVQbVZqYjZzTzZFMTNrT0Fmd2p2RW5Bc1RfYmdvVnVjMG55aVlEdEI1ekNTSkJzckpfMUY3QU0zUkpaOHozY2htZWlaMERwelZqRFlkS2w5S0pJVXJiUU1PblFLbW5tMUdPZ2ZKMzdnTmd4UXJDODV0dEE2c25WRHNQUGRMeFFtUVFDOENhNjVVX0taOXM2TGtEblp4QlBCT3Vr?oc=5",
+      "source": "RFI",
+      "category": "World",
+      "publishedAt": "2026-12-08T11:55:44Z"
+    },
     {
       "id": "a968e29cdb5139626d1e",
       "title": "the world commemorated the International Day for the Abolition of Slavery. Ramaphosa said it was an occasion to reflect on one of the darkest chapters in human history and on a legacy that continues t - taungdailynews.com",
@@ -422,6 +539,16 @@
       "source": "Awani International",
       "category": "World",
       "publishedAt": "2026-12-08T02:46:18Z"
+    },
+    {
+      "id": "9bb5234ac53bb44fec4c",
+      "title": "Amnesty International names new Ambassadors of Conscience - Amnesty International",
+      "description": "Amnesty International names new Ambassadors of Conscience Amnesty International",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQmJ0MGY1enNFaWRzTFJjcnlHb19abmNrZ0ZRd0UxMkNic0pqZWVTQVkyQ1Judmc5c3BraUxQNUJFaU9QRENLd0FWSUJsbmQyYkpnWmgzYUxXQXpSM3lPcnhtdlNhRTVHZjJBMlFGblQ1cFh6RGdtQXV0cFBNaFBucy1xaFkyWU83UDBMVUp1R2ExWnNWZmRfekhpckxaT0l1NVI2aGY4U0VnMmhmTmItc21NQm1KZGNJS1paOTdrR1Q?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQmJ0MGY1enNFaWRzTFJjcnlHb19abmNrZ0ZRd0UxMkNic0pqZWVTQVkyQ1Judmc5c3BraUxQNUJFaU9QRENLd0FWSUJsbmQyYkpnWmgzYUxXQXpSM3lPcnhtdlNhRTVHZjJBMlFGblQ1cFh6RGdtQXV0cFBNaFBucy1xaFkyWU83UDBMVUp1R2ExWnNWZmRfekhpckxaT0l1NVI2aGY4U0VnMmhmTmItc21NQm1KZGNJS1paOTdrR1Q?oc=5",
+      "source": "Amnesty International",
+      "category": "World",
+      "publishedAt": "2026-12-07T23:01:00Z"
     },
     {
       "id": "0a23972f5ab5bac7bd08",
@@ -672,6 +799,16 @@
       "source": "PerthNow",
       "category": "Disaster",
       "publishedAt": "2026-12-07T09:26:00Z"
+    },
+    {
+      "id": "0a3d5d2dcab91c70924f",
+      "title": "Environment: What’s Up in GENeva | 7 – 13 December 2026 - Geneva Environment Network",
+      "description": "Environment: What’s Up in GENeva | 7 – 13 December 2026 Geneva Environment Network",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSUwtc0Q3cV84S2ZMTzB1a1BSSjZTWDNDWEFRUmdsUU13WGdYa21uN1hDYVdkOUxQZ0JwcUxxR0tTelhoQmgtbkxPTEp5UU5kUVlrMl9FOC1GX1JaWDk0c3NQMTN1QjNRNEZ1TUN4d0FLcEFhOGp6U1c0S25sOEtTM0FfVkY3czhtN0ZRTl9FWTRzOUx0SEZyOUhZN0Z2YnBJeklvRjFDWVZ0RnltS2R1V2pB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSUwtc0Q3cV84S2ZMTzB1a1BSSjZTWDNDWEFRUmdsUU13WGdYa21uN1hDYVdkOUxQZ0JwcUxxR0tTelhoQmgtbkxPTEp5UU5kUVlrMl9FOC1GX1JaWDk0c3NQMTN1QjNRNEZ1TUN4d0FLcEFhOGp6U1c0S25sOEtTM0FfVkY3czhtN0ZRTl9FWTRzOUx0SEZyOUhZN0Z2YnBJeklvRjFDWVZ0RnltS2R1V2pB?oc=5",
+      "source": "Geneva Environment Network",
+      "category": "Environment",
+      "publishedAt": "2026-12-07T07:25:26Z"
     },
     {
       "id": "a8b9ae76a5d893a160e9",
@@ -1932,208 +2069,8 @@
       "source": "Island.lk",
       "category": "World",
       "publishedAt": "2026-12-02T00:01:18Z"
-    },
-    {
-      "id": "f4e04b2b413a718c9ba3",
-      "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk - NPR",
-      "description": "House sends sweeping permitting bill that's split environmentalists to Trump's desk NPR",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM2xveGZMWXVnZE5WYU9sLUxQSmxRV1ZrRTZlTHNVNFB1bVhfdTJDYmo2Vmh0ODh2Z2R0YlFZMWpjeDB4aVNFNlNSVHpIbkl4Wkk2aFdqWXEtN2E0Z3NmZUc2QkxWMFJFSml1LV9QVjZLT0N2bnZUcUlxVzBWLWgyT3lfN0RuUQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM2xveGZMWXVnZE5WYU9sLUxQSmxRV1ZrRTZlTHNVNFB1bVhfdTJDYmo2Vmh0ODh2Z2R0YlFZMWpjeDB4aVNFNlNSVHpIbkl4Wkk2aFdqWXEtN2E0Z3NmZUc2QkxWMFJFSml1LV9QVjZLT0N2bnZUcUlxVzBWLWgyT3lfN0RuUQ?oc=5",
-      "source": "NPR",
-      "category": "Environment",
-      "publishedAt": "2026-12-01T23:06:41Z"
-    },
-    {
-      "id": "f99d6a70a98eea52d129",
-      "title": "Morocco’s Atlas Lionesses Defeat Venezuela 3-1 in International Friendly - Morocco World News",
-      "description": "Morocco’s Atlas Lionesses Defeat Venezuela 3-1 in International Friendly Morocco World News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRUQ0S3JPekMwU01ZVEdRdDRtd1RSbkEza1g1TjBaM2NJWVpScEhLa1hJWkRkZE9TWkFYSFAtR3lkTEMtaU0tRTBSMjFMUG5pcFJxUmVRdUt1ZmI2eWZnbVhEMGJ1azRjMFB1Z3BoLTl1V053V0k0ajgzZkFBbER3VXBPa3NScE1HY0EzS1U4cjRHWktBa1d5a096RTJ4Y3ByNy1OMTVBamR0RUtXMEdOTTlHMU1WWlVyb0ZSZg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRUQ0S3JPekMwU01ZVEdRdDRtd1RSbkEza1g1TjBaM2NJWVpScEhLa1hJWkRkZE9TWkFYSFAtR3lkTEMtaU0tRTBSMjFMUG5pcFJxUmVRdUt1ZmI2eWZnbVhEMGJ1azRjMFB1Z3BoLTl1V053V0k0ajgzZkFBbER3VXBPa3NScE1HY0EzS1U4cjRHWktBa1d5a096RTJ4Y3ByNy1OMTVBamR0RUtXMEdOTTlHMU1WWlVyb0ZSZg?oc=5",
-      "source": "Morocco World News",
-      "category": "World",
-      "publishedAt": "2026-12-01T22:40:11Z"
-    },
-    {
-      "id": "3f056038bafbdf1fa182",
-      "title": "Climate change makes a potentially record-breaking El Niño about six times as likely, study finds - Phys.org",
-      "description": "Climate change makes a potentially record-breaking El Niño about six times as likely, study finds Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZOFNXVDUxMGtlRWxIZllpYU84OGhkUnhqTFA3U0M2T1U4MnhpaWNBemdzd1ZxOF9VNHd5cVZYNDZ2Vmp0UXRrNHoydmpXX3Q0anhnaWZHbWdsR25HNk1tNTJnSE5uM0xodTNNejBn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZOFNXVDUxMGtlRWxIZllpYU84OGhkUnhqTFA3U0M2T1U4MnhpaWNBemdzd1ZxOF9VNHd5cVZYNDZ2Vmp0UXRrNHoydmpXX3Q0anhnaWZHbWdsR25HNk1tNTJnSE5uM0xodTNNejBn?oc=5",
-      "source": "Phys.org",
-      "category": "Environment",
-      "publishedAt": "2026-12-01T21:50:01Z"
-    },
-    {
-      "id": "974a0860fa6c1f2c0c7e",
-      "title": "IIR signs MoU with International Energy Agency - Cooling Post",
-      "description": "IIR signs MoU with International Energy Agency Cooling Post",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTGxIZHlKWmVlWk1MM0J5eE9oTlFUWGcyX21naGVadFhObXJWQ3g0RUJ1MzNRWkQtYVdQcDd1bDE1SDBnMEIxSGhSUWh6WHBFMWt4bkNqRWY2dlA4RGdFUXZCRVMySDlTOTlqSHhaYWpIa0oybldDOU9kM0ZsQnp5WFNIWjk5Mlc3MkZfNy1LNA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTGxIZHlKWmVlWk1MM0J5eE9oTlFUWGcyX21naGVadFhObXJWQ3g0RUJ1MzNRWkQtYVdQcDd1bDE1SDBnMEIxSGhSUWh6WHBFMWt4bkNqRWY2dlA4RGdFUXZCRVMySDlTOTlqSHhaYWpIa0oybldDOU9kM0ZsQnp5WFNIWjk5Mlc3MkZfNy1LNA?oc=5",
-      "source": "Cooling Post",
-      "category": "World",
-      "publishedAt": "2026-12-01T21:41:57Z"
-    },
-    {
-      "id": "4d609451b6b17c3f9ab4",
-      "title": "After attacks on Christian sites in West Bank, Church leaders call for international intervention - Catholic World Report",
-      "description": "After attacks on Christian sites in West Bank, Church leaders call for international intervention Catholic World Report",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTWhyVVZ1VldaQWZ5Q1RtZkR3ZHdlbWJ1clRnTTdDZVBHNXBZb2RPelZYX1JmSjRIZGthcUllSlk3UlBSdmZiWl9qMVdHNFhwSzBTQmIwMVFycHJOMTJYUjZ1dm10ZkxENVMyN3VQV2U1a2FldmhoQWlfaC16VjVJVk14NTBUcWMwLXJYZU5SajJpRk1sdlJwdWJzdTdpb1Z1RzJaZ3lXVjNyV2YzZkxqaUI1QWwwWDJlaUkzYndraVNFVVByb3J1OW91V3h6QWNlUmlsb19BLWEtOHh1?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTWhyVVZ1VldaQWZ5Q1RtZkR3ZHdlbWJ1clRnTTdDZVBHNXBZb2RPelZYX1JmSjRIZGthcUllSlk3UlBSdmZiWl9qMVdHNFhwSzBTQmIwMVFycHJOMTJYUjZ1dm10ZkxENVMyN3VQV2U1a2FldmhoQWlfaC16VjVJVk14NTBUcWMwLXJYZU5SajJpRk1sdlJwdWJzdTdpb1Z1RzJaZ3lXVjNyV2YzZkxqaUI1QWwwWDJlaUkzYndraVNFVVByb3J1OW91V3h6QWNlUmlsb19BLWEtOHh1?oc=5",
-      "source": "Catholic World Report",
-      "category": "World",
-      "publishedAt": "2026-12-01T21:22:33Z"
-    },
-    {
-      "id": "cc377298ca86a072f4cb",
-      "title": "Opinion: International law gives the world hope that no strongman is safe from justice - The Globe and Mail",
-      "description": "Opinion: International law gives the world hope that no strongman is safe from justice The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRmVHUTZrVXlteUlQTzhULWZFSTVMR2p4U05XelhoUGdWVnZfZkRxTlVrU1drZUgxWmppcVM1WVNsQVFpMkthNWpjNDRwOGdfcVVCc0FWbVA2UDNKMENVMnZJNnFJQ3dSZ2haYTRpbkZGX2pOYnQyVkJ3RHlpSkdfc2kwLUxGYzRhM2Z5ajhkUmJCT0drQnlIdDlXR01IVVg2bG05Zndlb3IzSm9NMzRiT2MxY0p5dHpxSEE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRmVHUTZrVXlteUlQTzhULWZFSTVMR2p4U05XelhoUGdWVnZfZkRxTlVrU1drZUgxWmppcVM1WVNsQVFpMkthNWpjNDRwOGdfcVVCc0FWbVA2UDNKMENVMnZJNnFJQ3dSZ2haYTRpbkZGX2pOYnQyVkJ3RHlpSkdfc2kwLUxGYzRhM2Z5ajhkUmJCT0drQnlIdDlXR01IVVg2bG05Zndlb3IzSm9NMzRiT2MxY0p5dHpxSEE?oc=5",
-      "source": "The Globe and Mail",
-      "category": "World",
-      "publishedAt": "2026-12-01T20:06:03Z"
-    },
-    {
-      "id": "2f24fa21a75cbd33da48",
-      "title": "Houston Group helps take Western Sydney International Airport to the world - Campaign Brief",
-      "description": "Houston Group helps take Western Sydney International Airport to the world Campaign Brief",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaWdnd2N5VElyRWFqSHhsR3dOaXl1a3FoYm1PRXdKNG5hSWhOYzBKX2hZLVpQS1V4Z2xoQy01YTc3TE96M2JhTGRNVzh0MkNyVDRxTDlEQnB0dlRzNjk3MEVqQXBINzBlX01OSlNzRk12a0xDNVFUdVFETGtPcjg5c1VfSjRJcEhBU3dETFJwRDhxbE1VTEdmOUFXaVVvMGJicExj?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaWdnd2N5VElyRWFqSHhsR3dOaXl1a3FoYm1PRXdKNG5hSWhOYzBKX2hZLVpQS1V4Z2xoQy01YTc3TE96M2JhTGRNVzh0MkNyVDRxTDlEQnB0dlRzNjk3MEVqQXBINzBlX01OSlNzRk12a0xDNVFUdVFETGtPcjg5c1VfSjRJcEhBU3dETFJwRDhxbE1VTEdmOUFXaVVvMGJicExj?oc=5",
-      "source": "Campaign Brief",
-      "category": "World",
-      "publishedAt": "2026-12-01T19:53:58Z"
-    },
-    {
-      "id": "31148e7a0910631d5aa6",
-      "title": "Agadir to Host International Water Conference for First Time in Africa - Morocco World News",
-      "description": "Agadir to Host International Water Conference for First Time in Africa Morocco World News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRnB1SkZPUTJ0QVV2RXdVaF8yanY5NTJLblM3TnRnQy1HNUhYYmZNTkVZTGVSTXRpOWJVNWNPQlJzY3lYbzZBN2hMR3poU2RMamJOQUVwVkR2TzFzYWdOOE0yT29PZ3VNdDBPcTFXOHZPdGJraWVWaTJJWWFrbFVhQkNjMl96MDAzVFZQNlE5b0JnTWMtdDhhSnZaYW9Ua2lTYm1ZZVFPMmRCbXVZcFVVeXBadk1rOEE0Tzd3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRnB1SkZPUTJ0QVV2RXdVaF8yanY5NTJLblM3TnRnQy1HNUhYYmZNTkVZTGVSTXRpOWJVNWNPQlJzY3lYbzZBN2hMR3poU2RMamJOQUVwVkR2TzFzYWdOOE0yT29PZ3VNdDBPcTFXOHZPdGJraWVWaTJJWWFrbFVhQkNjMl96MDAzVFZQNlE5b0JnTWMtdDhhSnZaYW9Ua2lTYm1ZZVFPMmRCbXVZcFVVeXBadk1rOEE0Tzd3?oc=5",
-      "source": "Morocco World News",
-      "category": "World",
-      "publishedAt": "2026-12-01T19:01:45Z"
-    },
-    {
-      "id": "19f057193df1ebd137f9",
-      "title": "UN chief calls for drastic change of course on climate change - Reuters",
-      "description": "UN chief calls for drastic change of course on climate change Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVHplM1pHeFhoT3VvQ01qMGN6UF9qTnhkVEs2WWx0NmN5c2FydzFHZmJqTnVHZ3ZqYmJRMTBoMXFYQVVvTEltcHdxbEVWRXVlcExYZ2IyZnJfaVZVdzdhdUptNkNHYzRyZVdlYzNhTll1anVzWVVod3BYV1pXTF9KdEl4MUc0Q0NDUnZKOVdTT2dTWWJtRVhfZWJWTHBjNDBBNHFoWnB4djNnZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVHplM1pHeFhoT3VvQ01qMGN6UF9qTnhkVEs2WWx0NmN5c2FydzFHZmJqTnVHZ3ZqYmJRMTBoMXFYQVVvTEltcHdxbEVWRXVlcExYZ2IyZnJfaVZVdzdhdUptNkNHYzRyZVdlYzNhTll1anVzWVVod3BYV1pXTF9KdEl4MUc0Q0NDUnZKOVdTT2dTWWJtRVhfZWJWTHBjNDBBNHFoWnB4djNnZw?oc=5",
-      "source": "Reuters",
-      "category": "Environment",
-      "publishedAt": "2026-12-01T18:46:54Z"
-    },
-    {
-      "id": "a5790a28923c98b4dd42",
-      "title": "BBC reveals record-breaking global audience figures of over half a billion - BBC",
-      "description": "BBC reveals record-breaking global audience figures of over half a billion BBC",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15elpaWS1IaUI0Tnk0RV8tNGxXc3lKY0ZBeGpKbVV2Q1ZsdjdBQVNfbXVwbXQ0eGE5SDFGU2FyelpYM3lFeEswRkhoYTZrbnJNQUpZb3Z6UVExODNTVHJqMzg2Q2JSSXJ6OXBicE5aOUYyQQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE15elpaWS1IaUI0Tnk0RV8tNGxXc3lKY0ZBeGpKbVV2Q1ZsdjdBQVNfbXVwbXQ0eGE5SDFGU2FyelpYM3lFeEswRkhoYTZrbnJNQUpZb3Z6UVExODNTVHJqMzg2Q2JSSXJ6OXBicE5aOUYyQQ?oc=5",
-      "source": "BBC",
-      "category": "World",
-      "publishedAt": "2026-12-01T18:24:07Z"
-    },
-    {
-      "id": "682f1a3053f056a4d207",
-      "title": "Hanoi integrates technology into the value chain of traditional craft villages. - Vietnam.vn",
-      "description": "Hanoi integrates technology into the value chain of traditional craft villages. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT3NPWVpxTDlkVkVJNWRmNHhPYUFEamRVVkJ5TkwyN3FNTjd5a251dXFQOU5iTllCa055eUprUi1yWjNKZWRZVTlMekppaWE1aUliTUp2MkhXeC0tdTJ0d0cxc3l3eWt5RTRBYlRBYVRPOTVwcFZvSTdkVVNHQ09Cd2dQRVExRTNIZllR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT3NPWVpxTDlkVkVJNWRmNHhPYUFEamRVVkJ5TkwyN3FNTjd5a251dXFQOU5iTllCa055eUprUi1yWjNKZWRZVTlMekppaWE1aUliTUp2MkhXeC0tdTJ0d0cxc3l3eWt5RTRBYlRBYVRPOTVwcFZvSTdkVVNHQ09Cd2dQRVExRTNIZllR?oc=5",
-      "source": "Vietnam.vn",
-      "category": "Technology",
-      "publishedAt": "2026-12-01T18:14:18Z"
-    },
-    {
-      "id": "9e94de222aadbbc3368c",
-      "title": "Duterte defense tells International Criminal Court drug war killings aren't crimes against humanity - KTVN",
-      "description": "Duterte defense tells International Criminal Court drug war killings aren't crimes against humanity KTVN",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPbDAtdnl6MVZrSVRDWnh0YWkwZ2NzcWM3VE9OMm1mSjYyLWIwOHdyNDRsdzNvcEJVUjJTRl9uWkF0WGJIUDg1RzV2UGFWUlpIWTY3aUZiSlVHTmJfeUZGemZwTjNRdE5SYTVJRzhIZUNkeHBMUDNUZkZqYmN4Ynk4eVdkWTIwa29PVXh2LWdNbzRzZTB0dHNXclpla2N6OTVSc0JXZEwtSWZWSEd1SXljc0hIQ2dabFQxMmtFaEJ4a1R1Z01QSmlYN25LX3RqWGZSTV9tM1hIRTlHY2hQUmQtOV8zQWZMLURGOVBaSzZ1THQtU3dKWDVrV3I4ajlfeUR4Nm1IbjdOS29yWElSOXc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPbDAtdnl6MVZrSVRDWnh0YWkwZ2NzcWM3VE9OMm1mSjYyLWIwOHdyNDRsdzNvcEJVUjJTRl9uWkF0WGJIUDg1RzV2UGFWUlpIWTY3aUZiSlVHTmJfeUZGemZwTjNRdE5SYTVJRzhIZUNkeHBMUDNUZkZqYmN4Ynk4eVdkWTIwa29PVXh2LWdNbzRzZTB0dHNXclpla2N6OTVSc0JXZEwtSWZWSEd1SXljc0hIQ2dabFQxMmtFaEJ4a1R1Z01QSmlYN25LX3RqWGZSTV9tM1hIRTlHY2hQUmQtOV8zQWZMLURGOVBaSzZ1THQtU3dKWDVrV3I4ajlfeUR4Nm1IbjdOS29yWElSOXc?oc=5",
-      "source": "KTVN",
-      "category": "World",
-      "publishedAt": "2026-12-01T17:38:17Z"
-    },
-    {
-      "id": "3fd780870e246122fa78",
-      "title": "GOAL OF THE MONTH – Goal 6: Clean Water and Sanitation - Welcome to the United Nations",
-      "description": "GOAL OF THE MONTH – Goal 6: Clean Water and Sanitation Welcome to the United Nations",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51Z0NZc3FjejRzWXBObDFRNlNpRnRVR04zSFJya3NGZWtYR013OFd1aUdweXRqYWx1RThaMTc4OElBRHhJTW9YSjVPdnhRSUQzZlRIWUVJNVlZaTQxSHUtWWVIZmJBUWdvTWlBWQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51Z0NZc3FjejRzWXBObDFRNlNpRnRVR04zSFJya3NGZWtYR013OFd1aUdweXRqYWx1RThaMTc4OElBRHhJTW9YSjVPdnhRSUQzZlRIWUVJNVlZaTQxSHUtWWVIZmJBUWdvTWlBWQ?oc=5",
-      "source": "Welcome to the United Nations",
-      "category": "World",
-      "publishedAt": "2026-12-01T17:31:51Z"
-    },
-    {
-      "id": "36b926191c76dc9d1684",
-      "title": "What Is a Ramsar Wetland, and Does the International Label Actually Protect It? - Nature World News",
-      "description": "What Is a Ramsar Wetland, and Does the International Label Actually Protect It? Nature World News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzhrRlY5bVRGd0NYZGxaUHFfN3c3YXRoUmk0RWNrdkpjSUp2V3ZMOXI1d3hFSnJHaWxBT1pOdy13UEM0Tk1DZWZRTE5CSV9NTURwTVdwWkd6d2FRQXR5Y3NNUWM0c2drZHFSUHo0bnZZLUoyVlhvRzRPaVZKZUhvUmtPNGltSGNvN3dxbDBFM3JHUGF3T1doNVJ2LXJqM3lKYXRQSGVVTGlOSTFhMndzSXcwbVY0UnNSbWUzZjY1UHd2Zw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzhrRlY5bVRGd0NYZGxaUHFfN3c3YXRoUmk0RWNrdkpjSUp2V3ZMOXI1d3hFSnJHaWxBT1pOdy13UEM0Tk1DZWZRTE5CSV9NTURwTVdwWkd6d2FRQXR5Y3NNUWM0c2drZHFSUHo0bnZZLUoyVlhvRzRPaVZKZUhvUmtPNGltSGNvN3dxbDBFM3JHUGF3T1doNVJ2LXJqM3lKYXRQSGVVTGlOSTFhMndzSXcwbVY0UnNSbWUzZjY1UHd2Zw?oc=5",
-      "source": "Nature World News",
-      "category": "World",
-      "publishedAt": "2026-12-01T15:47:31Z"
-    },
-    {
-      "id": "286eea9ed03e9f78eaee",
-      "title": "Dubai Municipality strengthens China partnerships in AI, infrastructure and future cities - Emirates 24|7",
-      "description": "Dubai Municipality strengthens China partnerships in AI, infrastructure and future cities Emirates 24|7",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcDVFRGhFRjJ2NURkQjdqRk9WUzhKOFhrSzNIRFdSSF9fV1VobjN6b2I5OHZPOXBRNDZmQUdwcDNXVDZOeFBUeGxLdFZKemo3TW5fMnBQRXBHLTNHZG9iR3ZTemJMZ0VtSnhCQTB0Z2dRLWk3c1pzeS1RX1NNaGdFOWp6UkdzX3BKckk4Ny1lSHQ0d3VzVjM0RjlfVTBxSU4xeVZPeXhHSkUwQTdQSlBrX2ZwdjVfWl9sNm9VSFQwT0RJbTjSAd4BQVVfeXFMUDN1bi02WmVpZTdkdlhCUG9HbnRWeS1BdXFzZy1yQXlhb04tcUhzUEF5Q2RkRnZJaXZYby03cUphRnF1YlhxVEUwb0RWVVBUeWtVVkdxTWhxd1d1cFVBam02Wk10enBXUGFqd3VFaVhDaEdTWUlydUU3WHlyOHNJOUk4MDVNSjhfOFBLUVcxSG81d0RjdlZYajItMU5Ock1lNVRwNnN0cE9KSzZ2aE9uU1V3eEpFdTd2T2Z0eXdYTUFjN1lxRzBQMEpXYjBhZHdjZWhnWTExSmYtTkcxSnB3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcDVFRGhFRjJ2NURkQjdqRk9WUzhKOFhrSzNIRFdSSF9fV1VobjN6b2I5OHZPOXBRNDZmQUdwcDNXVDZOeFBUeGxLdFZKemo3TW5fMnBQRXBHLTNHZG9iR3ZTemJMZ0VtSnhCQTB0Z2dRLWk3c1pzeS1RX1NNaGdFOWp6UkdzX3BKckk4Ny1lSHQ0d3VzVjM0RjlfVTBxSU4xeVZPeXhHSkUwQTdQSlBrX2ZwdjVfWl9sNm9VSFQwT0RJbTjSAd4BQVVfeXFMUDN1bi02WmVpZTdkdlhCUG9HbnRWeS1BdXFzZy1yQXlhb04tcUhzUEF5Q2RkRnZJaXZYby03cUphRnF1YlhxVEUwb0RWVVBUeWtVVkdxTWhxd1d1cFVBam02Wk10enBXUGFqd3VFaVhDaEdTWUlydUU3WHlyOHNJOUk4MDVNSjhfOFBLUVcxSG81d0RjdlZYajItMU5Ock1lNVRwNnN0cE9KSzZ2aE9uU1V3eEpFdTd2T2Z0eXdYTUFjN1lxRzBQMEpXYjBhZHdjZWhnWTExSmYtTkcxSnB3?oc=5",
-      "source": "Emirates 24|7",
-      "category": "India",
-      "publishedAt": "2026-12-01T15:14:00Z"
-    },
-    {
-      "id": "66e75f372056de1f1110",
-      "title": "For the seventh consecutive year, Da Nang has been honored and awarded the Vietnam Smart City Award 2026. - Vietnam.vn",
-      "description": "For the seventh consecutive year, Da Nang has been honored and awarded the Vietnam Smart City Award 2026. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWU1nalVheEpTTWJabERrRk5zZFlxTllKYWszT0tpdUNzOTI3NV9TUHU2VVVEaXMxNlZpNFVaZUFZSU8yajhZdHEyMmV5bFIwajBkLUtIWDBqYW9uYTFHYjdRU1pmVE5rRWVkaEJRb2Y2enhEcGFMc0NXRTJIOUVOYU12VzZhdDNpY1J0d1VrVDBjWFhuV3Y5aUwwR2I4WFlkeEc1QWRxdEpVRUxKWVpLLWU2emZ2dmd6aDljaFdabW4?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWU1nalVheEpTTWJabERrRk5zZFlxTllKYWszT0tpdUNzOTI3NV9TUHU2VVVEaXMxNlZpNFVaZUFZSU8yajhZdHEyMmV5bFIwajBkLUtIWDBqYW9uYTFHYjdRU1pmVE5rRWVkaEJRb2Y2enhEcGFMc0NXRTJIOUVOYU12VzZhdDNpY1J0d1VrVDBjWFhuV3Y5aUwwR2I4WFlkeEc1QWRxdEpVRUxKWVpLLWU2emZ2dmd6aDljaFdabW4?oc=5",
-      "source": "Vietnam.vn",
-      "category": "Technology",
-      "publishedAt": "2026-12-01T14:52:02Z"
-    },
-    {
-      "id": "36836291a99a9bba8edc",
-      "title": "Taiwan Accuses China of Violating International Law over Coast Guard Patrols East of Island - Republic World",
-      "description": "Taiwan Accuses China of Violating International Law over Coast Guard Patrols East of Island Republic World",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdU9TQXV1bkdNRE51eU00b0k5ZU50R3NFdjJoWE9DOTlwNW5Vb1JnV3VtQUtycHd6RUtqczZRTXhDM0VZVUZXbmtLdkFHeHM1eFY1LUlUd3hjMkdfN09lbEVwZS1iWXh5V2FOSVB0cGo2cFpSMkJoblVjQmpLTWpSQkItMy05Zm1YS29YVU5CdmsxOGt4SHVGam40S3RIcHZzaThQcWNfeV93RlhTbDRwN2NQLWlVS05pQnFzR1B2dTRJcGwwdlZONFhHTElmNEJHekFqVndlSmI0UEtLZmhUNnZCOXDSAeoBQVVfeXFMTmNfSFhyVWl4MEVKYnJ4aWJuWGZiS1F6QW54RmFrU29fcjhaYU5wLUhKZnU3ZW9GbjBmTFkxbUZYUV9yR0pEY3k4dXBjR2wwYkphT3FselRXX240RG9idkFqbXc5eEFlLWhIaGQ2SENRYXZyMUhIUnFOWVlLMGNQZmJaaElBcUQ5b05LdFd6djZFYWZfN0lucmdCUllIRjVGUGhqRHJfTlhmdmt0bVctM2RHWjRuVlptOFZMRkFrYy1yMllrWURiYWZDQkhBb1pZS2pwMmpBcEFaa3hjVkdNQjFSV0NkZHM0Y1Nn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdU9TQXV1bkdNRE51eU00b0k5ZU50R3NFdjJoWE9DOTlwNW5Vb1JnV3VtQUtycHd6RUtqczZRTXhDM0VZVUZXbmtLdkFHeHM1eFY1LUlUd3hjMkdfN09lbEVwZS1iWXh5V2FOSVB0cGo2cFpSMkJoblVjQmpLTWpSQkItMy05Zm1YS29YVU5CdmsxOGt4SHVGam40S3RIcHZzaThQcWNfeV93RlhTbDRwN2NQLWlVS05pQnFzR1B2dTRJcGwwdlZONFhHTElmNEJHekFqVndlSmI0UEtLZmhUNnZCOXDSAeoBQVVfeXFMTmNfSFhyVWl4MEVKYnJ4aWJuWGZiS1F6QW54RmFrU29fcjhaYU5wLUhKZnU3ZW9GbjBmTFkxbUZYUV9yR0pEY3k4dXBjR2wwYkphT3FselRXX240RG9idkFqbXc5eEFlLWhIaGQ2SENRYXZyMUhIUnFOWVlLMGNQZmJaaElBcUQ5b05LdFd6djZFYWZfN0lucmdCUllIRjVGUGhqRHJfTlhmdmt0bVctM2RHWjRuVlptOFZMRkFrYy1yMllrWURiYWZDQkhBb1pZS2pwMmpBcEFaa3hjVkdNQjFSV0NkZHM0Y1Nn?oc=5",
-      "source": "Republic World",
-      "category": "World",
-      "publishedAt": "2026-12-01T14:31:45Z"
-    },
-    {
-      "id": "8bb54a4187348227e9da",
-      "title": "Hanoi injects capital and opens special mechanisms to bring digital technology into craft villages and industrial clusters. - Vietnam.vn",
-      "description": "Hanoi injects capital and opens special mechanisms to bring digital technology into craft villages and industrial clusters. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ0VlZjNUb0xWcWw0YUgwanNmRC14YzBIbEZqNVBOamlnbmtnbkI4d2ZxdzlWN2VCQ251OFkwQlhjWGRtWkJuR3l5RE9XdWNsQjlKMW9WWWduamNKeG50UFBQZWVxWmF6S1ZaREdkVVhxbmcxQXJlMjI4T0RZZFg4VVVsNllGOVVTMHBTU1RnbzR2eEFEdWE4amI3TlRwQ0x0X2pSWUo2OG84dzR5?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ0VlZjNUb0xWcWw0YUgwanNmRC14YzBIbEZqNVBOamlnbmtnbkI4d2ZxdzlWN2VCQ251OFkwQlhjWGRtWkJuR3l5RE9XdWNsQjlKMW9WWWduamNKeG50UFBQZWVxWmF6S1ZaREdkVVhxbmcxQXJlMjI4T0RZZFg4VVVsNllGOVVTMHBTU1RnbzR2eEFEdWE4amI3TlRwQ0x0X2pSWUo2OG84dzR5?oc=5",
-      "source": "Vietnam.vn",
-      "category": "Technology",
-      "publishedAt": "2026-12-01T14:02:34Z"
-    },
-    {
-      "id": "a791f7cfe2868ccb181b",
-      "title": "Will the International Stabilisation Force work in Gaza? | The Week US - The Week",
-      "description": "Will the International Stabilisation Force work in Gaza? | The Week US The Week",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSUtCbVlFU0tLZHY4TFNjNXo3SV9ybmNiTGY4OUZlN0V4RjFma0ZPOG1GeUdpSUkwODNHUTZpdUFyVmNUdXBYVHN3QW0ySTlreU14TmtWNFlxcWE5MVNIdktHcWgxRGhCX0x3WDdWLUhNbjdOOHd3Wi1LTVlQV0M2Rk9HUmV3VEFTX1Jod3NZaw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSUtCbVlFU0tLZHY4TFNjNXo3SV9ybmNiTGY4OUZlN0V4RjFma0ZPOG1GeUdpSUkwODNHUTZpdUFyVmNUdXBYVHN3QW0ySTlreU14TmtWNFlxcWE5MVNIdktHcWgxRGhCX0x3WDdWLUhNbjdOOHd3Wi1LTVlQV0M2Rk9HUmV3VEFTX1Jod3NZaw?oc=5",
-      "source": "The Week",
-      "category": "World",
-      "publishedAt": "2026-12-01T12:48:14Z"
-    },
-    {
-      "id": "173cd95b891872590a22",
-      "title": "SpaceX plans to launch a million new satellites – but their environmental impact has barely been assessed - Inside Ecology",
-      "description": "SpaceX plans to launch a million new satellites – but their environmental impact has barely been assessed Inside Ecology",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGxqTjhubEgxamZDOGhlUnhTRnpIX3RJSDRpV0dTaldDVTU2WXlaVjFfbHowYndKczk0cFFSVWlZVlNVaHdESUJBd3FSVnhtdlVsWEJxYWIwQ3p6U25xaVJhblc1ejJfRmlJN0htRG9lZEdTaDNEZnVMOW51cGRGUHQwd2hTZUx5TzJpaVFCM1lDNGZKaUtRcWhTelY1QURqcGNmb2tfOGgzUC0xdHVLSG10MEp1cXM4TmJyekFYT1gzMEVXN2MtV0F0NEdocXd6djlob0ZpNkU?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGxqTjhubEgxamZDOGhlUnhTRnpIX3RJSDRpV0dTaldDVTU2WXlaVjFfbHowYndKczk0cFFSVWlZVlNVaHdESUJBd3FSVnhtdlVsWEJxYWIwQ3p6U25xaVJhblc1ejJfRmlJN0htRG9lZEdTaDNEZnVMOW51cGRGUHQwd2hTZUx5TzJpaVFCM1lDNGZKaUtRcWhTelY1QURqcGNmb2tfOGgzUC0xdHVLSG10MEp1cXM4TmJyekFYT1gzMEVXN2MtV0F0NEdocXd6djlob0ZpNkU?oc=5",
-      "source": "Inside Ecology",
-      "category": "Environment",
-      "publishedAt": "2026-12-01T12:42:31Z"
     }
   ],
-  "lastUpdated": "2026-12-08T11:44:17Z",
-  "updatedAt": "2026-12-08T11:44:17Z"
+  "lastUpdated": "2026-12-08T23:19:10Z",
+  "updatedAt": "2026-12-08T23:19:10Z"
 }
