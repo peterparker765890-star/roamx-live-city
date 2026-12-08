@@ -240,40 +240,234 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-07T11:23:04Z",
-    "lastSuccessfulRun": "2026-12-07T11:23:04Z",
-    "lastUpdated": "2026-12-07T11:23:04Z",
-    "articlesAdded": 8,
+    "lastRun": "2026-12-08T00:42:23Z",
+    "lastSuccessfulRun": "2026-12-08T00:42:23Z",
+    "lastUpdated": "2026-12-08T00:42:23Z",
+    "articlesAdded": 22,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 19,
+    "duplicatesRemoved": 11,
     "failedSources": [],
     "newArticleIds": [
-      "c2da0f36ab893bb65b8d",
-      "2c9ab246b08942bc8025",
-      "a8b9ae76a5d893a160e9",
-      "0b9649b37862a4c8de87",
-      "ef866db77fca501b2ddb",
-      "39654bdb5cedfdbf7d11",
-      "9856c6b92e10dac9acc9",
-      "7e2409fc6a86c616006f"
+      "0a23972f5ab5bac7bd08",
+      "6f9638e589c705f36c7f",
+      "dfb85adc86ed16053fea",
+      "f5c1a44e0574c88f8e9b",
+      "fed5d2392c44f95642e0",
+      "45175a672107ffb7abdb",
+      "6dcb7873ac30d57bbf16",
+      "c76e32cc066aaf4eebf8",
+      "057202b5250228d532de",
+      "04832768549d6f505948",
+      "fea5619d708cfc930ad6",
+      "012a0e4dd674d2aa4ad3",
+      "3f5696172cc7bb62a393",
+      "21bd1739875828277af5",
+      "fda53eaa35e9c84d97b7",
+      "7f94ca1c4ff0cb7f81c2",
+      "3507012bc7c034fe223d",
+      "790ad38afc4ce537d2b7",
+      "cac95befbf409273a63d",
+      "825cbfd7d25450871517",
+      "e9fdd344d76593c9f561",
+      "3d221a9ef532add50472"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 21,
+    "articlesRemoved": 18,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 181,
+    "totalArticles": 185,
     "categories": {
-      "World": 133,
+      "World": 135,
       "India": 9,
-      "Technology": 12,
-      "Environment": 18,
-      "Disaster": 9
+      "Technology": 13,
+      "Environment": 20,
+      "Disaster": 8
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "0a23972f5ab5bac7bd08",
+      "title": "International conservative alliance adopts South Korea court resolution - upi",
+      "description": "International conservative alliance adopts South Korea court resolution upi",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYTVnLVlHR2lIZXNkRE9uR1E3ak5VRkNhcjNNbTdQUmIzWjFzZzBaY2JYWHEyVkRHSWRJV2dDejN5TTIzcklaaG5KaE1XT28wTmVCdVNRaDJNcnFtMU1XbUFMdFlNU3VGRllpVkpzNDdjZzdQdnI4eUQ3RUNQaUhZY3d4RmNaX2xwWnVRWnJwNDgzUVBwajlRaFNnazcwYXJMN1c3UFNHVmptRTVoYlI5WlhoZW5ydEXSAbwBQVVfeXFMTnNHZWFyWXJKSWRaT194UnRXbEJxMTgyb01fTzhlRmVtNTBCYnlUcXlseGdyQTRpb0M2RXVOcjBfczlwcWVQMGZfVFgzcWs0dzIxN0V2Q1pnaElkcXpSam9ab21kSlR5UnFDNUtlcF9JckJpNkpJdXRYZHZ6XzBDNlhqSjJjcEtreXJWY3h1T1BsMVBPaFZVSW53RU1mLUF5OVdZUmM4em85SUNxZHk3TXhDb2Z5SmhKWkRXaUE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYTVnLVlHR2lIZXNkRE9uR1E3ak5VRkNhcjNNbTdQUmIzWjFzZzBaY2JYWHEyVkRHSWRJV2dDejN5TTIzcklaaG5KaE1XT28wTmVCdVNRaDJNcnFtMU1XbUFMdFlNU3VGRllpVkpzNDdjZzdQdnI4eUQ3RUNQaUhZY3d4RmNaX2xwWnVRWnJwNDgzUVBwajlRaFNnazcwYXJMN1c3UFNHVmptRTVoYlI5WlhoZW5ydEXSAbwBQVVfeXFMTnNHZWFyWXJKSWRaT194UnRXbEJxMTgyb01fTzhlRmVtNTBCYnlUcXlseGdyQTRpb0M2RXVOcjBfczlwcWVQMGZfVFgzcWs0dzIxN0V2Q1pnaElkcXpSam9ab21kSlR5UnFDNUtlcF9JckJpNkpJdXRYZHZ6XzBDNlhqSjJjcEtreXJWY3h1T1BsMVBPaFZVSW53RU1mLUF5OVdZUmM4em85SUNxZHk3TXhDb2Z5SmhKWkRXaUE?oc=5",
+      "source": "upi",
+      "category": "World",
+      "publishedAt": "2026-12-07T22:54:50Z"
+    },
+    {
+      "id": "6f9638e589c705f36c7f",
+      "title": "Over 80 artistes from across the world perform at Great Baila International Show as Mandd Sobhann’s Mhoyn - The Times of India",
+      "description": "Over 80 artistes from across the world perform at Great Baila International Show as Mandd Sobhann’s Mhoyn The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQR01wNW94SEJvVHBCcThJR3g5LWxLYmdHQTJtX1RlMzNWWUg4Q1pJRnpzOTVFeXA3S2RrdVhwYXFONjVmVnJZWWF0emRzbVM2SjliejRCWHJPSHFLZDVSdmlYMnZhSk5faVNkdWZBbnNEY2NVQXhteHh1Um5BYjVld3hBN2htM1VqSTF3LVM1RC1DbmlveEVSeXpsYUdDOG5YRUlCUG9iczR3VTRYQTR4aEkyTE1HZldMVlgxQ1g1WG1wSF9FNk5sa1NacDhfREcxd3ZVal9fUm9oRDk3R2FZS3VKVzYtWENnNG51WnF5RmtIcmtRdVNJeldxNkpZNjlDR3hMdVpzRTNvWXFrUDZJOF9HVkhFT3o5MFp4U3REVl9nU3BjanlOZ3Q0TVJ3VlVidTBBRC14WXNRaFI3bmfSAcMCQVVfeXFMT25FYVRnQlZ6Tk9OSHFFd3R5LXFUYTZUOWxyUDFyNG1XM3hpdExOTXVMRTVBMVlyZ1NSQ3hDOFZsOVoxZ1pYWW43Vy15emV0YW5GOE1mTzRUbjdMdXdEM280aUNkbVM3SkVPMUphYVhVQUxZVzh5RUJxMWRMVW01enBhUjNYQ21KQXE4S1VPdVN2OG9uOFRlQmI5VjIxaW13eHBOSjJpeU9hVlFBLVJTck9FdlRVOEtSTG8yWW9NY1M0ZjRvMHZzRy1mekYxTE9QVWJ0dzBoRThuUVdRNFh2MEpZNlFvNHV0a21qdm52SDZNR09Dd1lnN1lyWW9lMHJ5UkVhMHR4U1J2YUk3ZlhpN28zZmU0OGRQNmJ6OVhsVmlSdE5ZcmxoMmdqR3BQU1FGMTE0b3NzbnNQYzV3dEM2QnNfRTg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQR01wNW94SEJvVHBCcThJR3g5LWxLYmdHQTJtX1RlMzNWWUg4Q1pJRnpzOTVFeXA3S2RrdVhwYXFONjVmVnJZWWF0emRzbVM2SjliejRCWHJPSHFLZDVSdmlYMnZhSk5faVNkdWZBbnNEY2NVQXhteHh1Um5BYjVld3hBN2htM1VqSTF3LVM1RC1DbmlveEVSeXpsYUdDOG5YRUlCUG9iczR3VTRYQTR4aEkyTE1HZldMVlgxQ1g1WG1wSF9FNk5sa1NacDhfREcxd3ZVal9fUm9oRDk3R2FZS3VKVzYtWENnNG51WnF5RmtIcmtRdVNJeldxNkpZNjlDR3hMdVpzRTNvWXFrUDZJOF9HVkhFT3o5MFp4U3REVl9nU3BjanlOZ3Q0TVJ3VlVidTBBRC14WXNRaFI3bmfSAcMCQVVfeXFMT25FYVRnQlZ6Tk9OSHFFd3R5LXFUYTZUOWxyUDFyNG1XM3hpdExOTXVMRTVBMVlyZ1NSQ3hDOFZsOVoxZ1pYWW43Vy15emV0YW5GOE1mTzRUbjdMdXdEM280aUNkbVM3SkVPMUphYVhVQUxZVzh5RUJxMWRMVW01enBhUjNYQ21KQXE4S1VPdVN2OG9uOFRlQmI5VjIxaW13eHBOSjJpeU9hVlFBLVJTck9FdlRVOEtSTG8yWW9NY1M0ZjRvMHZzRy1mekYxTE9QVWJ0dzBoRThuUVdRNFh2MEpZNlFvNHV0a21qdm52SDZNR09Dd1lnN1lyWW9lMHJ5UkVhMHR4U1J2YUk3ZlhpN28zZmU0OGRQNmJ6OVhsVmlSdE5ZcmxoMmdqR3BQU1FGMTE0b3NzbnNQYzV3dEM2QnNfRTg?oc=5",
+      "source": "The Times of India",
+      "category": "World",
+      "publishedAt": "2026-12-07T21:41:00Z"
+    },
+    {
+      "id": "dfb85adc86ed16053fea",
+      "title": "Pak In Song sets world record at Qatar International Weightlifting Cup - The Peninsula Qatar",
+      "description": "Pak In Song sets world record at Qatar International Weightlifting Cup The Peninsula Qatar",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbTdCN2xUTVJHRXcyZGhDWWV6eWNIZ01oemxQbnV3bDA1TDJXczBXVDExMDVWeUpSUmJ0eGs4V1JkcUdHSjFuYUR5NUtYQmpxOUtXdnc2MVZaUjRhcVdTZ0ZrMWdOc1pVSHBnc1V6REdLYjhvM3RFVnBrMV93SjRKRW1WbEQxWDRyM1doTmFhaWw0RzNvbFFlS3R3bUFMMV96aDZDVDlJN21CXzhLNU9qLU1BUEdRSEFLQmhCRnVNWU9nZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbTdCN2xUTVJHRXcyZGhDWWV6eWNIZ01oemxQbnV3bDA1TDJXczBXVDExMDVWeUpSUmJ0eGs4V1JkcUdHSjFuYUR5NUtYQmpxOUtXdnc2MVZaUjRhcVdTZ0ZrMWdOc1pVSHBnc1V6REdLYjhvM3RFVnBrMV93SjRKRW1WbEQxWDRyM1doTmFhaWw0RzNvbFFlS3R3bUFMMV96aDZDVDlJN21CXzhLNU9qLU1BUEdRSEFLQmhCRnVNWU9nZw?oc=5",
+      "source": "The Peninsula Qatar",
+      "category": "World",
+      "publishedAt": "2026-12-07T21:20:45Z"
+    },
+    {
+      "id": "f5c1a44e0574c88f8e9b",
+      "title": "Laurene Powell Jobs Pledges to Spend $3.4B to Combat Climate Change Over the Next Decade - SFist",
+      "description": "Laurene Powell Jobs Pledges to Spend $3.4B to Combat Climate Change Over the Next Decade SFist",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3J6c0dxbURCZVU1NFZPdldNb3c3YTcyalQzMFVHUzNDeUw0OEdYcXFYSlc4WU9md3kzVTVueTFoTDEwbnhKUDZNcUhlYzNtRS05Q09jZTl2ck5VenAxSTR6X3NteFRMQmFWMFZ5UE0wMEJwY0dUNXprcU9UU0tybno4SWVmV21pbVd6MFBHNmFILUIxTGR2dDJsSjZjd1lSeWstcHdPWHBLa3A2SS1DVVd1TWdpUDRn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3J6c0dxbURCZVU1NFZPdldNb3c3YTcyalQzMFVHUzNDeUw0OEdYcXFYSlc4WU9md3kzVTVueTFoTDEwbnhKUDZNcUhlYzNtRS05Q09jZTl2ck5VenAxSTR6X3NteFRMQmFWMFZ5UE0wMEJwY0dUNXprcU9UU0tybno4SWVmV21pbVd6MFBHNmFILUIxTGR2dDJsSjZjd1lSeWstcHdPWHBLa3A2SS1DVVd1TWdpUDRn?oc=5",
+      "source": "SFist",
+      "category": "Environment",
+      "publishedAt": "2026-12-07T20:04:52Z"
+    },
+    {
+      "id": "fed5d2392c44f95642e0",
+      "title": "From Kurri to the world stage: Krysta takes out international pageant award - Newcastle Weekly",
+      "description": "From Kurri to the world stage: Krysta takes out international pageant award Newcastle Weekly",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYnF4TnFEeDJJMVdfSHItNThvd2ZfdDVJSTdsQjk1ajJrSk4wbGhxN0FvYU9nbkItM0Zxeld5dHRFaE55RExMT3cwektzYkZxWUYtMzJadDBEY1NSTVZCSUlrTURGRlVfSEtVbHVaMEZCbnpKM096elotZnJtaF9PMjVDWUZiSG5TN3hNeEZGWl94cXo3ZGpmb2cwY0M2cWM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYnF4TnFEeDJJMVdfSHItNThvd2ZfdDVJSTdsQjk1ajJrSk4wbGhxN0FvYU9nbkItM0Zxeld5dHRFaE55RExMT3cwektzYkZxWUYtMzJadDBEY1NSTVZCSUlrTURGRlVfSEtVbHVaMEZCbnpKM096elotZnJtaF9PMjVDWUZiSG5TN3hNeEZGWl94cXo3ZGpmb2cwY0M2cWM?oc=5",
+      "source": "Newcastle Weekly",
+      "category": "World",
+      "publishedAt": "2026-12-07T20:00:00Z"
+    },
+    {
+      "id": "45175a672107ffb7abdb",
+      "title": "Harrow International School New York Authorized as an IB World School for the Diploma Programme - Business Wire",
+      "description": "Harrow International School New York Authorized as an IB World School for the Diploma Programme Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOGw2RGozUWVGMlVERVdYbWt3MEV6UzZBeUpYUVVRY2UwbmdGRkNOZGYzMXE4SW5UaWtWVVlzWFBoQzd6VkhScTItckd2bDNIbnVlcGpkVGJiZUpFU1ZhVlpVY2huSzgyM3EzS0RKRzNmeTQ0TF9GRHZleG1rM2RUbFBjcjI0Umt3WjR4eE5xOFVSX3h6UWZEeXZ3Q2ZBd1RtcU41RVV1dzdoMFlILXlKVE4weGFrdnFJdUFWaXdmT0NzMlNQOGo2S3pDNVdPeGl4MkNVYXdnU3hhc1ctNG9tUFpGcjdlRzA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOGw2RGozUWVGMlVERVdYbWt3MEV6UzZBeUpYUVVRY2UwbmdGRkNOZGYzMXE4SW5UaWtWVVlzWFBoQzd6VkhScTItckd2bDNIbnVlcGpkVGJiZUpFU1ZhVlpVY2huSzgyM3EzS0RKRzNmeTQ0TF9GRHZleG1rM2RUbFBjcjI0Umt3WjR4eE5xOFVSX3h6UWZEeXZ3Q2ZBd1RtcU41RVV1dzdoMFlILXlKVE4weGFrdnFJdUFWaXdmT0NzMlNQOGo2S3pDNVdPeGl4MkNVYXdnU3hhc1ctNG9tUFpGcjdlRzA?oc=5",
+      "source": "Business Wire",
+      "category": "World",
+      "publishedAt": "2026-12-07T19:48:00Z"
+    },
+    {
+      "id": "6dcb7873ac30d57bbf16",
+      "title": "Melania Trump will present an international initiative to support children to G20 leaders - UA.NEWS",
+      "description": "Melania Trump will present an international initiative to support children to G20 leaders UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTXJqdFVoWFA4bUtRM2lsNklCNUtJb0R3cmMyUmF4S3k2MFVpS2ltbmJpRnpNVU5SSzV3YmlhZTRpNGdCLXVxREYwYnZSZmc1QnYtTzVJeVVXUGI4Wi1OTGJOYTA0QmNWRHFreHVJSDJvT1lkMTlyQVh5cUhVR3E0WHN5UllPV1NLZDB0QXhpU1ZwaEs1Z3lja184Zks0ZTdrOTlpalZNaUhCLW8?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTXJqdFVoWFA4bUtRM2lsNklCNUtJb0R3cmMyUmF4S3k2MFVpS2ltbmJpRnpNVU5SSzV3YmlhZTRpNGdCLXVxREYwYnZSZmc1QnYtTzVJeVVXUGI4Wi1OTGJOYTA0QmNWRHFreHVJSDJvT1lkMTlyQVh5cUhVR3E0WHN5UllPV1NLZDB0QXhpU1ZwaEs1Z3lja184Zks0ZTdrOTlpalZNaUhCLW8?oc=5",
+      "source": "UA.NEWS",
+      "category": "World",
+      "publishedAt": "2026-12-07T19:13:08Z"
+    },
+    {
+      "id": "c76e32cc066aaf4eebf8",
+      "title": "FSU researcher contributes to global entrepreneurship policy discussions in Paris - Florida State University News",
+      "description": "FSU researcher contributes to global entrepreneurship policy discussions in Paris Florida State University News",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTVVyLXFXc1diSUlXbkxMOUhiWVlfM0hHTjdWWUNNVE5qY2tiZTAzMHhwZ0VzeGlJc3VWbjBwTUV1V3pfRGx4OU9oRHFOdGNsNS1GZUdUT2Znek5nbi1TWWtOR3VEZWNDOGUweUhtV2c2ajlJUkVFVWNZdzRoNnQzWnlLdmNJcHZTTFNmSzdqUEM2ZnlHQ05KRXZGMk55Qnh0eDY2WHlSSzUzWVlhdThSZEF1YXVENWNyZkUyejl4U1hzdjBGVk1FWkxMdDIxcmUtVm5lWGp3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTVVyLXFXc1diSUlXbkxMOUhiWVlfM0hHTjdWWUNNVE5qY2tiZTAzMHhwZ0VzeGlJc3VWbjBwTUV1V3pfRGx4OU9oRHFOdGNsNS1GZUdUT2Znek5nbi1TWWtOR3VEZWNDOGUweUhtV2c2ajlJUkVFVWNZdzRoNnQzWnlLdmNJcHZTTFNmSzdqUEM2ZnlHQ05KRXZGMk55Qnh0eDY2WHlSSzUzWVlhdThSZEF1YXVENWNyZkUyejl4U1hzdjBGVk1FWkxMdDIxcmUtVm5lWGp3?oc=5",
+      "source": "Florida State University News",
+      "category": "World",
+      "publishedAt": "2026-12-07T17:29:44Z"
+    },
+    {
+      "id": "057202b5250228d532de",
+      "title": "Cortina is calling: IBSF World Cup returns to Milano Cortina 2026 Olympic venue - International Bobsleigh & Skeleton Federation: IBSF",
+      "description": "Cortina is calling: IBSF World Cup returns to Milano Cortina 2026 Olympic venue International Bobsleigh & Skeleton Federation: IBSF",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEExaUlpcnpWa1gtZ3dxSFRXQ1BjbWVwVGZiOEtrcW5JTG5vbHNSQV9MdWxxT0Q2dlR2MHRQUjRaQm9YeHh4Rl96OEEzV1pDY2VIMGRQd0VNWEVNYWNxRV82a2pJREZJdE9wUnJ5Y3lUSjhPMUhJYWJfLTUzSzViV0hhdmFKVk85Q1l6ZGdHZ1gyb0V5UFZDdWNZU1ZzS1NoZ2ZFZFRVRjEtWU04dGhQQmFNM3I?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEExaUlpcnpWa1gtZ3dxSFRXQ1BjbWVwVGZiOEtrcW5JTG5vbHNSQV9MdWxxT0Q2dlR2MHRQUjRaQm9YeHh4Rl96OEEzV1pDY2VIMGRQd0VNWEVNYWNxRV82a2pJREZJdE9wUnJ5Y3lUSjhPMUhJYWJfLTUzSzViV0hhdmFKVk85Q1l6ZGdHZ1gyb0V5UFZDdWNZU1ZzS1NoZ2ZFZFRVRjEtWU04dGhQQmFNM3I?oc=5",
+      "source": "International Bobsleigh & Skeleton Federation: IBSF",
+      "category": "World",
+      "publishedAt": "2026-12-07T16:36:12Z"
+    },
+    {
+      "id": "04832768549d6f505948",
+      "title": "Ha Noi International Film Festival contributes to diversity of world cinema - en.qdnd.vn",
+      "description": "Ha Noi International Film Festival contributes to diversity of world cinema en.qdnd.vn",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdWhZcTBaR0t6bW5nY0JHYW84T0hFaXJEelMtYzlIVjdFWEV1LURxVTdCUjdNMmhwZk9IelluOEVMY0FVYWZLRm54LXZjUE01VmVoSDNrMXJoSVhZLU9XejJpT3J6Nk5BMkJBSVBiLXRjZF80emI2SElyZjFRMGxuTXhEaWpmbVhWUGNTY2k2eEEwUGpoVkkwWlByTzcwbjVicklJQm5mYkRKdFVObXFRQXJzNVZNV1NhUmx2WlUzd2FLZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdWhZcTBaR0t6bW5nY0JHYW84T0hFaXJEelMtYzlIVjdFWEV1LURxVTdCUjdNMmhwZk9IelluOEVMY0FVYWZLRm54LXZjUE01VmVoSDNrMXJoSVhZLU9XejJpT3J6Nk5BMkJBSVBiLXRjZF80emI2SElyZjFRMGxuTXhEaWpmbVhWUGNTY2k2eEEwUGpoVkkwWlByTzcwbjVicklJQm5mYkRKdFVObXFRQXJzNVZNV1NhUmx2WlUzd2FLZw?oc=5",
+      "source": "en.qdnd.vn",
+      "category": "World",
+      "publishedAt": "2026-12-07T15:21:00Z"
+    },
+    {
+      "id": "fea5619d708cfc930ad6",
+      "title": "'UAE welcomes the world': Sheikh Mohammed hails landmark week of global events - The National",
+      "description": "'UAE welcomes the world': Sheikh Mohammed hails landmark week of global events The National",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXpUMUYxZ2JqNGNiU2dXdEZYbVNEU0N6bWFBZmhWRFA1Ym8wbk9PSF9vRkM0RmFIemdtNEdGTHB0RUVqN3FXSU1iUVRLMVhibXlHX0NrRzlyMFVoX0xfdFJvN1ZYbU42RG1xbl9TNWFDVllHQ1ExSjdzakVrcEE0S19XRXIxWTUwdHB2SlRsanZkNFk3d0xhQ2Q4Xzg5ZloyR3ZnSFNGNnN1d1JhZzY2VndzR2poemtjSjFjWW10MWhMZnRyNHdF?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXpUMUYxZ2JqNGNiU2dXdEZYbVNEU0N6bWFBZmhWRFA1Ym8wbk9PSF9vRkM0RmFIemdtNEdGTHB0RUVqN3FXSU1iUVRLMVhibXlHX0NrRzlyMFVoX0xfdFJvN1ZYbU42RG1xbl9TNWFDVllHQ1ExSjdzakVrcEE0S19XRXIxWTUwdHB2SlRsanZkNFk3d0xhQ2Q4Xzg5ZloyR3ZnSFNGNnN1d1JhZzY2VndzR2poemtjSjFjWW10MWhMZnRyNHdF?oc=5",
+      "source": "The National",
+      "category": "World",
+      "publishedAt": "2026-12-07T15:12:28Z"
+    },
+    {
+      "id": "012a0e4dd674d2aa4ad3",
+      "title": "International Civil Aviation Day: Turning global ambition into lasting progress - International Civil Aviation Organization",
+      "description": "International Civil Aviation Day: Turning global ambition into lasting progress International Civil Aviation Organization",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV1FKdFd1dUhGdEVkWW8tcUVDS1N0akg4dW9OazRNU2tPbjgtSGJ2S2xXQlY2aE9RU1o1NzdUcUpWQXc1SjVra3FYNFFBWTFWa0xmTDZOT0I3ZF8wckZ0NFNfc0FBSEV1TFVmMWJvOGVyTGpNejgyOU1zeTdBSEEyTm1scDRZT2czelIyOWVaVDFYdzVJay1IVmFYZEJRQWZp?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV1FKdFd1dUhGdEVkWW8tcUVDS1N0akg4dW9OazRNU2tPbjgtSGJ2S2xXQlY2aE9RU1o1NzdUcUpWQXc1SjVra3FYNFFBWTFWa0xmTDZOT0I3ZF8wckZ0NFNfc0FBSEV1TFVmMWJvOGVyTGpNejgyOU1zeTdBSEEyTm1scDRZT2czelIyOWVaVDFYdzVJay1IVmFYZEJRQWZp?oc=5",
+      "source": "International Civil Aviation Organization",
+      "category": "World",
+      "publishedAt": "2026-12-07T13:03:36Z"
+    },
+    {
+      "id": "3f5696172cc7bb62a393",
+      "title": "Guterres: International humanitarian law under serious attack worldwide - UN News",
+      "description": "Guterres: International humanitarian law under serious attack worldwide UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNVGFmS2NfS2xfOWd2Szl0cm1kZHFaS0tTUkhBRlE0M05oX2tIV282aFpZUlkxQ01ROUMzVXo4UzBwc0VPTWEzdHNIU2FsLTk1eXB0RGN6cw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNVGFmS2NfS2xfOWd2Szl0cm1kZHFaS0tTUkhBRlE0M05oX2tIV282aFpZUlkxQ01ROUMzVXo4UzBwc0VPTWEzdHNIU2FsLTk1eXB0RGN6cw?oc=5",
+      "source": "UN News",
+      "category": "World",
+      "publishedAt": "2026-12-07T12:18:58Z"
+    },
+    {
+      "id": "21bd1739875828277af5",
+      "title": "World Leaders Call for Stronger Commitment to International Humanitarian Law, Protection of Civilians - وكالة الانباء الاردنية",
+      "description": "World Leaders Call for Stronger Commitment to International Humanitarian Law, Protection of Civilians وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY2JoTUtUM0xWSGZYUjEySGdvcUthRktpTXBwcUJPS0dIZFZkT0FsY21iZGtHWWxaMl9yOWoyTGRGN0pkaEwxY1FiU2xxTkxiRGhlc1F5Wk44RWZuQm9oRXBJU0dwQWo0bmJiR2YxOEhoRHkwU2tyX3Q4c1FnY1M4MHpWOHBJbGlFejY0QUtmS2FFVjdSSFhEdjdhSTNzWEZGVkpCcTZGckpRM2ZEN0h6eVplbE8xNVhOYTNnOWJ6eDJwN01wSGhRVA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY2JoTUtUM0xWSGZYUjEySGdvcUthRktpTXBwcUJPS0dIZFZkT0FsY21iZGtHWWxaMl9yOWoyTGRGN0pkaEwxY1FiU2xxTkxiRGhlc1F5Wk44RWZuQm9oRXBJU0dwQWo0bmJiR2YxOEhoRHkwU2tyX3Q4c1FnY1M4MHpWOHBJbGlFejY0QUtmS2FFVjdSSFhEdjdhSTNzWEZGVkpCcTZGckpRM2ZEN0h6eVplbE8xNVhOYTNnOWJ6eDJwN01wSGhRVA?oc=5",
+      "source": "وكالة الانباء الاردنية",
+      "category": "World",
+      "publishedAt": "2026-12-07T11:12:41Z"
+    },
+    {
+      "id": "fda53eaa35e9c84d97b7",
+      "title": "EU makes progress towards 2030 zero-pollution targets, including continued decline of air pollution - European Environment Agency (EEA)",
+      "description": "EU makes progress towards 2030 zero-pollution targets, including continued decline of air pollution European Environment Agency (EEA)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb1J1OTlpUnMxYjBVRUh5Tk5adWtGdENQRllnQ2VZMU5HSkVnam1QeWRaZVFzUEt5UHhJTFZzbU5iYk9pdFp0NmZYTExfLWhoSzhWR2NNRThjU25WRWRTSlAzVzZjYXcyTEhWSGtEQVB5SVNMTFpBTW01SXRjUkZJUWt0ZG1TdUxYWnhIdnExMjNOaUJy?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb1J1OTlpUnMxYjBVRUh5Tk5adWtGdENQRllnQ2VZMU5HSkVnam1QeWRaZVFzUEt5UHhJTFZzbU5iYk9pdFp0NmZYTExfLWhoSzhWR2NNRThjU25WRWRTSlAzVzZjYXcyTEhWSGtEQVB5SVNMTFpBTW01SXRjUkZJUWt0ZG1TdUxYWnhIdnExMjNOaUJy?oc=5",
+      "source": "European Environment Agency (EEA)",
+      "category": "Environment",
+      "publishedAt": "2026-12-07T10:59:00Z"
+    },
+    {
+      "id": "7f94ca1c4ff0cb7f81c2",
+      "title": "Batangas LGUs tap universities for technology-based solutions to local problems - Daily Tribune",
+      "description": "Batangas LGUs tap universities for technology-based solutions to local problems Daily Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQTE1dUlXRTNtWUliaXVyc2E0djRkbGhRQzh6X2pOUDYtbTVYSlgzbnRHMnpHNlZYc01mNjQ3SlpsUGtkcF82akttVTNPVDNORUtVNlg3ZWUtcV81ajh2NGIta0NBRFB2QmZzQlJVTmFjSlFidklVejZzdUFmaENNWVBMbmdETEM1MDRHUWtLb2NUdWczUlA0cWhPX3g4ZFpGcVUxZzJuWFVjemg4YzRsT05pcw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQTE1dUlXRTNtWUliaXVyc2E0djRkbGhRQzh6X2pOUDYtbTVYSlgzbnRHMnpHNlZYc01mNjQ3SlpsUGtkcF82akttVTNPVDNORUtVNlg3ZWUtcV81ajh2NGIta0NBRFB2QmZzQlJVTmFjSlFidklVejZzdUFmaENNWVBMbmdETEM1MDRHUWtLb2NUdWczUlA0cWhPX3g4ZFpGcVUxZzJuWFVjemg4YzRsT05pcw?oc=5",
+      "source": "Daily Tribune",
+      "category": "Technology",
+      "publishedAt": "2026-12-07T10:58:04Z"
+    },
+    {
+      "id": "3507012bc7c034fe223d",
+      "title": "Severe thunderstorm warning issued for parts of WA amid heatwave conditions - SSBCrack",
+      "description": "Severe thunderstorm warning issued for parts of WA amid heatwave conditions SSBCrack",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNamVCZ2xWSkpSeFNzSU9VUl9qRkd2a1NjVFk2eUVkZmJaRjZSUFVHUlo5ZGNkVC01RmFINEhWVnRTOVNyMUNFTFhRYmVyTjA2Z3JzYWtOeHE3bjNZS2IyWkV2WHlLWjQzQVJBVVJ2YjN1QThfT1lNYmU0RUhyemE0WEVzbV9LNDNSakJhYWF4a3lYR0lUYVh6TFlFTVNvUkgtSEg1ZQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNamVCZ2xWSkpSeFNzSU9VUl9qRkd2a1NjVFk2eUVkZmJaRjZSUFVHUlo5ZGNkVC01RmFINEhWVnRTOVNyMUNFTFhRYmVyTjA2Z3JzYWtOeHE3bjNZS2IyWkV2WHlLWjQzQVJBVVJ2YjN1QThfT1lNYmU0RUhyemE0WEVzbV9LNDNSakJhYWF4a3lYR0lUYVh6TFlFTVNvUkgtSEg1ZQ?oc=5",
+      "source": "SSBCrack",
+      "category": "Disaster",
+      "publishedAt": "2026-12-07T10:42:12Z"
+    },
+    {
+      "id": "790ad38afc4ce537d2b7",
+      "title": "New data released by the Stockholm International Peace Research Institute (SIPRI), an independent think-tank monitoring conflict and arms sales, shows that revenues from the world's largest arms producers reached a new record in 2025. The group says year-on-year increases in arms revenues were recorded in all world regions represented in its top 100 ranking and that European companies contributed the most to the overall increase. #dwcurrentaffairs - Facebook",
+      "description": "New data released by the Stockholm International Peace Research Institute (SIPRI), an independent think-tank monitoring conflict and arms sales, shows that revenues from the world's largest arms producers reached a new record in 2025. The group says year-on-year increases in arms revenues were recorded in all world regions represented in its top 100 ranking and that European companies contributed the most to the overall increase. #dwcurrentaffairs Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZW1udWprSkxFRFlIUlo4NE9MMFlWR1dxRjgtaVo0eGJHbklqek0xci1DeFN6N1ZhcFJkdk50bngtc2JXVVRSeHFsV0tqSnFVaVg0Q1YxaERWOTcwc05ybXJZMmdMbGZ3bjFhU2thQVNQd2VJWTlVVUh6YXJMMUdHZHVBTzNjN1dxLTAzN3ZCd2lUeTV1aTFqNEtTWDE1SDd5NXBHakpQUGhVZjA2bGhldnJsa2xtdTlETDlPZmxuclE1a0ZhejVYcmZtdXJ3aTdZdUc0SWhUZXBpRUJuRWRB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZW1udWprSkxFRFlIUlo4NE9MMFlWR1dxRjgtaVo0eGJHbklqek0xci1DeFN6N1ZhcFJkdk50bngtc2JXVVRSeHFsV0tqSnFVaVg0Q1YxaERWOTcwc05ybXJZMmdMbGZ3bjFhU2thQVNQd2VJWTlVVUh6YXJMMUdHZHVBTzNjN1dxLTAzN3ZCd2lUeTV1aTFqNEtTWDE1SDd5NXBHakpQUGhVZjA2bGhldnJsa2xtdTlETDlPZmxuclE1a0ZhejVYcmZtdXJ3aTdZdUc0SWhUZXBpRUJuRWRB?oc=5",
+      "source": "Facebook",
+      "category": "World",
+      "publishedAt": "2026-12-07T10:00:43Z"
+    },
     {
       "id": "c2da0f36ab893bb65b8d",
       "title": "The World Wants to Defend Itself Against Attacks on International Law at the Conference - blue News",
@@ -293,6 +487,16 @@
       "source": "Ahram Online",
       "category": "World",
       "publishedAt": "2026-12-07T09:33:44Z"
+    },
+    {
+      "id": "cac95befbf409273a63d",
+      "title": "ACT NOW: Severe thunderstorm warning issued for parts of WA - PerthNow",
+      "description": "ACT NOW: Severe thunderstorm warning issued for parts of WA PerthNow",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSjE0Z2FiLVYwSEF1b3BtUUY4anlFT3hZNHJhM0F5R0JTZzA4c1F0WDVGc01TQTZCcldya0Eyc1paVVJSdUt1VFAtb2VDSlZrbU1GbGJObERDc2gwQmVWYVB6OGVPdXM1WGJMY2JCd1F0aDBxUDByOWpBZm82OTVZNm1qbnZhUlkyQmVTcFJwRnRUWnd6UlItemRfbFR2d3Y5cTJkUzZlVlNNMG5yN05KSDNXYzVONGMtQjNiY093MUppLWNOOWlTYWdROUpIZEhVSHNxb3JvblVUNWdndjBERENxVzhnR1FaZ0J3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSjE0Z2FiLVYwSEF1b3BtUUY4anlFT3hZNHJhM0F5R0JTZzA4c1F0WDVGc01TQTZCcldya0Eyc1paVVJSdUt1VFAtb2VDSlZrbU1GbGJObERDc2gwQmVWYVB6OGVPdXM1WGJMY2JCd1F0aDBxUDByOWpBZm82OTVZNm1qbnZhUlkyQmVTcFJwRnRUWnd6UlItemRfbFR2d3Y5cTJkUzZlVlNNMG5yN05KSDNXYzVONGMtQjNiY093MUppLWNOOWlTYWdROUpIZEhVSHNxb3JvblVUNWdndjBERENxVzhnR1FaZ0J3?oc=5",
+      "source": "PerthNow",
+      "category": "Disaster",
+      "publishedAt": "2026-12-07T09:26:00Z"
     },
     {
       "id": "a8b9ae76a5d893a160e9",
@@ -345,6 +549,16 @@
       "publishedAt": "2026-12-07T03:25:15Z"
     },
     {
+      "id": "825cbfd7d25450871517",
+      "title": "Climate change will not solve itself - The Critic",
+      "description": "Climate change will not solve itself The Critic",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82R3A1ME0xa0lSUkx1ajFzaE11azVXRkx6Yk45Y014c1VVUzhOeWdiQ0ZCeGZ5dW5fcTlSSXgzWU9rd291WDVqdDctT3pNUkFNTW5BallUdldqZm5qclFWVW05cmFnTlNYYklKRGVB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82R3A1ME0xa0lSUkx1ajFzaE11azVXRkx6Yk45Y014c1VVUzhOeWdiQ0ZCeGZ5dW5fcTlSSXgzWU9rd291WDVqdDctT3pNUkFNTW5BallUdldqZm5qclFWVW05cmFnTlNYYklKRGVB?oc=5",
+      "source": "The Critic",
+      "category": "Environment",
+      "publishedAt": "2026-12-07T02:00:40Z"
+    },
+    {
       "id": "4eb9a20ba08c8edd6663",
       "title": "The 8th Hanoi International Film Festival: Contributing the finest elements to world cinema. - Vietnam.vn",
       "description": "The 8th Hanoi International Film Festival: Contributing the finest elements to world cinema. Vietnam.vn",
@@ -360,6 +574,16 @@
       "description": "Young martial artists honoured by Waterford Mayorafter international success waterford-news.ie",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVWkwbGNacUN4TWFiRDg5WlU2UXVCSmNWTy1wY0dwSjNROUlYdUR4SHg5U05kUWtsQUx1R3NjblgxR3pPLTJpZFVRQ0tiTHdDUlRkeFRFTUhucWRmMUZOcHVXOXdNNXlDdnpoamVXYlMzeG5LRm5TbUhwS1BrSnBDVlFobEYwVnN3bF9ENzRQWlBMY0V4bzR0YUROaExRUkZETktFMk00TFhfVXMzdEdxd3I5ZWpRTkRMZi1xeVZLc2Y1TmlGNUFfRTZ3?oc=5",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVWkwbGNacUN4TWFiRDg5WlU2UXVCSmNWTy1wY0dwSjNROUlYdUR4SHg5U05kUWtsQUx1R3NjblgxR3pPLTJpZFVRQ0tiTHdDUlRkeFRFTUhucWRmMUZOcHVXOXdNNXlDdnpoamVXYlMzeG5LRm5TbUhwS1BrSnBDVlFobEYwVnN3bF9ENzRQWlBMY0V4bzR0YUROaExRUkZETktFMk00TFhfVXMzdEdxd3I5ZWpRTkRMZi1xeVZLc2Y1TmlGNUFfRTZ3?oc=5",
+      "source": "waterford-news.ie",
+      "category": "World",
+      "publishedAt": "2026-12-06T21:08:21Z"
+    },
+    {
+      "id": "e9fdd344d76593c9f561",
+      "title": "Young martial artists honoured by Waterford Mayor after international success - waterford-news.ie",
+      "description": "Young martial artists honoured by Waterford Mayor after international success waterford-news.ie",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQWZyM3RvS0VwTXg5UTRYN0ZFNENFU2pVazNjc0J0MTJITTRrWDdubmRvVmxicVVTeF9BVy1ORmhxb0VZNW5WemsyeWNKeTR0NGh1REZ0T2xYZkx6TEc2TW5NQzExQ2N2dzZKR1F3RWViazNJeGpmRjUxNEQwdDhZQzVMdHdXRWwwbE0tbXp3aE56eTI0OFBBREt4dE1sZlRRZ2FfU2tWZXpfdGZiZVZ3VTVMMnNEMEV6cUJOdGRHZVVoR3Mxd0NDNGRaQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQWZyM3RvS0VwTXg5UTRYN0ZFNENFU2pVazNjc0J0MTJITTRrWDdubmRvVmxicVVTeF9BVy1ORmhxb0VZNW5WemsyeWNKeTR0NGh1REZ0T2xYZkx6TEc2TW5NQzExQ2N2dzZKR1F3RWViazNJeGpmRjUxNEQwdDhZQzVMdHdXRWwwbE0tbXp3aE56eTI0OFBBREt4dE1sZlRRZ2FfU2tWZXpfdGZiZVZ3VTVMMnNEMEV6cUJOdGRHZVVoR3Mxd0NDNGRaQQ?oc=5",
       "source": "waterford-news.ie",
       "category": "World",
       "publishedAt": "2026-12-06T21:08:21Z"
@@ -773,6 +997,16 @@
       "source": "Amnesty International",
       "category": "World",
       "publishedAt": "2026-12-04T15:22:11Z"
+    },
+    {
+      "id": "3d221a9ef532add50472",
+      "title": "Global landmarks light up to symbolize red lines in war as world leaders gather in Jordan - ICRC",
+      "description": "Global landmarks light up to symbolize red lines in war as world leaders gather in Jordan ICRC",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdUp2TXhLSUQwWHlXa2ZmeWNxVVJrWm50aWEzSVBqNi1JQmNMMU9iZmc2VUVaR3hYbnQzYV9fOUN1bVRpNjNjeDdCR0c2RHFkYmRqRFdMMy12ZXVBb0QzdnVUbmFqeGNnbFByYlBFZnJoU2FRa0d0R3hlaWNCdnN6alVTOU9rWEVDSzVaWUk2d3lMbFhvYi1jdnFxZWJueDRZT1NDWkJKNFdWdTY2Y0R6Nw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdUp2TXhLSUQwWHlXa2ZmeWNxVVJrWm50aWEzSVBqNi1JQmNMMU9iZmc2VUVaR3hYbnQzYV9fOUN1bVRpNjNjeDdCR0c2RHFkYmRqRFdMMy12ZXVBb0QzdnVUbmFqeGNnbFByYlBFZnJoU2FRa0d0R3hlaWNCdnN6alVTOU9rWEVDSzVaWUk2d3lMbFhvYi1jdnFxZWJueDRZT1NDWkJKNFdWdTY2Y0R6Nw?oc=5",
+      "source": "ICRC",
+      "category": "World",
+      "publishedAt": "2026-12-04T15:03:46Z"
     },
     {
       "id": "ea78b50384396fa8f30e",
@@ -1903,188 +2137,8 @@
       "source": "Columbia Missourian",
       "category": "World",
       "publishedAt": "2026-12-01T01:10:40Z"
-    },
-    {
-      "id": "da49337decdab331b204",
-      "title": "Israel approves limited deployment of international force in Gaza - The Washington Post",
-      "description": "Israel approves limited deployment of international force in Gaza The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdzlIT0E1R1I0UWJJZ3NFaWJfXzVVU2NFM3k2YzJyTzZvTnN5czFHdTFKeTM3OWtWYkxPY3Q1cEVHSEU3NW41M25RN3lQWVlaaGNtSnFOdkdvYzRtMXgybk5vcHNjSnFtbUZPQURJS0p4cnFCVmtoOGw2cktQQnVQaVc3YnhtTk5pTzB4dG5OZTFYejltQXYtYlgzUng2b1dSS2ZZN2w2ZXlrQUMw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdzlIT0E1R1I0UWJJZ3NFaWJfXzVVU2NFM3k2YzJyTzZvTnN5czFHdTFKeTM3OWtWYkxPY3Q1cEVHSEU3NW41M25RN3lQWVlaaGNtSnFOdkdvYzRtMXgybk5vcHNjSnFtbUZPQURJS0p4cnFCVmtoOGw2cktQQnVQaVc3YnhtTk5pTzB4dG5OZTFYejltQXYtYlgzUng2b1dSS2ZZN2w2ZXlrQUMw?oc=5",
-      "source": "The Washington Post",
-      "category": "World",
-      "publishedAt": "2026-12-01T00:30:00Z"
-    },
-    {
-      "id": "1f5d2adf71eba51bb6f1",
-      "title": "Sunday Weather: KZN on high alert after severe storm warning; heatwave for highveld - IOL",
-      "description": "Sunday Weather: KZN on high alert after severe storm warning; heatwave for highveld IOL",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2JXTGpvQXpyLVdyZXVOM25ObDA3aUdjbWZnYnFIT3had0hyRTIwQU5lNkh6azFJVFliaWZLbGtnbUdsZ3lUVF9CTDZURkVEVFBOWkdGRlhJUTYtWm5IcEZXZnVIZFVoWWNoLW9lY0tlY2ZkbjRqS3l4SlBKSFUyVkJ0MUpIbG43QXNjVFRQN0FJbEF2dmotMG5NMFNyc0ZuT2FvX1Jtd3BnVm5STHJ4TWJVSkJUVVNISW1yc3RwUjY3aEdPUndhTw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2JXTGpvQXpyLVdyZXVOM25ObDA3aUdjbWZnYnFIT3had0hyRTIwQU5lNkh6azFJVFliaWZLbGtnbUdsZ3lUVF9CTDZURkVEVFBOWkdGRlhJUTYtWm5IcEZXZnVIZFVoWWNoLW9lY0tlY2ZkbjRqS3l4SlBKSFUyVkJ0MUpIbG43QXNjVFRQN0FJbEF2dmotMG5NMFNyc0ZuT2FvX1Jtd3BnVm5STHJ4TWJVSkJUVVNISW1yc3RwUjY3aEdPUndhTw?oc=5",
-      "source": "IOL",
-      "category": "Disaster",
-      "publishedAt": "2026-12-01T00:16:42Z"
-    },
-    {
-      "id": "7822b0ccfccf83a11f53",
-      "title": "An Earthquake Rattled Nerves in L.A. Now Comes a ‘Life-Threatening’ Storm. - The New York Times",
-      "description": "An Earthquake Rattled Nerves in L.A. Now Comes a ‘Life-Threatening’ Storm. The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdk9HLURYcy1jMzdyVUZjQW5wTThBRTl2cExtS3puaktTZm9Dck9MM3FmbFpmWW92cUlSSkx5VHJEWEtpc2JsdDRJRWJVV2hOV0hQS1BSSERfZU8xS2R4ZkF1SmhkXzRLYWpXWk1VMExQU0xmMWdjTDhtSnljMkVrUlkxeEg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdk9HLURYcy1jMzdyVUZjQW5wTThBRTl2cExtS3puaktTZm9Dck9MM3FmbFpmWW92cUlSSkx5VHJEWEtpc2JsdDRJRWJVV2hOV0hQS1BSSERfZU8xS2R4ZkF1SmhkXzRLYWpXWk1VMExQU0xmMWdjTDhtSnljMkVrUlkxeEg?oc=5",
-      "source": "The New York Times",
-      "category": "Disaster",
-      "publishedAt": "2026-11-30T23:05:56Z"
-    },
-    {
-      "id": "93f478058be101a24dc2",
-      "title": "Singapore Changi surpasses Incheon in list of world's 10 busiest international airports - VnExpress International",
-      "description": "Singapore Changi surpasses Incheon in list of world's 10 busiest international airports VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRjNOc3NSZGI0NVY3cE42REl1d1ZnSUFhYXNOc3hXb0tkU28tbUc1c01HLVc3Yl8tc05xR3Y5ZDVZeE80Wi15UTFDSUp4bEU0T0NCeW5hb3pkQUo5RXg5ZjNLc2RYaFBfSWxvN25HWl81QmdDSmhOV0RJTVhWUnk2UlhDZXJOQWlnYXpLaFVWNnZYVTRVOW5tVlZCOGlnTDFZVkEzVlU1NDRvaXZsTERkSzZ5dWd4UkZzTEdqWTk3SXlhSnZRZmVBYjllLXB5cWhSZE8yZS1tbDRDZmc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRjNOc3NSZGI0NVY3cE42REl1d1ZnSUFhYXNOc3hXb0tkU28tbUc1c01HLVc3Yl8tc05xR3Y5ZDVZeE80Wi15UTFDSUp4bEU0T0NCeW5hb3pkQUo5RXg5ZjNLc2RYaFBfSWxvN25HWl81QmdDSmhOV0RJTVhWUnk2UlhDZXJOQWlnYXpLaFVWNnZYVTRVOW5tVlZCOGlnTDFZVkEzVlU1NDRvaXZsTERkSzZ5dWd4UkZzTEdqWTk3SXlhSnZRZmVBYjllLXB5cWhSZE8yZS1tbDRDZmc?oc=5",
-      "source": "VnExpress International",
-      "category": "World",
-      "publishedAt": "2026-11-30T23:00:30Z"
-    },
-    {
-      "id": "b886d93de5f33cc127a6",
-      "title": "International Criminal Court forced to move annual meeting after US sanctions - Stuff",
-      "description": "International Criminal Court forced to move annual meeting after US sanctions Stuff",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTlctRlVCYWgwZkVTVjRxS2NwczdYd04xVFI2ZmYxY1BiVk1xQWNSZjFsZTRBRldIMFJFQndIZzIxWkNUU0NSdVVXTFRiRXU1TEw5YmNWWms3RjRJUFoxMTlSal9vcDBvY3IyQXF3RDh4LWVUcXlWb295dmkwWHNxV1hKdDFTbGxOUHhPLW90cnBDT2YwdDA1OXJ5RzBnRkJzellnTXkxUi1xOEpqWmFMWjZkV19vWnhjSEVR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTlctRlVCYWgwZkVTVjRxS2NwczdYd04xVFI2ZmYxY1BiVk1xQWNSZjFsZTRBRldIMFJFQndIZzIxWkNUU0NSdVVXTFRiRXU1TEw5YmNWWms3RjRJUFoxMTlSal9vcDBvY3IyQXF3RDh4LWVUcXlWb295dmkwWHNxV1hKdDFTbGxOUHhPLW90cnBDT2YwdDA1OXJ5RzBnRkJzellnTXkxUi1xOEpqWmFMWjZkV19vWnhjSEVR?oc=5",
-      "source": "Stuff",
-      "category": "World",
-      "publishedAt": "2026-11-30T22:24:15Z"
-    },
-    {
-      "id": "37ac1f1da6963de678fc",
-      "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC? - BBC",
-      "description": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC? BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uX1BNQ3NZcDZ2eFdnT0V4U0FkR1JzSDJ1OUhOYVpYR094OE0yOVFZcEFNMFIyaXltYWdrNGs4c2VHUjRaYzF4dmFVVDREQzhaLVNzcGltVXQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uX1BNQ3NZcDZ2eFdnT0V4U0FkR1JzSDJ1OUhOYVpYR094OE0yOVFZcEFNMFIyaXltYWdrNGs4c2VHUjRaYzF4dmFVVDREQzhaLVNzcGltVXQ?oc=5",
-      "source": "BBC",
-      "category": "World",
-      "publishedAt": "2026-11-30T20:30:14Z"
-    },
-    {
-      "id": "7408fa8a19dbcf1e3e05",
-      "title": "Canada 'disappointed' after losing global sports events over Russian athlete restrictions - BBC",
-      "description": "Canada 'disappointed' after losing global sports events over Russian athlete restrictions BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQOXFYR01DRmp6U3d6Ykx3c2VaSXN3eHBxSXJOZlh5SERJZlQxbTJIVHVvYU9fMmlBZ2RTdnNFV1lwbDFackotMWUxTzFYcWZaMDVjcmtXQmIyNGE4SkE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQOXFYR01DRmp6U3d6Ykx3c2VaSXN3eHBxSXJOZlh5SERJZlQxbTJIVHVvYU9fMmlBZ2RTdnNFV1lwbDFackotMWUxTzFYcWZaMDVjcmtXQmIyNGE4SkE?oc=5",
-      "source": "BBC",
-      "category": "World",
-      "publishedAt": "2026-11-30T19:52:25Z"
-    },
-    {
-      "id": "625e3b42f914b1291a48",
-      "title": "Johannes Liebmann Wreaks World Ranking Havoc At 2026 AP Race London International - SwimSwam",
-      "description": "Johannes Liebmann Wreaks World Ranking Havoc At 2026 AP Race London International SwimSwam",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMXd3ZkYzSldNSzRoVm84M1NpQ0FSOHRDR29iVmdvVmdUTnl4ajIzNVRCZHcyMENtY3Jlcl9YM0tTeTE3Ni1XV2VRd1lxT1VFMXBwaVNRaGJPazhvandqLUQ4Z1BvTmZfQWpZSlBKemtIYVRkdFRZdlNUS3l3elZUYjlKRWFUcWROVHo1bC10eUppQ2RrVzdqd0JEVHBEZmUwWENXbnFB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMXd3ZkYzSldNSzRoVm84M1NpQ0FSOHRDR29iVmdvVmdUTnl4ajIzNVRCZHcyMENtY3Jlcl9YM0tTeTE3Ni1XV2VRd1lxT1VFMXBwaVNRaGJPazhvandqLUQ4Z1BvTmZfQWpZSlBKemtIYVRkdFRZdlNUS3l3elZUYjlKRWFUcWROVHo1bC10eUppQ2RrVzdqd0JEVHBEZmUwWENXbnFB?oc=5",
-      "source": "SwimSwam",
-      "category": "World",
-      "publishedAt": "2026-11-30T18:38:41Z"
-    },
-    {
-      "id": "adf6bb08b939db9ea300",
-      "title": "ICC meets under cloud of US sanctions The International Criminal Court’s 125 member states will talk this week about how to mitigate sanctions planned by the U.S. that could cripple its work of prosecuting war crimes and genocide. Full story: https://www.rapp - Facebook",
-      "description": "ICC meets under cloud of US sanctions The International Criminal Court’s 125 member states will talk this week about how to mitigate sanctions planned by the U.S. that could cripple its work of prosecuting war crimes and genocide. Full story: https://www.rapp Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWXRhaXNCc0VKR1dQd2RxM2hHVERZUFA3VFBtR19QY2gwZDBLek9BdTFYcGZyckZOREJmRThqblpPNlgtY3JJNWVFUzJFaWxPZC0xeWlHV3RpVmo4ei1iZjJ0cVJmc2Q2SGt6NG1WRE9BRVJnd0VNM2p2ZkVoLTBKY2JpVzRBZ2p6d0lqNlJ4UzgzYUtocE9UTzZnbmI3MmdxcXdLcDR1eGFTTTg1bVhkZEZiQWNCNWZFTmt0WEZBQ3ZhQTZBM2wtMV9xcnVtWV9kd0FlSHhNOEtYTF9E?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWXRhaXNCc0VKR1dQd2RxM2hHVERZUFA3VFBtR19QY2gwZDBLek9BdTFYcGZyckZOREJmRThqblpPNlgtY3JJNWVFUzJFaWxPZC0xeWlHV3RpVmo4ei1iZjJ0cVJmc2Q2SGt6NG1WRE9BRVJnd0VNM2p2ZkVoLTBKY2JpVzRBZ2p6d0lqNlJ4UzgzYUtocE9UTzZnbmI3MmdxcXdLcDR1eGFTTTg1bVhkZEZiQWNCNWZFTmt0WEZBQ3ZhQTZBM2wtMV9xcnVtWV9kd0FlSHhNOEtYTF9E?oc=5",
-      "source": "Facebook",
-      "category": "World",
-      "publishedAt": "2026-11-30T17:20:02Z"
-    },
-    {
-      "id": "87c0a9dbdf8f04bbd813",
-      "title": "Los Angeles residents brace for evacuations and flooding after earthquake chaos - The Independent",
-      "description": "Los Angeles residents brace for evacuations and flooding after earthquake chaos The Independent",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObDB1MEpxQ1YyYm84eWkzVEJzMWNIaVBwMUlSZ2p3WUZYdndwekJERW9XZ29OdV93R3Y3U25pRjE3aEtzMG85QnRKeE9JRXM3VGpSazJtaE55a0FsWmoyeHhPWlJONG9ka25OTXZrV1pOUHppRk5vRnkzOHExUEJyUGR2ZWRFM2FSOFJ2UzFOTFBMenV0THg5SFJwakJXZEdYLUdOLU82NmNCUGwzN3MxNjNTZlk?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObDB1MEpxQ1YyYm84eWkzVEJzMWNIaVBwMUlSZ2p3WUZYdndwekJERW9XZ29OdV93R3Y3U25pRjE3aEtzMG85QnRKeE9JRXM3VGpSazJtaE55a0FsWmoyeHhPWlJONG9ka25OTXZrV1pOUHppRk5vRnkzOHExUEJyUGR2ZWRFM2FSOFJ2UzFOTFBMenV0THg5SFJwakJXZEdYLUdOLU82NmNCUGwzN3MxNjNTZlk?oc=5",
-      "source": "The Independent",
-      "category": "Disaster",
-      "publishedAt": "2026-11-30T17:13:00Z"
-    },
-    {
-      "id": "23113bd4407271659a31",
-      "title": "Indoor Air Quality Alert: Southern California, USA Flood Watch - IQAir",
-      "description": "Indoor Air Quality Alert: Southern California, USA Flood Watch IQAir",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd19ud1RHWUNxYUZlaUY3LURmQ1FqQUx4ejZpNXdIU05uc3RjeFBEUlFTWUk2QVFlbTRzWkJla1M1T0ZvYXhkcmV6UHdfUkRRaFdjbnFUN1pJYTgybkRqSTFpWFczTEVXNm5PQVVoQzhVSklsNld1VXRjWk9welk1ckE3Vm1FRjQtOXVKWnBhVzNLZDAzT0E5VzRjNklnZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd19ud1RHWUNxYUZlaUY3LURmQ1FqQUx4ejZpNXdIU05uc3RjeFBEUlFTWUk2QVFlbTRzWkJla1M1T0ZvYXhkcmV6UHdfUkRRaFdjbnFUN1pJYTgybkRqSTFpWFczTEVXNm5PQVVoQzhVSklsNld1VXRjWk9welk1ckE3Vm1FRjQtOXVKWnBhVzNLZDAzT0E5VzRjNklnZw?oc=5",
-      "source": "IQAir",
-      "category": "Environment",
-      "publishedAt": "2026-11-30T16:30:55Z"
-    },
-    {
-      "id": "aece26c53ff157a63d47",
-      "title": "Bhagwant Mann Govt Dedicates International-Standard Hockey Stadium to Sunam, Takes World-Class Sports Infrastructure Beyond Big Cities: Aman Arora - Living India News",
-      "description": "Bhagwant Mann Govt Dedicates International-Standard Hockey Stadium to Sunam, Takes World-Class Sports Infrastructure Beyond Big Cities: Aman Arora Living India News",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPVzRDVUZadE1FajFtaTdwckFnaHVuSTZQWDdkSVZOdnFiYUtmU2pjTHJtODZLLU1wcDE4ZVZrcmVicHZHR1hOUkVnZ3VLTm9yUUozcDJuUDlqdlF5WFRQLVpWUTlfU2djZjc5eFk1eEhpTDcwQTNxUUI0OW53QjBBTEU1RHpocGhwSTlXR3FwS2FadXVJb1RwOC1ndlIwN1c2bkdGcy1McGY3UkQzNmkxMEhaU2g4Nnduekhpdmg1QjIxVXJFTnJYQkxmeEREQmpRb2YxdEMwYjhxeFZvVkp0VGZZbVZLSjZJUUZfejlMN2t2VEtMbmE3WWpPMkhFMG96Q3lNRkp6Zzc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPVzRDVUZadE1FajFtaTdwckFnaHVuSTZQWDdkSVZOdnFiYUtmU2pjTHJtODZLLU1wcDE4ZVZrcmVicHZHR1hOUkVnZ3VLTm9yUUozcDJuUDlqdlF5WFRQLVpWUTlfU2djZjc5eFk1eEhpTDcwQTNxUUI0OW53QjBBTEU1RHpocGhwSTlXR3FwS2FadXVJb1RwOC1ndlIwN1c2bkdGcy1McGY3UkQzNmkxMEhaU2g4Nnduekhpdmg1QjIxVXJFTnJYQkxmeEREQmpRb2YxdEMwYjhxeFZvVkp0VGZZbVZLSjZJUUZfejlMN2t2VEtMbmE3WWpPMkhFMG96Q3lNRkp6Zzc?oc=5",
-      "source": "Living India News",
-      "category": "World",
-      "publishedAt": "2026-11-30T15:50:00Z"
-    },
-    {
-      "id": "54f442bb99ba730c64db",
-      "title": "Dubai retains title as world’s busiest international airport with 9.5m seats scheduled for December - Gulf News",
-      "description": "Dubai retains title as world’s busiest international airport with 9.5m seats scheduled for December Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNY3dIYlNBSWJCVGhBZUlUWlR1NnNsRnoxNkJZVnF5SlpFQS10QlRWYTlXS3JpZHEyVlMtTGhrWTJNNTZSWDA1MVYzd1lJWEhoZkE5d18zT09ROHNtbDJnSDlQb1VaU1N2ZFJlb2FucDZnV3ZsZmI5ZlYyektuWmNTMGZLMGxXUkJBUjRnZ0ZyaF92S0xTMXFyYkNyYzJISmRKWjlXZnJzeE1oZ3RuRkhoZnR2c2RFSGdFMk9WSDE5NWlZbnUwcWJ2QUR0aVBlS21WUWNIVGdMNllEVC1jSTZnSHpR0gH0AUFVX3lxTE9KYzcxYTZPQkdiTDc5YWtLMFRaYk12UVVpZWFCVzZPbEcyUURUNEV2YnBvSXFDcUd6bVhhSU84VFlqaGZzMnVqWUEzMHBuNTFHVWhQUDFJLWV5bGQzZ2ZzSzVfd2ktaXN0YkZMN1RETlctTW9TRnRPUlZVbS1wV0kwWXN0U1lMZW90Y3g2dDE2MXFwakZjN2RqRGtudzczNWo1Y245LWItMDZzZlZPV0YzM1RCU0FCWDFMQktwdEc1WU9SdFRBSlNhWmRDcktSSWZ2aExPTEV2VkR6NWJ6MTk2b09RY2VkWVNGc0xsLTJzWnpCeEo?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNY3dIYlNBSWJCVGhBZUlUWlR1NnNsRnoxNkJZVnF5SlpFQS10QlRWYTlXS3JpZHEyVlMtTGhrWTJNNTZSWDA1MVYzd1lJWEhoZkE5d18zT09ROHNtbDJnSDlQb1VaU1N2ZFJlb2FucDZnV3ZsZmI5ZlYyektuWmNTMGZLMGxXUkJBUjRnZ0ZyaF92S0xTMXFyYkNyYzJISmRKWjlXZnJzeE1oZ3RuRkhoZnR2c2RFSGdFMk9WSDE5NWlZbnUwcWJ2QUR0aVBlS21WUWNIVGdMNllEVC1jSTZnSHpR0gH0AUFVX3lxTE9KYzcxYTZPQkdiTDc5YWtLMFRaYk12UVVpZWFCVzZPbEcyUURUNEV2YnBvSXFDcUd6bVhhSU84VFlqaGZzMnVqWUEzMHBuNTFHVWhQUDFJLWV5bGQzZ2ZzSzVfd2ktaXN0YkZMN1RETlctTW9TRnRPUlZVbS1wV0kwWXN0U1lMZW90Y3g2dDE2MXFwakZjN2RqRGtudzczNWo1Y245LWItMDZzZlZPV0YzM1RCU0FCWDFMQktwdEc1WU9SdFRBSlNhWmRDcktSSWZ2aExPTEV2VkR6NWJ6MTk2b09RY2VkWVNGc0xsLTJzWnpCeEo?oc=5",
-      "source": "Gulf News",
-      "category": "World",
-      "publishedAt": "2026-11-30T13:50:31Z"
-    },
-    {
-      "id": "10c544321983cbc335be",
-      "title": "Olympic Champion Hedegart returns to World Cup, Grotian pauses season - International Biathlon Union",
-      "description": "Olympic Champion Hedegart returns to World Cup, Grotian pauses season International Biathlon Union",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdmxNRzQybTRLUER0bjduQm1tOWVCYXVqa2JHZDZDZEpNdmQzRGduVWRIamcxMHdQUlJXbTJCZ05ad2QteXAyUVQwbHJXS25BWHVnU3VVSkJ4NVNXSkRVSEx3anktVF9MTVhuTjFEcDRrNl9SNkJCMHQwS0pTYjJPWVE4aU5DdzBvcmNmckpyNk5sOGsxcE5hVl9PSzFBQm1ldjVoSDRKWEE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdmxNRzQybTRLUER0bjduQm1tOWVCYXVqa2JHZDZDZEpNdmQzRGduVWRIamcxMHdQUlJXbTJCZ05ad2QteXAyUVQwbHJXS25BWHVnU3VVSkJ4NVNXSkRVSEx3anktVF9MTVhuTjFEcDRrNl9SNkJCMHQwS0pTYjJPWVE4aU5DdzBvcmNmckpyNk5sOGsxcE5hVl9PSzFBQm1ldjVoSDRKWEE?oc=5",
-      "source": "International Biathlon Union",
-      "category": "World",
-      "publishedAt": "2026-11-30T13:00:00Z"
-    },
-    {
-      "id": "1fc72425b45fe1abfba2",
-      "title": "International peacekeepers expected to enter Gaza ‘as soon as January’ - Irish Independent",
-      "description": "International peacekeepers expected to enter Gaza ‘as soon as January’ Irish Independent",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTJ0TmtUSExXVkZIVllxUGF6T1JrZ25lb08xN0Q2VUdvRlpXbUUwajBrNFczSUpWbi1oVDRVUFYwWnhLZEdoWFlNZWhxb0g4YzRLQzFHdEFmdzgtYlF5MW12VVlmbl91dThUSGJOWkpOQVVBRHJxWFZ5TThCVnM5Vy0yM3NKY3ZTZWVlejdaNTZCVk9NaGt4YTVEWnJxNmhfdzRLcWdmZUdqVHFFWGdOQXotUlZhZjNBRFljYnBETUE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbTJ0TmtUSExXVkZIVllxUGF6T1JrZ25lb08xN0Q2VUdvRlpXbUUwajBrNFczSUpWbi1oVDRVUFYwWnhLZEdoWFlNZWhxb0g4YzRLQzFHdEFmdzgtYlF5MW12VVlmbl91dThUSGJOWkpOQVVBRHJxWFZ5TThCVnM5Vy0yM3NKY3ZTZWVlejdaNTZCVk9NaGt4YTVEWnJxNmhfdzRLcWdmZUdqVHFFWGdOQXotUlZhZjNBRFljYnBETUE?oc=5",
-      "source": "Irish Independent",
-      "category": "World",
-      "publishedAt": "2026-11-30T12:59:00Z"
-    },
-    {
-      "id": "7b3c54a1f922c2783df8",
-      "title": "U.S.-Sanctioned International Court Puts an Ex-President on Trial - WSJ",
-      "description": "U.S.-Sanctioned International Court Puts an Ex-President on Trial WSJ",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVmRvUlpXZmdaSkhvbG5pcHRxUVRrLVJYV0NHS3I2NmNHMXJDNVFjeUVoUUl4cXJZTlVWTG5PQTgzc0JpdzBZT2tROG02dlBqMUVITUxrYmlWckZ6QnRYaHlKU2REUWN1ZXU3ajlDQlJKdlV1VlBVOTJQY3RVWEFQU0tzRWlQMnRFSThseUdzd2ViS3VBNmJkZ0NkaENHOWxpN0FjTlo0UlBJX0w5elpDdko2NzlQZXcwNzE2WERn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVmRvUlpXZmdaSkhvbG5pcHRxUVRrLVJYV0NHS3I2NmNHMXJDNVFjeUVoUUl4cXJZTlVWTG5PQTgzc0JpdzBZT2tROG02dlBqMUVITUxrYmlWckZ6QnRYaHlKU2REUWN1ZXU3ajlDQlJKdlV1VlBVOTJQY3RVWEFQU0tzRWlQMnRFSThseUdzd2ViS3VBNmJkZ0NkaENHOWxpN0FjTlo0UlBJX0w5elpDdko2NzlQZXcwNzE2WERn?oc=5",
-      "source": "WSJ",
-      "category": "World",
-      "publishedAt": "2026-11-30T12:59:00Z"
-    },
-    {
-      "id": "d7043fb20d776d8c68f3",
-      "title": "School assembly news headlines for December 1, 2026: Top national, international, sports and business news - Education Times",
-      "description": "School assembly news headlines for December 1, 2026: Top national, international, sports and business news Education Times",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMzJCdVNtQWZxZzFYdlVSc21hZ0Q1UUFHclpKaGdMenBvT1dvUXJOallSbWFmX29YVGFYRERON3FKaW1hUlYzWGIzN0Rpbnlma21pb2tkUG12ejVERTZjZHhzVHFxTWFwaUpqTHl5c0k1RzhPZWdIa3RFV3JFQ3ExUVNCRjQ1VTNnYk5oLWxqZ0JjTEV5TUk3Rld0bW8yb191MlRxV3JOcWZyT3ZoMm1DN1VBXzRVTExXbm5JVF9LaHYwb1BqS2dxeE10M0dZS3hOcDhBWmZUQUxqal9DVGdJcllpVktoa05YdUpVMTZtNkNuZWxXVmJV?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMzJCdVNtQWZxZzFYdlVSc21hZ0Q1UUFHclpKaGdMenBvT1dvUXJOallSbWFmX29YVGFYRERON3FKaW1hUlYzWGIzN0Rpbnlma21pb2tkUG12ejVERTZjZHhzVHFxTWFwaUpqTHl5c0k1RzhPZWdIa3RFV3JFQ3ExUVNCRjQ1VTNnYk5oLWxqZ0JjTEV5TUk3Rld0bW8yb191MlRxV3JOcWZyT3ZoMm1DN1VBXzRVTExXbm5JVF9LaHYwb1BqS2dxeE10M0dZS3hOcDhBWmZUQUxqal9DVGdJcllpVktoa05YdUpVMTZtNkNuZWxXVmJV?oc=5",
-      "source": "Education Times",
-      "category": "World",
-      "publishedAt": "2026-11-30T12:25:00Z"
-    },
-    {
-      "id": "d7c0f7c32b760a46bd1c",
-      "title": "EU International Court Duterte - WV News",
-      "description": "EU International Court Duterte WV News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ0ZMNFZyY1BUd3QzX2RoZkllNzRYbzVsejdwSUlRa0ZEWWN2RnYzcEhsZExXMmFQSFdFUjZsWmZCd2I3bGtTYjNLNjMtMy1kLXhuMU9sUk5obEtsd1dQa3lPcTV2dkRjcXlWbjBqcGFMalVSWnhhVi16Um9jZVdtZWtXaDEwYWdSTU9zZ3I5WFZJVUtfNllFbXltMDFwSW5nZ0hXV2FOeVVhSHhsVC01a05FOEVORUk?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ0ZMNFZyY1BUd3QzX2RoZkllNzRYbzVsejdwSUlRa0ZEWWN2RnYzcEhsZExXMmFQSFdFUjZsWmZCd2I3bGtTYjNLNjMtMy1kLXhuMU9sUk5obEtsd1dQa3lPcTV2dkRjcXlWbjBqcGFMalVSWnhhVi16Um9jZVdtZWtXaDEwYWdSTU9zZ3I5WFZJVUtfNllFbXltMDFwSW5nZ0hXV2FOeVVhSHhsVC01a05FOEVORUk?oc=5",
-      "source": "WV News",
-      "category": "World",
-      "publishedAt": "2026-11-30T11:44:58Z"
     }
   ],
-  "lastUpdated": "2026-12-07T11:23:04Z",
-  "updatedAt": "2026-12-07T11:23:04Z"
+  "lastUpdated": "2026-12-08T00:42:23Z",
+  "updatedAt": "2026-12-08T00:42:23Z"
 }
