@@ -240,46 +240,47 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-08T23:19:10Z",
-    "lastSuccessfulRun": "2026-12-08T23:19:10Z",
-    "lastUpdated": "2026-12-08T23:19:10Z",
-    "articlesAdded": 14,
+    "lastRun": "2026-12-09T07:51:11Z",
+    "lastSuccessfulRun": "2026-12-09T07:51:11Z",
+    "lastUpdated": "2026-12-09T07:51:11Z",
+    "articlesAdded": 5,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 14,
+    "duplicatesRemoved": 21,
     "failedSources": [],
     "newArticleIds": [
-      "b01ac001cf7b9d0fce20",
-      "cccfb7d6b0c627670842",
-      "62bd001a56326e602a16",
-      "a32b41c9e3006d699480",
-      "4b80199d554e47264d4c",
-      "848b264088e0a11b9e3e",
-      "1156c66fe7f36f951380",
-      "752679b9c43eaf8817e8",
-      "89fd99449866c2da379e",
-      "91992edafa4402de88a0",
-      "2bda090d74fb60754a4c",
-      "734c843cc6fdac0e659c",
-      "9bb5234ac53bb44fec4c",
-      "0a3d5d2dcab91c70924f"
+      "24c43c0c4062df556183",
+      "9e49657b9b3d531656cf",
+      "4a78a48e05e88d5eb128",
+      "36cf1a99f31c240cc4ee",
+      "a265b1e07be4f91edd7f"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 20,
+    "articlesRemoved": 9,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 179,
+    "totalArticles": 175,
     "categories": {
-      "World": 137,
+      "World": 132,
       "India": 7,
       "Technology": 9,
-      "Environment": 19,
+      "Environment": 20,
       "Disaster": 7
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "24c43c0c4062df556183",
+      "title": "World Vision International Nepal marks 25 years of work for children - OnlineKhabar English News",
+      "description": "World Vision International Nepal marks 25 years of work for children OnlineKhabar English News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Jdm1qY0RIR2E3NEVGcG5EeXhfNXhxNEpHNC1OSnRFdy1aYWY3UWgwTEpGelh0VDQ4dG5vUFdjaVBHTnF5UkN5QXAwWS1IejJxanpuNlpoeThxbUY4bFBmbVRTaEthaDFfblc4VkFsenhYM00?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Jdm1qY0RIR2E3NEVGcG5EeXhfNXhxNEpHNC1OSnRFdy1aYWY3UWgwTEpGelh0VDQ4dG5vUFdjaVBHTnF5UkN5QXAwWS1IejJxanpuNlpoeThxbUY4bFBmbVRTaEthaDFfblc4VkFsenhYM00?oc=5",
+      "source": "OnlineKhabar English News",
+      "category": "World",
+      "publishedAt": "2026-12-09T06:12:43Z"
+    },
     {
       "id": "b01ac001cf7b9d0fce20",
       "title": "Everywhere you can fly to from Canberra - ACT Government",
@@ -288,7 +289,37 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSVIxVzhFYUpmOG45bU5OWG9ZMnduUHRFOURlM0VnY0dtYjlnemZaeVBORlU3UVoyUmtVVFZnb2ZMTVRZaHFtVU1BVGVhS0kwcE93dUF2c0Rqbkk4cE83TGpLTTQ5eE5uYjRNVU11SzJpcDBIRUZhVVctS2dUSXBnSHJEQ0x3QUtBTDBpWllvV25iTGEwck5FWWtuUmx5TDQzZmR3?oc=5",
       "source": "ACT Government",
       "category": "World",
-      "publishedAt": "2026-12-08T22:55:50Z"
+      "publishedAt": "2026-12-09T04:57:35Z"
+    },
+    {
+      "id": "9e49657b9b3d531656cf",
+      "title": "QATAR: Four years after the World Cup labour reforms still deny migrant workers justice - Amnesty International",
+      "description": "QATAR: Four years after the World Cup labour reforms still deny migrant workers justice Amnesty International",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSVRNNm4tX1d4MkUwYnZGaXZWVmF1cGcyU3YyNDEzZUFkMVJDdC04QXprTkRDdjBIQ3g1aGhkNHdzNElRX0g5MTVyUXhaZmRCOTd1bWx5X1gzcGlscnIzSGtWbVd3eERQejF1UThPTlB2Y2dfaDJxVUlEcG5vcklET3FVRVlvT1RSVHZkVV96UmUtdWpPSl95QWF4Q3VtTEJVak91bnVKcjR0TFVfS2FuZS04ZE5wVVphWWtDbzNrS2lXaDdCdTNSOGRqbHpUWmc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSVRNNm4tX1d4MkUwYnZGaXZWVmF1cGcyU3YyNDEzZUFkMVJDdC04QXprTkRDdjBIQ3g1aGhkNHdzNElRX0g5MTVyUXhaZmRCOTd1bWx5X1gzcGlscnIzSGtWbVd3eERQejF1UThPTlB2Y2dfaDJxVUlEcG5vcklET3FVRVlvT1RSVHZkVV96UmUtdWpPSl95QWF4Q3VtTEJVak91bnVKcjR0TFVfS2FuZS04ZE5wVVphWWtDbzNrS2lXaDdCdTNSOGRqbHpUWmc?oc=5",
+      "source": "Amnesty International",
+      "category": "World",
+      "publishedAt": "2026-12-09T00:01:00Z"
+    },
+    {
+      "id": "62bd001a56326e602a16",
+      "title": "International Chef Exchange Connects Culinary Talent Around the World - Aramark",
+      "description": "International Chef Exchange Connects Culinary Talent Around the World Aramark",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9tRVpoVUNaeXE2NXBCMUxKejBZUVV6dmhZMXU1SmFsTXlfS0VvTFk4cFMya1prVFRxb0g2V25EeHZHR3hOajF1YTM2aURMRjQwQ09vNVhWalFWVlBiakhSS0N3RnM4ZzlBdk8xSWlBTU82RXB5MXhfc0hNSElORUpGZHBFUUZsNEFicGJlaXIxYVJnN01zNkFfNnh4a0pkaUlsQ1JOM2dHUzJBYkJ6TklnVjFJdEk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9tRVpoVUNaeXE2NXBCMUxKejBZUVV6dmhZMXU1SmFsTXlfS0VvTFk4cFMya1prVFRxb0g2V25EeHZHR3hOajF1YTM2aURMRjQwQ09vNVhWalFWVlBiakhSS0N3RnM4ZzlBdk8xSWlBTU82RXB5MXhfc0hNSElORUpGZHBFUUZsNEFicGJlaXIxYVJnN01zNkFfNnh4a0pkaUlsQ1JOM2dHUzJBYkJ6TklnVjFJdEk?oc=5",
+      "source": "Aramark",
+      "category": "World",
+      "publishedAt": "2026-12-08T21:57:12Z"
+    },
+    {
+      "id": "4a78a48e05e88d5eb128",
+      "title": "Eagles soar in international break with World Cup 2027 spaces confirmed - Yahoo Sports",
+      "description": "Eagles soar in international break with World Cup 2027 spaces confirmed Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMElSOEhjVk9MZzF0RWtvM3lSMWJHOUdwNkg0Nms2UjNRNUh3Y2k0TmRaeGxJbF9tZmlGUDF2WTYycTMxQ2tQUkl5ZHhBMmxrWFRBOEZraDliQ0EzTlltT2NBc0pLbkdhYWx4cUhaUk93MnA3RVhHeVJsSjhZTGVWbklJNEoydnI4ZnNueVZjeF9GUzUxazd0YmJkV2o5RUNyX3ozUVhKUTIzMlE1STBkOUlB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMElSOEhjVk9MZzF0RWtvM3lSMWJHOUdwNkg0Nms2UjNRNUh3Y2k0TmRaeGxJbF9tZmlGUDF2WTYycTMxQ2tQUkl5ZHhBMmxrWFRBOEZraDliQ0EzTlltT2NBc0pLbkdhYWx4cUhaUk93MnA3RVhHeVJsSjhZTGVWbklJNEoydnI4ZnNueVZjeF9GUzUxazd0YmJkV2o5RUNyX3ozUVhKUTIzMlE1STBkOUlB?oc=5",
+      "source": "Yahoo Sports",
+      "category": "World",
+      "publishedAt": "2026-12-08T21:07:29Z"
     },
     {
       "id": "cccfb7d6b0c627670842",
@@ -299,16 +330,6 @@
       "source": "Facebook",
       "category": "World",
       "publishedAt": "2026-12-08T20:16:04Z"
-    },
-    {
-      "id": "62bd001a56326e602a16",
-      "title": "International Chef Exchange Connects Culinary Talent Around the World - Aramark",
-      "description": "International Chef Exchange Connects Culinary Talent Around the World Aramark",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9tRVpoVUNaeXE2NXBCMUxKejBZUVV6dmhZMXU1SmFsTXlfS0VvTFk4cFMya1prVFRxb0g2V25EeHZHR3hOajF1YTM2aURMRjQwQ09vNVhWalFWVlBiakhSS0N3RnM4ZzlBdk8xSWlBTU82RXB5MXhfc0hNSElORUpGZHBFUUZsNEFicGJlaXIxYVJnN01zNkFfNnh4a0pkaUlsQ1JOM2dHUzJBYkJ6TklnVjFJdEk?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9tRVpoVUNaeXE2NXBCMUxKejBZUVV6dmhZMXU1SmFsTXlfS0VvTFk4cFMya1prVFRxb0g2V25EeHZHR3hOajF1YTM2aURMRjQwQ09vNVhWalFWVlBiakhSS0N3RnM4ZzlBdk8xSWlBTU82RXB5MXhfc0hNSElORUpGZHBFUUZsNEFicGJlaXIxYVJnN01zNkFfNnh4a0pkaUlsQ1JOM2dHUzJBYkJ6TklnVjFJdEk?oc=5",
-      "source": "Aramark",
-      "category": "World",
-      "publishedAt": "2026-12-08T19:30:00Z"
     },
     {
       "id": "a32b41c9e3006d699480",
@@ -341,6 +362,16 @@
       "publishedAt": "2026-12-08T19:19:30Z"
     },
     {
+      "id": "36cf1a99f31c240cc4ee",
+      "title": "As Climate Change Causes Problems for Cricket, Players Are Batting for a Safer Game - U.S. News & World Report",
+      "description": "As Climate Change Causes Problems for Cricket, Players Are Batting for a Safer Game U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVUlFY0tRNEJLUGJkMVI2ekUzamFOTGE0LWt2bGdxMVFNRFk5UzV6Z0RudHJ4Q2JjX25YeURUdlJYU0dwU1RqSHFqYnBDSU96cHdmdkJZSEJ4N3gzLU1mYmpBUVQ1ajh6R1lzUW5Fbm9lNTZkalBIVWVTb0Jlakw2d21JNUtOQUVMaUhXbi1GWFo2SHpvbUZZWTZGVjZVQUw1YS1WR29fcFQ2dkVRaHNfRkczYmdSUmY0eHgxZXd3c0Zfb1ZHV0MwVHRld1hFOTN1amc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVUlFY0tRNEJLUGJkMVI2ekUzamFOTGE0LWt2bGdxMVFNRFk5UzV6Z0RudHJ4Q2JjX25YeURUdlJYU0dwU1RqSHFqYnBDSU96cHdmdkJZSEJ4N3gzLU1mYmpBUVQ1ajh6R1lzUW5Fbm9lNTZkalBIVWVTb0Jlakw2d21JNUtOQUVMaUhXbi1GWFo2SHpvbUZZWTZGVjZVQUw1YS1WR29fcFQ2dkVRaHNfRkczYmdSUmY0eHgxZXd3c0Zfb1ZHV0MwVHRld1hFOTN1amc?oc=5",
+      "source": "U.S. News & World Report",
+      "category": "Environment",
+      "publishedAt": "2026-12-08T17:03:00Z"
+    },
+    {
       "id": "1156c66fe7f36f951380",
       "title": "Global debt hits record $372 trillion as AI, sovereigns compete for cash - The Economic Times",
       "description": "Global debt hits record $372 trillion as AI, sovereigns compete for cash The Economic Times",
@@ -349,6 +380,16 @@
       "source": "The Economic Times",
       "category": "World",
       "publishedAt": "2026-12-08T16:16:13Z"
+    },
+    {
+      "id": "a265b1e07be4f91edd7f",
+      "title": "She once prosecuted war crimes. Now, Louise Arbour is speaking out on Gaza - CBC",
+      "description": "She once prosecuted war crimes. Now, Louise Arbour is speaking out on Gaza CBC",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBacnZRZXlFSTFRc25vZDJzUzI5cHN6Nk11eXhYRXlKZnNhMlFPSElZQ0ZiOHlwTjY4S2Q1akQ3ZVpNYXR2TFM4WTN2cmhBclBLeGFqajIySDV1bzFzYVlkTmlxdG1LNUlkSFl2VjBCY01KaHNI?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBacnZRZXlFSTFRc25vZDJzUzI5cHN6Nk11eXhYRXlKZnNhMlFPSElZQ0ZiOHlwTjY4S2Q1akQ3ZVpNYXR2TFM4WTN2cmhBclBLeGFqajIySDV1bzFzYVlkTmlxdG1LNUlkSFl2VjBCY01KaHNI?oc=5",
+      "source": "CBC",
+      "category": "World",
+      "publishedAt": "2026-12-08T15:50:46Z"
     },
     {
       "id": "752679b9c43eaf8817e8",
@@ -1979,98 +2020,8 @@
       "source": "UNESCO",
       "category": "World",
       "publishedAt": "2026-12-02T09:38:15Z"
-    },
-    {
-      "id": "a1729f7efc6b62a9f8e5",
-      "title": "Amnesty International: World Must Not Ignore the Dire Situation Facing Afghan Women - 8AM Media",
-      "description": "Amnesty International: World Must Not Ignore the Dire Situation Facing Afghan Women 8AM Media",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4tOVVhRmE0STlOZnZab3dYdXBteWp0b1hXbTFaclFFcFI4bG10RzRRczFMN3AtNUNPR3phUnpHZE1NS2pL?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4tOVVhRmE0STlOZnZab3dYdXBteWp0b1hXbTFaclFFcFI4bG10RzRRczFMN3AtNUNPR3phUnpHZE1NS2pL?oc=5",
-      "source": "8AM Media",
-      "category": "World",
-      "publishedAt": "2026-12-02T04:16:30Z"
-    },
-    {
-      "id": "a62c2ea0de896220b562",
-      "title": "International & World News – 02 December 2026 - Saachi Baat",
-      "description": "International & World News – 02 December 2026 Saachi Baat",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMmxseEZZZXRiTll3NWNRUllaSkxad04xOXdDcV85TGthTW9QbkxtMWhhVDg5U2NNNVlCejk5WmpFOU1pVkd2LVFhWmFfUTB4Y1dOTTk5Y0hKdFVzX0JVeTJiVzQtbXdkOEJuaS0tbUNaUUxuSk4xQTNSOFJIV3lEN09Kd0FsQUZHR3ROcA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMmxseEZZZXRiTll3NWNRUllaSkxad04xOXdDcV85TGthTW9QbkxtMWhhVDg5U2NNNVlCejk5WmpFOU1pVkd2LVFhWmFfUTB4Y1dOTTk5Y0hKdFVzX0JVeTJiVzQtbXdkOEJuaS0tbUNaUUxuSk4xQTNSOFJIV3lEN09Kd0FsQUZHR3ROcA?oc=5",
-      "source": "Saachi Baat",
-      "category": "World",
-      "publishedAt": "2026-12-02T04:01:57Z"
-    },
-    {
-      "id": "1640742c30a0ad49cc5f",
-      "title": "At UNGA, India Appeals For International Action To Protect Civilians In Gaza | World - Ommcom News",
-      "description": "At UNGA, India Appeals For International Action To Protect Civilians In Gaza | World Ommcom News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMXMxbU1BbUxEcVU5VmJQeDA2cHJ5V3BWbkxOVFZhNWZUajk0bXprOGQtMGcwaHVKS182Nm4wdHhnUkhvWDZCVmdnZ0JtRDFrREhjbWp5Vy1MNEk4TWtFbk93Vi1IQ0ZYRzJFV1VTeXRsYlFXSHQxNEJvUmJ5SERpdzN4TGJvOUdRdFJ0THJCeE94ZzJzSXRtOGR2VW1JaFNCWmt0NVZqYnNQVGNFVFA4?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMXMxbU1BbUxEcVU5VmJQeDA2cHJ5V3BWbkxOVFZhNWZUajk0bXprOGQtMGcwaHVKS182Nm4wdHhnUkhvWDZCVmdnZ0JtRDFrREhjbWp5Vy1MNEk4TWtFbk93Vi1IQ0ZYRzJFV1VTeXRsYlFXSHQxNEJvUmJ5SERpdzN4TGJvOUdRdFJ0THJCeE94ZzJzSXRtOGR2VW1JaFNCWmt0NVZqYnNQVGNFVFA4?oc=5",
-      "source": "Ommcom News",
-      "category": "World",
-      "publishedAt": "2026-12-02T03:40:42Z"
-    },
-    {
-      "id": "d990aee4a75752dc5418",
-      "title": "Kuala Lumpur airport joins list of world's 10 busiest international hubs for first time - VnExpress International",
-      "description": "Kuala Lumpur airport joins list of world's 10 busiest international hubs for first time VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM1ByaUVNMG9uZkhJNk5rOEdVYUhwRFM4NnlHLVByYko5MU9FbkZWVXlyQlJ1T0xUYWVvNzJhT05raFVqa2pmNkFveVRrWjNrRE42M3pSb0MwM1pYb1loRWxpSExhQl93SkJ2dVhwY3pTd2d6d0h6a1VYOUhkQ1JUXzVWcmVUNW5DUzBvUUlXUm5OWnNLczV3Xy11Q01haFRDVlNaN3VDTWhhTVJiX18wZXBkSDN1LUloMklNV2ZNc0R5TXNTT1F2STB6eDBOWmNvSVBVaTM5X2QyOFE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM1ByaUVNMG9uZkhJNk5rOEdVYUhwRFM4NnlHLVByYko5MU9FbkZWVXlyQlJ1T0xUYWVvNzJhT05raFVqa2pmNkFveVRrWjNrRE42M3pSb0MwM1pYb1loRWxpSExhQl93SkJ2dVhwY3pTd2d6d0h6a1VYOUhkQ1JUXzVWcmVUNW5DUzBvUUlXUm5OWnNLczV3Xy11Q01haFRDVlNaN3VDTWhhTVJiX18wZXBkSDN1LUloMklNV2ZNc0R5TXNTT1F2STB6eDBOWmNvSVBVaTM5X2QyOFE?oc=5",
-      "source": "VnExpress International",
-      "category": "World",
-      "publishedAt": "2026-12-02T02:11:06Z"
-    },
-    {
-      "id": "ab9b02a339fbb5a14e6a",
-      "title": "Russia offers Oman to join International North South Transport Corridor - The Economic Times",
-      "description": "Russia offers Oman to join International North South Transport Corridor The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTTlReHNZcVJ0OG4zdW1jVTF4MkN6ZTctYnVpZjdoTk16Q2NqRFRGdWZGcmZBYUJubHBURDdmS25ZLXVJZTdObUd0WTBzQjRiVEdGLVNSbHgxRUY3QVZ5YVMwM3Y4ZEFGdmtmZTduLWJSSUdzeXRGc3hFZ0x0X213ZGtRcFhDTlJFRUhqd3RwNTk2MW9acnY1X081SHJLTm1uMVdUZ3pjc0k1OW5uRG1YUUttYVdRNWxjWl9HSHZSZEVXZEpGUkRrOVpQNE1JVWZCaElEMG9HeDRxcjhBMzljb1V6ejl0dG05R2tYM0NJa3owSndrMWZZYWlMeHNDYlhCcVE4U1dfcjh1eW82QzA4SVM1UTlSZUFnX0VReUpMRDFEUFHSAagCQVVfeXFMTlNpanVfaUZHaVJ6MHVsV2duRXVqTG9RYV8zdUlpajltV19KUk9fQmtmTmxjZG9FZ3k0Z2xGVlFtYXBMbTBvUFV6MGlYTGwyVlhONmI1bkhrVngtRjlSNmNIYVBQRHZURnROS21uRFFLbEZYb1hXYzBBZWQtWlE1ZExFQ1pkZGxPRTRCWG85SUZRWEttTDg2ekwtWnJ3YlhwZHBaTF9zU1N6UmRlSFktWm5BeUhpQXo5YjZUdDJjcU1fRElzYkpxVW5LQzdGSUREZHlHdGlTbnpMcHhWUGNPSjdvMlpIX3p6Ykd0bTc1V3M1MHFiMlhrZnYzNjdwVzFMSHU4aVBTUnM0Z252RWlNSVhjb2d2SExPd2RNVGxtZWpzQktLTXRoUGo?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTTlReHNZcVJ0OG4zdW1jVTF4MkN6ZTctYnVpZjdoTk16Q2NqRFRGdWZGcmZBYUJubHBURDdmS25ZLXVJZTdObUd0WTBzQjRiVEdGLVNSbHgxRUY3QVZ5YVMwM3Y4ZEFGdmtmZTduLWJSSUdzeXRGc3hFZ0x0X213ZGtRcFhDTlJFRUhqd3RwNTk2MW9acnY1X081SHJLTm1uMVdUZ3pjc0k1OW5uRG1YUUttYVdRNWxjWl9HSHZSZEVXZEpGUkRrOVpQNE1JVWZCaElEMG9HeDRxcjhBMzljb1V6ejl0dG05R2tYM0NJa3owSndrMWZZYWlMeHNDYlhCcVE4U1dfcjh1eW82QzA4SVM1UTlSZUFnX0VReUpMRDFEUFHSAagCQVVfeXFMTlNpanVfaUZHaVJ6MHVsV2duRXVqTG9RYV8zdUlpajltV19KUk9fQmtmTmxjZG9FZ3k0Z2xGVlFtYXBMbTBvUFV6MGlYTGwyVlhONmI1bkhrVngtRjlSNmNIYVBQRHZURnROS21uRFFLbEZYb1hXYzBBZWQtWlE1ZExFQ1pkZGxPRTRCWG85SUZRWEttTDg2ekwtWnJ3YlhwZHBaTF9zU1N6UmRlSFktWm5BeUhpQXo5YjZUdDJjcU1fRElzYkpxVW5LQzdGSUREZHlHdGlTbnpMcHhWUGNPSjdvMlpIX3p6Ykd0bTc1V3M1MHFiMlhrZnYzNjdwVzFMSHU4aVBTUnM0Z252RWlNSVhjb2d2SExPd2RNVGxtZWpzQktLTXRoUGo?oc=5",
-      "source": "The Economic Times",
-      "category": "World",
-      "publishedAt": "2026-12-02T02:08:51Z"
-    },
-    {
-      "id": "4155fd3e75ee55648135",
-      "title": "CHANGAN NEVO X, the SDA Future Cockpit, Makes Its World Premiere at Thailand International Motor Expo 2026, Marking a New Step in Changan's Global Strategy - PR Newswire",
-      "description": "CHANGAN NEVO X, the SDA Future Cockpit, Makes Its World Premiere at Thailand International Motor Expo 2026, Marking a New Step in Changan's Global Strategy PR Newswire",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQMlZUVFM5bVN6RWhWa2hnZlZGTEZFWVhvdXNyTUlRZF9IbE9EZ2NXbWJlOHNFcDlmR29OQ1loRFo5ZjhjaTVmMWZjenk0YXBnUy1RS3JtaVE4cWFDWDhBVkZkbjN1OUQwZWpRYnVKMk9Qamk0bWx3RExiOTNHTTlBT0N4aUlTazJIenlMNHplUDNrOGN5WFpxdGZ2b09IRlQ1dkU4QWdWLUsxQTdva3BEN3dieEk0Mkh1OUE2TXhUZjBkekZXdkFpSzRzazZwd1dmb0ZOTEkySExvN0d2NTU5a0d5ZWdCQ1k4cVlwUEl4MEpYTkVjbGp5SE1tM2RtZnFQQ0dBMmZ1OXF6bFp5R3gzUVFxUWFzMkZyZVB6WWU4dEN3MGVhUmhxeWlxaHBKcjdWOGgxdC12MA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQMlZUVFM5bVN6RWhWa2hnZlZGTEZFWVhvdXNyTUlRZF9IbE9EZ2NXbWJlOHNFcDlmR29OQ1loRFo5ZjhjaTVmMWZjenk0YXBnUy1RS3JtaVE4cWFDWDhBVkZkbjN1OUQwZWpRYnVKMk9Qamk0bWx3RExiOTNHTTlBT0N4aUlTazJIenlMNHplUDNrOGN5WFpxdGZ2b09IRlQ1dkU4QWdWLUsxQTdva3BEN3dieEk0Mkh1OUE2TXhUZjBkekZXdkFpSzRzazZwd1dmb0ZOTEkySExvN0d2NTU5a0d5ZWdCQ1k4cVlwUEl4MEpYTkVjbGp5SE1tM2RtZnFQQ0dBMmZ1OXF6bFp5R3gzUVFxUWFzMkZyZVB6WWU4dEN3MGVhUmhxeWlxaHBKcjdWOGgxdC12MA?oc=5",
-      "source": "PR Newswire",
-      "category": "World",
-      "publishedAt": "2026-12-02T02:05:44Z"
-    },
-    {
-      "id": "b818ded0bd4f56c8ef56",
-      "title": "Morioka’s ‘One World Festa’ Builds International Ties - The Japan News",
-      "description": "Morioka’s ‘One World Festa’ Builds International Ties The Japan News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85YUl1LWlYbkVjYXpFZk5EWTBCT3JaNjhrSkhvZFBFYU1aa2l0U3pUdjJpeExPVWpUYmpDSnRFeHBsYy1Od05zRllwWXJYbkl4YjBSX1JNTnIxdGotblgwT1RpeVczeVQyLTU2Y3JWZDQ0dVdubDFKSg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85YUl1LWlYbkVjYXpFZk5EWTBCT3JaNjhrSkhvZFBFYU1aa2l0U3pUdjJpeExPVWpUYmpDSnRFeHBsYy1Od05zRllwWXJYbkl4YjBSX1JNTnIxdGotblgwT1RpeVczeVQyLTU2Y3JWZDQ0dVdubDFKSg?oc=5",
-      "source": "The Japan News",
-      "category": "World",
-      "publishedAt": "2026-12-02T01:26:00Z"
-    },
-    {
-      "id": "877829a5c0876731894e",
-      "title": "Micronics Officially Sponsors 2026 Robotex International World Competition - Inven Global",
-      "description": "Micronics Officially Sponsors 2026 Robotex International World Competition Inven Global",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ29VUWhRalM2dDBtN2tLWnN2TmxEd1c5Xzgya0hNeFJoTnFnNHJ0Xzh4R25YRG0xUC1lSUZVRzZiZ205bHdPLWMtc0ltSnB5c3ZNVS10aG43bThINFNDZm13RElwTjdJUGNlcEI3TS1ZN0h1cVVlTnBxZV95bkxzU1pmS1ppZ05URDI3YTlRQzN2ODh1djlOWTJHQmlHNVBfQzdHeFFSdm13YUZObzc4X1pxaGtnOXRt?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ29VUWhRalM2dDBtN2tLWnN2TmxEd1c5Xzgya0hNeFJoTnFnNHJ0Xzh4R25YRG0xUC1lSUZVRzZiZ205bHdPLWMtc0ltSnB5c3ZNVS10aG43bThINFNDZm13RElwTjdJUGNlcEI3TS1ZN0h1cVVlTnBxZV95bkxzU1pmS1ppZ05URDI3YTlRQzN2ODh1djlOWTJHQmlHNVBfQzdHeFFSdm13YUZObzc4X1pxaGtnOXRt?oc=5",
-      "source": "Inven Global",
-      "category": "World",
-      "publishedAt": "2026-12-02T01:20:57Z"
-    },
-    {
-      "id": "6b85b31b7aaf705d2f72",
-      "title": "Bank of Ceylon CEO Wins Two International Titles at World CEO Awards 2026 – Dubai - Island.lk",
-      "description": "Bank of Ceylon CEO Wins Two International Titles at World CEO Awards 2026 – Dubai Island.lk",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcXVuS2FrVXR3OVVZMm9iRWFUa2dyRmZpMHRidkdxZ19TY3RVS2xGS1JLRnlOR2ZFRThfWm1GclJSRUE4dXhZVFhGQWpHRzl0eFYzd3BteGVQVm5JcW8xUUs2dkhCLXEwejVsOWduVGJhVkJhMlVvTllUTF9qU2JZeElXeDVsX1dQT0lrWVVuZHYxd0lBeE41aE1NZXB5UGM?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcXVuS2FrVXR3OVVZMm9iRWFUa2dyRmZpMHRidkdxZ19TY3RVS2xGS1JLRnlOR2ZFRThfWm1GclJSRUE4dXhZVFhGQWpHRzl0eFYzd3BteGVQVm5JcW8xUUs2dkhCLXEwejVsOWduVGJhVkJhMlVvTllUTF9qU2JZeElXeDVsX1dQT0lrWVVuZHYxd0lBeE41aE1NZXB5UGM?oc=5",
-      "source": "Island.lk",
-      "category": "World",
-      "publishedAt": "2026-12-02T00:01:18Z"
     }
   ],
-  "lastUpdated": "2026-12-08T23:19:10Z",
-  "updatedAt": "2026-12-08T23:19:10Z"
+  "lastUpdated": "2026-12-09T07:51:11Z",
+  "updatedAt": "2026-12-09T07:51:11Z"
 }
