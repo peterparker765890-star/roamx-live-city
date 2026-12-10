@@ -240,47 +240,146 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-09T23:14:14Z",
-    "lastSuccessfulRun": "2026-12-09T23:14:14Z",
-    "lastUpdated": "2026-12-09T23:14:14Z",
-    "articlesAdded": 15,
+    "lastRun": "2026-12-10T11:28:55Z",
+    "lastSuccessfulRun": "2026-12-10T11:28:55Z",
+    "lastUpdated": "2026-12-10T11:28:55Z",
+    "articlesAdded": 14,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 21,
+    "duplicatesRemoved": 25,
     "failedSources": [],
     "newArticleIds": [
-      "df9cc1d20184be4b2ebb",
-      "27f8e36990ffa0e73f51",
-      "b02f7438a467e3f387fb",
-      "9917b2801e4ebd5e61a2",
-      "cd81a509323b8d8523fa",
-      "2c06305d91ba0f726a2b",
-      "2b0174a10fd271d248d3",
-      "cf3d748fff127062022c",
-      "7537d70bd4cc8ef543f9",
-      "24710062f4db0ebeffd5",
-      "a795615a3f7cfd3dd384",
-      "62d209297dece892bc22",
-      "cdbfb46b269643d7cbe6",
-      "08589dd3cbd414f6fdf3",
-      "76b8ab6e61aab78670b1"
+      "537f03bb3f5775999b2d",
+      "ec9f2f56e91ebaef6cde",
+      "988ef9101ed80c36d347",
+      "f037abdf5133518faacd",
+      "5355894c935574d23132",
+      "30586f8fc3e98b5d2d77",
+      "c68fccfa08ff44500c12",
+      "de6838aff51b6da4f57a",
+      "cce0caa9ce60f97d54ae",
+      "c7e43572cf9b5395ff72",
+      "429a34480e89707126ac",
+      "9a8c00db3a7a12c0b13e",
+      "927519d9f8d5f7114684",
+      "506b5610dc6093c2ca50"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 18,
+    "articlesRemoved": 8,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 172,
+    "totalArticles": 178,
     "categories": {
-      "World": 136,
-      "India": 6,
+      "World": 142,
+      "India": 5,
       "Technology": 4,
-      "Environment": 20,
+      "Environment": 21,
       "Disaster": 6
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "537f03bb3f5775999b2d",
+      "title": "Busy December expected at Dubai International Airport - Airport World",
+      "description": "Busy December expected at Dubai International Airport Airport World",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ19WelRrdlptSGIzNF9BYzNKMldtc1R5RFFBb1lVUXVLdUNFZkRLYndRbkg1aDJuSkJDNWNVcVQxeEkycmdvVFBiV0VPVG1mbE5nN0x2cXZaS1FmdU5CNUxyd2p0MGZOQ2EwSUNDVUJhX3d5M3VLRV93QVlxdXRxSTlPZXFkSUk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ19WelRrdlptSGIzNF9BYzNKMldtc1R5RFFBb1lVUXVLdUNFZkRLYndRbkg1aDJuSkJDNWNVcVQxeEkycmdvVFBiV0VPVG1mbE5nN0x2cXZaS1FmdU5CNUxyd2p0MGZOQ2EwSUNDVUJhX3d5M3VLRV93QVlxdXRxSTlPZXFkSUk?oc=5",
+      "source": "Airport World",
+      "category": "World",
+      "publishedAt": "2026-12-10T11:00:30Z"
+    },
+    {
+      "id": "ec9f2f56e91ebaef6cde",
+      "title": "Joint statement by ILO/IMO/UNHCHR: Seafarers serve the world. The world must protect them — SMI DIGITAL - https://www.shipmanagementinternational.com/",
+      "description": "Joint statement by ILO/IMO/UNHCHR: Seafarers serve the world. The world must protect them — SMI DIGITAL https://www.shipmanagementinternational.com/",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUmtLQWtFbC1vX0ZXR3h2NTJCQ210cDg0TFJiVkFvbFdtdXBqR2hmRjBZUkROb3MxdWFjUGN5QW0xMmpYMkREMjZLQUZ2RzFybHB0dHdHQWp3V2tDWjZuenBZVTl3SzZETEtnODBkRVVVdUpHZE9fYmZnR0xRLVJUMjBpeXMwaXhNbkhSN0xlU2pWNWJoMWIyUnlHUmZ0U3dMWHoyYlFTVWY5TWxPUE9fRElTYVA0Y1NkcEM0Q2pPTnNxeDhHOWNTYmh2RDcyS0U?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUmtLQWtFbC1vX0ZXR3h2NTJCQ210cDg0TFJiVkFvbFdtdXBqR2hmRjBZUkROb3MxdWFjUGN5QW0xMmpYMkREMjZLQUZ2RzFybHB0dHdHQWp3V2tDWjZuenBZVTl3SzZETEtnODBkRVVVdUpHZE9fYmZnR0xRLVJUMjBpeXMwaXhNbkhSN0xlU2pWNWJoMWIyUnlHUmZ0U3dMWHoyYlFTVWY5TWxPUE9fRElTYVA0Y1NkcEM0Q2pPTnNxeDhHOWNTYmh2RDcyS0U?oc=5",
+      "source": "https://www.shipmanagementinternational.com/",
+      "category": "World",
+      "publishedAt": "2026-12-10T10:33:45Z"
+    },
+    {
+      "id": "988ef9101ed80c36d347",
+      "title": "Nobel Peace Prize winner Navi Pillay says the international legal order she helped build will endure - NBC News",
+      "description": "Nobel Peace Prize winner Navi Pillay says the international legal order she helped build will endure NBC News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHNLU25GbHRBQzl3eEtSU1RrdnJZdllma010dW1EWnJSZ1Y3YnctUzI2RUdXY3FnYXJWOFhnbENCcTd5LUhoc1J5U2xPdDNWTURIYnhxZ05SWXhjdm1GeGRqX2dkSF9fNzhVTG1rZEkxQVZLWEpFTkNGWVY4TUQ2MFVGSVJoYmItU2Eyb1BJWkVqMlNrQW9hMzV6TnhOekk2OHl1VDNHU3FNMUEwcXhF?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHNLU25GbHRBQzl3eEtSU1RrdnJZdllma010dW1EWnJSZ1Y3YnctUzI2RUdXY3FnYXJWOFhnbENCcTd5LUhoc1J5U2xPdDNWTURIYnhxZ05SWXhjdm1GeGRqX2dkSF9fNzhVTG1rZEkxQVZLWEpFTkNGWVY4TUQ2MFVGSVJoYmItU2Eyb1BJWkVqMlNrQW9hMzV6TnhOekk2OHl1VDNHU3FNMUEwcXhF?oc=5",
+      "source": "NBC News",
+      "category": "World",
+      "publishedAt": "2026-12-10T09:57:54Z"
+    },
+    {
+      "id": "f037abdf5133518faacd",
+      "title": "Uzbekistan eyes International Chamber of Commerce national committee to boost trade role - Trend News Agency",
+      "description": "Uzbekistan eyes International Chamber of Commerce national committee to boost trade role Trend News Agency",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15dElEaUloZUdQRmJGYy1kZklCNldkOUw3eGFTUHNuZkh6Yl90cXkzMW9yQzVqclprSG42MFlUMzVuQVZvN2FKSzRGMXlQcGV3dk1KTEo4cVEyS01WbHhN?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15dElEaUloZUdQRmJGYy1kZklCNldkOUw3eGFTUHNuZkh6Yl90cXkzMW9yQzVqclprSG42MFlUMzVuQVZvN2FKSzRGMXlQcGV3dk1KTEo4cVEyS01WbHhN?oc=5",
+      "source": "Trend News Agency",
+      "category": "World",
+      "publishedAt": "2026-12-10T08:18:47Z"
+    },
+    {
+      "id": "5355894c935574d23132",
+      "title": "Ministry of Foreign Affairs Holds Follow-Up International Experts Meeting on World Heritage Committee - 뉴스1",
+      "description": "Ministry of Foreign Affairs Holds Follow-Up International Experts Meeting on World Heritage Committee 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sY211OTVra0JNWGpQVGo1bUJnNGxTcVA3b2ZGd0pPb0FwckpKb3g3TEpLZDRpTGVzcEdkeURpZExtWXRLWHpxeVlZOWVGa3ZuaDI3TWZn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sY211OTVra0JNWGpQVGo1bUJnNGxTcVA3b2ZGd0pPb0FwckpKb3g3TEpLZDRpTGVzcEdkeURpZExtWXRLWHpxeVlZOWVGa3ZuaDI3TWZn?oc=5",
+      "source": "뉴스1",
+      "category": "World",
+      "publishedAt": "2026-12-10T08:06:03Z"
+    },
+    {
+      "id": "30586f8fc3e98b5d2d77",
+      "title": "Philippines International Human Rights Day - chronicleonline.com",
+      "description": "Philippines International Human Rights Day chronicleonline.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV2NJa0p3TjF3a3dFbUtUMG41MDF1V2V3aVFMWFRObjJDcG1jZ0p2LS1WSTZxcVlqQmNoYVRmdXRMQW92WnFpaWU2dEFxNWxHemE5MVRJdHhmZUtxMjVSNnNWZzMwWEJ1WGpoSHMxZlVoQjVOYWxZc3BVMmZpaGhoZDhDcE1iRmRPX0puUWhlRzg2V3oycXdlbEwtWG9LVWJsU1VzUGpsU0d3SUdDRmxiMDR6aTduQ0lBeUktSE9OTWt5NG5CQllVLTdydjNxUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV2NJa0p3TjF3a3dFbUtUMG41MDF1V2V3aVFMWFRObjJDcG1jZ0p2LS1WSTZxcVlqQmNoYVRmdXRMQW92WnFpaWU2dEFxNWxHemE5MVRJdHhmZUtxMjVSNnNWZzMwWEJ1WGpoSHMxZlVoQjVOYWxZc3BVMmZpaGhoZDhDcE1iRmRPX0puUWhlRzg2V3oycXdlbEwtWG9LVWJsU1VzUGpsU0d3SUdDRmxiMDR6aTduQ0lBeUktSE9OTWt5NG5CQllVLTdydjNxUQ?oc=5",
+      "source": "chronicleonline.com",
+      "category": "World",
+      "publishedAt": "2026-12-10T07:35:51Z"
+    },
+    {
+      "id": "c68fccfa08ff44500c12",
+      "title": "Four world-class Group 1 clashes headline 2026 LONGINES Hong Kong International Races as Romantic Warrior bids farewell - 香港賽馬會",
+      "description": "Four world-class Group 1 clashes headline 2026 LONGINES Hong Kong International Races as Romantic Warrior bids farewell 香港賽馬會",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNG5sazB3eGRRcDdhcVpGNXo0RHQxQjV6YUVpZmJ3Y09ZWTNHNUJuVDhMd3N6Z3JfMHF1cE5qU2k3aVpQZnk2cjVBa3lPVHd0eE5pVUZkd3p2bWtCZVhoTnRjdkxRV2lqbXAycWNyMllaUDI0NlpkVnhsajdJcXdTNTRja1ZoNGVLTnZDdEdBYlJjTWl6OGNRX1hMSG01NnMyekFUU2QzaWVNNi1NbWRuSkptdk9ETUdPTVlqZkl3YUpjbGRLR3pqelU4NlB2MnhKMi1LZWdVejJvbWVYaTF1TFBQcW03Mm9DazlqWnZIaTNDUFVYWkw5dGhxZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNG5sazB3eGRRcDdhcVpGNXo0RHQxQjV6YUVpZmJ3Y09ZWTNHNUJuVDhMd3N6Z3JfMHF1cE5qU2k3aVpQZnk2cjVBa3lPVHd0eE5pVUZkd3p2bWtCZVhoTnRjdkxRV2lqbXAycWNyMllaUDI0NlpkVnhsajdJcXdTNTRja1ZoNGVLTnZDdEdBYlJjTWl6OGNRX1hMSG01NnMyekFUU2QzaWVNNi1NbWRuSkptdk9ETUdPTVlqZkl3YUpjbGRLR3pqelU4NlB2MnhKMi1LZWdVejJvbWVYaTF1TFBQcW03Mm9DazlqWnZIaTNDUFVYWkw5dGhxZw?oc=5",
+      "source": "香港賽馬會",
+      "category": "World",
+      "publishedAt": "2026-12-10T07:20:48Z"
+    },
+    {
+      "id": "de6838aff51b6da4f57a",
+      "title": "Philippines International Human Rights Day - WV News",
+      "description": "Philippines International Human Rights Day WV News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPekxaaVlaa0o4cll2RmM0cHhTbS15UDNTdW43dGhFcU9qa1lrZTVVYlhiLTItZ2xYVGhxN0VINW9qUzU0REZONExlaXhlNDB5NURhdnJDMFhsZTJ0MWlPWVg2eXFCSXEyNThxc3V6eldjM2UySEQxZDlGelVfbEE1TTQ4SExHcERhdFdEc3BsVFdEQlowa1B3ZG1wdzNHbnpZbnZ1dzZkb1BOcjBxNFJfekxCLTBXNERjOG0tRV91cGg3SUZCN2w4?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPekxaaVlaa0o4cll2RmM0cHhTbS15UDNTdW43dGhFcU9qa1lrZTVVYlhiLTItZ2xYVGhxN0VINW9qUzU0REZONExlaXhlNDB5NURhdnJDMFhsZTJ0MWlPWVg2eXFCSXEyNThxc3V6eldjM2UySEQxZDlGelVfbEE1TTQ4SExHcERhdFdEc3BsVFdEQlowa1B3ZG1wdzNHbnpZbnZ1dzZkb1BOcjBxNFJfekxCLTBXNERjOG0tRV91cGg3SUZCN2w4?oc=5",
+      "source": "WV News",
+      "category": "World",
+      "publishedAt": "2026-12-10T07:14:03Z"
+    },
+    {
+      "id": "cce0caa9ce60f97d54ae",
+      "title": "Global: Amnesty’s flagship annual letter-writing campaign turns 25 - Amnesty International",
+      "description": "Global: Amnesty’s flagship annual letter-writing campaign turns 25 Amnesty International",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZGJiNEp2ZExsWjY1d19KMHJHM3ZubTJIaGFJSFBzOTd6YTZMaG84NW1TNXU1QTNyNGJ1aTQ2YV9scW9zTWxNZktmc2RDTWVCY3RpMHMxMFN1em9yYWl0ZHRkem5yUlo1NkkweUJSQmlIbHFHYm5Fa2pLVDczd25RLThPbFg4ZXh4R3BnZ0dkUTdubXNranE0cDZ6dUJVLXI5U204VGdxbkxHdkNEaEttMkpR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZGJiNEp2ZExsWjY1d19KMHJHM3ZubTJIaGFJSFBzOTd6YTZMaG84NW1TNXU1QTNyNGJ1aTQ2YV9scW9zTWxNZktmc2RDTWVCY3RpMHMxMFN1em9yYWl0ZHRkem5yUlo1NkkweUJSQmlIbHFHYm5Fa2pLVDczd25RLThPbFg4ZXh4R3BnZ0dkUTdubXNranE0cDZ6dUJVLXI5U204VGdxbkxHdkNEaEttMkpR?oc=5",
+      "source": "Amnesty International",
+      "category": "World",
+      "publishedAt": "2026-12-10T01:01:00Z"
+    },
+    {
+      "id": "c7e43572cf9b5395ff72",
+      "title": "International Swimming League (ISL) Announces Full Commonwealth Team for All-Star Match - Swimming World",
+      "description": "International Swimming League (ISL) Announces Full Commonwealth Team for All-Star Match Swimming World",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTlV6VU1XQXFlYzdleGl1eDhkek5jRnUtVzE4WUdTSjZTc3dleVA1UEpRRmdwV1AxUlBxQ0ZNeXNxZ3FUb2Zub2dMcnI2QzZxLW96TElqRUJ4Q2ZJZjRkbzFNbjBiWndMazR0UUFsM0p5OEFVM29kbmYyeGJkLXRlS21aVUl0OVRmZV9zVFg3eEhCM045ZWJSempoZTRqOTNFS01QQThCQ21vZS0yYXVXTU9QUnR5a2ZzYmlSUUVjZVpURTd1ZEFOQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTlV6VU1XQXFlYzdleGl1eDhkek5jRnUtVzE4WUdTSjZTc3dleVA1UEpRRmdwV1AxUlBxQ0ZNeXNxZ3FUb2Zub2dMcnI2QzZxLW96TElqRUJ4Q2ZJZjRkbzFNbjBiWndMazR0UUFsM0p5OEFVM29kbmYyeGJkLXRlS21aVUl0OVRmZV9zVFg3eEhCM045ZWJSempoZTRqOTNFS01QQThCQ21vZS0yYXVXTU9QUnR5a2ZzYmlSUUVjZVpURTd1ZEFOQQ?oc=5",
+      "source": "Swimming World",
+      "category": "World",
+      "publishedAt": "2026-12-09T22:02:00Z"
+    },
     {
       "id": "df9cc1d20184be4b2ebb",
       "title": "Nobel Peace Prize winner Navi Pillay says the international legal order she helped build will endure - myMotherLode.com",
@@ -352,6 +451,16 @@
       "publishedAt": "2026-12-09T16:15:00Z"
     },
     {
+      "id": "429a34480e89707126ac",
+      "title": "Americans Struggle to Grasp the Difference Between 1.5°C and 4°C of Global Warming. Here’s What It Actually Means - ZME Science",
+      "description": "Americans Struggle to Grasp the Difference Between 1.5°C and 4°C of Global Warming. Here’s What It Actually Means ZME Science",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uNzV0ZldHQXZJR1VBaGQ5N0QyWE56MFFOUy1ITDl6Y2NoVk9ibmhpdzZveWNXaXBpaGVYRFVwVGNyWHJtMk1fUzZqZG82VTRWN0k2bkotV3pFOUlaTi1oTGdhRjlRWXpjVXdIaUd6SGRsa2JPWFlN?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uNzV0ZldHQXZJR1VBaGQ5N0QyWE56MFFOUy1ITDl6Y2NoVk9ibmhpdzZveWNXaXBpaGVYRFVwVGNyWHJtMk1fUzZqZG82VTRWN0k2bkotV3pFOUlaTi1oTGdhRjlRWXpjVXdIaUd6SGRsa2JPWFlN?oc=5",
+      "source": "ZME Science",
+      "category": "Environment",
+      "publishedAt": "2026-12-09T15:22:39Z"
+    },
+    {
       "id": "cf3d748fff127062022c",
       "title": "Chiding EPA, scientists say it’s clear climate change impacts health - Ars Technica",
       "description": "Chiding EPA, scientists say it’s clear climate change impacts health Ars Technica",
@@ -370,6 +479,16 @@
       "source": "The Institute of World Politics",
       "category": "World",
       "publishedAt": "2026-12-09T14:45:07Z"
+    },
+    {
+      "id": "9a8c00db3a7a12c0b13e",
+      "title": "Anand unveils new foreign policy that will be Canada’s ’guiding light’ for global engagement - Radio-Canada",
+      "description": "Anand unveils new foreign policy that will be Canada’s ’guiding light’ for global engagement Radio-Canada",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZDRoVEUwdkVwWjR0TjV4TlpYeHBkQV94Z2RxOVJKUWJlaTEwcG5RRGNOTzlac0FNUmlvZmVDcHhpMlhhbndZTkFqTTFQYWVCeEZlSG1uOGlyV05YUkxEQVhFMV91RkM5Q1hlaXV6MnpmOHg4VmdYT2dCcWFRQ2Ixd0o1M3YyeGota1NaLUNNVV9tT2dqZG5IcmFLZEtFb1dGbUhvQ0tMQUowYzJVeEpDb3o5M1BTSWowZ0Z5TUV4cVE5eHR4cnFHQTVDTVdUcy13dHJB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZDRoVEUwdkVwWjR0TjV4TlpYeHBkQV94Z2RxOVJKUWJlaTEwcG5RRGNOTzlac0FNUmlvZmVDcHhpMlhhbndZTkFqTTFQYWVCeEZlSG1uOGlyV05YUkxEQVhFMV91RkM5Q1hlaXV6MnpmOHg4VmdYT2dCcWFRQ2Ixd0o1M3YyeGota1NaLUNNVV9tT2dqZG5IcmFLZEtFb1dGbUhvQ0tMQUowYzJVeEpDb3o5M1BTSWowZ0Z5TUV4cVE5eHR4cnFHQTVDTVdUcy13dHJB?oc=5",
+      "source": "Radio-Canada",
+      "category": "World",
+      "publishedAt": "2026-12-09T14:37:53Z"
     },
     {
       "id": "24710062f4db0ebeffd5",
@@ -532,6 +651,16 @@
       "publishedAt": "2026-12-08T16:16:13Z"
     },
     {
+      "id": "927519d9f8d5f7114684",
+      "title": "Murray International to merge with global income trust - Trustnet",
+      "description": "Murray International to merge with global income trust Trustnet",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ2poS0xhRTZYVzhhRHpqa2hKX3RxbnN4QlpEaDlsTFpTSHhtX2RNcHg1TVd4UjEzVTV6R2lTNFdYMEhyLVMwSzRxeFp3NFJJeUFVc0dwalZNMWRSZGxYRUhsM1d2eU41Y1Y5N3BraEpqYlQxMWRXNHhyZEZpNGU2OU9TRFFTTnNTRlZaZ3R0REhicy11eGZzcg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ2poS0xhRTZYVzhhRHpqa2hKX3RxbnN4QlpEaDlsTFpTSHhtX2RNcHg1TVd4UjEzVTV6R2lTNFdYMEhyLVMwSzRxeFp3NFJJeUFVc0dwalZNMWRSZGxYRUhsM1d2eU41Y1Y5N3BraEpqYlQxMWRXNHhyZEZpNGU2OU9TRFFTTnNTRlZaZ3R0REhicy11eGZzcg?oc=5",
+      "source": "Trustnet",
+      "category": "World",
+      "publishedAt": "2026-12-08T15:56:15Z"
+    },
+    {
       "id": "752679b9c43eaf8817e8",
       "title": "International reaction to AfD taking power in German eastern state - Reuters",
       "description": "International reaction to AfD taking power in German eastern state Reuters",
@@ -640,6 +769,16 @@
       "source": "OnlineKhabar English News",
       "category": "World",
       "publishedAt": "2026-12-08T08:07:51Z"
+    },
+    {
+      "id": "506b5610dc6093c2ca50",
+      "title": "First stars confirmed for Adelaide International 2027 - Tennis Australia",
+      "description": "First stars confirmed for Adelaide International 2027 Tennis Australia",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNREtFM2hlMnZqVTJGUEQxaW4wejdsbnhTLVVma1hzbVJFWUJNRjRiSGJPY3M1bkxzX1JqS0FISzIweEJNczFsbHNfRkJOdkVOSDFlamVvejB4QVNWVWtJWmhLQ3RqMVlJWDFWNFNsb1JkdGRSYlVRUE5pdzNvQS1EbXlhMF9BQUx4cTFjZXBNd3RBOEZwSFNFYTVQSTF2TmxwNzVVcE9MOC1OcnVYYXdPeThpQW8zdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNREtFM2hlMnZqVTJGUEQxaW4wejdsbnhTLVVma1hzbVJFWUJNRjRiSGJPY3M1bkxzX1JqS0FISzIweEJNczFsbHNfRkJOdkVOSDFlamVvejB4QVNWVWtJWmhLQ3RqMVlJWDFWNFNsb1JkdGRSYlVRUE5pdzNvQS1EbXlhMF9BQUx4cTFjZXBNd3RBOEZwSFNFYTVQSTF2TmxwNzVVcE9MOC1OcnVYYXdPeThpQW8zdw?oc=5",
+      "source": "Tennis Australia",
+      "category": "World",
+      "publishedAt": "2026-12-08T08:04:13Z"
     },
     {
       "id": "7091d8c903cb16317103",
@@ -1920,88 +2059,8 @@
       "source": "NHL.com",
       "category": "World",
       "publishedAt": "2026-12-03T12:45:12Z"
-    },
-    {
-      "id": "4998193088e077e6fd8e",
-      "title": "Taichung Shopping Festival Takes International Connections Around the World! Belgian and Korean Representatives Bring Global Destinations to Local Shoppers - Focus Taiwan",
-      "description": "Taichung Shopping Festival Takes International Connections Around the World! Belgian and Korean Representatives Bring Global Destinations to Local Shoppers Focus Taiwan",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QbEVRbEJFTmJEWHExSWZhclNlVVE3eTU1T0JxX1Z6TThRb19pbzUyTkNuQzFQVzJXckZ3RTJNeXFqOFNpcGZCZjR1dzFBX2NYTVE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QbEVRbEJFTmJEWHExSWZhclNlVVE3eTU1T0JxX1Z6TThRb19pbzUyTkNuQzFQVzJXckZ3RTJNeXFqOFNpcGZCZjR1dzFBX2NYTVE?oc=5",
-      "source": "Focus Taiwan",
-      "category": "World",
-      "publishedAt": "2026-12-03T08:22:00Z"
-    },
-    {
-      "id": "c3e14d1a827c9257c867",
-      "title": "Canadian to issue over 400,000 international study permits next year | World News - Hindustan Times",
-      "description": "Canadian to issue over 400,000 international study permits next year | World News Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPenVfb0V6OFBDR25BN0laaldRVC1nTTdYREN5em1FUUQtUTI2M2JSbHRDdUpWYUk5Z0ZaZDFpN2lRTWhEU1dCaVQwSEhEZ1Vnek55OEJOdHUwaTRMVDZYd1Mzc1lkQkw4bENHaUNQZzNVT1hqcmEyUGFzTWg1aElYMkUzdmpfSE9aZFYtRlhKSFJrSzN5VWlpcUZpaXZKb19qc3dPeWVMMUkzLXY5ZFpiZE1COURZOFk3c1R6Rl9xQldtcE5RNnRiWG8xNNIB0AFBVV95cUxOV3U1MTBhOWdMbDZnUnU5M08yaHBQdk44Wm9faFRuaVhkVTBDZ0FoYzc2c1g3dkc0LW54OVBJd2gtOW1KcVlvdF9JaEYwX3NDNTBkMVQzM1Y0cWo4aUZKaWprWEhOZmp3TWc0bHYxazVPYzRuODVlcTFWUGltc1FlaG1qS2k4bF9mb1hvbVphcVhVVDY0eGxRcWZtX3JqVmw4TXh6T3QyTE9QMDBCdXA4dWgzWi1aVTNqU2o1S3NkMjdkcGFkR3R3TGRVVlJoSmJ5?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPenVfb0V6OFBDR25BN0laaldRVC1nTTdYREN5em1FUUQtUTI2M2JSbHRDdUpWYUk5Z0ZaZDFpN2lRTWhEU1dCaVQwSEhEZ1Vnek55OEJOdHUwaTRMVDZYd1Mzc1lkQkw4bENHaUNQZzNVT1hqcmEyUGFzTWg1aElYMkUzdmpfSE9aZFYtRlhKSFJrSzN5VWlpcUZpaXZKb19qc3dPeWVMMUkzLXY5ZFpiZE1COURZOFk3c1R6Rl9xQldtcE5RNnRiWG8xNNIB0AFBVV95cUxOV3U1MTBhOWdMbDZnUnU5M08yaHBQdk44Wm9faFRuaVhkVTBDZ0FoYzc2c1g3dkc0LW54OVBJd2gtOW1KcVlvdF9JaEYwX3NDNTBkMVQzM1Y0cWo4aUZKaWprWEhOZmp3TWc0bHYxazVPYzRuODVlcTFWUGltc1FlaG1qS2k4bF9mb1hvbVphcVhVVDY0eGxRcWZtX3JqVmw4TXh6T3QyTE9QMDBCdXA4dWgzWi1aVTNqU2o1S3NkMjdkcGFkR3R3TGRVVlJoSmJ5?oc=5",
-      "source": "Hindustan Times",
-      "category": "World",
-      "publishedAt": "2026-12-03T06:54:46Z"
-    },
-    {
-      "id": "afcc0091a3dbb6da1ad4",
-      "title": "World’s best riders assemble for LONGINES International Jockeys’ Championship, featuring pyrotechnic display and live music at Happy Valley - 香港賽馬會",
-      "description": "World’s best riders assemble for LONGINES International Jockeys’ Championship, featuring pyrotechnic display and live music at Happy Valley 香港賽馬會",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOMG9ha21BWVB4Q0U0bzRXRmtzc3RVQWdCZzFqYXRfQVBXLWZqMUJDZ01HUE5WdGY5MWE0dTVHMG1pZW43SkN4dzMyZEJ4NXNzYkUyOWljZmNGM1RGT3prXzVfVHp6Y1hqRWVlLThGNWFFUlA5WDlqX0VXM3I1MVN3WlJxVEZhOHlGSmZyY2ZOWHhhWUJwVEQ4N0NldWphelNJTmRqdGdNX3NXbnVfai0zV1VZTk1OLUtnTUZSZmcyZW4yc0VFWGZRcjJ4ODNUb0VTLW5DcTh3dXdvaWVtektjRnJ4LU5RU0V1SE1zTmd6bEZueVZtdFdPSGg1WFNYSkZaZktoUkNCZm92N1NGVUlLTHFB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOMG9ha21BWVB4Q0U0bzRXRmtzc3RVQWdCZzFqYXRfQVBXLWZqMUJDZ01HUE5WdGY5MWE0dTVHMG1pZW43SkN4dzMyZEJ4NXNzYkUyOWljZmNGM1RGT3prXzVfVHp6Y1hqRWVlLThGNWFFUlA5WDlqX0VXM3I1MVN3WlJxVEZhOHlGSmZyY2ZOWHhhWUJwVEQ4N0NldWphelNJTmRqdGdNX3NXbnVfai0zV1VZTk1OLUtnTUZSZmcyZW4yc0VFWGZRcjJ4ODNUb0VTLW5DcTh3dXdvaWVtektjRnJ4LU5RU0V1SE1zTmd6bEZueVZtdFdPSGg1WFNYSkZaZktoUkNCZm92N1NGVUlLTHFB?oc=5",
-      "source": "香港賽馬會",
-      "category": "World",
-      "publishedAt": "2026-12-03T06:38:50Z"
-    },
-    {
-      "id": "8cb9710630bf68e5ace9",
-      "title": "International & World News – 03 December 2026 - Saachi Baat",
-      "description": "International & World News – 03 December 2026 Saachi Baat",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWHFyQlZERFV5TXRRVDlQSG00aWxiT2NLdWtsa1pKb1pyWEluUzlUZ3l4MWF1cUpxTWpROWNObTc4VmhEdF9ubWRrQUpDdno0RUl2WTlkWTRQOFd5dkowSkJqNUhTQ01pOEVtS1ZPWWYwYXlELW43YjhBWFJlWk1MX3g4MVBObUduY3NrMg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWHFyQlZERFV5TXRRVDlQSG00aWxiT2NLdWtsa1pKb1pyWEluUzlUZ3l4MWF1cUpxTWpROWNObTc4VmhEdF9ubWRrQUpDdno0RUl2WTlkWTRQOFd5dkowSkJqNUhTQ01pOEVtS1ZPWWYwYXlELW43YjhBWFJlWk1MX3g4MVBObUduY3NrMg?oc=5",
-      "source": "Saachi Baat",
-      "category": "World",
-      "publishedAt": "2026-12-03T04:07:15Z"
-    },
-    {
-      "id": "0ab4683e119b86789bdd",
-      "title": "Sherrymae Valenzuela determined to win Miss Foreign World International 2026 - ABS-CBN",
-      "description": "Sherrymae Valenzuela determined to win Miss Foreign World International 2026 ABS-CBN",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZDc1cGhLdmU5QTAxSFpMZ2FLZDBzejgzTXZ6UXFxcFd4ckp3YXBDSzFlMmJKajNRZGZCR2U1bVFvX2pYdTR0TXlCOGppVGZfcHZFaVVfYVhKaXM4UTJRSDdJSklHMWczYzdxQVlRNl9HY2FNMGtaQWE0Z0ROM25HSzRUWmlrZXNreUIwd0NKODBBbElieFlOOGJOd1diWkI1aExmQWE0RnF2bWttcl9DSDZwUEhZRVZ6Z2VHY0VpR0xZY1h4cjZvc2ExVkNQZ3ZMN2RqMjJPbFpOYUVnSlY4SXZn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZDc1cGhLdmU5QTAxSFpMZ2FLZDBzejgzTXZ6UXFxcFd4ckp3YXBDSzFlMmJKajNRZGZCR2U1bVFvX2pYdTR0TXlCOGppVGZfcHZFaVVfYVhKaXM4UTJRSDdJSklHMWczYzdxQVlRNl9HY2FNMGtaQWE0Z0ROM25HSzRUWmlrZXNreUIwd0NKODBBbElieFlOOGJOd1diWkI1aExmQWE0RnF2bWttcl9DSDZwUEhZRVZ6Z2VHY0VpR0xZY1h4cjZvc2ExVkNQZ3ZMN2RqMjJPbFpOYUVnSlY4SXZn?oc=5",
-      "source": "ABS-CBN",
-      "category": "World",
-      "publishedAt": "2026-12-03T03:57:52Z"
-    },
-    {
-      "id": "a46d48811a3fe5a552dc",
-      "title": "Kochi will get comprehensive master plan to address growing traffic congestion: CM Satheesan - The New Indian Express",
-      "description": "Kochi will get comprehensive master plan to address growing traffic congestion: CM Satheesan The New Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcHZwQUJIekFoaU81OV9BcVBLSE02dERHX1Z4cjNJVWxTc3RYc3ptcXpiSzN0MDJqdC1sQ3ZjN2J0YUlnem9mdkh2OWd1dVZDcVktSUp6Mzl6S2paTGRYcFdzRWNWdVV1X2tDVjFQQUF2Zzh5ekFidnBGQTZ0cUFqaWZROG1DeWJwTDdnNk9kXzFQMHZ3c3BWS2dzQTVkZUJna0JpemJmWnFfbHRwd05LSUNRRllZSENRRVNjdVZJbTZyUDJ1ZWt5YVJ5ZmNYamNNRVpXUmZhTVllb2VEem16aGxCMNIB8AFBVV95cUxOa2xmdG9nOFhoRUItQXBvWl9rS1ZnMFZFYjlVc3hzTTl0VXdjS3ZxMVVOZjhuLU5HbXNwdWtweFJrNzl2dkxvR3hQWE9aU2h1Z2FvNDRoeWRWMzVieHJlalJjMi02ZEhPcTZiU0ZWcnd5RE03dkk3VEQ5ZnNpUFpmZ2kwUE9TeFhtNXVpZE5Fc2ROdUJ3UGNGdnlvMHZGMTc2REZ4clp6bTNDVmVxRjBHblNkeDNkT091LThKWVNTa2Q2RWdJX19iVzQ1ZXktNDFYd3lkc3gwX0ppam9wMjVwNTNaY3Zia1pfQ0VxQU5UZU0?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcHZwQUJIekFoaU81OV9BcVBLSE02dERHX1Z4cjNJVWxTc3RYc3ptcXpiSzN0MDJqdC1sQ3ZjN2J0YUlnem9mdkh2OWd1dVZDcVktSUp6Mzl6S2paTGRYcFdzRWNWdVV1X2tDVjFQQUF2Zzh5ekFidnBGQTZ0cUFqaWZROG1DeWJwTDdnNk9kXzFQMHZ3c3BWS2dzQTVkZUJna0JpemJmWnFfbHRwd05LSUNRRllZSENRRVNjdVZJbTZyUDJ1ZWt5YVJ5ZmNYamNNRVpXUmZhTVllb2VEem16aGxCMNIB8AFBVV95cUxOa2xmdG9nOFhoRUItQXBvWl9rS1ZnMFZFYjlVc3hzTTl0VXdjS3ZxMVVOZjhuLU5HbXNwdWtweFJrNzl2dkxvR3hQWE9aU2h1Z2FvNDRoeWRWMzVieHJlalJjMi02ZEhPcTZiU0ZWcnd5RE03dkk3VEQ5ZnNpUFpmZ2kwUE9TeFhtNXVpZE5Fc2ROdUJ3UGNGdnlvMHZGMTc2REZ4clp6bTNDVmVxRjBHblNkeDNkT091LThKWVNTa2Q2RWdJX19iVzQ1ZXktNDFYd3lkc3gwX0ppam9wMjVwNTNaY3Zia1pfQ0VxQU5UZU0?oc=5",
-      "source": "The New Indian Express",
-      "category": "India",
-      "publishedAt": "2026-12-03T02:47:04Z"
-    },
-    {
-      "id": "af40eca5489f1ce83c1b",
-      "title": "2026 World Bowls Junior Indoor Championship wrap day two - Bowls international",
-      "description": "2026 World Bowls Junior Indoor Championship wrap day two Bowls international",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdmJQQmd2cTRtZEdmT0xXUXRVcFBEUlVCM3ZPb2ZLcEtnZ19BQWpmT3BOWlAwcTFGYV9NMzIyeldHWExxOF9NNm9BQ3J2aXY2YlFRR0lXZ3BPdlFuS2M0WmZFaktHbklRQTJZRkVlNjBjT0tNbW5NcEZRTlo5Slp3TG9uSnV1YXlEOHVKTXZzTVNzUQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdmJQQmd2cTRtZEdmT0xXUXRVcFBEUlVCM3ZPb2ZLcEtnZ19BQWpmT3BOWlAwcTFGYV9NMzIyeldHWExxOF9NNm9BQ3J2aXY2YlFRR0lXZ3BPdlFuS2M0WmZFaktHbklRQTJZRkVlNjBjT0tNbW5NcEZRTlo5Slp3TG9uSnV1YXlEOHVKTXZzTVNzUQ?oc=5",
-      "source": "Bowls international",
-      "category": "World",
-      "publishedAt": "2026-12-03T02:39:55Z"
-    },
-    {
-      "id": "0247e4a12a6511a7cf36",
-      "title": "Best in the world: Christchurch's new covered stadium wins top global award - NZ Herald",
-      "description": "Best in the world: Christchurch's new covered stadium wins top global award NZ Herald",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ3VScE5hRzJLVmplYkl4QmRsZGhCdGs5bWs1VnpsbDNpMUR3QjhRYVBYNTVGSHhQODFjdFY3QzkwRzMwQlo3VXNRM3JNbjU5NnpnajhxMVkta2FEWjZfMDJBNEw3ektRbVNSbTBfSzQ4ZHo3Z091OFIzYmE0RmxFLS14eDREYlV2QV9kTDlsclJvVFFGdERHQ3ZSVFVialE0cmw1bUtJNHFselNaRGZaSjhPRWNjM3ZHcWp6Z0E3MHVQdGFQcHlFUkFlb05KNVhqSndIbDFVcFo2YllFeTNR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ3VScE5hRzJLVmplYkl4QmRsZGhCdGs5bWs1VnpsbDNpMUR3QjhRYVBYNTVGSHhQODFjdFY3QzkwRzMwQlo3VXNRM3JNbjU5NnpnajhxMVkta2FEWjZfMDJBNEw3ektRbVNSbTBfSzQ4ZHo3Z091OFIzYmE0RmxFLS14eDREYlV2QV9kTDlsclJvVFFGdERHQ3ZSVFVialE0cmw1bUtJNHFselNaRGZaSjhPRWNjM3ZHcWp6Z0E3MHVQdGFQcHlFUkFlb05KNVhqSndIbDFVcFo2YllFeTNR?oc=5",
-      "source": "NZ Herald",
-      "category": "World",
-      "publishedAt": "2026-12-03T01:04:33Z"
     }
   ],
-  "lastUpdated": "2026-12-09T23:14:14Z",
-  "updatedAt": "2026-12-09T23:14:14Z"
+  "lastUpdated": "2026-12-10T11:28:55Z",
+  "updatedAt": "2026-12-10T11:28:55Z"
 }
