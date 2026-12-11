@@ -240,52 +240,178 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-11T04:41:15Z",
-    "lastSuccessfulRun": "2026-12-11T04:41:15Z",
-    "lastUpdated": "2026-12-11T04:41:15Z",
-    "articlesAdded": 20,
+    "lastRun": "2026-12-11T21:47:40Z",
+    "lastSuccessfulRun": "2026-12-11T21:47:40Z",
+    "lastUpdated": "2026-12-11T21:47:40Z",
+    "articlesAdded": 16,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 20,
+    "duplicatesRemoved": 12,
     "failedSources": [],
     "newArticleIds": [
-      "5b6cd186a1e4e7cb04d8",
-      "c21a98d1f5f5689307f8",
-      "362782f31bf5d686a5da",
-      "465e3e2e9eb52decaf34",
-      "45e1f4836722a64656fa",
-      "a245d0e71d8d0019efd1",
-      "d332abf6a660d79a5330",
-      "18356bcafe58afade97c",
-      "b57679012f7fb11a06fe",
-      "892a74faabc2fa9aee7e",
-      "59f664e6e7fc28b475b4",
-      "b56937cfe1bad309b30c",
-      "b57a1ff3af39e8ec3c4a",
-      "2b026776685050c383b8",
-      "7874f58391d6ce75b1cb",
-      "8b43fca360ed4f8c0a0d",
-      "b6049ee019f817bbd3ae",
-      "23187e741a7573ad11e6",
-      "17d1c1636798249ffe9d",
-      "00d6b821ad21dbda72ae"
+      "436e5e2229045a3442cd",
+      "143b7a20f35d65025201",
+      "f922fd710b421bfa3def",
+      "233e2c4b0c8e25f7affb",
+      "ecaadd6711ea2b8b2e82",
+      "d309ffee88aeda7bd5ee",
+      "5d285defbea9e7a4f6a1",
+      "3c99eea967593ddc161f",
+      "9c33a921efd2a14c3a35",
+      "537aeae1c6d724010e8e",
+      "fc655fe56cd513bfad14",
+      "6978a5fbc8a04da7a1af",
+      "776f9e3ef6ea2bbf2325",
+      "f6c694262c6d55111cfb",
+      "cb9f1ff71e4078251254",
+      "864a27a8490efa150560"
     ],
     "updatedArticleIds": [],
     "articlesRemoved": 25,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 173,
+    "totalArticles": 164,
     "categories": {
-      "World": 143,
-      "India": 2,
+      "World": 134,
+      "India": 1,
       "Technology": 1,
-      "Environment": 21,
+      "Environment": 22,
       "Disaster": 6
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "436e5e2229045a3442cd",
+      "title": "France's all-time leading international, Hugo Lloris, is retiring - blue News",
+      "description": "France's all-time leading international, Hugo Lloris, is retiring blue News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY3I2eGhnS0tFczBrbXowWUk4djZfdXFvRTlJX2ZMeTAxbURYZ0xwd0J3WjJHRlJoZHczZG1nVERaT2xsc1IyUXBqeG5FUnFlMHNIempjV2lsMThFdloxeXhqUDRNU2w1V3l4TW90TmR6UERPZ2tvR2V3cnZNUjlocThDbWFHcVM1c2dkeE5iSG9rcmJQdmxfOS1rbWxrWlRLMzJJWV9VZTBwNEpvNmlpRmJLMEVyZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY3I2eGhnS0tFczBrbXowWUk4djZfdXFvRTlJX2ZMeTAxbURYZ0xwd0J3WjJHRlJoZHczZG1nVERaT2xsc1IyUXBqeG5FUnFlMHNIempjV2lsMThFdloxeXhqUDRNU2w1V3l4TW90TmR6UERPZ2tvR2V3cnZNUjlocThDbWFHcVM1c2dkeE5iSG9rcmJQdmxfOS1rbWxrWlRLMzJJWV9VZTBwNEpvNmlpRmJLMEVyZw?oc=5",
+      "source": "blue News",
+      "category": "World",
+      "publishedAt": "2026-12-11T19:57:05Z"
+    },
+    {
+      "id": "143b7a20f35d65025201",
+      "title": "What in the World? - Foreign Policy",
+      "description": "What in the World? Foreign Policy",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmFQQVZvU2xWOWl6RWtqSV9WeE1YRkNyWWRrTlFhQmR2emc3QjVqbG4wazJoaTNTZV9JRXBHZklZbWFvdmZNVGplLTV2VzY0NTAtUlctM2puM01mZ0QwRVlPYkYyeGd1UmJBZ3FDeXhmeEp4Nk5nR19fbzFNemljaV8tT2hsTVpTTmo5NDhwTlpfQVQxNEhIbkhn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmFQQVZvU2xWOWl6RWtqSV9WeE1YRkNyWWRrTlFhQmR2emc3QjVqbG4wazJoaTNTZV9JRXBHZklZbWFvdmZNVGplLTV2VzY0NTAtUlctM2puM01mZ0QwRVlPYkYyeGd1UmJBZ3FDeXhmeEp4Nk5nR19fbzFNemljaV8tT2hsTVpTTmo5NDhwTlpfQVQxNEhIbkhn?oc=5",
+      "source": "Foreign Policy",
+      "category": "World",
+      "publishedAt": "2026-12-11T19:45:35Z"
+    },
+    {
+      "id": "f922fd710b421bfa3def",
+      "title": "Why Does the World Need International Law? 6 Essential Reads on South African Nobel Winner Navi Pillay - Global Issues.org",
+      "description": "Why Does the World Need International Law? 6 Essential Reads on South African Nobel Winner Navi Pillay Global Issues.org",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYdzRLVXgzbk8tZ2xLYkhxa1ZWa3NuOGt1VlhMVUtHSno5eloxMEhhcUFvbU9qNktNeUR2cGFEVE9XMTllSi1OQ0RqdFA5a1pCR0todEtVQ3IxNlZzSFE40gFkQVVfeXFMTVhFQTkxVHpwQlFVd0JuODFNMzdVZW9jQVZ0NlB5RW5FbjVaejJmaVNfbVFaT3d1MkpwSk1VRWU1TzR0cjV1UzBSeHlXT0wwZjZITDJDT0daT1Vua1U5OG9oa3ZBNA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYdzRLVXgzbk8tZ2xLYkhxa1ZWa3NuOGt1VlhMVUtHSno5eloxMEhhcUFvbU9qNktNeUR2cGFEVE9XMTllSi1OQ0RqdFA5a1pCR0todEtVQ3IxNlZzSFE40gFkQVVfeXFMTVhFQTkxVHpwQlFVd0JuODFNMzdVZW9jQVZ0NlB5RW5FbjVaejJmaVNfbVFaT3d1MkpwSk1VRWU1TzR0cjV1UzBSeHlXT0wwZjZITDJDT0daT1Vua1U5OG9oa3ZBNA?oc=5",
+      "source": "Global Issues.org",
+      "category": "World",
+      "publishedAt": "2026-12-11T16:46:18Z"
+    },
+    {
+      "id": "233e2c4b0c8e25f7affb",
+      "title": "Oscar-winning director joins Budapest International Documentary Festival jury as world-class films screen in 15 Hungarian cities - Daily News Hungary",
+      "description": "Oscar-winning director joins Budapest International Documentary Festival jury as world-class films screen in 15 Hungarian cities Daily News Hungary",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeUdUY0FZejFEWDhEbklHdTZLdEdOQXMtbWxvRHctYTV2a0hKTzdXRUtEMEVpVjFydjFmRFVjdjVWSjFKSlBxY0N4djZwX2tYV0pJX19uQ1FQX2tDV24zZW5nMkNZN2YzUWZyU1pQNmh6MkRIcmhkS3pfRldFdTNVVQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeUdUY0FZejFEWDhEbklHdTZLdEdOQXMtbWxvRHctYTV2a0hKTzdXRUtEMEVpVjFydjFmRFVjdjVWSjFKSlBxY0N4djZwX2tYV0pJX19uQ1FQX2tDV24zZW5nMkNZN2YzUWZyU1pQNmh6MkRIcmhkS3pfRldFdTNVVQ?oc=5",
+      "source": "Daily News Hungary",
+      "category": "World",
+      "publishedAt": "2026-12-11T16:44:00Z"
+    },
+    {
+      "id": "ecaadd6711ea2b8b2e82",
+      "title": "Bihar CM Samrat Choudhary attends inauguration of International Buddhist Conference 2026 - ANI News",
+      "description": "Bihar CM Samrat Choudhary attends inauguration of International Buddhist Conference 2026 ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWVZSeHFTOVJBUnNhbnU1VWRvU1dJcFh5NUpXTEVaeUg3OEZJWGYtQlhjWVo2alpWYlZobnJMMjhfbWkzZFk0bXpXMm5WSmRqNEdKVWFvdDdOTkJaSXl5OWNlV1lkZUZiWTRIX2ZqT1hVTHZCYi1Gd25HelRpT3M0dkJRd3RWWU0zZVdlTTctLU5QUjdLRHVJX0l2NHVsMEpmRk5sM1lBVWxCak5ITmhiRE1ydDc5V2c5YTJyOXdGUVJXNUtRRmJobF9CcTFYUHdUTGZUMHRGdTJSMXFBOF9lczZURF9wTHJG?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWVZSeHFTOVJBUnNhbnU1VWRvU1dJcFh5NUpXTEVaeUg3OEZJWGYtQlhjWVo2alpWYlZobnJMMjhfbWkzZFk0bXpXMm5WSmRqNEdKVWFvdDdOTkJaSXl5OWNlV1lkZUZiWTRIX2ZqT1hVTHZCYi1Gd25HelRpT3M0dkJRd3RWWU0zZVdlTTctLU5QUjdLRHVJX0l2NHVsMEpmRk5sM1lBVWxCak5ITmhiRE1ydDc5V2c5YTJyOXdGUVJXNUtRRmJobF9CcTFYUHdUTGZUMHRGdTJSMXFBOF9lczZURF9wTHJG?oc=5",
+      "source": "ANI News",
+      "category": "World",
+      "publishedAt": "2026-12-11T15:29:00Z"
+    },
+    {
+      "id": "d309ffee88aeda7bd5ee",
+      "title": "Moore crowned World’s Best Jockey as government reaffirms commitment to racing - South China Morning Post",
+      "description": "Moore crowned World’s Best Jockey as government reaffirms commitment to racing South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOHlMa29vUUVXcHh2UW1FZkI3bklDOGJiUXd5Q0RsUFJacHZJVmhheWg0ZlFBY3d1bUVxY1VfUG1WanNqNVJDR0NiUUpPZGFqZEhOQ2pQYVVaTll1UHdrOVg0OEJEOVhoMXlTeW0zUVhRUDhiTGRXWUZvY3ctcjdWT09UZ21Ib19SNTRLLUhtT1B1SkI4cXdvV2lCS2NtTG90SkF0WHNpQ1VRZkg1b2tmMW1JUHg5Z0hvaFVUTkpteHR3VVFX0gHEAUFVX3lxTE9zZ1pqZzVpamtxREpwZDBQQzhRTTNPTWhTd0UzUVdDclhXVEYxSXUtLW1BQVVsQllNeURTNWpFUVV2SWhyS2hEUWJIVDBnODVLbjR4TVJOZ19FbmFLYTNkazREajJzblB2dTRQZ21QNzFWVkFzMDBqWVNCREJoRzJQeG1RYVh6Q09IOVUwS2FpWWFHazJNT09uMzV2SURGejZsZ0xxSkRua0FMRjJPZmxrWVBTM1dvRmdXeVNKa2IzaXZVMkU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOHlMa29vUUVXcHh2UW1FZkI3bklDOGJiUXd5Q0RsUFJacHZJVmhheWg0ZlFBY3d1bUVxY1VfUG1WanNqNVJDR0NiUUpPZGFqZEhOQ2pQYVVaTll1UHdrOVg0OEJEOVhoMXlTeW0zUVhRUDhiTGRXWUZvY3ctcjdWT09UZ21Ib19SNTRLLUhtT1B1SkI4cXdvV2lCS2NtTG90SkF0WHNpQ1VRZkg1b2tmMW1JUHg5Z0hvaFVUTkpteHR3VVFX0gHEAUFVX3lxTE9zZ1pqZzVpamtxREpwZDBQQzhRTTNPTWhTd0UzUVdDclhXVEYxSXUtLW1BQVVsQllNeURTNWpFUVV2SWhyS2hEUWJIVDBnODVLbjR4TVJOZ19FbmFLYTNkazREajJzblB2dTRQZ21QNzFWVkFzMDBqWVNCREJoRzJQeG1RYVh6Q09IOVUwS2FpWWFHazJNT09uMzV2SURGejZsZ0xxSkRua0FMRjJPZmxrWVBTM1dvRmdXeVNKa2IzaXZVMkU?oc=5",
+      "source": "South China Morning Post",
+      "category": "World",
+      "publishedAt": "2026-12-11T14:17:38Z"
+    },
+    {
+      "id": "5d285defbea9e7a4f6a1",
+      "title": "Climate change health risks growing, review of 400 studies finds - The Hill",
+      "description": "Climate change health risks growing, review of 400 studies finds The Hill",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObTFpYmxuRjRON05HQlhTSXQxREZ2T0N0ZTUxVlhIdXBsb0xtMGhsNENmOGVsUUhwLXhKazkwb0RobjZOaWx0RHVtck13Z0NHZ3dzNzBreERkMmRLRXYzSVRLRzJCRXFWUkE4ZHR0RXR1NGdEcjRfaEo3NmVnWTB4bmtaNmVRMHRxeXR1Y1BnUmh6Z9IBlwFBVV95cUxPb1JIQ1l1Q3ZvenMyWjRwR3R6dDVJUWpsWFY2clVGYm5nWWFYQzE2QXI4ZWxNV1p3anFTektPWXhZUHd5eEdvbm9DRkdLaXQyMDROSDJtVk1jQ0Rjd1pqMHdqZ1hUQjc3eklHUWRoc2VpTFBaZ1E2X0VrN1JmdjltY210Y3I5aEQtTWQ4OTEwUUdHbFlYNVVV?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObTFpYmxuRjRON05HQlhTSXQxREZ2T0N0ZTUxVlhIdXBsb0xtMGhsNENmOGVsUUhwLXhKazkwb0RobjZOaWx0RHVtck13Z0NHZ3dzNzBreERkMmRLRXYzSVRLRzJCRXFWUkE4ZHR0RXR1NGdEcjRfaEo3NmVnWTB4bmtaNmVRMHRxeXR1Y1BnUmh6Z9IBlwFBVV95cUxPb1JIQ1l1Q3ZvenMyWjRwR3R6dDVJUWpsWFY2clVGYm5nWWFYQzE2QXI4ZWxNV1p3anFTektPWXhZUHd5eEdvbm9DRkdLaXQyMDROSDJtVk1jQ0Rjd1pqMHdqZ1hUQjc3eklHUWRoc2VpTFBaZ1E2X0VrN1JmdjltY210Y3I5aEQtTWQ4OTEwUUdHbFlYNVVV?oc=5",
+      "source": "The Hill",
+      "category": "Environment",
+      "publishedAt": "2026-12-11T14:07:00Z"
+    },
+    {
+      "id": "3c99eea967593ddc161f",
+      "title": "EU makes some progress towards 2030 environment goals, but overall outlook remains challenging - European Environment Agency (EEA)",
+      "description": "EU makes some progress towards 2030 environment goals, but overall outlook remains challenging European Environment Agency (EEA)",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUTV2XzVUa2ZaZl81QjBnTE54cHh6ZlNDYkZ5N19rTElYZ2JVNmZZNkxJMXEwSEZabzFJVTZpMmhUUmszTExKTDN6SEpvdzBqNG9YYTIzYVktdmN0TTVxVlVtdEhRMzd5OHN4UjB0aFRyVG45WnBCbDktN2R0VEZnOWVMT1p5T3lpWWpPSWZ0YlBySDVrcnN3MWhYd1E5ckFYN3VXZFNfSGxNSjlhenItZjVZS3MwT2NDN2hjTnFuazdvb1RQY0xwZTIxTDNESzVUa0E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUTV2XzVUa2ZaZl81QjBnTE54cHh6ZlNDYkZ5N19rTElYZ2JVNmZZNkxJMXEwSEZabzFJVTZpMmhUUmszTExKTDN6SEpvdzBqNG9YYTIzYVktdmN0TTVxVlVtdEhRMzd5OHN4UjB0aFRyVG45WnBCbDktN2R0VEZnOWVMT1p5T3lpWWpPSWZ0YlBySDVrcnN3MWhYd1E5ckFYN3VXZFNfSGxNSjlhenItZjVZS3MwT2NDN2hjTnFuazdvb1RQY0xwZTIxTDNESzVUa0E?oc=5",
+      "source": "European Environment Agency (EEA)",
+      "category": "Environment",
+      "publishedAt": "2026-12-11T11:00:00Z"
+    },
+    {
+      "id": "9c33a921efd2a14c3a35",
+      "title": "International Mountain Day: 6 fascinating historical facts about the world’s peaks - The Indian Express",
+      "description": "International Mountain Day: 6 fascinating historical facts about the world’s peaks The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVEhGTDdtWDNiTFpaa0QwRmloTG8xVHdYOEN1YnpKdG1oODJkeEFGck8yemZ4UHlUMDhrY3lOXzU4VjhyU1ZfU0FqWFFISEdiWUQzTmpHMmFEYVZVOWtGRFQ0WnhvVE9udVB2Wmk3bnFMcjBLZ2xhTWNlRUtBUmVqbG9uVUt6dHpLaEpCME4wOWZTSVNFYUJIOEktdWx2Y2xSSUFQMTFTOWLSAa8BQVVfeXFMTmlBRGZtXzFseUpFdzFwdlhqVW9Mbm1UUjRjYVRXSEd5cUhORVRMclNHXzZ2S2tkWjBBLVBja1p3Mk5PVVJoM2ZJTUJxYlUtb1BZU3BTMmJnSU9TeXJWaWxOUDhFVEtMbW9kRGJ5VEZtcFB4S19ERnhsendIMzI3VFFaa2Y2SXZyQ01KRUphV3Z3a1lJQklPX2s4MGVidFVTcUxTbGg1eV91Y1RFd0tGNA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVEhGTDdtWDNiTFpaa0QwRmloTG8xVHdYOEN1YnpKdG1oODJkeEFGck8yemZ4UHlUMDhrY3lOXzU4VjhyU1ZfU0FqWFFISEdiWUQzTmpHMmFEYVZVOWtGRFQ0WnhvVE9udVB2Wmk3bnFMcjBLZ2xhTWNlRUtBUmVqbG9uVUt6dHpLaEpCME4wOWZTSVNFYUJIOEktdWx2Y2xSSUFQMTFTOWLSAa8BQVVfeXFMTmlBRGZtXzFseUpFdzFwdlhqVW9Mbm1UUjRjYVRXSEd5cUhORVRMclNHXzZ2S2tkWjBBLVBja1p3Mk5PVVJoM2ZJTUJxYlUtb1BZU3BTMmJnSU9TeXJWaWxOUDhFVEtMbW9kRGJ5VEZtcFB4S19ERnhsendIMzI3VFFaa2Y2SXZyQ01KRUphV3Z3a1lJQklPX2s4MGVidFVTcUxTbGg1eV91Y1RFd0tGNA?oc=5",
+      "source": "The Indian Express",
+      "category": "World",
+      "publishedAt": "2026-12-11T10:30:16Z"
+    },
+    {
+      "id": "537aeae1c6d724010e8e",
+      "title": "World leaders congratulate Israel’s new prime minister as challenges loom on his first day in office | International - WBOC TV",
+      "description": "World leaders congratulate Israel’s new prime minister as challenges loom on his first day in office | International WBOC TV",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPSkk4YnluamY0YVVnQ3FrNWpfR2QwVjdGMlB2eGJjRERfbUlBSDV0NUxjN0hNdWcwOURrTHBFQjUtdVAwaG5WRUhZdnZKZ0ptZlAzYjlXLWMzZjlpdDI2OUd0WlJyUUJLdHE5UTJJTFNiWlpSZGcxcmwwLXVjQVZPZjhpVWZpVi1SclI1dXpJeFJiQmVZLUpIeGl1Q2NCXzc2NVN3M0stVEJib1Y3X3dFdDhlU3dld25vZnlZM1dCOWQ4c3MyUWJpWk9rRW5WaHJBUnp5dnNlRmJmRzJheUhxTHVfQmFtQjU3ZW9FWlBpMGdDYkc4aE5fZ3VGeVY4NlFXQXdwbzl5cUMwbzQ2?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPSkk4YnluamY0YVVnQ3FrNWpfR2QwVjdGMlB2eGJjRERfbUlBSDV0NUxjN0hNdWcwOURrTHBFQjUtdVAwaG5WRUhZdnZKZ0ptZlAzYjlXLWMzZjlpdDI2OUd0WlJyUUJLdHE5UTJJTFNiWlpSZGcxcmwwLXVjQVZPZjhpVWZpVi1SclI1dXpJeFJiQmVZLUpIeGl1Q2NCXzc2NVN3M0stVEJib1Y3X3dFdDhlU3dld25vZnlZM1dCOWQ4c3MyUWJpWk9rRW5WaHJBUnp5dnNlRmJmRzJheUhxTHVfQmFtQjU3ZW9FWlBpMGdDYkc4aE5fZ3VGeVY4NlFXQXdwbzl5cUMwbzQ2?oc=5",
+      "source": "WBOC TV",
+      "category": "World",
+      "publishedAt": "2026-12-11T10:13:18Z"
+    },
+    {
+      "id": "fc655fe56cd513bfad14",
+      "title": "From Trump to Modi: How world leaders reacted to Gadi Eisenkot becoming new Israeli PM - The Hindu",
+      "description": "From Trump to Modi: How world leaders reacted to Gadi Eisenkot becoming new Israeli PM The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1owVUtON1dKeEM5S2c4R0VLUXIwSDBteGhlWWhxVElHWGplRWFTSFNmM29PZkdXTlRVd3pQRTVtM1hGZkd4eGc3QnBhRnFacmxYUE8tbXhOb0lHc2Y5ZUtpZ19UVHJNd1NwcGNWSHVHeU1OY0lXb0xyUzVIS3R6M0VVTkxaTHJoTFpvWWNYbUJ6WFNEQmxnQkhvUG9DUnFWdXhpdWpkem0zanBYVE9TNTBhSFQ1eXZUSkxsRlEzSXNmNEM0cXVLSDB5MDDSAdMBQVVfeXFMTUhBbHhXd2VncFgxUFVQNlBZQlNzcEp3bUsxRG56dGN0M2pUV1V5Z08tWm9hLW9GVWZ0Ympackt1bU9GaVpOVWlrQVpQZ2FHYlJNTk1GcGplOVNocHJmVkxuR0dhdnFqQ3RFb2lvQlhDV0s4QU1HY3lMdzdTQXJNM2pvTnpUNTJXNVU5dUpUQS1mYlVLS2pYZnJIaTFrQlRFVWJ1VlZIVV9WSnlZaldnc1VEZGd0LV81NmZkTmxXbDE5UER6MXpDN3NYTjJSVHZ3eC1vTQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1owVUtON1dKeEM5S2c4R0VLUXIwSDBteGhlWWhxVElHWGplRWFTSFNmM29PZkdXTlRVd3pQRTVtM1hGZkd4eGc3QnBhRnFacmxYUE8tbXhOb0lHc2Y5ZUtpZ19UVHJNd1NwcGNWSHVHeU1OY0lXb0xyUzVIS3R6M0VVTkxaTHJoTFpvWWNYbUJ6WFNEQmxnQkhvUG9DUnFWdXhpdWpkem0zanBYVE9TNTBhSFQ1eXZUSkxsRlEzSXNmNEM0cXVLSDB5MDDSAdMBQVVfeXFMTUhBbHhXd2VncFgxUFVQNlBZQlNzcEp3bUsxRG56dGN0M2pUV1V5Z08tWm9hLW9GVWZ0Ympackt1bU9GaVpOVWlrQVpQZ2FHYlJNTk1GcGplOVNocHJmVkxuR0dhdnFqQ3RFb2lvQlhDV0s4QU1HY3lMdzdTQXJNM2pvTnpUNTJXNVU5dUpUQS1mYlVLS2pYZnJIaTFrQlRFVWJ1VlZIVV9WSnlZaldnc1VEZGd0LV81NmZkTmxXbDE5UER6MXpDN3NYTjJSVHZ3eC1vTQ?oc=5",
+      "source": "The Hindu",
+      "category": "World",
+      "publishedAt": "2026-12-11T07:32:26Z"
+    },
+    {
+      "id": "6978a5fbc8a04da7a1af",
+      "title": "International Mountain Day: Celebrating life in the world’s highest places - Mongabay",
+      "description": "International Mountain Day: Celebrating life in the world’s highest places Mongabay",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWTFGRlJiMWQ2ZnduZ0JRUVllU3R5X1AyejFXV2Y1b2V4Y0VUd1g4YW9qcDV2dW1SWkJ5ZGJydER2YXlncUwzQ2tVUWFkVXJmcm5HUjBHZHlCc2RYSWswRFc4ZFpFNHRWeEhFbDh5bjJCRnNSQ2QxdGtPZXdzVzF3VDNhS25yYmk0RzBJdUhTMTdoYTdxQTRMaXpYdkRpX1JnenJVQ0phdTB2cjdldGpudE1RY0xjVE5PTlg3OXhB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWTFGRlJiMWQ2ZnduZ0JRUVllU3R5X1AyejFXV2Y1b2V4Y0VUd1g4YW9qcDV2dW1SWkJ5ZGJydER2YXlncUwzQ2tVUWFkVXJmcm5HUjBHZHlCc2RYSWswRFc4ZFpFNHRWeEhFbDh5bjJCRnNSQ2QxdGtPZXdzVzF3VDNhS25yYmk0RzBJdUhTMTdoYTdxQTRMaXpYdkRpX1JnenJVQ0phdTB2cjdldGpudE1RY0xjVE5PTlg3OXhB?oc=5",
+      "source": "Mongabay",
+      "category": "World",
+      "publishedAt": "2026-12-11T05:50:11Z"
+    },
+    {
+      "id": "776f9e3ef6ea2bbf2325",
+      "title": "At UNSC, India condemns Pakistan \"weaponising\" Afghanistan's access to world in breach of international standards - The Hindu",
+      "description": "At UNSC, India condemns Pakistan \"weaponising\" Afghanistan's access to world in breach of international standards The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZTE1amRNam91U0dLQlhEQXM0aGVkb3VYeXZsTm8xRkNLM2hIdDFqZUQtOExxWFdhRzdiUjlxN0JiZkZnWjlQSWFiR3hKSkJrR3E3akRBZ3JOTDdaWE5KNHhkeXZaMHBaZ3JTcmpwTGFYN0JENDhlS3BicHg2dVZ3NW9UTm5lMUpjNlNZekUyNnVrY24xYXdpcE5qU2wzUDYtRFhTZVRLTk9Ic1R4ckxxWjlnXzBZekI2d2poSkVnMHAxU1pyakZWbS1xRm0zb3RXdkRRSXZqaXRldUVaT2NOQk1RQ24tTjFyS2I3WVV3SHZQQXNsb0c4Q0FVUGjSAYMCQVVfeXFMT3BySmsyZ2lTaVRVT0RSQ0tUdGRhaTBMX3JvUzJVenJFdXZ0dzUySXdURUNLUkc5YWxoVXZzckVoZ3JmN3dON2lpX3JVWFNkOTM4cXhWQU1GR0RNd2xRa0tnUk9UdGQ5T0M3a3NIS3luTnJIUElDa2FaSDdUYVktempwdkUxM1FVZFIxVlc1NzV3Z3dQZTVqakdSY3FXQXBlMVhwdTBjRzZKbVJ4Y0ZSYXhsNzhXaE1OaldKWElxdVFIeWV3TVNyU3lNc1N0bTBzNFA1X3BKdThmM2M1THduSHVpS0ZCX1diek1wUHRUQTNjUWh3LURISW0xbURrRDUwQjhVNA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZTE1amRNam91U0dLQlhEQXM0aGVkb3VYeXZsTm8xRkNLM2hIdDFqZUQtOExxWFdhRzdiUjlxN0JiZkZnWjlQSWFiR3hKSkJrR3E3akRBZ3JOTDdaWE5KNHhkeXZaMHBaZ3JTcmpwTGFYN0JENDhlS3BicHg2dVZ3NW9UTm5lMUpjNlNZekUyNnVrY24xYXdpcE5qU2wzUDYtRFhTZVRLTk9Ic1R4ckxxWjlnXzBZekI2d2poSkVnMHAxU1pyakZWbS1xRm0zb3RXdkRRSXZqaXRldUVaT2NOQk1RQ24tTjFyS2I3WVV3SHZQQXNsb0c4Q0FVUGjSAYMCQVVfeXFMT3BySmsyZ2lTaVRVT0RSQ0tUdGRhaTBMX3JvUzJVenJFdXZ0dzUySXdURUNLUkc5YWxoVXZzckVoZ3JmN3dON2lpX3JVWFNkOTM4cXhWQU1GR0RNd2xRa0tnUk9UdGQ5T0M3a3NIS3luTnJIUElDa2FaSDdUYVktempwdkUxM1FVZFIxVlc1NzV3Z3dQZTVqakdSY3FXQXBlMVhwdTBjRzZKbVJ4Y0ZSYXhsNzhXaE1OaldKWElxdVFIeWV3TVNyU3lNc1N0bTBzNFA1X3BKdThmM2M1THduSHVpS0ZCX1diek1wUHRUQTNjUWh3LURISW0xbURrRDUwQjhVNA?oc=5",
+      "source": "The Hindu",
+      "category": "World",
+      "publishedAt": "2026-12-11T05:45:26Z"
+    },
     {
       "id": "5b6cd186a1e4e7cb04d8",
       "title": "Incheon Airport sets new annual international passenger record, eyes world's No. 2 spot - Korea JoongAng Daily",
@@ -357,6 +483,16 @@
       "publishedAt": "2026-12-10T21:12:32Z"
     },
     {
+      "id": "f6c694262c6d55111cfb",
+      "title": "FIDE World U7-17 Rapid and Blitz Championships underway in Egypt – International Chess Federation - FIDE",
+      "description": "FIDE World U7-17 Rapid and Blitz Championships underway in Egypt – International Chess Federation FIDE",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMXVqNDZ2RkhxUkdqeC1UQVplajJ2R1c4M3o2TjJLTzRzWlNDaGI0NjNwWVpNLXpReGMtVU9TUG1Rc2ZjZmowd2FYOGhDVkxRZFluZWZJVE5kYjhyNG1LNWV5OFZVUWFicEh1djl1ZXRjeHZhQVdHeHF5WWVQb2tmTDNCbHAyeXotT2RrRFo5UQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMXVqNDZ2RkhxUkdqeC1UQVplajJ2R1c4M3o2TjJLTzRzWlNDaGI0NjNwWVpNLXpReGMtVU9TUG1Rc2ZjZmowd2FYOGhDVkxRZFluZWZJVE5kYjhyNG1LNWV5OFZVUWFicEh1djl1ZXRjeHZhQVdHeHF5WWVQb2tmTDNCbHAyeXotT2RrRFo5UQ?oc=5",
+      "source": "FIDE",
+      "category": "World",
+      "publishedAt": "2026-12-10T19:22:11Z"
+    },
+    {
       "id": "18356bcafe58afade97c",
       "title": "2027 SMX Video Pass Now Available to International Customers Around the World - Monster Energy AMA Supercross",
       "description": "2027 SMX Video Pass Now Available to International Customers Around the World Monster Energy AMA Supercross",
@@ -423,6 +559,16 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSFBJTGxtbUZoMk5hRGxmRVFoNnJOQzJUMXY3TzdmYThTaG1NRmtzT2VkbDJPOHNXbXN5d2tNaXE0eXBMOHl3SW1sc1VfdFRraV84T3QtYTlkZ21DcEZsZkczOVR4blRlTjU1YU1fY2Z5WXNTdDQxWHRYMGJwZnUxeHNfamh6Q1BFY2tKUVcwTnVtRTdLNm05R25tSjZ2Tmc3bVZYVHE2MzFPdGVDUkRsdWVkRHR6TVdrWmhN?oc=5",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSFBJTGxtbUZoMk5hRGxmRVFoNnJOQzJUMXY3TzdmYThTaG1NRmtzT2VkbDJPOHNXbXN5d2tNaXE0eXBMOHl3SW1sc1VfdFRraV84T3QtYTlkZ21DcEZsZkczOVR4blRlTjU1YU1fY2Z5WXNTdDQxWHRYMGJwZnUxeHNfamh6Q1BFY2tKUVcwTnVtRTdLNm05R25tSjZ2Tmc3bVZYVHE2MzFPdGVDUkRsdWVkRHR6TVdrWmhN?oc=5",
       "source": "Audacy",
+      "category": "World",
+      "publishedAt": "2026-12-10T14:25:00Z"
+    },
+    {
+      "id": "cb9f1ff71e4078251254",
+      "title": "Nobel Peace Prize Winner Pillay Condemns US and Russian Attacks on the International Criminal Court - U.S. News & World Report",
+      "description": "Nobel Peace Prize Winner Pillay Condemns US and Russian Attacks on the International Criminal Court U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOXZoWWhNSy1mTWxKd0lOaVZTX09RSW1yOVhaTXNYRWhJMmk4SmJPN00zcmc1Y29odzFwVE9OLU5ZRU53dnFNTGlBWGxrQWpQOHRzWHo2UVNLaEtqem5HOVk4bjVLOWJ5T3d3Y3R6RzBWamtUNjFucE5HTWJUR0NHclFfQWp0aF9SajBHY1ZMR3ZidER1ZGlPNmptWTBKQzdDSUUzMW9fMjU0RlJual9ZR1F2NUlEVzM4OHBXVVdjSkhGUnVaYXBjYXIzQjk0NDNPQXc1V0tBZWVlVEVPaEFsZEF3dU05b2Vr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOXZoWWhNSy1mTWxKd0lOaVZTX09RSW1yOVhaTXNYRWhJMmk4SmJPN00zcmc1Y29odzFwVE9OLU5ZRU53dnFNTGlBWGxrQWpQOHRzWHo2UVNLaEtqem5HOVk4bjVLOWJ5T3d3Y3R6RzBWamtUNjFucE5HTWJUR0NHclFfQWp0aF9SajBHY1ZMR3ZidER1ZGlPNmptWTBKQzdDSUUzMW9fMjU0RlJual9ZR1F2NUlEVzM4OHBXVVdjSkhGUnVaYXBjYXIzQjk0NDNPQXc1V0tBZWVlVEVPaEFsZEF3dU05b2Vr?oc=5",
+      "source": "U.S. News & World Report",
       "category": "World",
       "publishedAt": "2026-12-10T14:25:00Z"
     },
@@ -565,6 +711,16 @@
       "source": "Amnesty International",
       "category": "World",
       "publishedAt": "2026-12-10T01:01:00Z"
+    },
+    {
+      "id": "864a27a8490efa150560",
+      "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows - The Guardian",
+      "description": "Global carbon emissions from fossil fuel companies hit record high last year, data shows The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaDVJT0Vna3JsU0RWYV8xLWZGbUVDMjNTZURkUjhQOTJFanBFRVFhTWlhcmQ3SDRKMTYyVVY1YU9ObXotb0RUVGNKSnVkcFNibVg0V0dhTlIzVkk4dWxUa1l0M2FHdUw3QU5mMmNvZWY5Rjc4ZG9VR1gyd0NuaDlsZUhDMWVqYW1VbTRjOXRfRW5xelFQenJJWEJ5aWdTQW8?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaDVJT0Vna3JsU0RWYV8xLWZGbUVDMjNTZURkUjhQOTJFanBFRVFhTWlhcmQ3SDRKMTYyVVY1YU9ObXotb0RUVGNKSnVkcFNibVg0V0dhTlIzVkk4dWxUa1l0M2FHdUw3QU5mMmNvZWY5Rjc4ZG9VR1gyd0NuaDlsZUhDMWVqYW1VbTRjOXRfRW5xelFQenJJWEJ5aWdTQW8?oc=5",
+      "source": "The Guardian",
+      "category": "Environment",
+      "publishedAt": "2026-12-09T22:15:00Z"
     },
     {
       "id": "c7e43572cf9b5395ff72",
@@ -1765,258 +1921,8 @@
       "source": "The Times of India",
       "category": "World",
       "publishedAt": "2026-12-04T23:20:00Z"
-    },
-    {
-      "id": "d9b9b72bef9ff9245cb2",
-      "title": "International force could enter Gaza in a month, Board of Peace head tells the AP - The Herald Journal",
-      "description": "International force could enter Gaza in a month, Board of Peace head tells the AP The Herald Journal",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUzkwX2hEbFJUaUJiWGhxaHNMX1lFbVdOcndfNmZiaTlmbGFzNzk3UlhlYm1QWWg5MUEzUkdFWUI1ckRqMDRKZG1nMVg5aVVGYTd6WXlXNmxSYUJqd0w4OU1HOUlNLXlEbFNQUHpJTGVZOG5vZ1gxcm9zbFRmVG9DbzNSV0dNQlRoTm8tSUNPT3F6U2t4QVhVeGwtd2t4dVQ1ZTdTT2ZCNkJhYklsemtneVZiUHBQeTFPQlRLd01henVLM2NnZTBuQUt0bEJxaDlHLV82bFluOHlra3F2WlBxWmpjc3NScnNpNjR1SkprN3g?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUzkwX2hEbFJUaUJiWGhxaHNMX1lFbVdOcndfNmZiaTlmbGFzNzk3UlhlYm1QWWg5MUEzUkdFWUI1ckRqMDRKZG1nMVg5aVVGYTd6WXlXNmxSYUJqd0w4OU1HOUlNLXlEbFNQUHpJTGVZOG5vZ1gxcm9zbFRmVG9DbzNSV0dNQlRoTm8tSUNPT3F6U2t4QVhVeGwtd2t4dVQ1ZTdTT2ZCNkJhYklsemtneVZiUHBQeTFPQlRLd01henVLM2NnZTBuQUt0bEJxaDlHLV82bFluOHlra3F2WlBxWmpjc3NScnNpNjR1SkprN3g?oc=5",
-      "source": "The Herald Journal",
-      "category": "World",
-      "publishedAt": "2026-12-04T20:49:32Z"
-    },
-    {
-      "id": "36c34d2ab132a6a62f68",
-      "title": "Tim Gray talks about Pearl Harbor artifacts in International Museum of World War II - The Providence Journal",
-      "description": "Tim Gray talks about Pearl Harbor artifacts in International Museum of World War II The Providence Journal",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdjFlVEpnOGs5QldPSDhfdGNibDJxcXY2NVpubjdkRDBRUkVYcVBpNEdKMlpSdHk2T0tsX1pKMDBqM0pvcEh2Qjg5Szk1R2lCMkxrM1BzSmNHb2Ixd1ItWTVMRV9yZ1d5MmFWREk1Y1ZENkVIVnlKVmQ5cnhVcXNMMHJSV2d4Tlk3RDZwM2NMUldSSXptVHh1VVZwcEI3VkF1NmFzWWJncW4zZEFnajBNV1dPT0xfdFBGbkFGUFZ6TmE4b0lkQnF3Z2FEbUJ3NVU5aVJaajBSSDNhZXQ5eDVEaDFSRTdOOW1tYVMtQmlLQ0M?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdjFlVEpnOGs5QldPSDhfdGNibDJxcXY2NVpubjdkRDBRUkVYcVBpNEdKMlpSdHk2T0tsX1pKMDBqM0pvcEh2Qjg5Szk1R2lCMkxrM1BzSmNHb2Ixd1ItWTVMRV9yZ1d5MmFWREk1Y1ZENkVIVnlKVmQ5cnhVcXNMMHJSV2d4Tlk3RDZwM2NMUldSSXptVHh1VVZwcEI3VkF1NmFzWWJncW4zZEFnajBNV1dPT0xfdFBGbkFGUFZ6TmE4b0lkQnF3Z2FEbUJ3NVU5aVJaajBSSDNhZXQ5eDVEaDFSRTdOOW1tYVMtQmlLQ0M?oc=5",
-      "source": "The Providence Journal",
-      "category": "World",
-      "publishedAt": "2026-12-04T20:08:59Z"
-    },
-    {
-      "id": "df7427122fff41677ee8",
-      "title": "International force could enter Gaza in a month, Board of Peace head tells the AP - WSLS",
-      "description": "International force could enter Gaza in a month, Board of Peace head tells the AP WSLS",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzNJaFlKSVhmS0s1N09uQ3ItbFNLRExRYWxLTGZKaG1ZZVZJUTBjby1qSHJtQl9QeGJaQVhoUEFqM0xLcnl6d2VUVlFTOEljdWotM3dIenhKaWNBWVlpUFNSSDRGMHR6bU5odEgxQVZ2SDhIb3ptSWN4aVpmVzdfdHhJdVRLODZnOGFjNURod1cwZGZXc3JJRzNFdE9JMzNuNVd2RzBycmR6VXI0Wnd5dW05WTMxSFNlSlBaOHppeVpaQQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzNJaFlKSVhmS0s1N09uQ3ItbFNLRExRYWxLTGZKaG1ZZVZJUTBjby1qSHJtQl9QeGJaQVhoUEFqM0xLcnl6d2VUVlFTOEljdWotM3dIenhKaWNBWVlpUFNSSDRGMHR6bU5odEgxQVZ2SDhIb3ptSWN4aVpmVzdfdHhJdVRLODZnOGFjNURod1cwZGZXc3JJRzNFdE9JMzNuNVd2RzBycmR6VXI0Wnd5dW05WTMxSFNlSlBaOHppeVpaQQ?oc=5",
-      "source": "WSLS",
-      "category": "World",
-      "publishedAt": "2026-12-04T19:55:12Z"
-    },
-    {
-      "id": "1e19dfab6448160828ad",
-      "title": "International force could enter Gaza in a month, Board of Peace head tells the AP - KSAT",
-      "description": "International force could enter Gaza in a month, Board of Peace head tells the AP KSAT",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcXQwMnZ3YWEtM1lvM3lOZDhLMGlidmRrQVd2LWVra2FDa0RRdHFOaUVVYWVJcmgwbmRLWlBBTXByRkNTYmxOVFVlZG1UX0dmTHFpdEJaOENFRlJPYXBYNl9GU1lGM3Rrb1k2N0NEWERWc1NYdUZLLVprT2FBeGE0NFkyUENrbktGM0dKU01ZZS0wcUJmRGQ1TThmT3ktd0JNNFgxUlpkZWE0R25Ma0ZHeTFfYmQ2akZHQ3l3cHZia1VXQQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcXQwMnZ3YWEtM1lvM3lOZDhLMGlidmRrQVd2LWVra2FDa0RRdHFOaUVVYWVJcmgwbmRLWlBBTXByRkNTYmxOVFVlZG1UX0dmTHFpdEJaOENFRlJPYXBYNl9GU1lGM3Rrb1k2N0NEWERWc1NYdUZLLVprT2FBeGE0NFkyUENrbktGM0dKU01ZZS0wcUJmRGQ1TThmT3ktd0JNNFgxUlpkZWE0R25Ma0ZHeTFfYmQ2akZHQ3l3cHZia1VXQQ?oc=5",
-      "source": "KSAT",
-      "category": "World",
-      "publishedAt": "2026-12-04T19:55:12Z"
-    },
-    {
-      "id": "fd85a850c047c85c2d9c",
-      "title": "International Force Could Enter Gaza in a Month, Board of Peace Head Tells the AP - U.S. News & World Report",
-      "description": "International Force Could Enter Gaza in a Month, Board of Peace Head Tells the AP U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRDZkTG1ncXhfbjJYc0czcnlLVXlWLTNyczU5TFlKcm1obnlQbkp4d1RQYlRiMkVnNERBQXBLYmd4Um9oMEFabDFxaUdfdU05bFR6VldUSkhXMTZSQlZYMFc3MlhFUFRyNGV2bC1sTUlmdFZ0RVc0OXNwWGlmd25ZbzBNa0lwTXJNa0ZiU2ZwUGRvSFVJODJ4TW93RGZOcFk5XzBqcW41cTM5UFBMQVA5eU5HMlpka1NreXlqcVVjdVN0TlY4YTBaNG90LUQ2ejA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRDZkTG1ncXhfbjJYc0czcnlLVXlWLTNyczU5TFlKcm1obnlQbkp4d1RQYlRiMkVnNERBQXBLYmd4Um9oMEFabDFxaUdfdU05bFR6VldUSkhXMTZSQlZYMFc3MlhFUFRyNGV2bC1sTUlmdFZ0RVc0OXNwWGlmd25ZbzBNa0lwTXJNa0ZiU2ZwUGRvSFVJODJ4TW93RGZOcFk5XzBqcW41cTM5UFBMQVA5eU5HMlpka1NreXlqcVVjdVN0TlY4YTBaNG90LUQ2ejA?oc=5",
-      "source": "U.S. News & World Report",
-      "category": "World",
-      "publishedAt": "2026-12-04T19:55:00Z"
-    },
-    {
-      "id": "2ca8c02a63308ec6d6c1",
-      "title": "Oaksmith® Introduces Oaksmith Red, an International Blend Crafted by the World's No.1 Producer of Japanese Whisky - Suntory Global Spirits",
-      "description": "Oaksmith® Introduces Oaksmith Red, an International Blend Crafted by the World's No.1 Producer of Japanese Whisky Suntory Global Spirits",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaExvWHpFMGdYQ3l3bEdVNnpBckEydmQtTWdrbnVKZE04dE9QSnk0eXdrbVJBSzQwcHc3aXlFUGZCaTRVZXdJZHdQMi1GTEM2Q0NCUFhYd0xRYWV1bjJpSzlIU0c2ZXBDNEFTR1YzOUFZT3BEZldja1FSWjRFZTljNlRPUWRBaE5DRGY1akljbVdqQlBKcUpQN1h1YWd5dkdtWVJ5RDM1bXFKeFd4bTJQZ0k4My1XbF9CLXdycnJXSnhIU0tkcHlic1lNbm14TnN0ZHJMRA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaExvWHpFMGdYQ3l3bEdVNnpBckEydmQtTWdrbnVKZE04dE9QSnk0eXdrbVJBSzQwcHc3aXlFUGZCaTRVZXdJZHdQMi1GTEM2Q0NCUFhYd0xRYWV1bjJpSzlIU0c2ZXBDNEFTR1YzOUFZT3BEZldja1FSWjRFZTljNlRPUWRBaE5DRGY1akljbVdqQlBKcUpQN1h1YWd5dkdtWVJ5RDM1bXFKeFd4bTJQZ0k4My1XbF9CLXdycnJXSnhIU0tkcHlic1lNbm14TnN0ZHJMRA?oc=5",
-      "source": "Suntory Global Spirits",
-      "category": "World",
-      "publishedAt": "2026-12-04T17:49:12Z"
-    },
-    {
-      "id": "10dcecc011e631621f34",
-      "title": "Madagascar court issues international warrant for ex-president - Reuters",
-      "description": "Madagascar court issues international warrant for ex-president Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeXdsdVV2OUwwZmpwcXdlTTFrSElTZnJJVC1QMHlLcHRvcXl5Tmd6N1FhaDRfcy1JMlpkSWNnc2dHcXVmNFBlNUxkSENEMWNfWUVTcnoxV0pjUW9SZDdxdTdSLW1qd1p6R015b2xHQ05sRW9acFpxc2h4WTQtaW5uQWI2cEhhY2Z5N0xVSkF4N0JacjNrMlAyc3RuX3phbU5KTllIcmYzdkR2S2s?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeXdsdVV2OUwwZmpwcXdlTTFrSElTZnJJVC1QMHlLcHRvcXl5Tmd6N1FhaDRfcy1JMlpkSWNnc2dHcXVmNFBlNUxkSENEMWNfWUVTcnoxV0pjUW9SZDdxdTdSLW1qd1p6R015b2xHQ05sRW9acFpxc2h4WTQtaW5uQWI2cEhhY2Z5N0xVSkF4N0JacjNrMlAyc3RuX3phbU5KTllIcmYzdkR2S2s?oc=5",
-      "source": "Reuters",
-      "category": "World",
-      "publishedAt": "2026-12-04T17:45:43Z"
-    },
-    {
-      "id": "b1a94e48013c2a49ef80",
-      "title": "Madagascar Court Issues International Warrant for Ex-President - U.S. News & World Report",
-      "description": "Madagascar Court Issues International Warrant for Ex-President U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWZzLTEtYnk2OTNrelBjYWJOUXNxUEhQVXpObFJaMUtZZFhfNjBTYkl2SG4xWC1jRE5tMkZZR1F4ekxkNnlrRE5IeVcyV05QUXFCa3Vkd2FkdDFfU0NJQ3FnZmMyRnpMSk5KQmxCUTZZVXd6RE0ydjdwOW54SVZCVkN1NndUTldhY1YzckQzNTJWeWlFV2hyeTFkRXQ0aEJETW1pWUZwM3FIdG90RWZVVjdLVUlaT1E?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWZzLTEtYnk2OTNrelBjYWJOUXNxUEhQVXpObFJaMUtZZFhfNjBTYkl2SG4xWC1jRE5tMkZZR1F4ekxkNnlrRE5IeVcyV05QUXFCa3Vkd2FkdDFfU0NJQ3FnZmMyRnpMSk5KQmxCUTZZVXd6RE0ydjdwOW54SVZCVkN1NndUTldhY1YzckQzNTJWeWlFV2hyeTFkRXQ0aEJETW1pWUZwM3FIdG90RWZVVjdLVUlaT1E?oc=5",
-      "source": "U.S. News & World Report",
-      "category": "World",
-      "publishedAt": "2026-12-04T17:44:00Z"
-    },
-    {
-      "id": "66710c715e28757bbb5a",
-      "title": "Korea signs first international export of NTD technology - World Nuclear News",
-      "description": "Korea signs first international export of NTD technology World Nuclear News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM01ScS12Vm9fbkhVbVFqS2luY1FZQ0JqbDhSRUJuSTh5ZElvdzRvT0ZfWGh0X2lfcThSNWNBcnpuUUVybUNhT1Y0LXJ5YWp4MmVWM0pzRUdxMDZ6V0NGcFd2TmVaRllBUEkzdlZXRk52SGpYZ25iOGNGblRva0dOS25XNUEybm1EdGprdkphT0JJNDUzcjZmbS1MUVphdWpZTHc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM01ScS12Vm9fbkhVbVFqS2luY1FZQ0JqbDhSRUJuSTh5ZElvdzRvT0ZfWGh0X2lfcThSNWNBcnpuUUVybUNhT1Y0LXJ5YWp4MmVWM0pzRUdxMDZ6V0NGcFd2TmVaRllBUEkzdlZXRk52SGpYZ25iOGNGblRva0dOS25XNUEybm1EdGprdkphT0JJNDUzcjZmbS1MUVphdWpZTHc?oc=5",
-      "source": "World Nuclear News",
-      "category": "World",
-      "publishedAt": "2026-12-04T17:29:14Z"
-    },
-    {
-      "id": "a84844d77e2b42a87440",
-      "title": "Countries again delay decision on global fee for shipping emissions - BNN Bloomberg",
-      "description": "Countries again delay decision on global fee for shipping emissions BNN Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQM29penJCeDVqa2ZFa1RVTFA2anFLX3FyQmhQRTByZVRnZU12QVF2WTlBdU1CU2NINmJjYlR6YlIwWGdQbGZkVG4wdzZweU9tczc5LUI5TlhzSGtaaFFBeGNUeFJLM1VyZlhMblJfejhJQmYxNHdDdVZrdG41RTRkak1rNlQ5NEwxcXpwN011QjlBSUxJNy03T0VmMlBMdVBuVXhFdUdJTzRYRUZYTm1MckJBVGV2Rzk0NHVDaV9LRG9tWmxqVjZoSk1R?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQM29penJCeDVqa2ZFa1RVTFA2anFLX3FyQmhQRTByZVRnZU12QVF2WTlBdU1CU2NINmJjYlR6YlIwWGdQbGZkVG4wdzZweU9tczc5LUI5TlhzSGtaaFFBeGNUeFJLM1VyZlhMblJfejhJQmYxNHdDdVZrdG41RTRkak1rNlQ5NEwxcXpwN011QjlBSUxJNy03T0VmMlBMdVBuVXhFdUdJTzRYRUZYTm1MckJBVGV2Rzk0NHVDaV9LRG9tWmxqVjZoSk1R?oc=5",
-      "source": "BNN Bloomberg",
-      "category": "World",
-      "publishedAt": "2026-12-04T16:38:49Z"
-    },
-    {
-      "id": "3e6436eedbd613681257",
-      "title": "Global: Kosovo’s ratification of the Ljubljana-The Hague Convention important step towards better prosecuting crimes under international law - Amnesty International",
-      "description": "Global: Kosovo’s ratification of the Ljubljana-The Hague Convention important step towards better prosecuting crimes under international law Amnesty International",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNGRKcndseDR2X1JYazlTM2VoN2ZKMng2cVVZNTZSR0VSNEFubGVvbDk3ODBCQXI4RjY1UWM0aTByVW50YVI1NENXTkpyOGJKampCcEtaY3E2bGRQcmI3RDhzbTBFd3U4S19ERkxfcnJEd0ZBZmhhY0tNVGpTU3RCdUxIWjVJRjFzRFBHUTFRbTFCZktNOTNuLXQtNzh0b1FFdEdQZmVLOFI5dTVmaGJ0SU9VbmhRZjhibFJYNFhKaWloX2I3NWdLMjZFODgwNFlaeTIwSXlzSFhNcTlCYktFSEpYeldVbm1pdk82VWpSR0E5cDc1Y3V0Ynhvdzk5MnY0RUxlS3BPazhVVTlCOGt4YkFsa0c?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNGRKcndseDR2X1JYazlTM2VoN2ZKMng2cVVZNTZSR0VSNEFubGVvbDk3ODBCQXI4RjY1UWM0aTByVW50YVI1NENXTkpyOGJKampCcEtaY3E2bGRQcmI3RDhzbTBFd3U4S19ERkxfcnJEd0ZBZmhhY0tNVGpTU3RCdUxIWjVJRjFzRFBHUTFRbTFCZktNOTNuLXQtNzh0b1FFdEdQZmVLOFI5dTVmaGJ0SU9VbmhRZjhibFJYNFhKaWloX2I3NWdLMjZFODgwNFlaeTIwSXlzSFhNcTlCYktFSEpYeldVbm1pdk82VWpSR0E5cDc1Y3V0Ynhvdzk5MnY0RUxlS3BPazhVVTlCOGt4YkFsa0c?oc=5",
-      "source": "Amnesty International",
-      "category": "World",
-      "publishedAt": "2026-12-04T15:22:11Z"
-    },
-    {
-      "id": "3d221a9ef532add50472",
-      "title": "Global landmarks light up to symbolize red lines in war as world leaders gather in Jordan - ICRC",
-      "description": "Global landmarks light up to symbolize red lines in war as world leaders gather in Jordan ICRC",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdUp2TXhLSUQwWHlXa2ZmeWNxVVJrWm50aWEzSVBqNi1JQmNMMU9iZmc2VUVaR3hYbnQzYV9fOUN1bVRpNjNjeDdCR0c2RHFkYmRqRFdMMy12ZXVBb0QzdnVUbmFqeGNnbFByYlBFZnJoU2FRa0d0R3hlaWNCdnN6alVTOU9rWEVDSzVaWUk2d3lMbFhvYi1jdnFxZWJueDRZT1NDWkJKNFdWdTY2Y0R6Nw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdUp2TXhLSUQwWHlXa2ZmeWNxVVJrWm50aWEzSVBqNi1JQmNMMU9iZmc2VUVaR3hYbnQzYV9fOUN1bVRpNjNjeDdCR0c2RHFkYmRqRFdMMy12ZXVBb0QzdnVUbmFqeGNnbFByYlBFZnJoU2FRa0d0R3hlaWNCdnN6alVTOU9rWEVDSzVaWUk2d3lMbFhvYi1jdnFxZWJueDRZT1NDWkJKNFdWdTY2Y0R6Nw?oc=5",
-      "source": "ICRC",
-      "category": "World",
-      "publishedAt": "2026-12-04T15:03:46Z"
-    },
-    {
-      "id": "ea78b50384396fa8f30e",
-      "title": "Real or fake? The environmental cost of your Christmas tree - WRAL",
-      "description": "Real or fake? The environmental cost of your Christmas tree WRAL",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY3FSNG5aNVVpQjFfQS1CdUk1Q3JCajdJQ3pxMTRoT2Ytekx5a2Fqck5JVnNnZGhYUHZLcjV4bUlvV2szaTBpYUtRbWhFbTlVZ2gyeWRUZDVlNWtRMFhMeWZNeTJ3ZnFHbEt5NzhNOGhxeHB1Qmd3RXktcnkyX1RLWXJuXzRwV2xFUjF1UDFYWFdIc1VoXzVZM1pCdEM?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY3FSNG5aNVVpQjFfQS1CdUk1Q3JCajdJQ3pxMTRoT2Ytekx5a2Fqck5JVnNnZGhYUHZLcjV4bUlvV2szaTBpYUtRbWhFbTlVZ2gyeWRUZDVlNWtRMFhMeWZNeTJ3ZnFHbEt5NzhNOGhxeHB1Qmd3RXktcnkyX1RLWXJuXzRwV2xFUjF1UDFYWFdIc1VoXzVZM1pCdEM?oc=5",
-      "source": "WRAL",
-      "category": "Environment",
-      "publishedAt": "2026-12-04T14:40:19Z"
-    },
-    {
-      "id": "94a4408bd152bcd9f722",
-      "title": "Nora Fatehi on her new international track ‘Our Little World: I feel more confident - MorungExpress",
-      "description": "Nora Fatehi on her new international track ‘Our Little World: I feel more confident MorungExpress",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ0pPamdpZHBZWnNGdElKaUtHN0piZThyR1prdDNRZmR0SWZNVXFuQURwRzEtTThCWFI3ZWRrOER6VkZ5LUctSVJMbWVUM3lxT2k0YmxpeWdmeE5Bc3d6ZklKSTVyUHFSU3ZNR3RXc0FTcnI3cGs5bHE5YlhGRGszM3h4TGNPZFJTY2hBSFVkRlRqTGVRMklhbWxGZlotanQtQ0sxanJSU0N1c3J6c0Jlbw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ0pPamdpZHBZWnNGdElKaUtHN0piZThyR1prdDNRZmR0SWZNVXFuQURwRzEtTThCWFI3ZWRrOER6VkZ5LUctSVJMbWVUM3lxT2k0YmxpeWdmeE5Bc3d6ZklKSTVyUHFSU3ZNR3RXc0FTcnI3cGs5bHE5YlhGRGszM3h4TGNPZFJTY2hBSFVkRlRqTGVRMklhbWxGZlotanQtQ0sxanJSU0N1c3J6c0Jlbw?oc=5",
-      "source": "MorungExpress",
-      "category": "World",
-      "publishedAt": "2026-12-04T13:26:55Z"
-    },
-    {
-      "id": "1e92640bd1cf47f48920",
-      "title": "Could India Build Cities Around Ideas? Nikhil Kamath in Conversation with Balaji Srinivasan - Indian Startup Times",
-      "description": "Could India Build Cities Around Ideas? Nikhil Kamath in Conversation with Balaji Srinivasan Indian Startup Times",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUF8xRXc1OEY3ejFwd3o3NF9xeHhfTTVZbUdOYU5wcXRvWG5rclJjaUtJcHpkZWVVTnZ2OXNUVkxsanMwWVVKb1VJckt5MmMwRzh6X0tlbWU3VGMydnVzUUdiYUtoMUlOV21KS3lDSXBOTF9CRFQ0ZUpCaVRMSjF0eVZYeFlOeUk3UHRIQWFIT2VOTV8tZFZQOTNRSkZsZUktTTMyNnVNRXc4S2tVWW54OUM4RW4zUDgzM01EN1QtSGVjUGpoTkZjLXQ0RQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUF8xRXc1OEY3ejFwd3o3NF9xeHhfTTVZbUdOYU5wcXRvWG5rclJjaUtJcHpkZWVVTnZ2OXNUVkxsanMwWVVKb1VJckt5MmMwRzh6X0tlbWU3VGMydnVzUUdiYUtoMUlOV21KS3lDSXBOTF9CRFQ0ZUpCaVRMSjF0eVZYeFlOeUk3UHRIQWFIT2VOTV8tZFZQOTNRSkZsZUktTTMyNnVNRXc4S2tVWW54OUM4RW4zUDgzM01EN1QtSGVjUGpoTkZjLXQ0RQ?oc=5",
-      "source": "Indian Startup Times",
-      "category": "India",
-      "publishedAt": "2026-12-04T13:06:18Z"
-    },
-    {
-      "id": "7ddc49c9642e80b0b95f",
-      "title": "School assembly news headlines for December 5, 2026: Top national, international, sports and business news - Education Times",
-      "description": "School assembly news headlines for December 5, 2026: Top national, international, sports and business news Education Times",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPd2QyQkh0Tm1ydGFsUDZMNk5IWFFtWkYybGgyWjJoMjZxXzBVWWo3UnRkdWZWMkVIcWFxc2tYTHdONDBqN3BrbzlOU2pzOW9BQ0xEX3AtNW5ackhJaEs4RC1fdHJWR05BVllua3JiTXNKZUtHUFFTeUdWNV9UejlpX01Xclg2cllEaXFtSDB0bDM2UDljY0JpanJiWUR3TnVPcHlJbnFKTW95ZW1zenJjdlluMHRrZzV0eEtTRFJSclR5RU1xcERYbXAwMGJfTFgxT1NmTUJ1SWpKLUJtcXp6TTh0akVyRm1LSElfaDZBYnI0YnJqWkFN?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPd2QyQkh0Tm1ydGFsUDZMNk5IWFFtWkYybGgyWjJoMjZxXzBVWWo3UnRkdWZWMkVIcWFxc2tYTHdONDBqN3BrbzlOU2pzOW9BQ0xEX3AtNW5ackhJaEs4RC1fdHJWR05BVllua3JiTXNKZUtHUFFTeUdWNV9UejlpX01Xclg2cllEaXFtSDB0bDM2UDljY0JpanJiWUR3TnVPcHlJbnFKTW95ZW1zenJjdlluMHRrZzV0eEtTRFJSclR5RU1xcERYbXAwMGJfTFgxT1NmTUJ1SWpKLUJtcXp6TTh0akVyRm1LSElfaDZBYnI0YnJqWkFN?oc=5",
-      "source": "Education Times",
-      "category": "World",
-      "publishedAt": "2026-12-04T12:21:00Z"
-    },
-    {
-      "id": "e2bc2ca76ac6d4328866",
-      "title": "Gia Lai welcomes luxury cruise ship carrying 200 international tourists - VOV World",
-      "description": "Gia Lai welcomes luxury cruise ship carrying 200 international tourists VOV World",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUWdpTWNNd3hPNFRCZGFlb2dIU3lIWVVWbDEyWng3eFlfbmxyUHRldEpXTkJORHNBRm0xUmdFRm5qUUNUM0xyYWVHUzFrdzc1UGdCaXAwUjNuR1NleFN5S0M4VVpZQXJ2OTgwZW9lSEg3UHBvRTlNNUx1bHFkTzhNQ2Z6ZFhMVGNMYjU3YWplNHhWY2xNWTgxcmN5a2puaC1DTUpLMEM3aWhpTHV6X2c?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUWdpTWNNd3hPNFRCZGFlb2dIU3lIWVVWbDEyWng3eFlfbmxyUHRldEpXTkJORHNBRm0xUmdFRm5qUUNUM0xyYWVHUzFrdzc1UGdCaXAwUjNuR1NleFN5S0M4VVpZQXJ2OTgwZW9lSEg3UHBvRTlNNUx1bHFkTzhNQ2Z6ZFhMVGNMYjU3YWplNHhWY2xNWTgxcmN5a2puaC1DTUpLMEM3aWhpTHV6X2c?oc=5",
-      "source": "VOV World",
-      "category": "World",
-      "publishedAt": "2026-12-04T11:58:00Z"
-    },
-    {
-      "id": "dd169107fb19c48f5a5b",
-      "title": "Prishtina International Airport Named Green World Ambassador at the International Green Apple Awards - Routesonline",
-      "description": "Prishtina International Airport Named Green World Ambassador at the International Green Apple Awards Routesonline",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNUWE5VUxtQnpqaVU4N2hSOWpNalJBZDk5dlV4SkxZQW5rN3hvWl81SWJZUlkwOFhVREloZFFYTEJ1RVVHX2NPWE1scERJUVpUc01oYm5JNktsa01mdFhydkpHYXE3NHdYZUo1ZGhhUnhjSXU3NG82YUtWemFZRmlsZTFMSFVfcUhhQ3J0aHhvb2E0QnNpRndGQ1RHeENycU5lQXpyengwbjJkbmpOc21HSzhjcHhkWWk3emVDNW05X2czdXVfUXh1bzZSWHpRVWpJeWFzcjdBcTlEN3F0MXRUQjctMzQzMXlaaFY4MS0xMWYwX1ZxeWs3SUhyYU1tSnN1aE5CY2RfaDFraWdkdnIzejJKbDVxZWJwd2ExUQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNUWE5VUxtQnpqaVU4N2hSOWpNalJBZDk5dlV4SkxZQW5rN3hvWl81SWJZUlkwOFhVREloZFFYTEJ1RVVHX2NPWE1scERJUVpUc01oYm5JNktsa01mdFhydkpHYXE3NHdYZUo1ZGhhUnhjSXU3NG82YUtWemFZRmlsZTFMSFVfcUhhQ3J0aHhvb2E0QnNpRndGQ1RHeENycU5lQXpyengwbjJkbmpOc21HSzhjcHhkWWk3emVDNW05X2czdXVfUXh1bzZSWHpRVWpJeWFzcjdBcTlEN3F0MXRUQjctMzQzMXlaaFY4MS0xMWYwX1ZxeWs3SUhyYU1tSnN1aE5CY2RfaDFraWdkdnIzejJKbDVxZWJwd2ExUQ?oc=5",
-      "source": "Routesonline",
-      "category": "World",
-      "publishedAt": "2026-12-04T10:43:00Z"
-    },
-    {
-      "id": "a8ee046e0d2192902d59",
-      "title": "COMECE hosts international conference on the role of the Catholic Church in a changing world - The Catholic Church in the European Union",
-      "description": "COMECE hosts international conference on the role of the Catholic Church in a changing world The Catholic Church in the European Union",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZWI0VHg3MTNUMjdjdlpUbWFpYzVnYjRoTTBJMWhaRjc4RnVTRjMtWjFGU1AzOVp4bkdNOEFzZ3pKWG5pdFF5eGxlS0pWQmZOaW5FSGcwRm5fOXdkYXl6MWNjRWExalJ6ajlfRVNoSDlEOVcwQVI4a1FfekhiZ3hXZERObDRKOHNJNWhMR1lkcVNQNnlxVlR0RzFESkIxOHNLbGl0a2J5dHFuZ0s3NmNRNzAzcGhJdw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZWI0VHg3MTNUMjdjdlpUbWFpYzVnYjRoTTBJMWhaRjc4RnVTRjMtWjFGU1AzOVp4bkdNOEFzZ3pKWG5pdFF5eGxlS0pWQmZOaW5FSGcwRm5fOXdkYXl6MWNjRWExalJ6ajlfRVNoSDlEOVcwQVI4a1FfekhiZ3hXZERObDRKOHNJNWhMR1lkcVNQNnlxVlR0RzFESkIxOHNLbGl0a2J5dHFuZ0s3NmNRNzAzcGhJdw?oc=5",
-      "source": "The Catholic Church in the European Union",
-      "category": "World",
-      "publishedAt": "2026-12-04T09:30:12Z"
-    },
-    {
-      "id": "288ea27679280753c6f1",
-      "title": "Prishtina International Airport Participates in Routes World 2026 - Routesonline",
-      "description": "Prishtina International Airport Participates in Routes World 2026 Routesonline",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRUR5QTRfT2xvVmNaX2JKSHl5RzdlaXJLUVNfM1h1cXpVd2JxUG5CTEd1Y1JJdG9HWnpLdzA2T1d0RmRNczkzalBTQVVNR0REem9XZHBBcmYwMzFQVXJqWUoxOElwMUR2bXJaSTc0VXA1WnJGWHlSZl9lZk84ZC13Y1F1bGMyaVdhd3dmaXowVjdWeFNzU2lqMk94REdOaUNudnhDaXUxWTFoOWJTWU9FLUY4R0NvajhFQUl2WVVFQnphZzNDd3EyMzJhLU9sVXpHZ1Y4bVNWV2d0TjQtcVJEZWRHcXhPUjQ5aDJBNTJB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRUR5QTRfT2xvVmNaX2JKSHl5RzdlaXJLUVNfM1h1cXpVd2JxUG5CTEd1Y1JJdG9HWnpLdzA2T1d0RmRNczkzalBTQVVNR0REem9XZHBBcmYwMzFQVXJqWUoxOElwMUR2bXJaSTc0VXA1WnJGWHlSZl9lZk84ZC13Y1F1bGMyaVdhd3dmaXowVjdWeFNzU2lqMk94REdOaUNudnhDaXUxWTFoOWJTWU9FLUY4R0NvajhFQUl2WVVFQnphZzNDd3EyMzJhLU9sVXpHZ1Y4bVNWV2d0TjQtcVJEZWRHcXhPUjQ5aDJBNTJB?oc=5",
-      "source": "Routesonline",
-      "category": "World",
-      "publishedAt": "2026-12-04T08:58:00Z"
-    },
-    {
-      "id": "e2ae0d55bc65d4bf8c72",
-      "title": "ROUND THE WORLD 2027 TO LAUNCH WITH INTERNATIONAL TV SHOW ON DECEMBER 17 - The Ocean Race",
-      "description": "ROUND THE WORLD 2027 TO LAUNCH WITH INTERNATIONAL TV SHOW ON DECEMBER 17 The Ocean Race",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWJPam54V1NMUXRISUdTb1FLY1B2RGNZVkp1eUI1ekV0RExTRFVEZEJleDZ4eFNkMU9HbnMyaTRhSzdWZEVIZi1GT1ZXdnV0eEpHMnp1dXA4YkNpTTBJTGxsQVdzX0FmaXZyOWctZEVBbS1Pc21XU0EwSTNXMzJrRm80VlhhNFRVY1BFVnB3c3BSWHFpQXpJY0hUNDFNekNjTTZVcEkzbXhDYVl5U3ZlUEZPNUgyQQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWJPam54V1NMUXRISUdTb1FLY1B2RGNZVkp1eUI1ekV0RExTRFVEZEJleDZ4eFNkMU9HbnMyaTRhSzdWZEVIZi1GT1ZXdnV0eEpHMnp1dXA4YkNpTTBJTGxsQVdzX0FmaXZyOWctZEVBbS1Pc21XU0EwSTNXMzJrRm80VlhhNFRVY1BFVnB3c3BSWHFpQXpJY0hUNDFNekNjTTZVcEkzbXhDYVl5U3ZlUEZPNUgyQQ?oc=5",
-      "source": "The Ocean Race",
-      "category": "World",
-      "publishedAt": "2026-12-04T08:00:00Z"
-    },
-    {
-      "id": "dc63615bfa8dca6dc21a",
-      "title": "World's Largest Wind-Powered RORO Delivered! YADA's System Integration Capability Wins International Recognition for LDA's Methanol Dual-Fuel Project - iMarine",
-      "description": "World's Largest Wind-Powered RORO Delivered! YADA's System Integration Capability Wins International Recognition for LDA's Methanol Dual-Fuel Project iMarine",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85M0F5TmpneU5Md1l0UjBXNVNXa0duU25faHlHX2dXd1Q0N1ZLckRGdG9BbzNZR3czN1B0RGwwMVRwY1B0MWVwNHZ6bzZFR3M?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85M0F5TmpneU5Md1l0UjBXNVNXa0duU25faHlHX2dXd1Q0N1ZLckRGdG9BbzNZR3czN1B0RGwwMVRwY1B0MWVwNHZ6bzZFR3M?oc=5",
-      "source": "iMarine",
-      "category": "World",
-      "publishedAt": "2026-12-04T08:00:00Z"
-    },
-    {
-      "id": "a10c16c4592539450c3e",
-      "title": "Ginang Filipinas International 2025 set to receive Honorable Men and Women of the World award in Mandaluyong - TV5 Kapatid Network",
-      "description": "Ginang Filipinas International 2025 set to receive Honorable Men and Women of the World award in Mandaluyong TV5 Kapatid Network",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbV9jRFNOUHFCWlJBTjVCZEFMamlaLUtoQnVCRV91RHFhSWNVT0pINWNULU93T2lneVhOdW0yN0xiM2lHUkVTUmQtVXc3TWU4VGhLWmFGd1dWZjJIM05WM1RSZVRmcHk0Y2N4bmszbFhQb25fQVNXWTVHcG5WbWxydlJlSkg2Mm1oeXdJSjdWQ1VUYVFLYVhfd2RvUjBCMHowRGFYYlphM3kzWU5jM05ycmsxbUtlV3k0TW9Da0wtYnd3WlNHNWMtcGRvQV9TQlh1MGFuYTAzUlZ3Z3hld3hj?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbV9jRFNOUHFCWlJBTjVCZEFMamlaLUtoQnVCRV91RHFhSWNVT0pINWNULU93T2lneVhOdW0yN0xiM2lHUkVTUmQtVXc3TWU4VGhLWmFGd1dWZjJIM05WM1RSZVRmcHk0Y2N4bmszbFhQb25fQVNXWTVHcG5WbWxydlJlSkg2Mm1oeXdJSjdWQ1VUYVFLYVhfd2RvUjBCMHowRGFYYlphM3kzWU5jM05ycmsxbUtlV3k0TW9Da0wtYnd3WlNHNWMtcGRvQV9TQlh1MGFuYTAzUlZ3Z3hld3hj?oc=5",
-      "source": "TV5 Kapatid Network",
-      "category": "World",
-      "publishedAt": "2026-12-04T07:23:51Z"
-    },
-    {
-      "id": "7e2409fc6a86c616006f",
-      "title": "Driving Progress Through Funding for Climate Action and Environmental Sustainability - fundsforNGOs - Grants and Resources for Sustainability",
-      "description": "Driving Progress Through Funding for Climate Action and Environmental Sustainability fundsforNGOs - Grants and Resources for Sustainability",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXFFT0hpbWcxdFppNUw3c2ZSV2pOUFFiVFhwLXJUcUNsY2dNVUkwd2RxSnVVcEJQYnJvcTQ3cW1lQWRyem4xbHd4TE84YUpzbjJMNUpxUWQycGRMd2gwMjFBYWxxNlpiZWpmdHdmTTRaSm9UVjNTWXBRTFVjZjVETTVBRGI5eGQ0SXdyd1JpRXdqRGhWcXRSRTJqa254dFRQR0VWMXpMbFlZSXUtLVBmWlRqUVhFcElWbEVhY0otMU_SAcYBQVVfeXFMTm1OOEZxamhhdWpjVTAzTFJmbVk2VnNTUzFfdnZJV1Q3dUNoY2s2S295WWhTXzkxMTlSSTZCS3FtUFJ4enVHQUw1S2stV3Y5ZGYtQ2FNT3Z6WWNUWVM2a3NHdHA1OHBXRkpCY0Z3TGswdVlzZDJ1TmZYNGhnZ181bXhCaWNpREI1RHNDS3dMTXRYR3M3OWZ0ZjJsS2I0cU41WHZ2cGNDcEZVN2xNUkZ4NkhLRzEtMVJobGMwOEV3VURmeFF1ZzFn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXFFT0hpbWcxdFppNUw3c2ZSV2pOUFFiVFhwLXJUcUNsY2dNVUkwd2RxSnVVcEJQYnJvcTQ3cW1lQWRyem4xbHd4TE84YUpzbjJMNUpxUWQycGRMd2gwMjFBYWxxNlpiZWpmdHdmTTRaSm9UVjNTWXBRTFVjZjVETTVBRGI5eGQ0SXdyd1JpRXdqRGhWcXRSRTJqa254dFRQR0VWMXpMbFlZSXUtLVBmWlRqUVhFcElWbEVhY0otMU_SAcYBQVVfeXFMTm1OOEZxamhhdWpjVTAzTFJmbVk2VnNTUzFfdnZJV1Q3dUNoY2s2S295WWhTXzkxMTlSSTZCS3FtUFJ4enVHQUw1S2stV3Y5ZGYtQ2FNT3Z6WWNUWVM2a3NHdHA1OHBXRkpCY0Z3TGswdVlzZDJ1TmZYNGhnZ181bXhCaWNpREI1RHNDS3dMTXRYR3M3OWZ0ZjJsS2I0cU41WHZ2cGNDcEZVN2xNUkZ4NkhLRzEtMVJobGMwOEV3VURmeFF1ZzFn?oc=5",
-      "source": "fundsforNGOs - Grants and Resources for Sustainability",
-      "category": "Environment",
-      "publishedAt": "2026-12-04T05:38:42Z"
-    },
-    {
-      "id": "1ec780a78bbe16670a4d",
-      "title": "World Vision International Nepal: Social Accountability - Capacity Statement | 2026 - ReliefWeb",
-      "description": "World Vision International Nepal: Social Accountability - Capacity Statement | 2026 ReliefWeb",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQblhkMG5MQ2JvYjdmTTNvQUltMGdGUUpoVW0xcThsZXVLZlBrOWFCS0dnT04yYmNOcWFiWG42XzYyZEFpQ1o4cTBSN3VMYlQ2YVFOdTYyX01QajRPczZCS2l5NVlIN201Zi03NkZSMG9xUDZwUXFvaXRPZUlJaWxiZmVBOC11ZHpkOThHMGJIMXZId1kzb1p0TzJWMHBJNlVzeFJZT2wxQ1dxdTdqRnNvUzRBZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQblhkMG5MQ2JvYjdmTTNvQUltMGdGUUpoVW0xcThsZXVLZlBrOWFCS0dnT04yYmNOcWFiWG42XzYyZEFpQ1o4cTBSN3VMYlQ2YVFOdTYyX01QajRPczZCS2l5NVlIN201Zi03NkZSMG9xUDZwUXFvaXRPZUlJaWxiZmVBOC11ZHpkOThHMGJIMXZId1kzb1p0TzJWMHBJNlVzeFJZT2wxQ1dxdTdqRnNvUzRBZw?oc=5",
-      "source": "ReliefWeb",
-      "category": "World",
-      "publishedAt": "2026-12-04T05:19:27Z"
     }
   ],
-  "lastUpdated": "2026-12-11T04:41:15Z",
-  "updatedAt": "2026-12-11T04:41:15Z"
+  "lastUpdated": "2026-12-11T21:47:40Z",
+  "updatedAt": "2026-12-11T21:47:40Z"
 }
