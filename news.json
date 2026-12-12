@@ -240,39 +240,39 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-11T21:47:40Z",
-    "lastSuccessfulRun": "2026-12-11T21:47:40Z",
-    "lastUpdated": "2026-12-11T21:47:40Z",
+    "lastRun": "2026-12-12T11:45:28Z",
+    "lastSuccessfulRun": "2026-12-12T11:45:28Z",
+    "lastUpdated": "2026-12-12T11:45:28Z",
     "articlesAdded": 16,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 12,
+    "duplicatesRemoved": 23,
     "failedSources": [],
     "newArticleIds": [
-      "436e5e2229045a3442cd",
-      "143b7a20f35d65025201",
-      "f922fd710b421bfa3def",
-      "233e2c4b0c8e25f7affb",
-      "ecaadd6711ea2b8b2e82",
-      "d309ffee88aeda7bd5ee",
-      "5d285defbea9e7a4f6a1",
-      "3c99eea967593ddc161f",
-      "9c33a921efd2a14c3a35",
-      "537aeae1c6d724010e8e",
-      "fc655fe56cd513bfad14",
-      "6978a5fbc8a04da7a1af",
-      "776f9e3ef6ea2bbf2325",
-      "f6c694262c6d55111cfb",
-      "cb9f1ff71e4078251254",
-      "864a27a8490efa150560"
+      "f38ee225b97e5dc73f91",
+      "5541be079d46cc7d4083",
+      "da7b9a6bf1320f01b142",
+      "fcaeab8f9fdd2c64ae04",
+      "de43b005354641170baf",
+      "88b187797549bcee4212",
+      "c5ee547e9cf41a7f2401",
+      "a25509bdfac5e489408e",
+      "135dc861e077f36935bd",
+      "63462d4913c38decb2c8",
+      "b123ecc9036150bf15c8",
+      "1ecc7e2a29f09f618c77",
+      "ae1212f2417a6e384aae",
+      "a260aeb7131de0ee2965",
+      "3651e7493ffd85470aee",
+      "bca5a725d3df537c5e2d"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 25,
+    "articlesRemoved": 4,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 164,
+    "totalArticles": 176,
     "categories": {
-      "World": 134,
+      "World": 146,
       "India": 1,
       "Technology": 1,
       "Environment": 22,
@@ -282,6 +282,166 @@
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "f38ee225b97e5dc73f91",
+      "title": "Namibia’s Nandi-Ndaitwah wins prestigious 2026 Global Water Award - ANI News",
+      "description": "Namibia’s Nandi-Ndaitwah wins prestigious 2026 Global Water Award ANI News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdERfY1lIT1JTdnhPaXZlNTBRcTNTRGNDMTRkUi1wRzVnLTlJQ0lrWlY5U0FEQlRic3d1cGxKdzB2elhOazRWUWt6QXQyUkoyLTdxU1MzWjV3V29OWFhCSzBSc0pUOS1QUU85cUdsbWtTZktqVDV1T2xidmRVa1V5andheFdvODYyVjBNV0hrbWpuT2ZJMHdwSzA1TmN4bnhmODhsb291VUhlWHZ5MXM4REZNNmM2eF9uTDB0b1k1cjZrZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdERfY1lIT1JTdnhPaXZlNTBRcTNTRGNDMTRkUi1wRzVnLTlJQ0lrWlY5U0FEQlRic3d1cGxKdzB2elhOazRWUWt6QXQyUkoyLTdxU1MzWjV3V29OWFhCSzBSc0pUOS1QUU85cUdsbWtTZktqVDV1T2xidmRVa1V5andheFdvODYyVjBNV0hrbWpuT2ZJMHdwSzA1TmN4bnhmODhsb291VUhlWHZ5MXM4REZNNmM2eF9uTDB0b1k1cjZrZw?oc=5",
+      "source": "ANI News",
+      "category": "World",
+      "publishedAt": "2026-12-12T10:36:00Z"
+    },
+    {
+      "id": "5541be079d46cc7d4083",
+      "title": "From farmland to world stage: How tiny Doral became an international destination - Miami Herald",
+      "description": "From farmland to world stage: How tiny Doral became an international destination Miami Herald",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdkdXa3Mtb0k2bVM3N3A5Q2hjVGhhSWIzMlJTRmx0Yjd0SE4tMTBydmltQnZoVDFRbFhkWkhEOWxPcjZqUUJSZl9wNjZITGdOT2k5clJ2UnFMNWo4MzRaUDVrR0paa0d3WWRTdWxEejdKeFNwYWFsV1pBbVFpUkdIdlNjN1hfRG9MWlB0V3ZhUmbSAZABQVVfeXFMTkJYS3NucXc1TUgyeE9ndjA0UjcxUE1KVTB0Y3F2VHptTVlDcEZCWnZMZUNqSHNaTVgxbmFJNGJ3NFpjX1E4Wm9zTl9hVFNUNWk0aTN5RkhSdHFuUlctZFNEaDZESUFMeFZLUl9vWkV0MW5CRm1KVU42NDRTTGw4YXFQXzV5clVKRDRNajJscGpM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdkdXa3Mtb0k2bVM3N3A5Q2hjVGhhSWIzMlJTRmx0Yjd0SE4tMTBydmltQnZoVDFRbFhkWkhEOWxPcjZqUUJSZl9wNjZITGdOT2k5clJ2UnFMNWo4MzRaUDVrR0paa0d3WWRTdWxEejdKeFNwYWFsV1pBbVFpUkdIdlNjN1hfRG9MWlB0V3ZhUmbSAZABQVVfeXFMTkJYS3NucXc1TUgyeE9ndjA0UjcxUE1KVTB0Y3F2VHptTVlDcEZCWnZMZUNqSHNaTVgxbmFJNGJ3NFpjX1E4Wm9zTl9hVFNUNWk0aTN5RkhSdHFuUlctZFNEaDZESUFMeFZLUl9vWkV0MW5CRm1KVU42NDRTTGw4YXFQXzV5clVKRDRNajJscGpM?oc=5",
+      "source": "Miami Herald",
+      "category": "World",
+      "publishedAt": "2026-12-12T10:15:00Z"
+    },
+    {
+      "id": "da7b9a6bf1320f01b142",
+      "title": "‘Limerick has a rich history’: International UNESCO specialists visit city to explore World Heritage potential - Limerick Leader",
+      "description": "‘Limerick has a rich history’: International UNESCO specialists visit city to explore World Heritage potential Limerick Leader",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRlZ0YUVFS3lQZHBrOVhsZ0ZfaU10ODdEWDVKWkp5OWJQcW0zbzRrekFCUXB5LTlGSG9yR1RBazBHeGNvNjRfcDJrQVNGVEVoQ0EwdndwVl9uN0phUktCTVoxOFVoVzZNVEZ5R1hDdTBVSFRYQjFxUVFsd3hOT1JFcjlGLTlKWm4wTU84a0FmX0pTalgxTkY3QWJnYlZLdHhqcVYtdjl5YmNTVW1RZ09KZjhLTHJkSUFmcFBPWk5ZQ090a3JXWEl4RG1MTzZQMGxGdmFsbVpFSXMxRHlWU2hLWHNZeWZ2b1Q5ektYY0tkcVQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRlZ0YUVFS3lQZHBrOVhsZ0ZfaU10ODdEWDVKWkp5OWJQcW0zbzRrekFCUXB5LTlGSG9yR1RBazBHeGNvNjRfcDJrQVNGVEVoQ0EwdndwVl9uN0phUktCTVoxOFVoVzZNVEZ5R1hDdTBVSFRYQjFxUVFsd3hOT1JFcjlGLTlKWm4wTU84a0FmX0pTalgxTkY3QWJnYlZLdHhqcVYtdjl5YmNTVW1RZ09KZjhLTHJkSUFmcFBPWk5ZQ090a3JXWEl4RG1MTzZQMGxGdmFsbVpFSXMxRHlWU2hLWHNZeWZ2b1Q5ektYY0tkcVQ?oc=5",
+      "source": "Limerick Leader",
+      "category": "World",
+      "publishedAt": "2026-12-12T10:00:00Z"
+    },
+    {
+      "id": "fcaeab8f9fdd2c64ae04",
+      "title": "Strengthening international partnerships.. Abu Dhabi hosts the opening of the Formula 1 Boat World Cup for the 2027 season - صوت الإمارات",
+      "description": "Strengthening international partnerships.. Abu Dhabi hosts the opening of the Formula 1 Boat World Cup for the 2027 season صوت الإمارات",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOMkY0cV9BYmxscUtXbDNZcWY4VFZUdHJMNTZEbUxtZV9sX2ZNa3d4aVltcVRCaDNxdXI1TUwwdUFyX1M1SkJzejU4cGpTb1V2N2otNXlLSGRrcEIzZFdHY3VIR0pPeFlscG01YW1qOW91ejVtUjFpVVBDT3RraHMyR3hSbC1YNU13THpwbjQ2RWRqQldKb3lDdWhpOGZ1Y2kyQ1QySF9HbVU4ZjhTVUN4N1k4RklqOVBlSU5PQmhzSndQTEZaM1A3c2E2cnZ6X1dzbXlkSUdQb2dnUVg5TGhPckVqVnhFYVJRNEJXakxzOV9XRC1mVzFZQ3IzS3d3M3RrcVE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOMkY0cV9BYmxscUtXbDNZcWY4VFZUdHJMNTZEbUxtZV9sX2ZNa3d4aVltcVRCaDNxdXI1TUwwdUFyX1M1SkJzejU4cGpTb1V2N2otNXlLSGRrcEIzZFdHY3VIR0pPeFlscG01YW1qOW91ejVtUjFpVVBDT3RraHMyR3hSbC1YNU13THpwbjQ2RWRqQldKb3lDdWhpOGZ1Y2kyQ1QySF9HbVU4ZjhTVUN4N1k4RklqOVBlSU5PQmhzSndQTEZaM1A3c2E2cnZ6X1dzbXlkSUdQb2dnUVg5TGhPckVqVnhFYVJRNEJXakxzOV9XRC1mVzFZQ3IzS3d3M3RrcVE?oc=5",
+      "source": "صوت الإمارات",
+      "category": "World",
+      "publishedAt": "2026-12-12T08:49:22Z"
+    },
+    {
+      "id": "de43b005354641170baf",
+      "title": "31st IFFK begins eight-day celebration of world cinema; Mammootty's 'Padayaatra' among 14 international c - The Times of India",
+      "description": "31st IFFK begins eight-day celebration of world cinema; Mammootty's 'Padayaatra' among 14 international c The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNNE5XekNFd0FmTXBaODg2MHNQM25OWFR3MlVrMFRsNVBCR0EzX0I1MTZBWW1kN3FydDEtNmt5ZlhrZHNtLWJObHJjUjJJbnNRc0Z3Vk5mM0l5Q2FEd3NTc19qSUJiNTdSYXY4RUxza0x5eDZETlpRbWc4NXNhZHV5eFpqamthRzVVQW41OTdjSE1OOXBYcUZzNUx3VjZfVXljWlFmVFBFYVI4c1VaMVc4MEhOZUM2bENlZi15YlU0cEZLcHlKSm9oRVlQSE11OWE4RjIxamxENWFEVDItN3RiQy15N3dRMjdGbFYzaE5CLWhzZWg2ZzA3U1YtN19zUjZRT21xXzg4cHRRWnpZNFptSnFPczE3TkRXek40MjlzTXU0dml5V0JMYl9uQlNsR25RT19TX1hXdU03Y080bkNTRllIOFg4MTFRT01MZ2hXQWxxem9ncVpwWHFSakZBR0MySFB3YS1lemljMTBiVVROaGhkc1lzOWfSAfwCQVVfeXFMT0lHSDUxcGwwSWhYT3U0Mm9NaUpjekFmU2IyQU1Ua1dxTWFWa1RWTkJRc01WN3JnUXVVV2N2RjE5YWpvWVoyUkxtdFJNcm9laVJVMGg4ZVhCLVV5TDd3TnVCRlZScGozeHVhalM2THZreHBpWFFUbmdEVEhYcDBSV0VRTXY0VjZ2Mk45RHNVVTZZSkRwQ0toZ201WkdteWYzb0N2OXpBa1VmV3ZmQjBValZ2aGVkSkFkUjdGT1lDNlhMYVlBZXY4NENhWnpEVm5DdGZpZGFyZ0NPQkRHek0ySGJZZ0JpWVk5SXQ4VWJzaUpuc1BMRmxKSmdkbEdCdlc4MzliOHgzV0ozWVRDSTN4WTdUNktWNVlIZUo4STlkNldvLTAyZ2VmUWtHWEcwc3NnNGtwWlpBemtfRGFIek1HQ1hpOGNETjVhOTFZTl96ams2RnlQRF9QWEx5Uk9GaW9SNE1fVXBLVEhwelFiNXo0R2h2YUpnZnBBc0RlV0Y?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNNE5XekNFd0FmTXBaODg2MHNQM25OWFR3MlVrMFRsNVBCR0EzX0I1MTZBWW1kN3FydDEtNmt5ZlhrZHNtLWJObHJjUjJJbnNRc0Z3Vk5mM0l5Q2FEd3NTc19qSUJiNTdSYXY4RUxza0x5eDZETlpRbWc4NXNhZHV5eFpqamthRzVVQW41OTdjSE1OOXBYcUZzNUx3VjZfVXljWlFmVFBFYVI4c1VaMVc4MEhOZUM2bENlZi15YlU0cEZLcHlKSm9oRVlQSE11OWE4RjIxamxENWFEVDItN3RiQy15N3dRMjdGbFYzaE5CLWhzZWg2ZzA3U1YtN19zUjZRT21xXzg4cHRRWnpZNFptSnFPczE3TkRXek40MjlzTXU0dml5V0JMYl9uQlNsR25RT19TX1hXdU03Y080bkNTRllIOFg4MTFRT01MZ2hXQWxxem9ncVpwWHFSakZBR0MySFB3YS1lemljMTBiVVROaGhkc1lzOWfSAfwCQVVfeXFMT0lHSDUxcGwwSWhYT3U0Mm9NaUpjekFmU2IyQU1Ua1dxTWFWa1RWTkJRc01WN3JnUXVVV2N2RjE5YWpvWVoyUkxtdFJNcm9laVJVMGg4ZVhCLVV5TDd3TnVCRlZScGozeHVhalM2THZreHBpWFFUbmdEVEhYcDBSV0VRTXY0VjZ2Mk45RHNVVTZZSkRwQ0toZ201WkdteWYzb0N2OXpBa1VmV3ZmQjBValZ2aGVkSkFkUjdGT1lDNlhMYVlBZXY4NENhWnpEVm5DdGZpZGFyZ0NPQkRHek0ySGJZZ0JpWVk5SXQ4VWJzaUpuc1BMRmxKSmdkbEdCdlc4MzliOHgzV0ozWVRDSTN4WTdUNktWNVlIZUo4STlkNldvLTAyZ2VmUWtHWEcwc3NnNGtwWlpBemtfRGFIek1HQ1hpOGNETjVhOTFZTl96ams2RnlQRF9QWEx5Uk9GaW9SNE1fVXBLVEhwelFiNXo0R2h2YUpnZnBBc0RlV0Y?oc=5",
+      "source": "The Times of India",
+      "category": "World",
+      "publishedAt": "2026-12-12T07:10:00Z"
+    },
+    {
+      "id": "88b187797549bcee4212",
+      "title": "How International Swimming League overcame war, Covid and lawsuits - City AM",
+      "description": "How International Swimming League overcame war, Covid and lawsuits City AM",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeE5pWGhRbzV6d1Racl93WFNTUGF0d0dmZnVnZmNOTFFJbTFKNGhEWENOM0FqZDZmMThqYWtOM2pNQlh1bS1FOFFPcmpnU1J0X3dNelFXbV9JSlVfQWVmdWtZZmxLdHhxY0w5TWY0Y05hQ1Nsem5NZjZ1cVpQX3UySVBNekd4cElDNVFVT2kxNTI2bG8?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeE5pWGhRbzV6d1Racl93WFNTUGF0d0dmZnVnZmNOTFFJbTFKNGhEWENOM0FqZDZmMThqYWtOM2pNQlh1bS1FOFFPcmpnU1J0X3dNelFXbV9JSlVfQWVmdWtZZmxLdHhxY0w5TWY0Y05hQ1Nsem5NZjZ1cVpQX3UySVBNekd4cElDNVFVT2kxNTI2bG8?oc=5",
+      "source": "City AM",
+      "category": "World",
+      "publishedAt": "2026-12-12T07:00:00Z"
+    },
+    {
+      "id": "c5ee547e9cf41a7f2401",
+      "title": "From Farhadi to Ray, Kolkata International Film Festival (KIFF) 2026 brings a world of cinema to Kolkata - The Hindu",
+      "description": "From Farhadi to Ray, Kolkata International Film Festival (KIFF) 2026 brings a world of cinema to Kolkata The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUVdCcXlEZm1PeU5GX21EdzFHcGhzcUtCZ2tWeHVHMDNfTVAtVElZcHlHbVl0eVU4dTFpNlRqbWhCLVZLZUU2cUVBeGdiV05GVmlrbFQ0QlcwajlJNm5ScVFJaks5bXh2anJ6dFppX2VTVDBpcFdQWlJvNXJONGN5cm8xREZEdm1qNnpGYVl6dUowa2Vqa1lqYTFyNmg4MDZNT1U5OC1xdGZGMV9WWFVCLWZqdmptWjBxblgyNUxDYjR6dnlpR2tNOGYxTUdudVVCbk1vMDNFVG1vTGUxTDRCUUYxVHhFOUhvWHNpcmtITTFXVGw0aWJiUVhya9IBggJBVV95cUxNNzlBbU1SSm9iVTl0eTZGWXdMQXhRZmI4VXhEMWFKUEpjUktOME9zWGFxalRjYmFVbjZDSXU4SnBXYXhpT3FFVUpFaGdJSXl4a1RXVlRTOVZTOVZNMThGYWJKeEg5bEpyZmV4Mm1RWVBTVkZ5eGRBRTdBbG1PeDVSMHI3V0RNQnNzcFBONEJGVEFEWS02eWJtQ0tfYlRyem9qNkhpSVNFMGJpSl9QMUVSWEI3V2c5azRtTmdpSUdGaXQzdHZmeDdrVlZubXM2a09EUW9xNlN3NjFoVl96NDZIb0tYQWJ2NGlEVTZ4WEJTcno2ZlhaUnJNQjB3UzByQkpISlE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUVdCcXlEZm1PeU5GX21EdzFHcGhzcUtCZ2tWeHVHMDNfTVAtVElZcHlHbVl0eVU4dTFpNlRqbWhCLVZLZUU2cUVBeGdiV05GVmlrbFQ0QlcwajlJNm5ScVFJaks5bXh2anJ6dFppX2VTVDBpcFdQWlJvNXJONGN5cm8xREZEdm1qNnpGYVl6dUowa2Vqa1lqYTFyNmg4MDZNT1U5OC1xdGZGMV9WWFVCLWZqdmptWjBxblgyNUxDYjR6dnlpR2tNOGYxTUdudVVCbk1vMDNFVG1vTGUxTDRCUUYxVHhFOUhvWHNpcmtITTFXVGw0aWJiUVhya9IBggJBVV95cUxNNzlBbU1SSm9iVTl0eTZGWXdMQXhRZmI4VXhEMWFKUEpjUktOME9zWGFxalRjYmFVbjZDSXU4SnBXYXhpT3FFVUpFaGdJSXl4a1RXVlRTOVZTOVZNMThGYWJKeEg5bEpyZmV4Mm1RWVBTVkZ5eGRBRTdBbG1PeDVSMHI3V0RNQnNzcFBONEJGVEFEWS02eWJtQ0tfYlRyem9qNkhpSVNFMGJpSl9QMUVSWEI3V2c5azRtTmdpSUdGaXQzdHZmeDdrVlZubXM2a09EUW9xNlN3NjFoVl96NDZIb0tYQWJ2NGlEVTZ4WEJTcno2ZlhaUnJNQjB3UzByQkpISlE?oc=5",
+      "source": "The Hindu",
+      "category": "World",
+      "publishedAt": "2026-12-12T06:54:08Z"
+    },
+    {
+      "id": "a25509bdfac5e489408e",
+      "title": "Techo International Airport win the World’s Most Beautiful Airport Award at the Prix Versailles Ceremony at UNESCO - Kiripost",
+      "description": "Techo International Airport win the World’s Most Beautiful Airport Award at the Prix Versailles Ceremony at UNESCO Kiripost",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYS1wb0FxTE5GQVZ6U1luX3RoUUROaENKdy1DNlpHNkhUYUVrajFfVk5qUThpQUdKa3RvRzlmaC1FZWg3S2taSzdmd3hXUnM2LUtyNV9wTERmTnBQcFd2NTYzMDNNUEdrcGZGSGpnLUw4TUoxQmdYUVJhM296Q1lYVnozX2VXSkdqRDZ5WjVsZzJaR29XeENQTDFqdkh4Uk9rS2RfcjZNUF9uVUZsMzJUYXB5UE54X0VzNWdmYWRrV1UtckdMWE1wMW5HYTloekh1RlBlLTB5NDlOSlU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYS1wb0FxTE5GQVZ6U1luX3RoUUROaENKdy1DNlpHNkhUYUVrajFfVk5qUThpQUdKa3RvRzlmaC1FZWg3S2taSzdmd3hXUnM2LUtyNV9wTERmTnBQcFd2NTYzMDNNUEdrcGZGSGpnLUw4TUoxQmdYUVJhM296Q1lYVnozX2VXSkdqRDZ5WjVsZzJaR29XeENQTDFqdkh4Uk9rS2RfcjZNUF9uVUZsMzJUYXB5UE54X0VzNWdmYWRrV1UtckdMWE1wMW5HYTloekh1RlBlLTB5NDlOSlU?oc=5",
+      "source": "Kiripost",
+      "category": "World",
+      "publishedAt": "2026-12-12T06:51:32Z"
+    },
+    {
+      "id": "135dc861e077f36935bd",
+      "title": "Gold prices add 0.52% - VnExpress International",
+      "description": "Gold prices add 0.52% VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWHczUEc1ZklNT29LdVBFQ2UxbTdNcDlXUlVQRHVuU1I3dkxpQWdONGZFb0g0bGlPTmJEbWNHUzFaS1lPdmlXdEJoM3VMcDB4RXBxMFBRTEp5Q3FmeTJocTEzT0dNNDZiOS1TRW1HMXdXSlJFQ05PM09aN1JJandSbjRJLTNZZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWHczUEc1ZklNT29LdVBFQ2UxbTdNcDlXUlVQRHVuU1I3dkxpQWdONGZFb0g0bGlPTmJEbWNHUzFaS1lPdmlXdEJoM3VMcDB4RXBxMFBRTEp5Q3FmeTJocTEzT0dNNDZiOS1TRW1HMXdXSlJFQ05PM09aN1JJandSbjRJLTNZZw?oc=5",
+      "source": "VnExpress International",
+      "category": "World",
+      "publishedAt": "2026-12-12T06:14:29Z"
+    },
+    {
+      "id": "63462d4913c38decb2c8",
+      "title": "Myanmar Genocide Ruling Exposes Limits of International Law - Tempo.co English",
+      "description": "Myanmar Genocide Ruling Exposes Limits of International Law Tempo.co English",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdUFWZTF1VmNFaGNnQmlIcFVGUjFac2w3TVl3SmlYakJoNnBxYVdkSXhKRWEzTG1xVVNNZUxSTFhWaDZaSnVGRk53UUUwQlQtSHFNTzVxaHhkQUx6dzdyRVp1S0ZhbTB6bU90WHczcThzU2xYcXVXX20zQVJoMXJfTUIyeV9PS1ZQbHVRQnBwS0Yyd1U3LUtN?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdUFWZTF1VmNFaGNnQmlIcFVGUjFac2w3TVl3SmlYakJoNnBxYVdkSXhKRWEzTG1xVVNNZUxSTFhWaDZaSnVGRk53UUUwQlQtSHFNTzVxaHhkQUx6dzdyRVp1S0ZhbTB6bU90WHczcThzU2xYcXVXX20zQVJoMXJfTUIyeV9PS1ZQbHVRQnBwS0Yyd1U3LUtN?oc=5",
+      "source": "Tempo.co English",
+      "category": "World",
+      "publishedAt": "2026-12-12T02:30:19Z"
+    },
+    {
+      "id": "b123ecc9036150bf15c8",
+      "title": "2027 Legislative Agenda - Environment America",
+      "description": "2027 Legislative Agenda Environment America",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vMXAwUlQwZkxlaDR0blFQNzIyUU9oeFB3VXlHbzZidWpWVWNmSXpFMHhUWk9mSUxVWHBzUTl3OUM2QnVQQktoWnhsdDBqVmdhdXRBZWgwbGk4WWFLMnVfM3c0U2NkbWVERkFkSHFjTUtOTDA3RzN0Zkh3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vMXAwUlQwZkxlaDR0blFQNzIyUU9oeFB3VXlHbzZidWpWVWNmSXpFMHhUWk9mSUxVWHBzUTl3OUM2QnVQQktoWnhsdDBqVmdhdXRBZWgwbGk4WWFLMnVfM3c0U2NkbWVERkFkSHFjTUtOTDA3RzN0Zkh3?oc=5",
+      "source": "Environment America",
+      "category": "Environment",
+      "publishedAt": "2026-12-12T01:04:53Z"
+    },
+    {
+      "id": "362782f31bf5d686a5da",
+      "title": "Javokhir Sindarov is the new World Champion – International Chess Federation - FIDE",
+      "description": "Javokhir Sindarov is the new World Champion – International Chess Federation FIDE",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xQTZNbHJSd3E3ejlRcDBkRnRKdDlPd0x6Tmp2WlVDV0VYNGNWMnBmWkVTYkViS0xxWEdOTEozYngtRXA1QnpPWi1vUTRnSmxEZHZ5QVFqZTJiWEpxbV9nWWtpaURtcEVGcmFBU010alVqeGs?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xQTZNbHJSd3E3ejlRcDBkRnRKdDlPd0x6Tmp2WlVDV0VYNGNWMnBmWkVTYkViS0xxWEdOTEozYngtRXA1QnpPWi1vUTRnSmxEZHZ5QVFqZTJiWEpxbV9nWWtpaURtcEVGcmFBU010alVqeGs?oc=5",
+      "source": "FIDE",
+      "category": "World",
+      "publishedAt": "2026-12-12T01:04:40Z"
+    },
+    {
+      "id": "1ecc7e2a29f09f618c77",
+      "title": "Massive international hack exposes passports of world leaders - NBC News",
+      "description": "Massive international hack exposes passports of world leaders NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbUZxSzd4VEhFRFZ3UmV3Qi02TFItNDdIa3ZIajdlcTJmbEgyUGdnRkNtTVE2V2RBRTZGUXRXX1Q4OTc5Vl9FYWxSWFhhakZhQUZ3SHNSZHI5Y0V5MS1maHBWWlBFbk0wYXM3MlBmanpRTEhSSzdkMUNxV1FkeVNhTHpJVEJKRHNUT05hWTBPZDlPN0JaLVUyRHFRUFM3TTJpSktneEdFZWNpYUI3UVl1V1g1NDhSd1BZ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbUZxSzd4VEhFRFZ3UmV3Qi02TFItNDdIa3ZIajdlcTJmbEgyUGdnRkNtTVE2V2RBRTZGUXRXX1Q4OTc5Vl9FYWxSWFhhakZhQUZ3SHNSZHI5Y0V5MS1maHBWWlBFbk0wYXM3MlBmanpRTEhSSzdkMUNxV1FkeVNhTHpJVEJKRHNUT05hWTBPZDlPN0JaLVUyRHFRUFM3TTJpSktneEdFZWNpYUI3UVl1V1g1NDhSd1BZ?oc=5",
+      "source": "NBC News",
+      "category": "World",
+      "publishedAt": "2026-12-12T00:27:55Z"
+    },
+    {
+      "id": "ae1212f2417a6e384aae",
+      "title": "World's oldest person Ethel Caterham dies at 117 - VnExpress International",
+      "description": "World's oldest person Ethel Caterham dies at 117 VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNEVnQmVQNF9haENJbk1FS0tqQWFZSnBpMG5FdFhBN0xGQWtkY1JyTk1kOGJSdnp3bFJhQXBQV01BNzAyQlRqOXR3akhMTklhZ3Y2T2ZMX1FDSzJoNzdLYWg3V2pVaDFraFRwTExxUnE3bkVORzZwYUl1R3ZEckFTRGdMeG5fV3NqeUZhZ0ZUYkFnUzRrRW5sV2ZQLWE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNEVnQmVQNF9haENJbk1FS0tqQWFZSnBpMG5FdFhBN0xGQWtkY1JyTk1kOGJSdnp3bFJhQXBQV01BNzAyQlRqOXR3akhMTklhZ3Y2T2ZMX1FDSzJoNzdLYWg3V2pVaDFraFRwTExxUnE3bkVORzZwYUl1R3ZEckFTRGdMeG5fV3NqeUZhZ0ZUYkFnUzRrRW5sV2ZQLWE?oc=5",
+      "source": "VnExpress International",
+      "category": "World",
+      "publishedAt": "2026-12-12T00:23:30Z"
+    },
+    {
+      "id": "a260aeb7131de0ee2965",
+      "title": "G20 security preparations extend to Miami International Airport as world leaders arrive - WPLG Local 10",
+      "description": "G20 security preparations extend to Miami International Airport as world leaders arrive WPLG Local 10",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQd2VINi1rWWVmOEZEZGkwVlpKZUxBMTdXT3YyQjVCbk1Ubk1kWjJNaVNqanI0eGcyWGgyX3ZZTy03V1FSY3UzSVl0QzFBRlFoNmtGNGN6NF9HSEdnSGJtT0xheTk5Y3JMc0hwRGR4ZVlkWTRvak9jOVlKOXUzQ0lkcTJtUlhocjN2dldXd3plUGJzaWR2dmRLWmZxZEtFWERWTTgzN3pRSFo3OGdBeGd2aTBOd1d2SVdNbEZRYU1sUHFld0x4VmpNSmpaTTJuM05JeVBwSTljVQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQd2VINi1rWWVmOEZEZGkwVlpKZUxBMTdXT3YyQjVCbk1Ubk1kWjJNaVNqanI0eGcyWGgyX3ZZTy03V1FSY3UzSVl0QzFBRlFoNmtGNGN6NF9HSEdnSGJtT0xheTk5Y3JMc0hwRGR4ZVlkWTRvak9jOVlKOXUzQ0lkcTJtUlhocjN2dldXd3plUGJzaWR2dmRLWmZxZEtFWERWTTgzN3pRSFo3OGdBeGd2aTBOd1d2SVdNbEZRYU1sUHFld0x4VmpNSmpaTTJuM05JeVBwSTljVQ?oc=5",
+      "source": "WPLG Local 10",
+      "category": "World",
+      "publishedAt": "2026-12-11T23:18:39Z"
+    },
+    {
+      "id": "3651e7493ffd85470aee",
+      "title": "Financial advisory firm ranks Malaysian, Singaporean passports 2nd strongest in the world - VnExpress International",
+      "description": "Financial advisory firm ranks Malaysian, Singaporean passports 2nd strongest in the world VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQld5Qk5raVQ1Vk9lenFNeS1kYjVRNlgxZEk2WUV4Q2NURkcyUjBHcE54RjNiSEVFWGcxT014Y29vdHlyY2g3ZDc4VDZaLXBaZmsyR2dlT3dvdThmTnZ5MG8yLUM4RlpXSUJ5cVZPSjhUbnhld1hYVGJhRHMxU0lGaklxRmZlcmpPLTl3WkY0SzdYc1ZEVWVrU1VGaU9Zb3RHZlBPM0lBSE91a1ZzcG9tbm5GcWpSSTlvbm1iQWlrM3NfMEI2bER6d1dCMWVTSmszZDlSdC1NbmxxZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQld5Qk5raVQ1Vk9lenFNeS1kYjVRNlgxZEk2WUV4Q2NURkcyUjBHcE54RjNiSEVFWGcxT014Y29vdHlyY2g3ZDc4VDZaLXBaZmsyR2dlT3dvdThmTnZ5MG8yLUM4RlpXSUJ5cVZPSjhUbnhld1hYVGJhRHMxU0lGaklxRmZlcmpPLTl3WkY0SzdYc1ZEVWVrU1VGaU9Zb3RHZlBPM0lBSE91a1ZzcG9tbm5GcWpSSTlvbm1iQWlrM3NfMEI2bER6d1dCMWVTSmszZDlSdC1NbmxxZw?oc=5",
+      "source": "VnExpress International",
+      "category": "World",
+      "publishedAt": "2026-12-11T23:04:28Z"
+    },
     {
       "id": "436e5e2229045a3442cd",
       "title": "France's all-time leading international, Hugo Lloris, is retiring - blue News",
@@ -383,6 +543,16 @@
       "publishedAt": "2026-12-11T10:13:18Z"
     },
     {
+      "id": "bca5a725d3df537c5e2d",
+      "title": "Oil Market Report - December 2026 - IEA - International Energy Agency",
+      "description": "Oil Market Report - December 2026 IEA - International Energy Agency",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tQXowWXFuNVBmRWE2anY5QkZaZFNFb2E3UmhHRUZTNEpFUVBGZzNnVFV6YUluczd3NE9qZFNyMmFDNlhQQTZwRnZsd0JDQXVGM0tVVzFacFQtVXBFYURMS25NQTVFM1RRNUVn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tQXowWXFuNVBmRWE2anY5QkZaZFNFb2E3UmhHRUZTNEpFUVBGZzNnVFV6YUluczd3NE9qZFNyMmFDNlhQQTZwRnZsd0JDQXVGM0tVVzFacFQtVXBFYURMS25NQTVFM1RRNUVn?oc=5",
+      "source": "IEA - International Energy Agency",
+      "category": "World",
+      "publishedAt": "2026-12-11T09:00:00Z"
+    },
+    {
       "id": "fc655fe56cd513bfad14",
       "title": "From Trump to Modi: How world leaders reacted to Gadi Eisenkot becoming new Israeli PM - The Hindu",
       "description": "From Trump to Modi: How world leaders reacted to Gadi Eisenkot becoming new Israeli PM The Hindu",
@@ -431,16 +601,6 @@
       "source": "ANI News",
       "category": "World",
       "publishedAt": "2026-12-11T02:34:00Z"
-    },
-    {
-      "id": "362782f31bf5d686a5da",
-      "title": "Javokhir Sindarov is the new World Champion – International Chess Federation - FIDE",
-      "description": "Javokhir Sindarov is the new World Champion – International Chess Federation FIDE",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xQTZNbHJSd3E3ejlRcDBkRnRKdDlPd0x6Tmp2WlVDV0VYNGNWMnBmWkVTYkViS0xxWEdOTEozYngtRXA1QnpPWi1vUTRnSmxEZHZ5QVFqZTJiWEpxbV9nWWtpaURtcEVGcmFBU010alVqeGs?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xQTZNbHJSd3E3ejlRcDBkRnRKdDlPd0x6Tmp2WlVDV0VYNGNWMnBmWkVTYkViS0xxWEdOTEozYngtRXA1QnpPWi1vUTRnSmxEZHZ5QVFqZTJiWEpxbV9nWWtpaURtcEVGcmFBU010alVqeGs?oc=5",
-      "source": "FIDE",
-      "category": "World",
-      "publishedAt": "2026-12-10T23:42:33Z"
     },
     {
       "id": "465e3e2e9eb52decaf34",
@@ -1881,48 +2041,8 @@
       "source": "Moneycontrol.com",
       "category": "World",
       "publishedAt": "2026-12-05T13:30:47Z"
-    },
-    {
-      "id": "9fe727e80207361c4ee5",
-      "title": "Militants seize 30 hostages including Australians in Pakistan mine attack - International - World - Ahram Online",
-      "description": "Militants seize 30 hostages including Australians in Pakistan mine attack - International - World Ahram Online",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMWx1bDZwUEpWZUNxbGJJSVhxVzlNeTRVWWxJbGlOOW9IZEJFNHdxOUJFRlVxY3h0SDZnTVVXOE1FQURITlFBN3h4WkwwSE1kU3JfZVk1LUo3c1dwYzlMUEdaQ19JVC1TSkhRRVRQVDhDWFdEWGJzOTFkV29TOTNheGR6T1pLLUVvTHVuSHJnbFNabG9xZ3JESXYxejZNeDZzejdqdV9tQnlHRnM3S2pHTlR0S2Q1cENmcHB0TWhSTGwwc0h0THc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMWx1bDZwUEpWZUNxbGJJSVhxVzlNeTRVWWxJbGlOOW9IZEJFNHdxOUJFRlVxY3h0SDZnTVVXOE1FQURITlFBN3h4WkwwSE1kU3JfZVk1LUo3c1dwYzlMUEdaQ19JVC1TSkhRRVRQVDhDWFdEWGJzOTFkV29TOTNheGR6T1pLLUVvTHVuSHJnbFNabG9xZ3JESXYxejZNeDZzejdqdV9tQnlHRnM3S2pHTlR0S2Q1cENmcHB0TWhSTGwwc0h0THc?oc=5",
-      "source": "Ahram Online",
-      "category": "World",
-      "publishedAt": "2026-12-05T07:58:33Z"
-    },
-    {
-      "id": "445454586f04f3c335bc",
-      "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles - CNBC",
-      "description": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles CNBC",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQkFvV0VuZEEzeUtlX3YwREpqSllWeDlYdG56dTMxT28zX05mY0J5LVRFNXo1VHZrZFlZeVhLSUpXYU1KVHZDRThNMEVCekpoWmUxWjc3UzZnTmJWR0MzT3RYWnI3WjBTUTVHY3VoYnFhSDJZVFMtUWxSTFA0Z21CQ3JMOFfSAYoBQVVfeXFMTy1jWXBRMGhoVHFsa0NlZTFpQXpETGp2X0VMdXVjSjd2aGpUb3U3MWVINTgzQlBmZWNKdi0tQUUxQ0l6WmplVnRPcFZYV0ZSTDgzbjZuVzF2OTVDSzdLLWJOVFNlb3BNR0Q2Vmpad0p1Rm5kTTNfdjl6aWdjYjJnY3lHVFJnTFk5dkdR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQkFvV0VuZEEzeUtlX3YwREpqSllWeDlYdG56dTMxT28zX05mY0J5LVRFNXo1VHZrZFlZeVhLSUpXYU1KVHZDRThNMEVCekpoWmUxWjc3UzZnTmJWR0MzT3RYWnI3WjBTUTVHY3VoYnFhSDJZVFMtUWxSTFA0Z21CQ3JMOFfSAYoBQVVfeXFMTy1jWXBRMGhoVHFsa0NlZTFpQXpETGp2X0VMdXVjSjd2aGpUb3U3MWVINTgzQlBmZWNKdi0tQUUxQ0l6WmplVnRPcFZYV0ZSTDgzbjZuVzF2OTVDSzdLLWJOVFNlb3BNR0Q2Vmpad0p1Rm5kTTNfdjl6aWdjYjJnY3lHVFJnTFk5dkdR?oc=5",
-      "source": "CNBC",
-      "category": "Environment",
-      "publishedAt": "2026-12-05T06:00:01Z"
-    },
-    {
-      "id": "68ddfd1bf4db15a3e723",
-      "title": "International students cook at Feast World Kitchen for a day to raise scholarship money - The Spokesman-Review",
-      "description": "International students cook at Feast World Kitchen for a day to raise scholarship money The Spokesman-Review",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOFkyUWtqbVluS0xEeUFXNnF2MlBXWGM1Q3dRWkdET1Y5SWZGeTRscnBjSnd2aDgzYVBaTWkwYjVwRVRGd1JoRy1fZjlTTXQtcUlhbUZuc0E3SHAzNDY0cDFNLWRuZ3NIRWcxMmZQZ1ZYWWphVmZEWGY3ZU5wMkF0X2U3WDFGcFFrX2s1bGpjbjhsM0JQMkZoX2pRS3c1QQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOFkyUWtqbVluS0xEeUFXNnF2MlBXWGM1Q3dRWkdET1Y5SWZGeTRscnBjSnd2aDgzYVBaTWkwYjVwRVRGd1JoRy1fZjlTTXQtcUlhbUZuc0E3SHAzNDY0cDFNLWRuZ3NIRWcxMmZQZ1ZYWWphVmZEWGY3ZU5wMkF0X2U3WDFGcFFrX2s1bGpjbjhsM0JQMkZoX2pRS3c1QQ?oc=5",
-      "source": "The Spokesman-Review",
-      "category": "World",
-      "publishedAt": "2026-12-05T03:15:40Z"
-    },
-    {
-      "id": "5d2ee70497dc86c1fc64",
-      "title": "Buddhist Quote Of The Day, December 5, 2026: On International Volunteer Day and World Soil Day, Serve and - The Times of India",
-      "description": "Buddhist Quote Of The Day, December 5, 2026: On International Volunteer Day and World Soil Day, Serve and The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOUG92MGxWT3RDQjNxU3BTTi1vTGhIaFZtcC13cktTVXBhMldncTRMMDVWNE04YzhFZDg0SUhCYjlnR3dMLUlBRmh3R2VsekhuTjBYSlRtMm5OeE1MTHcwblY3MjRPOTdXdUp6VGszWFlmVEpPNkpBNU9UanZNaExyVWo2SjZOQWNrMGRzMG54X3ZIY0NkSmVsRkVnSW5HVlZsd3FzUEtzZFhHWVlSM1czWkhsc1JBVnhmZzVBSGdDUlp2MnFOOUNXM1ZjSXBXQ3NjSkc4anViQVB4VV9nSTBUeURGLUhSU0p5VjZQVWtYSzZxQW9sY2lFd2JVbGVfR3ZfV180NUtlY045bW1RR2piNm1STGV5SGsyOG1odHBGTVhzREZrRks0Y3JYRjBPMVdyRGpuVkwyS1NRc0JOWHhHeU1xSzVvMm5iaEtoM0tR0gHTAkFVX3lxTE1ZY2VOazNoYU1ldXJBaGdzYkFzTVVJaG80dTJsQTc5QlNtSVpoLVB0Y2s4Yzg3enEyQzJXUnRTcG0zN3VsYVMxaWt1dE5TUS01eV9LZGl1dG9BYkVXVXBGd1dMUmZhMWVocXAxNlkwMUhCSmRkZUl0OHJYSWkwdTg3WUxpbXhSOFd2OXotTHRtRU5pcWVYeE1oY1ZhVkZjem1xZ0JrbGF0aDljVVhxQ09DYXhPcTh6S0Y3TTMxa0hxYjc1OTU0NU4yd1VJZkVHUUV3SkxUZ1kxZ1Z0dlNLb0lXbjZsb0ZqVk41MlRmZm40NTJ0SlpYd2pSbjRIRkVsOXUyb1JacHRWOE5Gd1N4aGhWMXk2emI0dTdZZVVoV2gyM1dqcXVQSTZBSi05aW9QX21PdXlGa3RQZFNJeXYza2dScDBKOXBfYUFiMWhmdzRWX0pxaw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOUG92MGxWT3RDQjNxU3BTTi1vTGhIaFZtcC13cktTVXBhMldncTRMMDVWNE04YzhFZDg0SUhCYjlnR3dMLUlBRmh3R2VsekhuTjBYSlRtMm5OeE1MTHcwblY3MjRPOTdXdUp6VGszWFlmVEpPNkpBNU9UanZNaExyVWo2SjZOQWNrMGRzMG54X3ZIY0NkSmVsRkVnSW5HVlZsd3FzUEtzZFhHWVlSM1czWkhsc1JBVnhmZzVBSGdDUlp2MnFOOUNXM1ZjSXBXQ3NjSkc4anViQVB4VV9nSTBUeURGLUhSU0p5VjZQVWtYSzZxQW9sY2lFd2JVbGVfR3ZfV180NUtlY045bW1RR2piNm1STGV5SGsyOG1odHBGTVhzREZrRks0Y3JYRjBPMVdyRGpuVkwyS1NRc0JOWHhHeU1xSzVvMm5iaEtoM0tR0gHTAkFVX3lxTE1ZY2VOazNoYU1ldXJBaGdzYkFzTVVJaG80dTJsQTc5QlNtSVpoLVB0Y2s4Yzg3enEyQzJXUnRTcG0zN3VsYVMxaWt1dE5TUS01eV9LZGl1dG9BYkVXVXBGd1dMUmZhMWVocXAxNlkwMUhCSmRkZUl0OHJYSWkwdTg3WUxpbXhSOFd2OXotTHRtRU5pcWVYeE1oY1ZhVkZjem1xZ0JrbGF0aDljVVhxQ09DYXhPcTh6S0Y3TTMxa0hxYjc1OTU0NU4yd1VJZkVHUUV3SkxUZ1kxZ1Z0dlNLb0lXbjZsb0ZqVk41MlRmZm40NTJ0SlpYd2pSbjRIRkVsOXUyb1JacHRWOE5Gd1N4aGhWMXk2emI0dTdZZVVoV2gyM1dqcXVQSTZBSi05aW9QX21PdXlGa3RQZFNJeXYza2dScDBKOXBfYUFiMWhmdzRWX0pxaw?oc=5",
-      "source": "The Times of India",
-      "category": "World",
-      "publishedAt": "2026-12-04T23:20:00Z"
     }
   ],
-  "lastUpdated": "2026-12-11T21:47:40Z",
-  "updatedAt": "2026-12-11T21:47:40Z"
+  "lastUpdated": "2026-12-12T11:45:28Z",
+  "updatedAt": "2026-12-12T11:45:28Z"
 }
