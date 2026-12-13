@@ -240,40 +240,35 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-12T11:45:28Z",
-    "lastSuccessfulRun": "2026-12-12T11:45:28Z",
-    "lastUpdated": "2026-12-12T11:45:28Z",
-    "articlesAdded": 16,
+    "lastRun": "2026-12-13T04:05:16Z",
+    "lastSuccessfulRun": "2026-12-13T04:05:16Z",
+    "lastUpdated": "2026-12-13T04:05:16Z",
+    "articlesAdded": 11,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 23,
+    "duplicatesRemoved": 22,
     "failedSources": [],
     "newArticleIds": [
-      "f38ee225b97e5dc73f91",
-      "5541be079d46cc7d4083",
-      "da7b9a6bf1320f01b142",
-      "fcaeab8f9fdd2c64ae04",
-      "de43b005354641170baf",
-      "88b187797549bcee4212",
-      "c5ee547e9cf41a7f2401",
-      "a25509bdfac5e489408e",
-      "135dc861e077f36935bd",
-      "63462d4913c38decb2c8",
-      "b123ecc9036150bf15c8",
-      "1ecc7e2a29f09f618c77",
-      "ae1212f2417a6e384aae",
-      "a260aeb7131de0ee2965",
-      "3651e7493ffd85470aee",
-      "bca5a725d3df537c5e2d"
+      "56abd1e9d303831960c7",
+      "9b7b4ebf7fd3a4fb5e3e",
+      "a2a9dcf57cf1c7912759",
+      "449d364f9f85f9926931",
+      "57f45d054ad3df1f756b",
+      "ea4f706b4637f8f1efbb",
+      "7f0f68fced5f8b342c00",
+      "1600a034cfc4de99780b",
+      "c9e66e2300fde6b69b7c",
+      "bc969edfbfb3d0905211",
+      "0c55ad773c683a66f379"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 4,
+    "articlesRemoved": 11,
     "successfulSources": 9
   },
   "statistics": {
     "totalArticles": 176,
     "categories": {
-      "World": 146,
-      "India": 1,
+      "World": 147,
+      "India": 0,
       "Technology": 1,
       "Environment": 22,
       "Disaster": 6
@@ -282,6 +277,66 @@
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "56abd1e9d303831960c7",
+      "title": "Photos show evacuated families arriving in Haiti’s capital as international forces battle gangs - WV News",
+      "description": "Photos show evacuated families arriving in Haiti’s capital as international forces battle gangs WV News",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPaVVVQ3QyR3BDUmNHRGt0TkhsWlh4cXdLWDBNUTQ4R3pyZXJYNVBwMlJzNjh1bmIyS2FvbDRuanh0R3NCQXk5cG5aM3RKcmFONzktTjJJeGFCR3Q5MUhUemRaWGRKcWdnUXpUdElXNjJsWGJnLWNiWmJSV2NiV0UybWdMT0l4SmhXNlJIWlNBZERaQmZYOUt3X1JWY0lSM0J2bHZOVTd2TEpVV3hFQW5KVWNMYkxRdkZxcUxWdHp6dXUtWENhY0hhSkhJTmMxTlpleTF5aXNoVzI5dUZoR21XclVaVmhHd0dhMUJFYlZzWE9aMkRSempHMzZlSExackxydHViaGFvcHVkLUNoU01jTA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPaVVVQ3QyR3BDUmNHRGt0TkhsWlh4cXdLWDBNUTQ4R3pyZXJYNVBwMlJzNjh1bmIyS2FvbDRuanh0R3NCQXk5cG5aM3RKcmFONzktTjJJeGFCR3Q5MUhUemRaWGRKcWdnUXpUdElXNjJsWGJnLWNiWmJSV2NiV0UybWdMT0l4SmhXNlJIWlNBZERaQmZYOUt3X1JWY0lSM0J2bHZOVTd2TEpVV3hFQW5KVWNMYkxRdkZxcUxWdHp6dXUtWENhY0hhSkhJTmMxTlpleTF5aXNoVzI5dUZoR21XclVaVmhHd0dhMUJFYlZzWE9aMkRSempHMzZlSExackxydHViaGFvcHVkLUNoU01jTA?oc=5",
+      "source": "WV News",
+      "category": "World",
+      "publishedAt": "2026-12-13T01:13:37Z"
+    },
+    {
+      "id": "9b7b4ebf7fd3a4fb5e3e",
+      "title": "Thousands evacuated from a city near Haiti's capital as international forces battle local gangs - CTV News",
+      "description": "Thousands evacuated from a city near Haiti's capital as international forces battle local gangs CTV News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRDdDcVcwX0pvLXJkWFFrTHA2N3paZUt5MmtrMkJNbEtTLVJTZkw0V1RuMlliWjBYcmZPUUFJRzhrcTQ1UzJzTnl6RU1EdTRTTDlZeEJCTThPdWtNMzBST0RocDNaZ0w5ZExiMXNTODk5UnZDc3J1MHZVdmJZY3dPMVBPYi1kNmZVWXh1RFNOT2E4aXpoNGxZc1VwSFo2WTM1SWNuRUJNNzhsZ05ScUtoSzhFLTd2dmVYQUlBQTN6cERxSjctUl9uWXdaUVA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRDdDcVcwX0pvLXJkWFFrTHA2N3paZUt5MmtrMkJNbEtTLVJTZkw0V1RuMlliWjBYcmZPUUFJRzhrcTQ1UzJzTnl6RU1EdTRTTDlZeEJCTThPdWtNMzBST0RocDNaZ0w5ZExiMXNTODk5UnZDc3J1MHZVdmJZY3dPMVBPYi1kNmZVWXh1RFNOT2E4aXpoNGxZc1VwSFo2WTM1SWNuRUJNNzhsZ05ScUtoSzhFLTd2dmVYQUlBQTN6cERxSjctUl9uWXdaUVA?oc=5",
+      "source": "CTV News",
+      "category": "World",
+      "publishedAt": "2026-12-13T00:18:00Z"
+    },
+    {
+      "id": "a2a9dcf57cf1c7912759",
+      "title": "“Thailand is here!”: World Cup debutants make their mark on the international Baseball5 stage - World Baseball Softball Confederation (WBSC)",
+      "description": "“Thailand is here!”: World Cup debutants make their mark on the international Baseball5 stage World Baseball Softball Confederation (WBSC)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT2hnTk9pT2FpemJqNUtKNFZqQ1FGQlRlZ1pZQjRha2k4UFRibWt6a3QycEpZenFUSmxZQ2RpVlZmMWVkcUJWM2NDVjB1VGE1bWdoMEhrS1ZiQ0lZQzFodnRBY29XSXctYnoyMVd4YVVVWDc5SW9rYTJlU0ZIcXVXdFhOZDUtdEZnT1kzRHN2NEJiODZaZXlfanpPRDFNczFzcWZCYkxUMi1hZFdLc2p5LWhKS3JtbTdHRVE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT2hnTk9pT2FpemJqNUtKNFZqQ1FGQlRlZ1pZQjRha2k4UFRibWt6a3QycEpZenFUSmxZQ2RpVlZmMWVkcUJWM2NDVjB1VGE1bWdoMEhrS1ZiQ0lZQzFodnRBY29XSXctYnoyMVd4YVVVWDc5SW9rYTJlU0ZIcXVXdFhOZDUtdEZnT1kzRHN2NEJiODZaZXlfanpPRDFNczFzcWZCYkxUMi1hZFdLc2p5LWhKS3JtbTdHRVE?oc=5",
+      "source": "World Baseball Softball Confederation (WBSC)",
+      "category": "World",
+      "publishedAt": "2026-12-12T16:32:34Z"
+    },
+    {
+      "id": "449d364f9f85f9926931",
+      "title": "Saudi Arabia has won five medals at the World Robot Olympiad (WRO) International Final 2026. - Saudi Gazette",
+      "description": "Saudi Arabia has won five medals at the World Robot Olympiad (WRO) International Final 2026. Saudi Gazette",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMklFRjJURVVockdSR1hFXzdwSDZFd29EZ0xFVGpiRmxHdFJnckR0YmloOUw0ZWhhWkwtU2Q5VVFPaWR6TXFzTHo1WGtWSG5UcGlwUGE2UVhGQzRQLWVoV3ZZd2gzWFQ4U1RlakcyenNuSkVIWFFiVERvWTBGUXVla29kSWo2LVdpNnpaR1NGcXRxV0tDTTJuQ1Y1Tlg0bjcyVkFzcHdsd1FpQ1JOZjB6NDZKRzFrVXFFdUtjdi1QNGhFeGFFeGRfSWhNcTlRVG9oX0hsT3FCTlh4eWZZQXc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMklFRjJURVVockdSR1hFXzdwSDZFd29EZ0xFVGpiRmxHdFJnckR0YmloOUw0ZWhhWkwtU2Q5VVFPaWR6TXFzTHo1WGtWSG5UcGlwUGE2UVhGQzRQLWVoV3ZZd2gzWFQ4U1RlakcyenNuSkVIWFFiVERvWTBGUXVla29kSWo2LVdpNnpaR1NGcXRxV0tDTTJuQ1Y1Tlg0bjcyVkFzcHdsd1FpQ1JOZjB6NDZKRzFrVXFFdUtjdi1QNGhFeGFFeGRfSWhNcTlRVG9oX0hsT3FCTlh4eWZZQXc?oc=5",
+      "source": "Saudi Gazette",
+      "category": "World",
+      "publishedAt": "2026-12-12T15:05:00Z"
+    },
+    {
+      "id": "57f45d054ad3df1f756b",
+      "title": "World leaders begin arriving at Miami International Airport as G20 summit security intensifies - WPLG Local 10",
+      "description": "World leaders begin arriving at Miami International Airport as G20 summit security intensifies WPLG Local 10",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX0pCYXdqTzN1cHM4OWtiMUd1QmktY0lzQ0xWdWFOMC1KOEF2Q1YtVHg1elNBdi15TXpZV1R3Ym03U1pvMEdxRnhJc2p5c19ONk4zS1ZSMHYwVUNOaFVISUxfQ2kyam83Qlg4SFVJejl5ZGpiVmpMV0hlbDNOUHdhNk1mVk1WT01pWFlNcjBrdnpJNlhnRXF6WTZqRnA3UnoxYkNkVVN5N0hxLUZtaUxPdEJwZlFnczJqVWkwbTFaVmhJVEZYaFpadjZiTXhzak5wYkE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX0pCYXdqTzN1cHM4OWtiMUd1QmktY0lzQ0xWdWFOMC1KOEF2Q1YtVHg1elNBdi15TXpZV1R3Ym03U1pvMEdxRnhJc2p5c19ONk4zS1ZSMHYwVUNOaFVISUxfQ2kyam83Qlg4SFVJejl5ZGpiVmpMV0hlbDNOUHdhNk1mVk1WT01pWFlNcjBrdnpJNlhnRXF6WTZqRnA3UnoxYkNkVVN5N0hxLUZtaUxPdEJwZlFnczJqVWkwbTFaVmhJVEZYaFpadjZiTXhzak5wYkE?oc=5",
+      "source": "WPLG Local 10",
+      "category": "World",
+      "publishedAt": "2026-12-12T14:51:50Z"
+    },
+    {
+      "id": "ea4f706b4637f8f1efbb",
+      "title": "5 Asian airports among world's 10 busiest international hubs in 2026 - VnExpress International",
+      "description": "5 Asian airports among world's 10 busiest international hubs in 2026 VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTU84bHlSaXh5NlQxSkI1b3BiT1NLODNhNm5MSVI5Ui1FbVVXNV9pRWU3NTM4NkNwdHB1bnkycGRCeFcxd0ZXbmlRbFpLRHp0UDVqSmNaUURweUFMa1JsZWw2VnFWa1hGSzJHWGhYNGZieDIwX2J1bi04bEhFR0xnWVZzRzVHM3VGdEhRcjBPNHludlN4a3dyWF93UjNRblZ1akpPUlg2RnM4bUpYeTFqeThmSm5vMmxnSXJfSmI5eUxvdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTU84bHlSaXh5NlQxSkI1b3BiT1NLODNhNm5MSVI5Ui1FbVVXNV9pRWU3NTM4NkNwdHB1bnkycGRCeFcxd0ZXbmlRbFpLRHp0UDVqSmNaUURweUFMa1JsZWw2VnFWa1hGSzJHWGhYNGZieDIwX2J1bi04bEhFR0xnWVZzRzVHM3VGdEhRcjBPNHludlN4a3dyWF93UjNRblZ1akpPUlg2RnM4bUpYeTFqeThmSm5vMmxnSXJfSmI5eUxvdw?oc=5",
+      "source": "VnExpress International",
+      "category": "World",
+      "publishedAt": "2026-12-12T12:19:54Z"
+    },
     {
       "id": "f38ee225b97e5dc73f91",
       "title": "Namibia’s Nandi-Ndaitwah wins prestigious 2026 Global Water Award - ANI News",
@@ -313,6 +368,16 @@
       "publishedAt": "2026-12-12T10:00:00Z"
     },
     {
+      "id": "7f0f68fced5f8b342c00",
+      "title": "Vietnam International Defense Expo seeks to expand global cooperation - VOV World",
+      "description": "Vietnam International Defense Expo seeks to expand global cooperation VOV World",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb3JKS2tvbjUxYndRUk45RFJWSGktbFJ2U0lUUEIwTm9ZNlgtdXUwVDc4OXExOVc2dG1xVHM5NEx2Q0V0SWVmdlo0Z094OW13ekcxeVNrS1JKRl9GMVZPMlpaOW1HRHJHS0RlX3N2ZzFKTE1RbjVIdElGMWk3NXAtM2JMN3plRHF1cERnQ0lzQ2NObDNFQUVleWJwMklGdGJndG9RY1l0NkxZSUE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb3JKS2tvbjUxYndRUk45RFJWSGktbFJ2U0lUUEIwTm9ZNlgtdXUwVDc4OXExOVc2dG1xVHM5NEx2Q0V0SWVmdlo0Z094OW13ekcxeVNrS1JKRl9GMVZPMlpaOW1HRHJHS0RlX3N2ZzFKTE1RbjVIdElGMWk3NXAtM2JMN3plRHF1cERnQ0lzQ2NObDNFQUVleWJwMklGdGJndG9RY1l0NkxZSUE?oc=5",
+      "source": "VOV World",
+      "category": "World",
+      "publishedAt": "2026-12-12T09:01:00Z"
+    },
+    {
       "id": "fcaeab8f9fdd2c64ae04",
       "title": "Strengthening international partnerships.. Abu Dhabi hosts the opening of the Formula 1 Boat World Cup for the 2027 season - صوت الإمارات",
       "description": "Strengthening international partnerships.. Abu Dhabi hosts the opening of the Formula 1 Boat World Cup for the 2027 season صوت الإمارات",
@@ -321,6 +386,16 @@
       "source": "صوت الإمارات",
       "category": "World",
       "publishedAt": "2026-12-12T08:49:22Z"
+    },
+    {
+      "id": "1600a034cfc4de99780b",
+      "title": "Who was affected in the global passport data breach? Full list of leaders - The Hindu",
+      "description": "Who was affected in the global passport data breach? Full list of leaders The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSVpKZk5YRkQ4TkxyZGFLeEhxM1lzWEo0cmFYMlZJaVlhdy1SVlR1em5sbjJ1Wkd6MEoxam1WcmhtM214ZGhydW82bEx0YnYtbWR4R0hMSzB2QmtFdVl2TWFvMC1rTHJOLW9PQ1NiT1VQOW5jUkJZV3gyZzlLNTgycGg0cTIwZ1hGY0c2czJsSE1JaXlZZlhyQ0pBMVZMa3BvbUtwTzEzQl9FNVBtcXVqTXQ5c2Y0TDktSUhqMHM4amo0ejBPalAxR1NxZ0pqazNkeUJNZ0VHM0ZMcVhIbEFlcUZZa3FycTVxd2h2UTc5bTdiRGxiN3U1bDNYeUpZUWswMWlZ0gGKAkFVX3lxTE1sVWlORTJpU2c4bllfSzUxQTdnXy1DeEljZGlWU0pTMnNHeHZVSHQzZnRkM0VEU0xnLTZnM0JjdkFHSWkyVE5QZ2dBOFFKZUxveEhtbHdnQmV0NDh0Nlk1QmlfODlvTUotcDl1MmFMNm5ySzdfYnlwb21hUFU3VGQ4QkczV1NvX0c2clhMcG1HY2RBVG8xdkZYRTZILTB4Wms2bU9yRUdyRHR5MHFlaVZzX0FkNFZVS2VsTDZyeDNKY0dZS1ZTRmhhVTJWOTdoTUNqTTF4Y1BpUXRWZ0c3UjdQckhQSXl1WndWNXlYeHpnV0s3di1QZWp0M3FBbUh1TFdEYU5JcWs1NWtR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSVpKZk5YRkQ4TkxyZGFLeEhxM1lzWEo0cmFYMlZJaVlhdy1SVlR1em5sbjJ1Wkd6MEoxam1WcmhtM214ZGhydW82bEx0YnYtbWR4R0hMSzB2QmtFdVl2TWFvMC1rTHJOLW9PQ1NiT1VQOW5jUkJZV3gyZzlLNTgycGg0cTIwZ1hGY0c2czJsSE1JaXlZZlhyQ0pBMVZMa3BvbUtwTzEzQl9FNVBtcXVqTXQ5c2Y0TDktSUhqMHM4amo0ejBPalAxR1NxZ0pqazNkeUJNZ0VHM0ZMcVhIbEFlcUZZa3FycTVxd2h2UTc5bTdiRGxiN3U1bDNYeUpZUWswMWlZ0gGKAkFVX3lxTE1sVWlORTJpU2c4bllfSzUxQTdnXy1DeEljZGlWU0pTMnNHeHZVSHQzZnRkM0VEU0xnLTZnM0JjdkFHSWkyVE5QZ2dBOFFKZUxveEhtbHdnQmV0NDh0Nlk1QmlfODlvTUotcDl1MmFMNm5ySzdfYnlwb21hUFU3VGQ4QkczV1NvX0c2clhMcG1HY2RBVG8xdkZYRTZILTB4Wms2bU9yRUdyRHR5MHFlaVZzX0FkNFZVS2VsTDZyeDNKY0dZS1ZTRmhhVTJWOTdoTUNqTTF4Y1BpUXRWZ0c3UjdQckhQSXl1WndWNXlYeHpnV0s3di1QZWp0M3FBbUh1TFdEYU5JcWs1NWtR?oc=5",
+      "source": "The Hindu",
+      "category": "World",
+      "publishedAt": "2026-12-12T07:15:12Z"
     },
     {
       "id": "de43b005354641170baf",
@@ -443,6 +518,16 @@
       "publishedAt": "2026-12-11T23:04:28Z"
     },
     {
+      "id": "c9e66e2300fde6b69b7c",
+      "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack - UN News",
+      "description": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94UTZHVi10cm5FQ0M3X2pQTmRPWmtzSnllRlRtV3JES0lfbUQ5RUo5dHNUa2lkc2hWNXZoZDI1bkpjM1ljM1FhYjJXb3MzczFoYndyOVhVYw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94UTZHVi10cm5FQ0M3X2pQTmRPWmtzSnllRlRtV3JES0lfbUQ5RUo5dHNUa2lkc2hWNXZoZDI1bkpjM1ljM1FhYjJXb3MzczFoYndyOVhVYw?oc=5",
+      "source": "UN News",
+      "category": "World",
+      "publishedAt": "2026-12-11T20:53:26Z"
+    },
+    {
       "id": "436e5e2229045a3442cd",
       "title": "France's all-time leading international, Hugo Lloris, is retiring - blue News",
       "description": "France's all-time leading international, Hugo Lloris, is retiring blue News",
@@ -511,6 +596,16 @@
       "source": "The Hill",
       "category": "Environment",
       "publishedAt": "2026-12-11T14:07:00Z"
+    },
+    {
+      "id": "bc969edfbfb3d0905211",
+      "title": "Five at the double as Zaplotinsky joins the winners in Vuokatti - International Biathlon Union",
+      "description": "Five at the double as Zaplotinsky joins the winners in Vuokatti International Biathlon Union",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2FwMHRZQzc0b2VBLWF6dG9VUGlJUEZ5SnJ6bzgzWWJFOGgtT2Z2UGZXdnkwekRXb3lxQTZnNmxOeGNTelJkRjNXUHdYbUNKWWZnelkySzBxSHBvb2JtVXZJVXQ2LXdfZDQ1UUFUXzZnREtLRVRzREZxbjlYU3FsZURfSFQ3bEh1MVJhZTQ1d2tuTEJ2NER0ZkhCcnBhS1R2Y0E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2FwMHRZQzc0b2VBLWF6dG9VUGlJUEZ5SnJ6bzgzWWJFOGgtT2Z2UGZXdnkwekRXb3lxQTZnNmxOeGNTelJkRjNXUHdYbUNKWWZnelkySzBxSHBvb2JtVXZJVXQ2LXdfZDQ1UUFUXzZnREtLRVRzREZxbjlYU3FsZURfSFQ3bEh1MVJhZTQ1d2tuTEJ2NER0ZkhCcnBhS1R2Y0E?oc=5",
+      "source": "International Biathlon Union",
+      "category": "World",
+      "publishedAt": "2026-12-11T13:43:07Z"
     },
     {
       "id": "3c99eea967593ddc161f",
@@ -610,7 +705,7 @@
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcVQ5SF9NZ3JOOUtOaDBsVWVSSERrVnNidlJNTFp1YXphczFZTmFPMl9BdFpfUS1pYUdfWk9zQkdZc0t6ZDQxTm5hZ2ktMTJSYUQzek1sMk5zVTJTMmFDZHplb3p2TnBka1ZJRmlZN2FxVlpPM2tkc05GQ25Tc0pKb1NMVdIBiAFBVV95cUxPYTQ0UGNyZ1JpUk9zdmFOeWxSSmRtZFJhMnBQUTBGcWQxZUs1Z0hXOU13YWIxeEpHUjBmSVk1ektTd0tvaXdYRkNRa3Zua0VmMW9XNTUxWkhkaFExTXk3ZER2eGxkdXBIOGlVWUNDRm9IQ2I5bmJuUktMZUFVWWdhSU9QYzgzQkQz?oc=5",
       "source": "NewsNation",
       "category": "Environment",
-      "publishedAt": "2026-12-10T22:51:53Z"
+      "publishedAt": "2026-12-10T22:55:52Z"
     },
     {
       "id": "45e1f4836722a64656fa",
@@ -641,6 +736,16 @@
       "source": "The Iola Register",
       "category": "World",
       "publishedAt": "2026-12-10T21:12:32Z"
+    },
+    {
+      "id": "0c55ad773c683a66f379",
+      "title": "Climate Solutions: Al Gore's Vision for Environmental Action - World Economic Forum",
+      "description": "Climate Solutions: Al Gore's Vision for Environmental Action World Economic Forum",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PTmQ5RTJyR19Nek93V01HTW15SkFkVmZHY3RWVThFSElTQ1Q1SEVQaThYRnFWZ0pkc0tuTVpremJoRk1Bd01tR1lMbkV0QjR4bUlJOThxM2ZISXQxQVpNVW9zck94RHYxTy1heA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PTmQ5RTJyR19Nek93V01HTW15SkFkVmZHY3RWVThFSElTQ1Q1SEVQaThYRnFWZ0pkc0tuTVpremJoRk1Bd01tR1lMbkV0QjR4bUlJOThxM2ZISXQxQVpNVW9zck94RHYxTy1heA?oc=5",
+      "source": "World Economic Forum",
+      "category": "Environment",
+      "publishedAt": "2026-12-10T20:35:33Z"
     },
     {
       "id": "f6c694262c6d55111cfb",
@@ -1931,118 +2036,8 @@
       "source": "Myanmar International TV",
       "category": "World",
       "publishedAt": "2026-12-06T05:20:33Z"
-    },
-    {
-      "id": "3edf3624114edf73cba8",
-      "title": "Ottawa announces $900K for international sporting events, including World Juniors in Alberta - WestCentralOnline",
-      "description": "Ottawa announces $900K for international sporting events, including World Juniors in Alberta WestCentralOnline",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObGc0SjNUVGM5dDVqTVdKYzQtbjVrcmJLTnVvZmRseUdNeUdQUXMxMXVsSG9OMExfNkFPdE1QRjkwNkZwR2YwUW95ZERPeGlDQTZIVTBDa1FQbzBvd3NOOFNMa3JobGF6ampuc3dPMWpQU3lYZW41ZVVrbEp1aFFmV2lLUkVfRl9LUVB2RlotLS1iakc3cmFKYndwMHYwSzNXVUtTdUlQTW9NSDQtUUp6dnJpMWluYTN4ZWppdVJiUHNXMU9kTHJHS1M3dFduUQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObGc0SjNUVGM5dDVqTVdKYzQtbjVrcmJLTnVvZmRseUdNeUdQUXMxMXVsSG9OMExfNkFPdE1QRjkwNkZwR2YwUW95ZERPeGlDQTZIVTBDa1FQbzBvd3NOOFNMa3JobGF6ampuc3dPMWpQU3lYZW41ZVVrbEp1aFFmV2lLUkVfRl9LUVB2RlotLS1iakc3cmFKYndwMHYwSzNXVUtTdUlQTW9NSDQtUUp6dnJpMWluYTN4ZWppdVJiUHNXMU9kTHJHS1M3dFduUQ?oc=5",
-      "source": "WestCentralOnline",
-      "category": "World",
-      "publishedAt": "2026-12-05T22:01:45Z"
-    },
-    {
-      "id": "8253b7a25273a7f69668",
-      "title": "Bazar International welcomes the world to Luxembourg this weekend - Luxembourg Times",
-      "description": "Bazar International welcomes the world to Luxembourg this weekend Luxembourg Times",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMDQ3eGU3TWpldFNDZVBoVzRZMzVWcWhnZ0JIUXRfWGJhdlY4NGJYRkoxZHVrY0QyT0RGTnJQMWdUY1dzekxRenZzbWRZZUh2X0RoMkdUNDNoZDdWVXhVUDBnODVaNzl0SHAyekRJb3R0bW1IdjlXNkVFNlVpQWxtbnJOU2NhQzMxSENyT2kxOFktRXlrMHlUbzAybms5M2twbHdZY3gzTUJBSlY3REJrWFdpdV9nZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMDQ3eGU3TWpldFNDZVBoVzRZMzVWcWhnZ0JIUXRfWGJhdlY4NGJYRkoxZHVrY0QyT0RGTnJQMWdUY1dzekxRenZzbWRZZUh2X0RoMkdUNDNoZDdWVXhVUDBnODVaNzl0SHAyekRJb3R0bW1IdjlXNkVFNlVpQWxtbnJOU2NhQzMxSENyT2kxOFktRXlrMHlUbzAybms5M2twbHdZY3gzTUJBSlY3REJrWFdpdV9nZw?oc=5",
-      "source": "Luxembourg Times",
-      "category": "World",
-      "publishedAt": "2026-12-05T22:00:00Z"
-    },
-    {
-      "id": "8dc393eeecaafea6ec02",
-      "title": "Yannis Economides & Vasilis Bisbikis On Confronting The Crisis Of The Western World In Their Greek Oscar Entry ‘Broken Vein’ – Contenders International - Yahoo News UK",
-      "description": "Yannis Economides & Vasilis Bisbikis On Confronting The Crisis Of The Western World In Their Greek Oscar Entry ‘Broken Vein’ – Contenders International Yahoo News UK",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMEJ4djhiUW9zTTVMNFJfRzBiUTVEVHNqVGo3bzRJRmIyQXhaQTQ2U1ZTMFlyVWR6Zmk1S1ZIbWh1VUtPVVR5YWtEU1dmS2hnVkhCLVFlQlpsd2R1M0Z2VHFNNEtWTm5jR3AxUG05U3hNYlBEZXE2cVZObFBZN3lVbjhZWk05eVQza3YzM3FGTVc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMEJ4djhiUW9zTTVMNFJfRzBiUTVEVHNqVGo3bzRJRmIyQXhaQTQ2U1ZTMFlyVWR6Zmk1S1ZIbWh1VUtPVVR5YWtEU1dmS2hnVkhCLVFlQlpsd2R1M0Z2VHFNNEtWTm5jR3AxUG05U3hNYlBEZXE2cVZObFBZN3lVbjhZWk05eVQza3YzM3FGTVc?oc=5",
-      "source": "Yahoo News UK",
-      "category": "World",
-      "publishedAt": "2026-12-05T20:15:00Z"
-    },
-    {
-      "id": "95c959c9e2e1901b9009",
-      "title": "International roundup: Mead on target as England secure World Cup qualification - Manchester City FC",
-      "description": "International roundup: Mead on target as England secure World Cup qualification Manchester City FC",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNElfZ3dQUHgtMm05SWkzZkZGOUxUR1E3UHMtcTVQUUpIM2lRQjhiSTFIVnd4R0lMV2NOMGZneG1EUWM1eUJFMExHTjhIOWpaSmZfYS1FYU0zTHZrTFRrbmFVNTRxOVJTa0FtVU5iemg0d3lWMVpPaldUUXRMNEF0Tko3SmFrY2F0RFotR2hiQWlUUVZObUtFZjNxenJaOXFFWVBkNV9VV2JDa0dmdFJV?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNElfZ3dQUHgtMm05SWkzZkZGOUxUR1E3UHMtcTVQUUpIM2lRQjhiSTFIVnd4R0lMV2NOMGZneG1EUWM1eUJFMExHTjhIOWpaSmZfYS1FYU0zTHZrTFRrbmFVNTRxOVJTa0FtVU5iemg0d3lWMVpPaldUUXRMNEF0Tko3SmFrY2F0RFotR2hiQWlUUVZObUtFZjNxenJaOXFFWVBkNV9VV2JDa0dmdFJV?oc=5",
-      "source": "Manchester City FC",
-      "category": "World",
-      "publishedAt": "2026-12-05T19:45:00Z"
-    },
-    {
-      "id": "7fa382eec9729976de03",
-      "title": "Opinion: The view of climate change from Savoonga brings with it a call to action - Anchorage Daily News",
-      "description": "Opinion: The view of climate change from Savoonga brings with it a call to action Anchorage Daily News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeml2YnV2LXZYdjFDa2I3NFVodlp4SEVENkNpRl9neFBfdFFTNE14d3dyUkFicG1KWjBQakRTS24xQjRkWFBJSjgtclJiSU9GVkc0emlWaGVmRUdJMzBOSVRKR1NEX0VyWkU1VXgxVzFHcE15OUxWSEtwd0RjMWhEQ3U2SHF2NXRLakJYaVZiLV9SMy02WWlmd2JxdWxraFNYS0tWVHd0ZjlQQmlxaWRSc3JNdm5OM3VYTXc2QUh3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeml2YnV2LXZYdjFDa2I3NFVodlp4SEVENkNpRl9neFBfdFFTNE14d3dyUkFicG1KWjBQakRTS24xQjRkWFBJSjgtclJiSU9GVkc0emlWaGVmRUdJMzBOSVRKR1NEX0VyWkU1VXgxVzFHcE15OUxWSEtwd0RjMWhEQ3U2SHF2NXRLakJYaVZiLV9SMy02WWlmd2JxdWxraFNYS0tWVHd0ZjlQQmlxaWRSc3JNdm5OM3VYTXc2QUh3?oc=5",
-      "source": "Anchorage Daily News",
-      "category": "Environment",
-      "publishedAt": "2026-12-05T18:19:48Z"
-    },
-    {
-      "id": "2e0056a9e8ec395115be",
-      "title": "‘Gugu’s World’ Director Allan Deberton On Telling A Story About Family & Queer Identity – Contenders International - Yahoo News UK",
-      "description": "‘Gugu’s World’ Director Allan Deberton On Telling A Story About Family & Queer Identity – Contenders International Yahoo News UK",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbnFrVkV4Q0RvMms3UUdQSktGTlBXMERXR2RRZUQzZmNYcGdINGFlUEpMVkpKODZFV3NEVk1Dc1VyRzRxSWtMQ09IXzBLZXpLLUZ4UFA4OTVDQUR3YnVoc0hDVkp3eE1VYmxjNEVmamNLQnQ2VExwS0lmcVBYRVJscw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbnFrVkV4Q0RvMms3UUdQSktGTlBXMERXR2RRZUQzZmNYcGdINGFlUEpMVkpKODZFV3NEVk1Dc1VyRzRxSWtMQ09IXzBLZXpLLUZ4UFA4OTVDQUR3YnVoc0hDVkp3eE1VYmxjNEVmamNLQnQ2VExwS0lmcVBYRVJscw?oc=5",
-      "source": "Yahoo News UK",
-      "category": "World",
-      "publishedAt": "2026-12-05T17:30:00Z"
-    },
-    {
-      "id": "172d90c760cc83d21d7c",
-      "title": "Contenders Film International 2026 Movie Lineup - Deadline",
-      "description": "Contenders Film International 2026 Movie Lineup Deadline",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTWlIQjlmakpuOTJaNnhRa0NSQTRjTVptUUN4SzY0QjVNNFNoUXctbGxENmQyTXFJbDVYOTlmYmtSZUJRQUZiRDlKZW9RNkpGUjhHVTZQMFRtaThuS2hSUDNkSDNaTEdlQWowYS1kenFVM1NDNVFfM05aYktVVnBHVzhXaUNIZ3hFbnc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTWlIQjlmakpuOTJaNnhRa0NSQTRjTVptUUN4SzY0QjVNNFNoUXctbGxENmQyTXFJbDVYOTlmYmtSZUJRQUZiRDlKZW9RNkpGUjhHVTZQMFRtaThuS2hSUDNkSDNaTEdlQWowYS1kenFVM1NDNVFfM05aYktVVnBHVzhXaUNIZ3hFbnc?oc=5",
-      "source": "Deadline",
-      "category": "World",
-      "publishedAt": "2026-12-05T16:45:00Z"
-    },
-    {
-      "id": "650c9249ca6ea3c54215",
-      "title": "International Bazaar: A charitable trip around the world in Kirchberg - RTL Today",
-      "description": "International Bazaar: A charitable trip around the world in Kirchberg RTL Today",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWThFTHBVTnZQZnlfVUR3bVZIdGl4VUpqQUgydElwWGpvZXF6QmUxSnh3TkhCcTZqRUZJdHlNVHZ0Q29MS3ZsZzBSTU8zOG82Yll0WHBiQkVMU1pGc1R1TmVwWWJDekRqRVZpQkcwQ2ZCNHc0VkFxYVVGdnlra05wYlB3SnpiclYzemsxdlZUcUVHTmFHbXJZQjd3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWThFTHBVTnZQZnlfVUR3bVZIdGl4VUpqQUgydElwWGpvZXF6QmUxSnh3TkhCcTZqRUZJdHlNVHZ0Q29MS3ZsZzBSTU8zOG82Yll0WHBiQkVMU1pGc1R1TmVwWWJDekRqRVZpQkcwQ2ZCNHc0VkFxYVVGdnlra05wYlB3SnpiclYzemsxdlZUcUVHTmFHbXJZQjd3?oc=5",
-      "source": "RTL Today",
-      "category": "World",
-      "publishedAt": "2026-12-05T16:17:45Z"
-    },
-    {
-      "id": "515d445fd92f58170bf9",
-      "title": "International Human Rights Day: World youth leaders call for respect for elderly church, peace activist’s rights - BusinessMirror",
-      "description": "International Human Rights Day: World youth leaders call for respect for elderly church, peace activist’s rights BusinessMirror",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdmp4anlKVDdvTElQczBmRExmam5ZdktaaUVYamlGX1puNHo2aUhlUUdUOFE0MnF2eGNUbXUyNEVyNjVQZ1RVSmYwb0Z2ZnNibUJwWmRTYmNMZFo5TVZCWE1tZU9HVEFUWXhtbEJLU2xrUFI3SVl3anZOcGdvMVMzS0V1TmY1YTRkSkkzYUE2UGVYMFVmS1dZMGVYcDNhaU92TWZIQVRaUHJwSTQ3ZlJITnJqd09zSmNSVnZqOXlnRFNiQnhTOHhuZy1PSGN4ZXJ6QlFnV1UwWnMzQW5wRHRxc1JNQXJ0QQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdmp4anlKVDdvTElQczBmRExmam5ZdktaaUVYamlGX1puNHo2aUhlUUdUOFE0MnF2eGNUbXUyNEVyNjVQZ1RVSmYwb0Z2ZnNibUJwWmRTYmNMZFo5TVZCWE1tZU9HVEFUWXhtbEJLU2xrUFI3SVl3anZOcGdvMVMzS0V1TmY1YTRkSkkzYUE2UGVYMFVmS1dZMGVYcDNhaU92TWZIQVRaUHJwSTQ3ZlJITnJqd09zSmNSVnZqOXlnRFNiQnhTOHhuZy1PSGN4ZXJ6QlFnV1UwWnMzQW5wRHRxc1JNQXJ0QQ?oc=5",
-      "source": "BusinessMirror",
-      "category": "World",
-      "publishedAt": "2026-12-05T16:02:00Z"
-    },
-    {
-      "id": "922449b012fa84a3d757",
-      "title": "UP plans infrastructure overhaul of rural government schools under G-RAM-G Mission | Hindustan Times - Hindustan Times",
-      "description": "UP plans infrastructure overhaul of rural government schools under G-RAM-G Mission | Hindustan Times Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaTZNT3NrNkJhNHNDV0oyY1VuaG1YZFJINVRFQUJSb1ptcGxsaGxqYmlsQTZzLXBpUE53VGJPZ2pXaUV0WnFTZWUtX3Z3MU1OMlYxMHVHQXlwSERna3RBdHdBWGZMSGNvS0hULXRjc2VXVkxhRTZ6QU5LY2RnYmpuUjJpUUI5TDlYMldiYTh5cVhJV2xqTjFJMFpCd3JNY2dzejJ0UWtELU0zMmRFNzdIT2E4T2thME9oVHp1eW5rVFRneTgyRVNuQTRVMjNxdDF1a2F2T1FCN0laYnBDUV9JUjFidFh2c1V4VlHSAe8BQVVfeXFMUEl5RTRub3FndjAyUG1Ebm1zWDhSVnlncy03a2xOT3dRVEVIX0wyT1QyMDR1T0M4LTBsOWpiNThLQS1MX0Z5M1o3d3VtenotXzYwaV9EemxWdEZkYVpsdkVRYTRISy1hSVRJY3otb0NUa3g5LTQ3UU15amhrc2lQREZCYUoxbFVBOUVrMkJ4ZVJscmxZVVp3eTA3VmJJNHpHWkVOT3hNdWFlWXZHcUt2QzhWVG5GM2FibFNaTHBIUnZYTUlELVpZS0praTdSZ2ZZa0Jlc0ZVOEtuam43UnAzd2IydU0tS3dPcUU2U0FoRUE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaTZNT3NrNkJhNHNDV0oyY1VuaG1YZFJINVRFQUJSb1ptcGxsaGxqYmlsQTZzLXBpUE53VGJPZ2pXaUV0WnFTZWUtX3Z3MU1OMlYxMHVHQXlwSERna3RBdHdBWGZMSGNvS0hULXRjc2VXVkxhRTZ6QU5LY2RnYmpuUjJpUUI5TDlYMldiYTh5cVhJV2xqTjFJMFpCd3JNY2dzejJ0UWtELU0zMmRFNzdIT2E4T2thME9oVHp1eW5rVFRneTgyRVNuQTRVMjNxdDF1a2F2T1FCN0laYnBDUV9JUjFidFh2c1V4VlHSAe8BQVVfeXFMUEl5RTRub3FndjAyUG1Ebm1zWDhSVnlncy03a2xOT3dRVEVIX0wyT1QyMDR1T0M4LTBsOWpiNThLQS1MX0Z5M1o3d3VtenotXzYwaV9EemxWdEZkYVpsdkVRYTRISy1hSVRJY3otb0NUa3g5LTQ3UU15amhrc2lQREZCYUoxbFVBOUVrMkJ4ZVJscmxZVVp3eTA3VmJJNHpHWkVOT3hNdWFlWXZHcUt2QzhWVG5GM2FibFNaTHBIUnZYTUlELVpZS0praTdSZ2ZZa0Jlc0ZVOEtuam43UnAzd2IydU0tS3dPcUU2U0FoRUE?oc=5",
-      "source": "Hindustan Times",
-      "category": "India",
-      "publishedAt": "2026-12-05T14:17:19Z"
-    },
-    {
-      "id": "cf007b418b8dea73f122",
-      "title": "Nora Fatehi releases new international single 'Our Little World' with Moroccan music producer... - Moneycontrol.com",
-      "description": "Nora Fatehi releases new international single 'Our Little World' with Moroccan music producer... Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRVVlRnA2RkhGYkFXTm16X1dKRndYbXJLUThrb2tEQXZsWTd4RERlT0tpWkNpZ2JvbUpmYWhyNVZoZGRTRFVZdnd3TWkza0ttQVRRNngwa1Y0UGpNU2VJaUZwaFRBNDZ2TFllVUIwd1RuVmRGRVBzdmI1TElTZ0VESkdTbXItQV93S0tTSnE0RWtHRTdvczc5QVhNTzVzcG1IMm0wMGo1UUk5czZvX0lsNmZhQjl4cTMtekVidGlmZDktNEdwbEpzN1FUcWJ3NFU2V09QN3ZpUWllNHFwUHNvVm5hN1ZHWXFacmpfdkZwdmVBRWRZZ3fSAfsBQVVfeXFMTUU4S0xQa1UzRGVNekxuM0Nhb1BpMWRneUJBZmh5YTloWi1wSDBRN0dVVXFkekRBcWM1a3c1WGlIcTBhbXN6ZDNDUDExOG1zSG0xMHhWeEF5X0lQZ0FjZHh2bDZwRG52aW9IaWdJMmNrYVFwdzdsZlE2LTQ1NkMyOFo4M1ZiMFZ1QVIzYTdxZVZQTVJLVm9obVpYbHlDVkNYNkhtcFowU0NRbjJpMzd1cnhRYkZLVlNCU0djSWdpUGJPbS1jdU51M0wwYTF3Rk5JZGtXeTFPWFAtXzRJVjV4OUpYbmJmUjNkRnpIUlc4Vmw5ZS00MU9iaHZ4NEE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRVVlRnA2RkhGYkFXTm16X1dKRndYbXJLUThrb2tEQXZsWTd4RERlT0tpWkNpZ2JvbUpmYWhyNVZoZGRTRFVZdnd3TWkza0ttQVRRNngwa1Y0UGpNU2VJaUZwaFRBNDZ2TFllVUIwd1RuVmRGRVBzdmI1TElTZ0VESkdTbXItQV93S0tTSnE0RWtHRTdvczc5QVhNTzVzcG1IMm0wMGo1UUk5czZvX0lsNmZhQjl4cTMtekVidGlmZDktNEdwbEpzN1FUcWJ3NFU2V09QN3ZpUWllNHFwUHNvVm5hN1ZHWXFacmpfdkZwdmVBRWRZZ3fSAfsBQVVfeXFMTUU4S0xQa1UzRGVNekxuM0Nhb1BpMWRneUJBZmh5YTloWi1wSDBRN0dVVXFkekRBcWM1a3c1WGlIcTBhbXN6ZDNDUDExOG1zSG0xMHhWeEF5X0lQZ0FjZHh2bDZwRG52aW9IaWdJMmNrYVFwdzdsZlE2LTQ1NkMyOFo4M1ZiMFZ1QVIzYTdxZVZQTVJLVm9obVpYbHlDVkNYNkhtcFowU0NRbjJpMzd1cnhRYkZLVlNCU0djSWdpUGJPbS1jdU51M0wwYTF3Rk5JZGtXeTFPWFAtXzRJVjV4OUpYbmJmUjNkRnpIUlc4Vmw5ZS00MU9iaHZ4NEE?oc=5",
-      "source": "Moneycontrol.com",
-      "category": "World",
-      "publishedAt": "2026-12-05T13:30:47Z"
     }
   ],
-  "lastUpdated": "2026-12-12T11:45:28Z",
-  "updatedAt": "2026-12-12T11:45:28Z"
+  "lastUpdated": "2026-12-13T04:05:16Z",
+  "updatedAt": "2026-12-13T04:05:16Z"
 }
