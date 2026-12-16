@@ -240,39 +240,76 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-16T14:03:37Z",
-    "lastSuccessfulRun": "2026-12-16T14:03:37Z",
-    "lastUpdated": "2026-12-16T14:03:37Z",
-    "articlesAdded": 7,
+    "lastRun": "2026-12-16T22:17:38Z",
+    "lastSuccessfulRun": "2026-12-16T22:17:38Z",
+    "lastUpdated": "2026-12-16T22:17:38Z",
+    "articlesAdded": 4,
     "articlesUpdated": 0,
     "duplicatesRemoved": 12,
     "failedSources": [],
     "newArticleIds": [
-      "3e831a4bee289fca0e56",
-      "fe9b8c80963c0fdf01d1",
-      "09c9760ef5587f78a394",
-      "5bc928b5c0bc2edb79ff",
-      "047fe75b992aecda884b",
-      "64fb20e699e3e9928559",
-      "cfed7649ec105d744adc"
+      "eee3d5e0b1ebc773fa4b",
+      "71a8b401ee73a926961b",
+      "d049505638258a2f1b34",
+      "5aca102d084e587c9654"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 7,
+    "articlesRemoved": 13,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 149,
+    "totalArticles": 140,
     "categories": {
-      "World": 130,
+      "World": 126,
       "India": 0,
       "Technology": 0,
-      "Environment": 16,
+      "Environment": 11,
       "Disaster": 3
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "eee3d5e0b1ebc773fa4b",
+      "title": "Greenland opens new international airport to lure visitors from around the world - Houston Chronicle",
+      "description": "Greenland opens new international airport to lure visitors from around the world Houston Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZU5sMWI1LXNGcUVLa2NZVWN0OG5JVjFzV2UtVDZRT0IyeHdNWEhxWXZKa2FSZlRiTzltS3FiWmt5emlNMFEzTXc4dEgwRWl2UDVPdXlhUmw5amZhU0MxTUg2Slh0S0hTUVAxWlZNX3VUQWg0YndIMG9Bd1VQcXV2c29XMlVveFJFVEZxd3lqZUowZmpEVi1OYllYRQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZU5sMWI1LXNGcUVLa2NZVWN0OG5JVjFzV2UtVDZRT0IyeHdNWEhxWXZKa2FSZlRiTzltS3FiWmt5emlNMFEzTXc4dEgwRWl2UDVPdXlhUmw5amZhU0MxTUg2Slh0S0hTUVAxWlZNX3VUQWg0YndIMG9Bd1VQcXV2c29XMlVveFJFVEZxd3lqZUowZmpEVi1OYllYRQ?oc=5",
+      "source": "Houston Chronicle",
+      "category": "World",
+      "publishedAt": "2026-12-16T19:41:56Z"
+    },
+    {
+      "id": "71a8b401ee73a926961b",
+      "title": "Guterres warns of rising conflict, disregard for international law - SABC News",
+      "description": "Guterres warns of rising conflict, disregard for international law SABC News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZmpZVC1nYUhMLUd5WmtrNTN3OFNfam9qZmo1eExHNDhwZHF6UmxRVUlHY2hHakF2MGVYY0kzaTVnZThBR1Vfa2NtUXZ5cGp3U3dJOFFpaW4wM3lqVzAyblRyYm5uVVFmTk5iY1hLNDRqNV9YREhaN1BqNGpQZmQ2am9vVnVHTnVySi1oeFloSlljUllKZzJvbnRkNnNUaXlUZ1E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZmpZVC1nYUhMLUd5WmtrNTN3OFNfam9qZmo1eExHNDhwZHF6UmxRVUlHY2hHakF2MGVYY0kzaTVnZThBR1Vfa2NtUXZ5cGp3U3dJOFFpaW4wM3lqVzAyblRyYm5uVVFmTk5iY1hLNDRqNV9YREhaN1BqNGpQZmQ2am9vVnVHTnVySi1oeFloSlljUllKZzJvbnRkNnNUaXlUZ1E?oc=5",
+      "source": "SABC News",
+      "category": "World",
+      "publishedAt": "2026-12-16T17:06:14Z"
+    },
+    {
+      "id": "d049505638258a2f1b34",
+      "title": "Astronauts pose for holiday photo aboard International Space Station - fox21online.com",
+      "description": "Astronauts pose for holiday photo aboard International Space Station fox21online.com",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOU2VSdWoxc0Y2cG50UE1tWWtaV0VDZndTRDJWdWV4bldHckkzM0pQbDhwdlNCZ29McDVHdGY3ZjRPazA3aDEwT2E3TVRXbFFGMjZXNnBZWUJVUXc5bGZqajdxRElCOXVjUFR6Mk1pbncyb2tCMTRMaVhkOXFCbFVEYlgzUHlIVGppYlhkNGpOOGFlbFBmbldtUXR1RnJMM21zWHNCV1VRVkFDM0dlVmpHNFZKbFFSZWpjOUlQd0Q2c2tISzZtWXl2NE85MGJ6LWhMSWpQb3V2VzdNbExCVUh1RG02c3JaOVlxZUlwUTUzTjAwUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOU2VSdWoxc0Y2cG50UE1tWWtaV0VDZndTRDJWdWV4bldHckkzM0pQbDhwdlNCZ29McDVHdGY3ZjRPazA3aDEwT2E3TVRXbFFGMjZXNnBZWUJVUXc5bGZqajdxRElCOXVjUFR6Mk1pbncyb2tCMTRMaVhkOXFCbFVEYlgzUHlIVGppYlhkNGpOOGFlbFBmbldtUXR1RnJMM21zWHNCV1VRVkFDM0dlVmpHNFZKbFFSZWpjOUlQd0Q2c2tISzZtWXl2NE85MGJ6LWhMSWpQb3V2VzdNbExCVUh1RG02c3JaOVlxZUlwUTUzTjAwUQ?oc=5",
+      "source": "fox21online.com",
+      "category": "World",
+      "publishedAt": "2026-12-16T15:20:12Z"
+    },
+    {
+      "id": "5aca102d084e587c9654",
+      "title": "Italy World Cup star jailed for 12 years after going on the run and triggering international arrest warrant - The Sun",
+      "description": "Italy World Cup star jailed for 12 years after going on the run and triggering international arrest warrant The Sun",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUTFGXzRQTnhnX0lDY1JIMlV1Yjh3ZUw2VlZncHI5NDAweEcwQlRfbHpmMVJnWWRRV3Bpby1qOFBWUllpN2hVaUlKdnRTVjNIMzVlNkgwclp6ZWpXY3BCX0FBdGNDVnRhQTF1Ni0xN1Z2WnNzSExUQTlvSzdNRU05U29UOUoyOTg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUTFGXzRQTnhnX0lDY1JIMlV1Yjh3ZUw2VlZncHI5NDAweEcwQlRfbHpmMVJnWWRRV3Bpby1qOFBWUllpN2hVaUlKdnRTVjNIMzVlNkgwclp6ZWpXY3BCX0FBdGNDVnRhQTF1Ni0xN1Z2WnNzSExUQTlvSzdNRU05U29UOUoyOTg?oc=5",
+      "source": "The Sun",
+      "category": "World",
+      "publishedAt": "2026-12-16T14:13:00Z"
+    },
     {
       "id": "3e831a4bee289fca0e56",
       "title": "Calvin Doyle’s Outer Heavens to world premiere at International Film Festival Rotterdam 2027 - Scannain",
@@ -1632,138 +1669,8 @@
       "source": "The Courier Mail",
       "category": "Disaster",
       "publishedAt": "2026-12-09T23:21:01Z"
-    },
-    {
-      "id": "864a27a8490efa150560",
-      "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows - The Guardian",
-      "description": "Global carbon emissions from fossil fuel companies hit record high last year, data shows The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaDVJT0Vna3JsU0RWYV8xLWZGbUVDMjNTZURkUjhQOTJFanBFRVFhTWlhcmQ3SDRKMTYyVVY1YU9ObXotb0RUVGNKSnVkcFNibVg0V0dhTlIzVkk4dWxUa1l0M2FHdUw3QU5mMmNvZWY5Rjc4ZG9VR1gyd0NuaDlsZUhDMWVqYW1VbTRjOXRfRW5xelFQenJJWEJ5aWdTQW8?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaDVJT0Vna3JsU0RWYV8xLWZGbUVDMjNTZURkUjhQOTJFanBFRVFhTWlhcmQ3SDRKMTYyVVY1YU9ObXotb0RUVGNKSnVkcFNibVg0V0dhTlIzVkk4dWxUa1l0M2FHdUw3QU5mMmNvZWY5Rjc4ZG9VR1gyd0NuaDlsZUhDMWVqYW1VbTRjOXRfRW5xelFQenJJWEJ5aWdTQW8?oc=5",
-      "source": "The Guardian",
-      "category": "Environment",
-      "publishedAt": "2026-12-09T22:15:00Z"
-    },
-    {
-      "id": "c7e43572cf9b5395ff72",
-      "title": "International Swimming League (ISL) Announces Full Commonwealth Team for All-Star Match - Swimming World",
-      "description": "International Swimming League (ISL) Announces Full Commonwealth Team for All-Star Match Swimming World",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTlV6VU1XQXFlYzdleGl1eDhkek5jRnUtVzE4WUdTSjZTc3dleVA1UEpRRmdwV1AxUlBxQ0ZNeXNxZ3FUb2Zub2dMcnI2QzZxLW96TElqRUJ4Q2ZJZjRkbzFNbjBiWndMazR0UUFsM0p5OEFVM29kbmYyeGJkLXRlS21aVUl0OVRmZV9zVFg3eEhCM045ZWJSempoZTRqOTNFS01QQThCQ21vZS0yYXVXTU9QUnR5a2ZzYmlSUUVjZVpURTd1ZEFOQQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTlV6VU1XQXFlYzdleGl1eDhkek5jRnUtVzE4WUdTSjZTc3dleVA1UEpRRmdwV1AxUlBxQ0ZNeXNxZ3FUb2Zub2dMcnI2QzZxLW96TElqRUJ4Q2ZJZjRkbzFNbjBiWndMazR0UUFsM0p5OEFVM29kbmYyeGJkLXRlS21aVUl0OVRmZV9zVFg3eEhCM045ZWJSempoZTRqOTNFS01QQThCQ21vZS0yYXVXTU9QUnR5a2ZzYmlSUUVjZVpURTd1ZEFOQQ?oc=5",
-      "source": "Swimming World",
-      "category": "World",
-      "publishedAt": "2026-12-09T22:02:00Z"
-    },
-    {
-      "id": "df9cc1d20184be4b2ebb",
-      "title": "Nobel Peace Prize winner Navi Pillay says the international legal order she helped build will endure - myMotherLode.com",
-      "description": "Nobel Peace Prize winner Navi Pillay says the international legal order she helped build will endure myMotherLode.com",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdF9xaU5uVWw1TFJYa080MTV6bHJBU2ROb0NQLW9JOC0xRWhqZkxzTUZTR0QycE5oYldlQ2JxUVV1WHBRNXhjQXFIb2JCNFgwcW5waEVwNkplbnZMMVlBcUVINHZWcFZ6OU12S2twM0NXYnFXNk0tMWlwUGl2RGV0TDJzT0R1WkpqekJlYmtpQzh5aUNmWG5EeVdpdXRzWG1INkxBeU84LVM1c1dHYUJyQWt4Mzd1UUEzSGtIUmtqMkUtSUZWRzRXZkZDZUc2U3lWTG5NYk9ad1Z4c05UX20xTDlKSXrSAeoBQVVfeXFMT1hRbVRhX2kzMzgtcHp4RTBlbUt2VFFLRnplWmdnOGF4b1NwZ2RnWFBSTC01VzEwXzh2d2E5OTVmeHZkUGxpN2JzLVpJd3ZTVEEwVE9BWndYd1JUR3RpNW1VdEVpTG8xdmV2VkpucWR0SEVyeHJ4S21ra2t0WnVyQjlQNTg4TmVtSlZFcG5xYmROQ05PQndYUGo2RThwQW1tU2p2WU5ZWUQ0Rm1qblZNOVVJZk5oS2F5TElZbjRRSENFUExmeE84SklFRlV0YWE1T2Y1WjZKcUl6c2pLMElmaHlvYWhyTlg4dXBR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdF9xaU5uVWw1TFJYa080MTV6bHJBU2ROb0NQLW9JOC0xRWhqZkxzTUZTR0QycE5oYldlQ2JxUVV1WHBRNXhjQXFIb2JCNFgwcW5waEVwNkplbnZMMVlBcUVINHZWcFZ6OU12S2twM0NXYnFXNk0tMWlwUGl2RGV0TDJzT0R1WkpqekJlYmtpQzh5aUNmWG5EeVdpdXRzWG1INkxBeU84LVM1c1dHYUJyQWt4Mzd1UUEzSGtIUmtqMkUtSUZWRzRXZkZDZUc2U3lWTG5NYk9ad1Z4c05UX20xTDlKSXrSAeoBQVVfeXFMT1hRbVRhX2kzMzgtcHp4RTBlbUt2VFFLRnplWmdnOGF4b1NwZ2RnWFBSTC01VzEwXzh2d2E5OTVmeHZkUGxpN2JzLVpJd3ZTVEEwVE9BWndYd1JUR3RpNW1VdEVpTG8xdmV2VkpucWR0SEVyeHJ4S21ra2t0WnVyQjlQNTg4TmVtSlZFcG5xYmROQ05PQndYUGo2RThwQW1tU2p2WU5ZWUQ0Rm1qblZNOVVJZk5oS2F5TElZbjRRSENFUExmeE84SklFRlV0YWE1T2Y1WjZKcUl6c2pLMElmaHlvYWhyTlg4dXBR?oc=5",
-      "source": "myMotherLode.com",
-      "category": "World",
-      "publishedAt": "2026-12-09T20:15:32Z"
-    },
-    {
-      "id": "27f8e36990ffa0e73f51",
-      "title": "Manitoba Hydro announces Siemens to acquire PSCAD operations from Manitoba Hydro International - Manitoba Hydro",
-      "description": "Manitoba Hydro announces Siemens to acquire PSCAD operations from Manitoba Hydro International Manitoba Hydro",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeFNpYVRHN0V5MXp6bHVhWS1iSXZGbjItdEtZT2IyWUIxUUZjZTBiS1FPVUJmaWk5TjY3eHNadE5WUDhiMzFhNjFHYmpqTDRhZWx3UFdWWlROOUx1dkRCWkdqZHhXLXBuSHdEenV6WlRLNmVzQ3NCOFV1Q1o0N3dtVTBFRnZUbjFYTXdLazlPSlo3TVExbUlJcXV2SkZZNGpMbEJBWmNsRWZXOWc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeFNpYVRHN0V5MXp6bHVhWS1iSXZGbjItdEtZT2IyWUIxUUZjZTBiS1FPVUJmaWk5TjY3eHNadE5WUDhiMzFhNjFHYmpqTDRhZWx3UFdWWlROOUx1dkRCWkdqZHhXLXBuSHdEenV6WlRLNmVzQ3NCOFV1Q1o0N3dtVTBFRnZUbjFYTXdLazlPSlo3TVExbUlJcXV2SkZZNGpMbEJBWmNsRWZXOWc?oc=5",
-      "source": "Manitoba Hydro",
-      "category": "World",
-      "publishedAt": "2026-12-09T19:06:32Z"
-    },
-    {
-      "id": "b02f7438a467e3f387fb",
-      "title": "Maryland Lt Governor Aruna Miller to lead international investment and trade mission to India from Dec 13-18 - ANI News",
-      "description": "Maryland Lt Governor Aruna Miller to lead international investment and trade mission to India from Dec 13-18 ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeVVzb3FEaWpPNkVLNWhxX3dWWTZ1b3lPdVRGT0VCamJfTjZyNHl4N3VSWVVVSEdlRkN6RnVsYVFpSDhNaEpnNkdGZ2hzUGw4TEZ6T1drZnEtWkxGUE1NekZCUHNjTHRRTHM5YWNnOGdvTWpBSHdmUU5DTXdoM2Y5WFJMdktYcFY5ellxdFhwRzFzX3dZdS1UMi1LUDdPWDNYZG9KLU9PdmxabHFTWUpRR1RfU2lhTjhmcmFMRlpZdTlzcVZlQVNiaWtlakctXzRxY2pPWVhIT2tJakw1LWMzTktxQkpUYnNHTkNYVjc5a0tHZ9IB-AFBVV95cUxPWC1yWGxYTVhXYlkxS3N5TXJDZElDS2pLeGx5cUJXeGVxMlQ2MmVwLURoUFp0U0JCdzJlTXBnRmxvZ2gxc0JQM1ZkM2pWUXhPeWFkdnNnWnlqeHp3TW0zNVJWUXM0YzdMdWFmbURLWDk3RFROWTYyWXR5WUVfOTNhX0Z1bS12RDlQRFFfY0xuR0RpWlI3WFl5N3d1SlBhdWhvbXhNLUJ1RjVEZFZVd21LOUx5UEpTX1JTbnhIVnBmeWgyMXJEbngweGdwMTlhNmFhUjVDRHFFcC1nSkUtZTZsWkswQWxLS0dxQURuOVdCbkpMTDRrVVRTYQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeVVzb3FEaWpPNkVLNWhxX3dWWTZ1b3lPdVRGT0VCamJfTjZyNHl4N3VSWVVVSEdlRkN6RnVsYVFpSDhNaEpnNkdGZ2hzUGw4TEZ6T1drZnEtWkxGUE1NekZCUHNjTHRRTHM5YWNnOGdvTWpBSHdmUU5DTXdoM2Y5WFJMdktYcFY5ellxdFhwRzFzX3dZdS1UMi1LUDdPWDNYZG9KLU9PdmxabHFTWUpRR1RfU2lhTjhmcmFMRlpZdTlzcVZlQVNiaWtlakctXzRxY2pPWVhIT2tJakw1LWMzTktxQkpUYnNHTkNYVjc5a0tHZ9IB-AFBVV95cUxPWC1yWGxYTVhXYlkxS3N5TXJDZElDS2pLeGx5cUJXeGVxMlQ2MmVwLURoUFp0U0JCdzJlTXBnRmxvZ2gxc0JQM1ZkM2pWUXhPeWFkdnNnWnlqeHp3TW0zNVJWUXM0YzdMdWFmbURLWDk3RFROWTYyWXR5WUVfOTNhX0Z1bS12RDlQRFFfY0xuR0RpWlI3WFl5N3d1SlBhdWhvbXhNLUJ1RjVEZFZVd21LOUx5UEpTX1JTbnhIVnBmeWgyMXJEbngweGdwMTlhNmFhUjVDRHFFcC1nSkUtZTZsWkswQWxLS0dxQURuOVdCbkpMTDRrVVRTYQ?oc=5",
-      "source": "ANI News",
-      "category": "World",
-      "publishedAt": "2026-12-09T19:00:13Z"
-    },
-    {
-      "id": "9917b2801e4ebd5e61a2",
-      "title": "Egypt expands port capacity as global shipping giants invest - Euronews.com",
-      "description": "Egypt expands port capacity as global shipping giants invest Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeDJKZEYtcTM0OVRwbUJZbHpqVlprd2ozZk9IRnl1MndUUklqX0daTTFHd2cxblFWVTIzcWdhbGZhR182STFIeTJWdmxMRHdlOUt6eFFLZ1M1WlBJbW1wZ1dfMWk3aUdsYXlZU2VzejQyNDFxOVotaGFVZW8wTVdlMWp0YzhFMG9tQ1hNaS1pNHJIUkRiX1NiNnNRcFJyQk5lVFphX1g2QXF1RF9RU2JabWUzQ25MV1phZTA3WW1vYUVPc0RV?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeDJKZEYtcTM0OVRwbUJZbHpqVlprd2ozZk9IRnl1MndUUklqX0daTTFHd2cxblFWVTIzcWdhbGZhR182STFIeTJWdmxMRHdlOUt6eFFLZ1M1WlBJbW1wZ1dfMWk3aUdsYXlZU2VzejQyNDFxOVotaGFVZW8wTVdlMWp0YzhFMG9tQ1hNaS1pNHJIUkRiX1NiNnNRcFJyQk5lVFphX1g2QXF1RF9RU2JabWUzQ25MV1phZTA3WW1vYUVPc0RV?oc=5",
-      "source": "Euronews.com",
-      "category": "World",
-      "publishedAt": "2026-12-09T18:59:54Z"
-    },
-    {
-      "id": "cd81a509323b8d8523fa",
-      "title": "Environment and sustainable development in India - Britannica",
-      "description": "Environment and sustainable development in India Britannica",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUWlpMUs0cXVQLXd3MjBvQVlwTFVyX3hSaFFKM05Qd2dwVXJXWGtuLVE3X29Yb2dod3M4U25WYjFDQVdhVHRLRHVhM01BY2V0bE1aajRSSjd0RXE2ZV8wdGJldC1MR3JDUzgzU0FiRmxFNE1DMlM1aWVpWmEtQVZtQ3U5cm5MazBp?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUWlpMUs0cXVQLXd3MjBvQVlwTFVyX3hSaFFKM05Qd2dwVXJXWGtuLVE3X29Yb2dod3M4U25WYjFDQVdhVHRLRHVhM01BY2V0bE1aajRSSjd0RXE2ZV8wdGJldC1MR3JDUzgzU0FiRmxFNE1DMlM1aWVpWmEtQVZtQ3U5cm5MazBp?oc=5",
-      "source": "Britannica",
-      "category": "Environment",
-      "publishedAt": "2026-12-09T18:13:10Z"
-    },
-    {
-      "id": "2c06305d91ba0f726a2b",
-      "title": "Women's World Cup: One in five women unpaid at recent international tournaments - BBC",
-      "description": "Women's World Cup: One in five women unpaid at recent international tournaments BBC",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1md3l6ajhjMXgwWGZFQ1J3VDZBQmpObDZyY0tXR1dFUFhMdzh4MkIwcmFaTU8zZ1NYZnBzZlA4cTZQeUtiSUx3cXcxT1RPam9qeC1Mam4weWxuU1VJMGJ5S29LYTJqbTU4?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1md3l6ajhjMXgwWGZFQ1J3VDZBQmpObDZyY0tXR1dFUFhMdzh4MkIwcmFaTU8zZ1NYZnBzZlA4cTZQeUtiSUx3cXcxT1RPam9qeC1Mam4weWxuU1VJMGJ5S29LYTJqbTU4?oc=5",
-      "source": "BBC",
-      "category": "World",
-      "publishedAt": "2026-12-09T17:01:50Z"
-    },
-    {
-      "id": "2b0174a10fd271d248d3",
-      "title": "What Have Been The Main Causes Of Global Warming? - Yahoo",
-      "description": "What Have Been The Main Causes Of Global Warming? Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbDJITkRnU2NrLVpDQWFQQkFJbnctVURuZm5OX09DNFJCa3pSb1EtRXpZdGJsX2dEX09vRUxseFNIVHJxQ3l1Ymx4cFplWUM1d1UzeDFMMXY0QVVQUDJRWnNmS1BKenVPeHBmRlRYUWJYTG5sVC1hVzRaS1pLLThKWXB2SHkwVVhUSmZZOWtn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbDJITkRnU2NrLVpDQWFQQkFJbnctVURuZm5OX09DNFJCa3pSb1EtRXpZdGJsX2dEX09vRUxseFNIVHJxQ3l1Ymx4cFplWUM1d1UzeDFMMXY0QVVQUDJRWnNmS1BKenVPeHBmRlRYUWJYTG5sVC1hVzRaS1pLLThKWXB2SHkwVVhUSmZZOWtn?oc=5",
-      "source": "Yahoo",
-      "category": "Environment",
-      "publishedAt": "2026-12-09T16:15:00Z"
-    },
-    {
-      "id": "429a34480e89707126ac",
-      "title": "Americans Struggle to Grasp the Difference Between 1.5°C and 4°C of Global Warming. Here’s What It Actually Means - ZME Science",
-      "description": "Americans Struggle to Grasp the Difference Between 1.5°C and 4°C of Global Warming. Here’s What It Actually Means ZME Science",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uNzV0ZldHQXZJR1VBaGQ5N0QyWE56MFFOUy1ITDl6Y2NoVk9ibmhpdzZveWNXaXBpaGVYRFVwVGNyWHJtMk1fUzZqZG82VTRWN0k2bkotV3pFOUlaTi1oTGdhRjlRWXpjVXdIaUd6SGRsa2JPWFlN?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uNzV0ZldHQXZJR1VBaGQ5N0QyWE56MFFOUy1ITDl6Y2NoVk9ibmhpdzZveWNXaXBpaGVYRFVwVGNyWHJtMk1fUzZqZG82VTRWN0k2bkotV3pFOUlaTi1oTGdhRjlRWXpjVXdIaUd6SGRsa2JPWFlN?oc=5",
-      "source": "ZME Science",
-      "category": "Environment",
-      "publishedAt": "2026-12-09T15:22:39Z"
-    },
-    {
-      "id": "cf3d748fff127062022c",
-      "title": "Chiding EPA, scientists say it’s clear climate change impacts health - Ars Technica",
-      "description": "Chiding EPA, scientists say it’s clear climate change impacts health Ars Technica",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSEgwX3NwU0VyY2JuRlRGSGlab3RfalRqQVpGa3c1dTZvN1pBVURiMFhZQjdiSUQ4VUhzUmJNVmI0clNCa3RuMXpobFdDZjZoSEtiRm1ScDdaY2FrNHJpYVJvV2h0T2FKb3BEVXBPYVBEcUJvY2c3cmlDcEIzUW9jbXlpR3lIeVpFcEcycTBuX3dTeDV4ZWFOMzdISTRYcDAzRlVEamFxY19TUEU?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSEgwX3NwU0VyY2JuRlRGSGlab3RfalRqQVpGa3c1dTZvN1pBVURiMFhZQjdiSUQ4VUhzUmJNVmI0clNCa3RuMXpobFdDZjZoSEtiRm1ScDdaY2FrNHJpYVJvV2h0T2FKb3BEVXBPYVBEcUJvY2c3cmlDcEIzUW9jbXlpR3lIeVpFcEcycTBuX3dTeDV4ZWFOMzdISTRYcDAzRlVEamFxY19TUEU?oc=5",
-      "source": "Ars Technica",
-      "category": "Environment",
-      "publishedAt": "2026-12-09T15:13:00Z"
-    },
-    {
-      "id": "7537d70bd4cc8ef543f9",
-      "title": "Samuel Greenwood (’16): International Business - The Institute of World Politics",
-      "description": "Samuel Greenwood (’16): International Business The Institute of World Politics",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ0tkb2VBLWU3aTFqRTNxOHVRYjRBMDlMa0ZaaFFQb3hPekhFRFYwekt2U1FIbkFINjZqMnh0bTB2MDhtTWRqMkQydXpGblFNOU91Y25zYnlNRENvei12UHpPREVsMFZ4TThiX2FxVVNaOWsxQWZuV3ZrTzB3ZjBfdkRGOHNKMnlYVER5X19SQjFQMDhKS0F6X2tlaUdLZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ0tkb2VBLWU3aTFqRTNxOHVRYjRBMDlMa0ZaaFFQb3hPekhFRFYwekt2U1FIbkFINjZqMnh0bTB2MDhtTWRqMkQydXpGblFNOU91Y25zYnlNRENvei12UHpPREVsMFZ4TThiX2FxVVNaOWsxQWZuV3ZrTzB3ZjBfdkRGOHNKMnlYVER5X19SQjFQMDhKS0F6X2tlaUdLZw?oc=5",
-      "source": "The Institute of World Politics",
-      "category": "World",
-      "publishedAt": "2026-12-09T14:45:07Z"
-    },
-    {
-      "id": "9a8c00db3a7a12c0b13e",
-      "title": "Anand unveils new foreign policy that will be Canada’s ’guiding light’ for global engagement - Radio-Canada",
-      "description": "Anand unveils new foreign policy that will be Canada’s ’guiding light’ for global engagement Radio-Canada",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZDRoVEUwdkVwWjR0TjV4TlpYeHBkQV94Z2RxOVJKUWJlaTEwcG5RRGNOTzlac0FNUmlvZmVDcHhpMlhhbndZTkFqTTFQYWVCeEZlSG1uOGlyV05YUkxEQVhFMV91RkM5Q1hlaXV6MnpmOHg4VmdYT2dCcWFRQ2Ixd0o1M3YyeGota1NaLUNNVV9tT2dqZG5IcmFLZEtFb1dGbUhvQ0tMQUowYzJVeEpDb3o5M1BTSWowZ0Z5TUV4cVE5eHR4cnFHQTVDTVdUcy13dHJB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZDRoVEUwdkVwWjR0TjV4TlpYeHBkQV94Z2RxOVJKUWJlaTEwcG5RRGNOTzlac0FNUmlvZmVDcHhpMlhhbndZTkFqTTFQYWVCeEZlSG1uOGlyV05YUkxEQVhFMV91RkM5Q1hlaXV6MnpmOHg4VmdYT2dCcWFRQ2Ixd0o1M3YyeGota1NaLUNNVV9tT2dqZG5IcmFLZEtFb1dGbUhvQ0tMQUowYzJVeEpDb3o5M1BTSWowZ0Z5TUV4cVE5eHR4cnFHQTVDTVdUcy13dHJB?oc=5",
-      "source": "Radio-Canada",
-      "category": "World",
-      "publishedAt": "2026-12-09T14:37:53Z"
     }
   ],
-  "lastUpdated": "2026-12-16T14:03:37Z",
-  "updatedAt": "2026-12-16T14:03:37Z"
+  "lastUpdated": "2026-12-16T22:17:38Z",
+  "updatedAt": "2026-12-16T22:17:38Z"
 }
