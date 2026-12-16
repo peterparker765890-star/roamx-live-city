@@ -240,37 +240,24 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-16T02:33:22Z",
-    "lastSuccessfulRun": "2026-12-16T02:33:22Z",
-    "lastUpdated": "2026-12-16T02:33:22Z",
-    "articlesAdded": 20,
+    "lastRun": "2026-12-16T14:03:37Z",
+    "lastSuccessfulRun": "2026-12-16T14:03:37Z",
+    "lastUpdated": "2026-12-16T14:03:37Z",
+    "articlesAdded": 7,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 5,
+    "duplicatesRemoved": 12,
     "failedSources": [],
     "newArticleIds": [
-      "b65d46b8c1c8377c0185",
-      "d6407c00a9c7f1d76b76",
-      "75ff2e7847b33881ae8c",
-      "095b5c19ffa04f8f35d1",
-      "3dfe261934a0f899fe45",
-      "431cf5f46220c1fa42f2",
-      "9d5018696220d2def7e9",
-      "c177e2db263f3b0d0ab1",
-      "bab9637d7a6a51c9c951",
-      "2087fb012eca8cde6f6e",
-      "bba97b566ab6cb9610e2",
-      "573d3784d5f849bd5b69",
-      "89fd6e94e606933265e0",
-      "5b72c2461dc364575c04",
-      "ae3b897f3c8a33614fbc",
-      "e0ce89b63a38ffa10fa5",
-      "4f8e5d2de2a313150e3e",
-      "10aa466f02ae8d0ccc99",
-      "132da90bde96b8ae83e6",
-      "7bcc517998e08878f526"
+      "3e831a4bee289fca0e56",
+      "fe9b8c80963c0fdf01d1",
+      "09c9760ef5587f78a394",
+      "5bc928b5c0bc2edb79ff",
+      "047fe75b992aecda884b",
+      "64fb20e699e3e9928559",
+      "cfed7649ec105d744adc"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 27,
+    "articlesRemoved": 7,
     "successfulSources": 9
   },
   "statistics": {
@@ -287,14 +274,54 @@
   },
   "articles": [
     {
-      "id": "b65d46b8c1c8377c0185",
-      "title": "Trump, Xi Jinping hold talks after G20 Summit; AI safeguards, oil deal on agenda - The Economic Times",
-      "description": "Trump, Xi Jinping hold talks after G20 Summit; AI safeguards, oil deal on agenda The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNM1laWnFKVF85Vl81QnBBOWVzQTB0ZlFES0tnLUhPYkd3NXFhREVCVmxjRWpJVlVGdjhydm5rRzlPVlhIc3hvMHdwc3RMZDNlQ3ZjeGF6U3lpbDd3VWtWajlZX1laYWJkZ2o4dlJvbXVkWW5kRnppMmFYVE91T0hTVEI2Qnk5N3Bnclh4bTQtb1FLYlJ3YUdtejJhbHp4eFMzTWlYN1VhZERzR3JBRDlIdW9HUWs3V3ZFNThPc0xXM3d6UFFrWHdIemxTQVlWM0VNWXVWUFljTjBMYXJJd2o1NmZzU3RNVnFKdTFjczB1cTlwd1XSAfgBQVVfeXFMTXduSm1aVE93OHlCdlV2N0lLSnllbHBwLWZjaHdWZFN6bHdzdmV0YVpZOFRELVJnWDFjcmVncXJyRG1LLTF0dl9QY2plNFB4cFl1M25td2JVZHlaUDdkWlZlRDFUWjVUUnVCdjhRR1VtMi1SZ0dWcGJJRmlBUWdYSExUbjdkUVhaUXdoUkU2OWViT0UyaWJ3M1FQZzBiTzdiQ0NBcnc0NzI5ZXV4RHpZUWNjNXA0V2VZa2kzZV9NTTVwd0t0R2FOQlN5cDZxNmQzNThVb2NxdVB0dGdHamd4cmZPR3ozQ3RPUDFRYUJLdTMyWXNka0RzVUM?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNM1laWnFKVF85Vl81QnBBOWVzQTB0ZlFES0tnLUhPYkd3NXFhREVCVmxjRWpJVlVGdjhydm5rRzlPVlhIc3hvMHdwc3RMZDNlQ3ZjeGF6U3lpbDd3VWtWajlZX1laYWJkZ2o4dlJvbXVkWW5kRnppMmFYVE91T0hTVEI2Qnk5N3Bnclh4bTQtb1FLYlJ3YUdtejJhbHp4eFMzTWlYN1VhZERzR3JBRDlIdW9HUWs3V3ZFNThPc0xXM3d6UFFrWHdIemxTQVlWM0VNWXVWUFljTjBMYXJJd2o1NmZzU3RNVnFKdTFjczB1cTlwd1XSAfgBQVVfeXFMTXduSm1aVE93OHlCdlV2N0lLSnllbHBwLWZjaHdWZFN6bHdzdmV0YVpZOFRELVJnWDFjcmVncXJyRG1LLTF0dl9QY2plNFB4cFl1M25td2JVZHlaUDdkWlZlRDFUWjVUUnVCdjhRR1VtMi1SZ0dWcGJJRmlBUWdYSExUbjdkUVhaUXdoUkU2OWViT0UyaWJ3M1FQZzBiTzdiQ0NBcnc0NzI5ZXV4RHpZUWNjNXA0V2VZa2kzZV9NTTVwd0t0R2FOQlN5cDZxNmQzNThVb2NxdVB0dGdHamd4cmZPR3ozQ3RPUDFRYUJLdTMyWXNka0RzVUM?oc=5",
-      "source": "The Economic Times",
+      "id": "3e831a4bee289fca0e56",
+      "title": "Calvin Doyle’s Outer Heavens to world premiere at International Film Festival Rotterdam 2027 - Scannain",
+      "description": "Calvin Doyle’s Outer Heavens to world premiere at International Film Festival Rotterdam 2027 Scannain",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YVVhrbmcwZllSM3d4eTZrcU54VVVxVDVTY3FTSURHbUJrOXN4ZXNjY1lzb2Njb3ExRGlUNFhkeDFMSnVLdGwySC1femxvRzFuei1kZkphV2xKQXhsV2loWExiM2xhNzZCcWdOLXZDYzhZN1FXTHJFTA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YVVhrbmcwZllSM3d4eTZrcU54VVVxVDVTY3FTSURHbUJrOXN4ZXNjY1lzb2Njb3ExRGlUNFhkeDFMSnVLdGwySC1femxvRzFuei1kZkphV2xKQXhsV2loWExiM2xhNzZCcWdOLXZDYzhZN1FXTHJFTA?oc=5",
+      "source": "Scannain",
       "category": "World",
-      "publishedAt": "2026-12-16T01:34:38Z"
+      "publishedAt": "2026-12-16T12:36:08Z"
+    },
+    {
+      "id": "fe9b8c80963c0fdf01d1",
+      "title": "Bosnian Serb Leader's Son Takes Office, Challenges International Supervision - U.S. News & World Report",
+      "description": "Bosnian Serb Leader's Son Takes Office, Challenges International Supervision U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdF9ia1RxbXdqS1U1TXlyN3ExZ3pjSXpqNUlaenBwS3A2RG1QcUlPdVRCalFyNUpSTkdZR1YwdXVPdjNPZEFtOGJqalBfa1NpbF9zeGppWnBhUXhWQW9xMkI4S2hBY05NQzhrSkI0dEprekZuZkljQTEwSWNobEZ6MUF2c1BEUDBxbWtEcTNoVmhxdnJPUUhoVVlOVk82aGFBSzBhS2ZVVUdzZ3ZlVXBXZjI1Ti1faFJEWnVyR0hrZFpOd01wUGdv?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdF9ia1RxbXdqS1U1TXlyN3ExZ3pjSXpqNUlaenBwS3A2RG1QcUlPdVRCalFyNUpSTkdZR1YwdXVPdjNPZEFtOGJqalBfa1NpbF9zeGppWnBhUXhWQW9xMkI4S2hBY05NQzhrSkI0dEprekZuZkljQTEwSWNobEZ6MUF2c1BEUDBxbWtEcTNoVmhxdnJPUUhoVVlOVk82aGFBSzBhS2ZVVUdzZ3ZlVXBXZjI1Ti1faFJEWnVyR0hrZFpOd01wUGdv?oc=5",
+      "source": "U.S. News & World Report",
+      "category": "World",
+      "publishedAt": "2026-12-16T11:40:45Z"
+    },
+    {
+      "id": "09c9760ef5587f78a394",
+      "title": "Woodside hires Chevron executive to lead international operations - Trend News Agency",
+      "description": "Woodside hires Chevron executive to lead international operations Trend News Agency",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oeUx0VFdXTTd3cFZYcTRJTUd5aUpjdV9BcXZaTVJGT2ZuMm53c2F3QlZkSGZrNFR2cmpPOXdOTzdPTFBTR3FUVGtLa3FXX01q?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oeUx0VFdXTTd3cFZYcTRJTUd5aUpjdV9BcXZaTVJGT2ZuMm53c2F3QlZkSGZrNFR2cmpPOXdOTzdPTFBTR3FUVGtLa3FXX01q?oc=5",
+      "source": "Trend News Agency",
+      "category": "World",
+      "publishedAt": "2026-12-16T10:42:38Z"
+    },
+    {
+      "id": "5bc928b5c0bc2edb79ff",
+      "title": "Russian 'indoctrination' of Ukrainian children violates international law, UN probe says - Reuters",
+      "description": "Russian 'indoctrination' of Ukrainian children violates international law, UN probe says Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3VlNUtIaTBveEVBcVlqVW1qVnRiVEI2a0pNQ3NEa3RZVWpsNzQyYWVaTVROVWxscV9hLXlrcGVGRFdMaVJLTVhROE1xRmxRWHdmNWVGaEhtdHE2SnRYbDd6T0t4OGwyOGxwN0kwWmlsMDBtUm9PRElWTUtVV3VpQm5yREgwWXRsWjZlTmwzMThBd1F5czRnX0dnWkZTemVxYnlJLVczVXRiY0FzdUpKZWY4Ym9LMy1GRzNF?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3VlNUtIaTBveEVBcVlqVW1qVnRiVEI2a0pNQ3NEa3RZVWpsNzQyYWVaTVROVWxscV9hLXlrcGVGRFdMaVJLTVhROE1xRmxRWHdmNWVGaEhtdHE2SnRYbDd6T0t4OGwyOGxwN0kwWmlsMDBtUm9PRElWTUtVV3VpQm5yREgwWXRsWjZlTmwzMThBd1F5czRnX0dnWkZTemVxYnlJLVczVXRiY0FzdUpKZWY4Ym9LMy1GRzNF?oc=5",
+      "source": "Reuters",
+      "category": "World",
+      "publishedAt": "2026-12-16T10:39:53Z"
+    },
+    {
+      "id": "047fe75b992aecda884b",
+      "title": "Trump, Xi and Europeans differ over global AI rules - Reuters",
+      "description": "Trump, Xi and Europeans differ over global AI rules Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
+      "source": "Reuters",
+      "category": "World",
+      "publishedAt": "2026-12-16T03:05:47Z"
     },
     {
       "id": "d6407c00a9c7f1d76b76",
@@ -304,7 +331,17 @@
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR21KN0lDS2lKTmFwXzRQWjFIUmluVTJFbUs2NE1JOFpRR2pPTEZJcUxtWEV0VzMxa0kwVVVLMEs5SGd2ZEdobjI3RGFTTDhXRm9yOFQyaGRhZmVEQnFBY3lNVlFyTUFHU29hcEs0X3FVb05Va1NxeVlaaTZoWGxHZ2stM3pHU3pJcGpF?oc=5",
       "source": "Reuters",
       "category": "World",
-      "publishedAt": "2026-12-16T01:31:02Z"
+      "publishedAt": "2026-12-16T01:44:33Z"
+    },
+    {
+      "id": "b65d46b8c1c8377c0185",
+      "title": "Trump, Xi Jinping hold talks after G20 Summit; AI safeguards, oil deal on agenda - The Economic Times",
+      "description": "Trump, Xi Jinping hold talks after G20 Summit; AI safeguards, oil deal on agenda The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNM1laWnFKVF85Vl81QnBBOWVzQTB0ZlFES0tnLUhPYkd3NXFhREVCVmxjRWpJVlVGdjhydm5rRzlPVlhIc3hvMHdwc3RMZDNlQ3ZjeGF6U3lpbDd3VWtWajlZX1laYWJkZ2o4dlJvbXVkWW5kRnppMmFYVE91T0hTVEI2Qnk5N3Bnclh4bTQtb1FLYlJ3YUdtejJhbHp4eFMzTWlYN1VhZERzR3JBRDlIdW9HUWs3V3ZFNThPc0xXM3d6UFFrWHdIemxTQVlWM0VNWXVWUFljTjBMYXJJd2o1NmZzU3RNVnFKdTFjczB1cTlwd1XSAfgBQVVfeXFMTXduSm1aVE93OHlCdlV2N0lLSnllbHBwLWZjaHdWZFN6bHdzdmV0YVpZOFRELVJnWDFjcmVncXJyRG1LLTF0dl9QY2plNFB4cFl1M25td2JVZHlaUDdkWlZlRDFUWjVUUnVCdjhRR1VtMi1SZ0dWcGJJRmlBUWdYSExUbjdkUVhaUXdoUkU2OWViT0UyaWJ3M1FQZzBiTzdiQ0NBcnc0NzI5ZXV4RHpZUWNjNXA0V2VZa2kzZV9NTTVwd0t0R2FOQlN5cDZxNmQzNThVb2NxdVB0dGdHamd4cmZPR3ozQ3RPUDFRYUJLdTMyWXNka0RzVUM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNM1laWnFKVF85Vl81QnBBOWVzQTB0ZlFES0tnLUhPYkd3NXFhREVCVmxjRWpJVlVGdjhydm5rRzlPVlhIc3hvMHdwc3RMZDNlQ3ZjeGF6U3lpbDd3VWtWajlZX1laYWJkZ2o4dlJvbXVkWW5kRnppMmFYVE91T0hTVEI2Qnk5N3Bnclh4bTQtb1FLYlJ3YUdtejJhbHp4eFMzTWlYN1VhZERzR3JBRDlIdW9HUWs3V3ZFNThPc0xXM3d6UFFrWHdIemxTQVlWM0VNWXVWUFljTjBMYXJJd2o1NmZzU3RNVnFKdTFjczB1cTlwd1XSAfgBQVVfeXFMTXduSm1aVE93OHlCdlV2N0lLSnllbHBwLWZjaHdWZFN6bHdzdmV0YVpZOFRELVJnWDFjcmVncXJyRG1LLTF0dl9QY2plNFB4cFl1M25td2JVZHlaUDdkWlZlRDFUWjVUUnVCdjhRR1VtMi1SZ0dWcGJJRmlBUWdYSExUbjdkUVhaUXdoUkU2OWViT0UyaWJ3M1FQZzBiTzdiQ0NBcnc0NzI5ZXV4RHpZUWNjNXA0V2VZa2kzZV9NTTVwd0t0R2FOQlN5cDZxNmQzNThVb2NxdVB0dGdHamd4cmZPR3ozQ3RPUDFRYUJLdTMyWXNka0RzVUM?oc=5",
+      "source": "The Economic Times",
+      "category": "World",
+      "publishedAt": "2026-12-16T01:34:38Z"
     },
     {
       "id": "75ff2e7847b33881ae8c",
@@ -335,6 +372,16 @@
       "source": "The Economic Times",
       "category": "World",
       "publishedAt": "2026-12-15T22:35:04Z"
+    },
+    {
+      "id": "64fb20e699e3e9928559",
+      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact - The Guardian",
+      "description": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT3RndzdqNGl0TC05X2ktbWsyZUlqdUhMMW1kd3pPVDREbXg2VnlrY1B5Uzh6NWlwN3NYYjhTcXVWNjFERVk1ZHVHc1dza3VqUEY5MC1kc2R2NG12NXNXZS1URlBoWGN1MXg1d0RHRjl5dndoNldUVnVlLTZFcXJqN2ZBYTNhQkhSTXl3MnBoYkhUM2gxNnN6V19PUzJPYWJEWTJLN3JR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT3RndzdqNGl0TC05X2ktbWsyZUlqdUhMMW1kd3pPVDREbXg2VnlrY1B5Uzh6NWlwN3NYYjhTcXVWNjFERVk1ZHVHc1dza3VqUEY5MC1kc2R2NG12NXNXZS1URlBoWGN1MXg1d0RHRjl5dndoNldUVnVlLTZFcXJqN2ZBYTNhQkhSTXl3MnBoYkhUM2gxNnN6V19PUzJPYWJEWTJLN3JR?oc=5",
+      "source": "The Guardian",
+      "category": "World",
+      "publishedAt": "2026-12-15T21:42:00Z"
     },
     {
       "id": "431cf5f46220c1fa42f2",
@@ -405,6 +452,16 @@
       "source": "BBC",
       "category": "World",
       "publishedAt": "2026-12-15T15:03:00Z"
+    },
+    {
+      "id": "cfed7649ec105d744adc",
+      "title": "Exclusive: OpenAI pitches new federal, global AI agencies - Axios",
+      "description": "Exclusive: OpenAI pitches new federal, global AI agencies Axios",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWk8waWNmbU5SaUVDdkdnNWRqcHlSNkIwSDJ4T1EwNUhJV3ZNdEw2NVBSdUFMekE2WlNmRFlzV3BCeHdadjRhY0RJWVVCcEZEbnUtS3lFbEphNFpkOVA3WXA4b1k4S1RaQklQWEVMYzhwdjJYbEhDNThIdWM3eEJvNndveE9kR0gyenloWF9PYjN2dw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWk8waWNmbU5SaUVDdkdnNWRqcHlSNkIwSDJ4T1EwNUhJV3ZNdEw2NVBSdUFMekE2WlNmRFlzV3BCeHdadjRhY0RJWVVCcEZEbnUtS3lFbEphNFpkOVA3WXA4b1k4S1RaQklQWEVMYzhwdjJYbEhDNThIdWM3eEJvNndveE9kR0gyenloWF9PYjN2dw?oc=5",
+      "source": "Axios",
+      "category": "World",
+      "publishedAt": "2026-12-15T14:35:52Z"
     },
     {
       "id": "89fd6e94e606933265e0",
@@ -1705,78 +1762,8 @@
       "source": "Radio-Canada",
       "category": "World",
       "publishedAt": "2026-12-09T14:37:53Z"
-    },
-    {
-      "id": "00d6b821ad21dbda72ae",
-      "title": "Minister Anand launches North Star: Canada’s Foreign Policy to strengthen Canadian strategic autonomy and national resilience - Canada.ca",
-      "description": "Minister Anand launches North Star: Canada’s Foreign Policy to strengthen Canadian strategic autonomy and national resilience Canada.ca",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORXlfMWtWQWdxZm9iamFHNXZWQURiU1hLODlTR1hwLXJIRUl5VTVyaXhMVGRGaVZKc0JyYVlrRTB5MU1qa3dJYjVUXzhGVXNWcE9Ha3BUeEVFLW1hNENhSy1fUUZVLVZESi05cDlUUnNZdnhTYUxrbHFVYzd1T1RMc21ZOVdxZm1mMFRScm1remtrX0NMLUtCQm5WazFFWVVEbVRWakwyUGkyNVlmdDVmb0tYdEVSTURYRFlnYmlZdG5FRGp3QlVxOHEwYXhXRXZfZ04yRjZKQmNLdFAzTGVkQW1HN2E1UnEzODE3Z3ZzRkdZYmpTMTYwWkhLM3VLRjNXWHp3eXZOS0pkRVktZEE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORXlfMWtWQWdxZm9iamFHNXZWQURiU1hLODlTR1hwLXJIRUl5VTVyaXhMVGRGaVZKc0JyYVlrRTB5MU1qa3dJYjVUXzhGVXNWcE9Ha3BUeEVFLW1hNENhSy1fUUZVLVZESi05cDlUUnNZdnhTYUxrbHFVYzd1T1RMc21ZOVdxZm1mMFRScm1remtrX0NMLUtCQm5WazFFWVVEbVRWakwyUGkyNVlmdDVmb0tYdEVSTURYRFlnYmlZdG5FRGp3QlVxOHEwYXhXRXZfZ04yRjZKQmNLdFAzTGVkQW1HN2E1UnEzODE3Z3ZzRkdZYmpTMTYwWkhLM3VLRjNXWHp3eXZOS0pkRVktZEE?oc=5",
-      "source": "Canada.ca",
-      "category": "World",
-      "publishedAt": "2026-12-09T14:02:47Z"
-    },
-    {
-      "id": "24710062f4db0ebeffd5",
-      "title": "UN rights chief warns US third-country deportations may breach international law - The Times of India",
-      "description": "UN rights chief warns US third-country deportations may breach international law The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV1U1aTZ0YlQ4YW5mb2tUQmwwTENUa3lIUzVvMUM1YjRrbWc0RWNLaXdxRXNJd2ZURnN5ZC1YQ2pCN2FtdlhhVGNwRmwwLXFuWU1yT19GaThfdEhqbURrN1ZidnRHVzROX1B2QXFzOVNyZUFPM3Y3WXhpWG9UakF0N1NjRUFsaFpWZl9qdGxBODJvZXJITnZ0TGZReGl1UFhZZXp3ejB1aGdmMEVPTERpLS1QOVVtTlZvb0l2M0pTbEVkUjhacVhSV1d6cC1RcmZ4YWd4c3NHbThFeDZqd2U4ZkYwYkVQQdIB6wFBVV95cUxQajhvcnlFUEV2Z2F0TU1WTGdYb0lSbS1taGFzWmozeVoxRG5qX1plczlkMFRBQ2wtT1d6TVdLLWhpdTdRQXJkaV9fWXpuSTEzNERBbEdDai1rWWZEZktybVBkUUViTzdLS1dwdWZGc3NIdEdNd0FjWFBNemg5dFlqak91REtIV0dwVFFOZmpoSXVXS1dmdk9oaFlHbC1EV3BmX3pZVllYVEpCYnQtVWtFSEZyeUNMWmhyU1NvN2RTbFZpYWpJLXZZcFdHcVVMTmVxMUt2eEVKY19VQ0pvdWstN3VnOGpPOVIwMW9J?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV1U1aTZ0YlQ4YW5mb2tUQmwwTENUa3lIUzVvMUM1YjRrbWc0RWNLaXdxRXNJd2ZURnN5ZC1YQ2pCN2FtdlhhVGNwRmwwLXFuWU1yT19GaThfdEhqbURrN1ZidnRHVzROX1B2QXFzOVNyZUFPM3Y3WXhpWG9UakF0N1NjRUFsaFpWZl9qdGxBODJvZXJITnZ0TGZReGl1UFhZZXp3ejB1aGdmMEVPTERpLS1QOVVtTlZvb0l2M0pTbEVkUjhacVhSV1d6cC1RcmZ4YWd4c3NHbThFeDZqd2U4ZkYwYkVQQdIB6wFBVV95cUxQajhvcnlFUEV2Z2F0TU1WTGdYb0lSbS1taGFzWmozeVoxRG5qX1plczlkMFRBQ2wtT1d6TVdLLWhpdTdRQXJkaV9fWXpuSTEzNERBbEdDai1rWWZEZktybVBkUUViTzdLS1dwdWZGc3NIdEdNd0FjWFBNemg5dFlqak91REtIV0dwVFFOZmpoSXVXS1dmdk9oaFlHbC1EV3BmX3pZVllYVEpCYnQtVWtFSEZyeUNMWmhyU1NvN2RTbFZpYWpJLXZZcFdHcVVMTmVxMUt2eEVKY19VQ0pvdWstN3VnOGpPOVIwMW9J?oc=5",
-      "source": "The Times of India",
-      "category": "World",
-      "publishedAt": "2026-12-09T12:55:00Z"
-    },
-    {
-      "id": "a795615a3f7cfd3dd384",
-      "title": "International Lobster offers a fresh take on lobster rolls from around the world - International Examiner",
-      "description": "International Lobster offers a fresh take on lobster rolls from around the world International Examiner",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeTBteFI2ZTlydzBtaUNiZ3BQeVZFVnZwUGFIX1JaNWd4dGVuSTM0VGJ4Y3ZhM3ZiM0o0Q1gxZUNpSnVWLUo1cUFyTEdMb0J4UE5HNFI5SVUweGpsQ2NmQ0lMQUQwdnVDVWJLWWs3OWVhRXNpQjhxNE9vbE5lam15QlpWNkpwY0tONEM0RkdTN2pCaV9heGFSZERKZWNBeENieHdpeEhR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeTBteFI2ZTlydzBtaUNiZ3BQeVZFVnZwUGFIX1JaNWd4dGVuSTM0VGJ4Y3ZhM3ZiM0o0Q1gxZUNpSnVWLUo1cUFyTEdMb0J4UE5HNFI5SVUweGpsQ2NmQ0lMQUQwdnVDVWJLWWs3OWVhRXNpQjhxNE9vbE5lam15QlpWNkpwY0tONEM0RkdTN2pCaV9heGFSZERKZWNBeENieHdpeEhR?oc=5",
-      "source": "International Examiner",
-      "category": "World",
-      "publishedAt": "2026-12-09T12:42:56Z"
-    },
-    {
-      "id": "62d209297dece892bc22",
-      "title": "International UNESCO Heritage Specialists Visit Limerick to Explore World Heritage Potential - Limerick.ie",
-      "description": "International UNESCO Heritage Specialists Visit Limerick to Explore World Heritage Potential Limerick.ie",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNGNmaUo2V0Y3S3U3SGhuQk1Ta1RxM0FURVRod1pCUS1hdUNRR29HblJNS0piekNZdWw0aWlHMEdNVW1JWVdKYmVEY1RUU0d5V3JOVTZWZHZONGFmRGNRX0JpZjIwYzVaNHV4V1ZnOUlnTWNqNzhJNVlUQ2MyZ2NTR2VaTElYa1VaaDhwOTNEQ3pkbFlfUm56ZjNWTUxab2NKOWp0YTZfaWM1dG9kSzB4V1dhakdqZjRndkdr?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNGNmaUo2V0Y3S3U3SGhuQk1Ta1RxM0FURVRod1pCUS1hdUNRR29HblJNS0piekNZdWw0aWlHMEdNVW1JWVdKYmVEY1RUU0d5V3JOVTZWZHZONGFmRGNRX0JpZjIwYzVaNHV4V1ZnOUlnTWNqNzhJNVlUQ2MyZ2NTR2VaTElYa1VaaDhwOTNEQ3pkbFlfUm56ZjNWTUxab2NKOWp0YTZfaWM1dG9kSzB4V1dhakdqZjRndkdr?oc=5",
-      "source": "Limerick.ie",
-      "category": "World",
-      "publishedAt": "2026-12-09T12:00:00Z"
-    },
-    {
-      "id": "cdbfb46b269643d7cbe6",
-      "title": "Brisbane International 2027 full field announced - Tennis Australia",
-      "description": "Brisbane International 2027 full field announced Tennis Australia",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUnNjeVhSSW9CN3VHMHV5LUE2RUt4TFFpS1JNUVJUelU2S1g0bkFpZmlhV1EwZEt1Q0owYUtvSnZ3RXRzVGhVQUR4bndvUzNjVEZMRG9IX284cnZ3MVJ4ZG1zWGJpWEUyYmN5MGJwRTc3WGM3MjF0NlZ6VVJMYW5wTjVQOGtOalgzR1pEQTZpQUtEVnpaSXVMYThnTktvT1JKRjdSR19RLTJOQmJSYmZv?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUnNjeVhSSW9CN3VHMHV5LUE2RUt4TFFpS1JNUVJUelU2S1g0bkFpZmlhV1EwZEt1Q0owYUtvSnZ3RXRzVGhVQUR4bndvUzNjVEZMRG9IX284cnZ3MVJ4ZG1zWGJpWEUyYmN5MGJwRTc3WGM3MjF0NlZ6VVJMYW5wTjVQOGtOalgzR1pEQTZpQUtEVnpaSXVMYThnTktvT1JKRjdSR19RLTJOQmJSYmZv?oc=5",
-      "source": "Tennis Australia",
-      "category": "World",
-      "publishedAt": "2026-12-09T06:21:37Z"
-    },
-    {
-      "id": "24c43c0c4062df556183",
-      "title": "World Vision International Nepal marks 25 years of work for children - OnlineKhabar English News",
-      "description": "World Vision International Nepal marks 25 years of work for children OnlineKhabar English News",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Jdm1qY0RIR2E3NEVGcG5EeXhfNXhxNEpHNC1OSnRFdy1aYWY3UWgwTEpGelh0VDQ4dG5vUFdjaVBHTnF5UkN5QXAwWS1IejJxanpuNlpoeThxbUY4bFBmbVRTaEthaDFfblc4VkFsenhYM00?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Jdm1qY0RIR2E3NEVGcG5EeXhfNXhxNEpHNC1OSnRFdy1aYWY3UWgwTEpGelh0VDQ4dG5vUFdjaVBHTnF5UkN5QXAwWS1IejJxanpuNlpoeThxbUY4bFBmbVRTaEthaDFfblc4VkFsenhYM00?oc=5",
-      "source": "OnlineKhabar English News",
-      "category": "World",
-      "publishedAt": "2026-12-09T06:12:43Z"
-    },
-    {
-      "id": "b01ac001cf7b9d0fce20",
-      "title": "Everywhere you can fly to from Canberra - ACT Government",
-      "description": "Everywhere you can fly to from Canberra ACT Government",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSVIxVzhFYUpmOG45bU5OWG9ZMnduUHRFOURlM0VnY0dtYjlnemZaeVBORlU3UVoyUmtVVFZnb2ZMTVRZaHFtVU1BVGVhS0kwcE93dUF2c0Rqbkk4cE83TGpLTTQ5eE5uYjRNVU11SzJpcDBIRUZhVVctS2dUSXBnSHJEQ0x3QUtBTDBpWllvV25iTGEwck5FWWtuUmx5TDQzZmR3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSVIxVzhFYUpmOG45bU5OWG9ZMnduUHRFOURlM0VnY0dtYjlnemZaeVBORlU3UVoyUmtVVFZnb2ZMTVRZaHFtVU1BVGVhS0kwcE93dUF2c0Rqbkk4cE83TGpLTTQ5eE5uYjRNVU11SzJpcDBIRUZhVVctS2dUSXBnSHJEQ0x3QUtBTDBpWllvV25iTGEwck5FWWtuUmx5TDQzZmR3?oc=5",
-      "source": "ACT Government",
-      "category": "World",
-      "publishedAt": "2026-12-09T04:57:35Z"
     }
   ],
-  "lastUpdated": "2026-12-16T02:33:22Z",
-  "updatedAt": "2026-12-16T02:33:22Z"
+  "lastUpdated": "2026-12-16T14:03:37Z",
+  "updatedAt": "2026-12-16T14:03:37Z"
 }
