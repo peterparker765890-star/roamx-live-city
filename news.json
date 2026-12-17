@@ -240,35 +240,67 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-17T02:41:54Z",
-    "lastSuccessfulRun": "2026-12-17T02:41:54Z",
-    "lastUpdated": "2026-12-17T02:41:54Z",
-    "articlesAdded": 3,
+    "lastRun": "2026-12-17T09:25:52Z",
+    "lastSuccessfulRun": "2026-12-17T09:25:52Z",
+    "lastUpdated": "2026-12-17T09:25:52Z",
+    "articlesAdded": 5,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 16,
+    "duplicatesRemoved": 13,
     "failedSources": [],
     "newArticleIds": [
-      "af760e5ca6d5174308cb",
-      "4436aaa2fda8ced85c1a",
-      "4b4514682638f95363b9"
+      "671fe844845040ffc2e2",
+      "0b719f82852526a65851",
+      "3c9d635d68b1f05ae1d8",
+      "cc58f4cce251a63fe82a",
+      "c5a6f93aa341ddd98cfa"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 2,
+    "articlesRemoved": 6,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 141,
+    "totalArticles": 140,
     "categories": {
       "World": 128,
       "India": 0,
       "Technology": 0,
-      "Environment": 11,
+      "Environment": 10,
       "Disaster": 2
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "671fe844845040ffc2e2",
+      "title": "Thailand approves entry fee for international travellers, here’s what Indian tourists need to know - The Indian Express",
+      "description": "Thailand approves entry fee for international travellers, here’s what Indian tourists need to know The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT0U4U2Y2cVNOUXRyWU9qa1dhems3NDVoMF9EakphRFg5LUpWZWpfSmxMdXdCQkJSWWlfQ2l5VHZ0N3hBNWdoRHhjdnZoTHR6WHMwQVMwSjdXTTBFTk95QzJ6TjZ1eHBqeGdpZ3EzdkxYUTJ4MFVVSjdPM0xNclBMYUplUUhMN3JrVmdnMmlTM01NOEZpTG1xajByekctbm5hS1A0TnFSY2llQmRTaUEzN2o4V2NUczJoZy12WE8xaHhjT1lDRXViVlZwSdIB0gFBVV95cUxQQjF0aW9vTE00OEFHZnU3MkhIQUpjZ0ZFWWNEazl5WUNIckM3bkFKQy1obGlGZHI5cjNNdWNJWS0xVUZzb3FUQjU4T2lHU0lkWXNPTFVJQW9YMlJ4Mmg3SVpsRkwyeW5Xb1NwZHhfd2QtRXg0Q2NhR2haRU1KR2kyUmxSa25aQTg1a0NvOGk0MWRqaTBTNEpXYXpqeHhLMUxRenJjQlUwT2VHVU94N01MMnF6NFJiNmJHb2R3bUNwcTkwTEZFc0tVSmUzYV9fNTJmYlE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT0U4U2Y2cVNOUXRyWU9qa1dhems3NDVoMF9EakphRFg5LUpWZWpfSmxMdXdCQkJSWWlfQ2l5VHZ0N3hBNWdoRHhjdnZoTHR6WHMwQVMwSjdXTTBFTk95QzJ6TjZ1eHBqeGdpZ3EzdkxYUTJ4MFVVSjdPM0xNclBMYUplUUhMN3JrVmdnMmlTM01NOEZpTG1xajByekctbm5hS1A0TnFSY2llQmRTaUEzN2o4V2NUczJoZy12WE8xaHhjT1lDRXViVlZwSdIB0gFBVV95cUxQQjF0aW9vTE00OEFHZnU3MkhIQUpjZ0ZFWWNEazl5WUNIckM3bkFKQy1obGlGZHI5cjNNdWNJWS0xVUZzb3FUQjU4T2lHU0lkWXNPTFVJQW9YMlJ4Mmg3SVpsRkwyeW5Xb1NwZHhfd2QtRXg0Q2NhR2haRU1KR2kyUmxSa25aQTg1a0NvOGk0MWRqaTBTNEpXYXpqeHhLMUxRenJjQlUwT2VHVU94N01MMnF6NFJiNmJHb2R3bUNwcTkwTEZFc0tVSmUzYV9fNTJmYlE?oc=5",
+      "source": "The Indian Express",
+      "category": "World",
+      "publishedAt": "2026-12-17T09:06:23Z"
+    },
+    {
+      "id": "0b719f82852526a65851",
+      "title": "How the proposed 20% cap on international players might alter college sports - thecanadianpressnews.ca",
+      "description": "How the proposed 20% cap on international players might alter college sports thecanadianpressnews.ca",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMkdwMFM0SkpPQ0liQnJfR1JPalFoMXREdjZLdzFuSWZxUzM3TmlmX3FWb0UxME8tbTJVVzRIOGVySExEa0M0SlVsMmJ4SjFrQ0kxOWR4dkE1cFZxZWRiMXpOOTlnaWtMVTEwNjFKLVd4M19YeDBnZUV3Y2t4WnZ5UXdZRWZZMVB6VG1BcWVWOXdybW5icTBRWXhwX2VWVWdUOUhDSGFCVzl2UHhKa1V3b1VXVnlwZ1otcmJuRkZZXzJQWWhuaEtaX1AxQWM3bHVhajEyN3RNanIxYzVZYVU5a1p0RkpWN1Z6ejNxSHplZjhJWk1uU2EwU2xDdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMkdwMFM0SkpPQ0liQnJfR1JPalFoMXREdjZLdzFuSWZxUzM3TmlmX3FWb0UxME8tbTJVVzRIOGVySExEa0M0SlVsMmJ4SjFrQ0kxOWR4dkE1cFZxZWRiMXpOOTlnaWtMVTEwNjFKLVd4M19YeDBnZUV3Y2t4WnZ5UXdZRWZZMVB6VG1BcWVWOXdybW5icTBRWXhwX2VWVWdUOUhDSGFCVzl2UHhKa1V3b1VXVnlwZ1otcmJuRkZZXzJQWWhuaEtaX1AxQWM3bHVhajEyN3RNanIxYzVZYVU5a1p0RkpWN1Z6ejNxSHplZjhJWk1uU2EwU2xDdw?oc=5",
+      "source": "thecanadianpressnews.ca",
+      "category": "World",
+      "publishedAt": "2026-12-17T08:48:45Z"
+    },
+    {
+      "id": "3c9d635d68b1f05ae1d8",
+      "title": "Cambodia's Techo named world's most beautiful airport - VnExpress International",
+      "description": "Cambodia's Techo named world's most beautiful airport VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaE11MjRGdGx3NUhuSUsxUk1XZ256U3I3M2Z5S2tSOW5FMXlxNnI2SEV2WDJFSTRiYnRDdkJFNHBmampmamtJUDNEX19ETlZoSENHaGN5RFRXb3dMVUhRX1ZHXzRUVXIzbGJRaVVPSWJyODlvdFptbDNDbWN3MmhTd1hfOXNqdEl4am5Sa0U1VTZ4dnFpYUFrVWJEaFRvaUt4N2VwcnQ2TW9VVXhGcGc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaE11MjRGdGx3NUhuSUsxUk1XZ256U3I3M2Z5S2tSOW5FMXlxNnI2SEV2WDJFSTRiYnRDdkJFNHBmampmamtJUDNEX19ETlZoSENHaGN5RFRXb3dMVUhRX1ZHXzRUVXIzbGJRaVVPSWJyODlvdFptbDNDbWN3MmhTd1hfOXNqdEl4am5Sa0U1VTZ4dnFpYUFrVWJEaFRvaUt4N2VwcnQ2TW9VVXhGcGc?oc=5",
+      "source": "VnExpress International",
+      "category": "World",
+      "publishedAt": "2026-12-17T08:03:26Z"
+    },
     {
       "id": "af760e5ca6d5174308cb",
       "title": "Full Field revealed for Hobart International 2027, led by former world No.2 Paula Badosa - The First Serve",
@@ -288,6 +320,26 @@
       "source": "VnExpress International",
       "category": "World",
       "publishedAt": "2026-12-17T00:47:37Z"
+    },
+    {
+      "id": "cc58f4cce251a63fe82a",
+      "title": "News : Building Global Learners at John Stanford and McDonald International Schools - Seattle Public Schools",
+      "description": "News : Building Global Learners at John Stanford and McDonald International Schools Seattle Public Schools",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOREtXNE9hc0FHcjJFMXlzbTVrZlhVendqa2NQNEJKNlFoeElYNFpDX3pyQWFfQTZfX0FwTnozMm5adzVaazgxZ2pjNE1ydWRTVVU5X0cxbVpCaVRqR3dOdmdONWNIYTdSX21CZGktdktVampud1pHcHpZWmFRejBIdWdSNEJaTmd2Zlh4dzEyY2l4djUwMVZRalJwWFVWaEdMN3VxWVpDd2swbVZLTmV1SU5iUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOREtXNE9hc0FHcjJFMXlzbTVrZlhVendqa2NQNEJKNlFoeElYNFpDX3pyQWFfQTZfX0FwTnozMm5adzVaazgxZ2pjNE1ydWRTVVU5X0cxbVpCaVRqR3dOdmdONWNIYTdSX21CZGktdktVampud1pHcHpZWmFRejBIdWdSNEJaTmd2Zlh4dzEyY2l4djUwMVZRalJwWFVWaEdMN3VxWVpDd2swbVZLTmV1SU5iUQ?oc=5",
+      "source": "Seattle Public Schools",
+      "category": "World",
+      "publishedAt": "2026-12-17T00:06:56Z"
+    },
+    {
+      "id": "c5a6f93aa341ddd98cfa",
+      "title": "iQFOiL International Games 2026 at Lanzarote - Overall - Sail-World.com",
+      "description": "iQFOiL International Games 2026 at Lanzarote - Overall Sail-World.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObktBak1DY2xlajNyM2ZKNzlpUVdRc0duZHdaNjdTV3ZtOFVYUVE4NGg5VkYyRFdYSUNNYnNRV0ljX1M5c0pybndmSzhRVm16TWVKamp3TVpJZmZSLTdhcXBaZWdFelJCNVE2Vy1hUDNyZThhVUtzWE5zNldtWmo3d21oVGk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObktBak1DY2xlajNyM2ZKNzlpUVdRc0duZHdaNjdTV3ZtOFVYUVE4NGg5VkYyRFdYSUNNYnNRV0ljX1M5c0pybndmSzhRVm16TWVKamp3TVpJZmZSLTdhcXBaZWdFelJCNVE2Vy1hUDNyZThhVUtzWE5zNldtWmo3d21oVGk?oc=5",
+      "source": "Sail-World.com",
+      "category": "World",
+      "publishedAt": "2026-12-16T19:50:00Z"
     },
     {
       "id": "eee3d5e0b1ebc773fa4b",
@@ -380,6 +432,16 @@
       "publishedAt": "2026-12-16T10:39:53Z"
     },
     {
+      "id": "64fb20e699e3e9928559",
+      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact - The Guardian",
+      "description": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT3RndzdqNGl0TC05X2ktbWsyZUlqdUhMMW1kd3pPVDREbXg2VnlrY1B5Uzh6NWlwN3NYYjhTcXVWNjFERVk1ZHVHc1dza3VqUEY5MC1kc2R2NG12NXNXZS1URlBoWGN1MXg1d0RHRjl5dndoNldUVnVlLTZFcXJqN2ZBYTNhQkhSTXl3MnBoYkhUM2gxNnN6V19PUzJPYWJEWTJLN3JR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT3RndzdqNGl0TC05X2ktbWsyZUlqdUhMMW1kd3pPVDREbXg2VnlrY1B5Uzh6NWlwN3NYYjhTcXVWNjFERVk1ZHVHc1dza3VqUEY5MC1kc2R2NG12NXNXZS1URlBoWGN1MXg1d0RHRjl5dndoNldUVnVlLTZFcXJqN2ZBYTNhQkhSTXl3MnBoYkhUM2gxNnN6V19PUzJPYWJEWTJLN3JR?oc=5",
+      "source": "The Guardian",
+      "category": "World",
+      "publishedAt": "2026-12-16T09:27:00Z"
+    },
+    {
       "id": "047fe75b992aecda884b",
       "title": "Trump, Xi and Europeans differ over global AI rules - Reuters",
       "description": "Trump, Xi and Europeans differ over global AI rules Reuters",
@@ -438,16 +500,6 @@
       "source": "The Economic Times",
       "category": "World",
       "publishedAt": "2026-12-15T22:35:04Z"
-    },
-    {
-      "id": "64fb20e699e3e9928559",
-      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact - The Guardian",
-      "description": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT3RndzdqNGl0TC05X2ktbWsyZUlqdUhMMW1kd3pPVDREbXg2VnlrY1B5Uzh6NWlwN3NYYjhTcXVWNjFERVk1ZHVHc1dza3VqUEY5MC1kc2R2NG12NXNXZS1URlBoWGN1MXg1d0RHRjl5dndoNldUVnVlLTZFcXJqN2ZBYTNhQkhSTXl3MnBoYkhUM2gxNnN6V19PUzJPYWJEWTJLN3JR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT3RndzdqNGl0TC05X2ktbWsyZUlqdUhMMW1kd3pPVDREbXg2VnlrY1B5Uzh6NWlwN3NYYjhTcXVWNjFERVk1ZHVHc1dza3VqUEY5MC1kc2R2NG12NXNXZS1URlBoWGN1MXg1d0RHRjl5dndoNldUVnVlLTZFcXJqN2ZBYTNhQkhSTXl3MnBoYkhUM2gxNnN6V19PUzJPYWJEWTJLN3JR?oc=5",
-      "source": "The Guardian",
-      "category": "World",
-      "publishedAt": "2026-12-15T21:42:00Z"
     },
     {
       "id": "431cf5f46220c1fa42f2",
@@ -1618,68 +1670,8 @@
       "source": "NBC News",
       "category": "World",
       "publishedAt": "2026-12-10T09:57:54Z"
-    },
-    {
-      "id": "f037abdf5133518faacd",
-      "title": "Uzbekistan eyes International Chamber of Commerce national committee to boost trade role - Trend News Agency",
-      "description": "Uzbekistan eyes International Chamber of Commerce national committee to boost trade role Trend News Agency",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15dElEaUloZUdQRmJGYy1kZklCNldkOUw3eGFTUHNuZkh6Yl90cXkzMW9yQzVqclprSG42MFlUMzVuQVZvN2FKSzRGMXlQcGV3dk1KTEo4cVEyS01WbHhN?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15dElEaUloZUdQRmJGYy1kZklCNldkOUw3eGFTUHNuZkh6Yl90cXkzMW9yQzVqclprSG42MFlUMzVuQVZvN2FKSzRGMXlQcGV3dk1KTEo4cVEyS01WbHhN?oc=5",
-      "source": "Trend News Agency",
-      "category": "World",
-      "publishedAt": "2026-12-10T08:18:47Z"
-    },
-    {
-      "id": "5355894c935574d23132",
-      "title": "Ministry of Foreign Affairs Holds Follow-Up International Experts Meeting on World Heritage Committee - 뉴스1",
-      "description": "Ministry of Foreign Affairs Holds Follow-Up International Experts Meeting on World Heritage Committee 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sY211OTVra0JNWGpQVGo1bUJnNGxTcVA3b2ZGd0pPb0FwckpKb3g3TEpLZDRpTGVzcEdkeURpZExtWXRLWHpxeVlZOWVGa3ZuaDI3TWZn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sY211OTVra0JNWGpQVGo1bUJnNGxTcVA3b2ZGd0pPb0FwckpKb3g3TEpLZDRpTGVzcEdkeURpZExtWXRLWHpxeVlZOWVGa3ZuaDI3TWZn?oc=5",
-      "source": "뉴스1",
-      "category": "World",
-      "publishedAt": "2026-12-10T08:06:03Z"
-    },
-    {
-      "id": "30586f8fc3e98b5d2d77",
-      "title": "Philippines International Human Rights Day - chronicleonline.com",
-      "description": "Philippines International Human Rights Day chronicleonline.com",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV2NJa0p3TjF3a3dFbUtUMG41MDF1V2V3aVFMWFRObjJDcG1jZ0p2LS1WSTZxcVlqQmNoYVRmdXRMQW92WnFpaWU2dEFxNWxHemE5MVRJdHhmZUtxMjVSNnNWZzMwWEJ1WGpoSHMxZlVoQjVOYWxZc3BVMmZpaGhoZDhDcE1iRmRPX0puUWhlRzg2V3oycXdlbEwtWG9LVWJsU1VzUGpsU0d3SUdDRmxiMDR6aTduQ0lBeUktSE9OTWt5NG5CQllVLTdydjNxUQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV2NJa0p3TjF3a3dFbUtUMG41MDF1V2V3aVFMWFRObjJDcG1jZ0p2LS1WSTZxcVlqQmNoYVRmdXRMQW92WnFpaWU2dEFxNWxHemE5MVRJdHhmZUtxMjVSNnNWZzMwWEJ1WGpoSHMxZlVoQjVOYWxZc3BVMmZpaGhoZDhDcE1iRmRPX0puUWhlRzg2V3oycXdlbEwtWG9LVWJsU1VzUGpsU0d3SUdDRmxiMDR6aTduQ0lBeUktSE9OTWt5NG5CQllVLTdydjNxUQ?oc=5",
-      "source": "chronicleonline.com",
-      "category": "World",
-      "publishedAt": "2026-12-10T07:35:51Z"
-    },
-    {
-      "id": "c68fccfa08ff44500c12",
-      "title": "Four world-class Group 1 clashes headline 2026 LONGINES Hong Kong International Races as Romantic Warrior bids farewell - 香港賽馬會",
-      "description": "Four world-class Group 1 clashes headline 2026 LONGINES Hong Kong International Races as Romantic Warrior bids farewell 香港賽馬會",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNG5sazB3eGRRcDdhcVpGNXo0RHQxQjV6YUVpZmJ3Y09ZWTNHNUJuVDhMd3N6Z3JfMHF1cE5qU2k3aVpQZnk2cjVBa3lPVHd0eE5pVUZkd3p2bWtCZVhoTnRjdkxRV2lqbXAycWNyMllaUDI0NlpkVnhsajdJcXdTNTRja1ZoNGVLTnZDdEdBYlJjTWl6OGNRX1hMSG01NnMyekFUU2QzaWVNNi1NbWRuSkptdk9ETUdPTVlqZkl3YUpjbGRLR3pqelU4NlB2MnhKMi1LZWdVejJvbWVYaTF1TFBQcW03Mm9DazlqWnZIaTNDUFVYWkw5dGhxZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNG5sazB3eGRRcDdhcVpGNXo0RHQxQjV6YUVpZmJ3Y09ZWTNHNUJuVDhMd3N6Z3JfMHF1cE5qU2k3aVpQZnk2cjVBa3lPVHd0eE5pVUZkd3p2bWtCZVhoTnRjdkxRV2lqbXAycWNyMllaUDI0NlpkVnhsajdJcXdTNTRja1ZoNGVLTnZDdEdBYlJjTWl6OGNRX1hMSG01NnMyekFUU2QzaWVNNi1NbWRuSkptdk9ETUdPTVlqZkl3YUpjbGRLR3pqelU4NlB2MnhKMi1LZWdVejJvbWVYaTF1TFBQcW03Mm9DazlqWnZIaTNDUFVYWkw5dGhxZw?oc=5",
-      "source": "香港賽馬會",
-      "category": "World",
-      "publishedAt": "2026-12-10T07:20:48Z"
-    },
-    {
-      "id": "de6838aff51b6da4f57a",
-      "title": "Philippines International Human Rights Day - WV News",
-      "description": "Philippines International Human Rights Day WV News",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPekxaaVlaa0o4cll2RmM0cHhTbS15UDNTdW43dGhFcU9qa1lrZTVVYlhiLTItZ2xYVGhxN0VINW9qUzU0REZONExlaXhlNDB5NURhdnJDMFhsZTJ0MWlPWVg2eXFCSXEyNThxc3V6eldjM2UySEQxZDlGelVfbEE1TTQ4SExHcERhdFdEc3BsVFdEQlowa1B3ZG1wdzNHbnpZbnZ1dzZkb1BOcjBxNFJfekxCLTBXNERjOG0tRV91cGg3SUZCN2w4?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPekxaaVlaa0o4cll2RmM0cHhTbS15UDNTdW43dGhFcU9qa1lrZTVVYlhiLTItZ2xYVGhxN0VINW9qUzU0REZONExlaXhlNDB5NURhdnJDMFhsZTJ0MWlPWVg2eXFCSXEyNThxc3V6eldjM2UySEQxZDlGelVfbEE1TTQ4SExHcERhdFdEc3BsVFdEQlowa1B3ZG1wdzNHbnpZbnZ1dzZkb1BOcjBxNFJfekxCLTBXNERjOG0tRV91cGg3SUZCN2w4?oc=5",
-      "source": "WV News",
-      "category": "World",
-      "publishedAt": "2026-12-10T07:14:03Z"
-    },
-    {
-      "id": "17d1c1636798249ffe9d",
-      "title": "Global warming breaches 2C for first time in monthly record - POLITICO.eu",
-      "description": "Global warming breaches 2C for first time in monthly record POLITICO.eu",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ1BBQmg1bnZjREQ0TlV0NGZQMnEzOGNvVGhablc3ZnJTR2NCYVpYTkNYUjFTZV9JQmZvc3NRYlcxWlhUTjVmLUhDLUl5XzJyTkhXSFhWaW01VVBmOXN1bVNBMGE5ZUpiOXVON2lhSWt2U3FMS3RSX2oyVDdUVGtoTXRhaFJib2E3cE9VcWtKR2RidnRqNXMw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ1BBQmg1bnZjREQ0TlV0NGZQMnEzOGNvVGhablc3ZnJTR2NCYVpYTkNYUjFTZV9JQmZvc3NRYlcxWlhUTjVmLUhDLUl5XzJyTkhXSFhWaW01VVBmOXN1bVNBMGE5ZUpiOXVON2lhSWt2U3FMS3RSX2oyVDdUVGtoTXRhaFJib2E3cE9VcWtKR2RidnRqNXMw?oc=5",
-      "source": "POLITICO.eu",
-      "category": "Environment",
-      "publishedAt": "2026-12-10T03:01:00Z"
     }
   ],
-  "lastUpdated": "2026-12-17T02:41:54Z",
-  "updatedAt": "2026-12-17T02:41:54Z"
+  "lastUpdated": "2026-12-17T09:25:52Z",
+  "updatedAt": "2026-12-17T09:25:52Z"
 }
