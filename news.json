@@ -240,44 +240,89 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-17T15:59:03Z",
-    "lastSuccessfulRun": "2026-12-17T15:59:03Z",
-    "lastUpdated": "2026-12-17T15:59:03Z",
-    "articlesAdded": 12,
+    "lastRun": "2026-12-17T20:28:56Z",
+    "lastSuccessfulRun": "2026-12-17T20:28:56Z",
+    "lastUpdated": "2026-12-17T20:28:56Z",
+    "articlesAdded": 7,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 10,
+    "duplicatesRemoved": 13,
     "failedSources": [],
     "newArticleIds": [
-      "b3875a326b34f5592917",
-      "531dab444b28752eee83",
-      "5ef85ac1818346c9544f",
-      "a25509dd0de1ad45f241",
-      "df43a00a028087fe984a",
-      "668b63e1b20e84957955",
-      "601b5453317fec33e44b",
-      "6cb17d2f4f208340c02d",
-      "674e97edf7b560e67476",
-      "bb39db6aaef3c722994c",
-      "1c5b685fdc27b2b5cede",
-      "dcc6b721efc1bd3451f8"
+      "2f68c5002a67c1749ddc",
+      "1eea4473052c40a1f1c2",
+      "66fe0fc68f0402c0cdb3",
+      "03b70baa24e105061bb9",
+      "0c43a8712c24aa725ee3",
+      "7b8de9b9a21c07f8204e",
+      "6114b83337f7c2980957"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 11,
+    "articlesRemoved": 5,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 141,
+    "totalArticles": 143,
     "categories": {
-      "World": 125,
+      "World": 124,
       "India": 0,
       "Technology": 2,
-      "Environment": 12,
+      "Environment": 15,
       "Disaster": 2
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "2f68c5002a67c1749ddc",
+      "title": "Nation ranked 101 in the world to host international tournament next summer - talkSPORT",
+      "description": "Nation ranked 101 in the world to host international tournament next summer talkSPORT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQVAza0RkTUlDRHpwdG5RTGdPQTdJOWJoTFM2UDJxYWxUei1PODloWVhYV2RUVVhmQVp2andMeUFOM2t3NEVLY1kxNzU0VmpiNFpyUUpIU0I1MTBiUGhqRk5tUUFtWnFuSkk2VFpnb1ZUcmNpYjdPbEpicmNvTTlnalNnbzBjVVlzTFpPOQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQVAza0RkTUlDRHpwdG5RTGdPQTdJOWJoTFM2UDJxYWxUei1PODloWVhYV2RUVVhmQVp2andMeUFOM2t3NEVLY1kxNzU0VmpiNFpyUUpIU0I1MTBiUGhqRk5tUUFtWnFuSkk2VFpnb1ZUcmNpYjdPbEpicmNvTTlnalNnbzBjVVlzTFpPOQ?oc=5",
+      "source": "talkSPORT",
+      "category": "World",
+      "publishedAt": "2026-12-17T20:19:56Z"
+    },
+    {
+      "id": "1eea4473052c40a1f1c2",
+      "title": "Is Climate Change Accelerating? - National Geographic",
+      "description": "Is Climate Change Accelerating? National Geographic",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT1pJdFFYYjNyRTZzdkhiSS0tcWhzTTdPckFDOHYyZUZFazRCSzJJSVZLcHFKYTZyT3psVFZ6b2xrS0JzWUFuSmRsMXJnUU5HZjk4czdHZm9PcmhsNlVBUG13dE0wNXRfVnZWQXR2VTFWZ3dJRVpTcDlHczBzdks2VUpMNlE2bnlkLUpkZkhB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT1pJdFFYYjNyRTZzdkhiSS0tcWhzTTdPckFDOHYyZUZFazRCSzJJSVZLcHFKYTZyT3psVFZ6b2xrS0JzWUFuSmRsMXJnUU5HZjk4czdHZm9PcmhsNlVBUG13dE0wNXRfVnZWQXR2VTFWZ3dJRVpTcDlHczBzdks2VUpMNlE2bnlkLUpkZkhB?oc=5",
+      "source": "National Geographic",
+      "category": "Environment",
+      "publishedAt": "2026-12-17T19:57:12Z"
+    },
+    {
+      "id": "66fe0fc68f0402c0cdb3",
+      "title": "Sun World International's Elena Hernandez Shares How AUTUMNCRISP® Brand Drives Category Growth - AndNowUKnow",
+      "description": "Sun World International's Elena Hernandez Shares How AUTUMNCRISP® Brand Drives Category Growth AndNowUKnow",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdklaZ2N5UFFqMDJzaURXeUxIblRQcHhwVndHMGUtLURrMFhUbnFrSndlekZCMHAwUmxJOEZEQXktSm9KdkFDbk45RVRDenNnZGhnTjBXYThmdWdiTUhMR09STVl0U1IwMGhfd2ZNNXQ4b3F3S3piaFVkMWFheWNmY21mQ1hFRU5aZmhHUDk0QzBKdG9HUGxPdHNzaHpSTlJTbFd1MTFObDRvWDRtWlVCNWpOc3ZfX2Q2UDhzU19VWDg2cnhIX3M0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdklaZ2N5UFFqMDJzaURXeUxIblRQcHhwVndHMGUtLURrMFhUbnFrSndlekZCMHAwUmxJOEZEQXktSm9KdkFDbk45RVRDenNnZGhnTjBXYThmdWdiTUhMR09STVl0U1IwMGhfd2ZNNXQ4b3F3S3piaFVkMWFheWNmY21mQ1hFRU5aZmhHUDk0QzBKdG9HUGxPdHNzaHpSTlJTbFd1MTFObDRvWDRtWlVCNWpOc3ZfX2Q2UDhzU19VWDg2cnhIX3M0?oc=5",
+      "source": "AndNowUKnow",
+      "category": "World",
+      "publishedAt": "2026-12-17T19:01:16Z"
+    },
+    {
+      "id": "03b70baa24e105061bb9",
+      "title": "How Hartsfield–Jackson Atlanta International Airport Has Held The Title Of World's Busiest For Over 25 Years - Simple Flying",
+      "description": "How Hartsfield–Jackson Atlanta International Airport Has Held The Title Of World's Busiest For Over 25 Years Simple Flying",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnR5allHQnNuOVRzOEN0YlZIMXlkRXM4MF9VU3hHTm91bnJkZmkxaTZlWWh3TXduZC1ETFRMWWtGQzVNSk16ZmhnMVNPZTYyVTRMZmdOTklHa3o1aXQ5NTdxcF9BWmlPZTZENXdtT1JDbjhTakpjZVFHTWZaOEZoTDEyR3NiN09ud3NKNGU4X1FPUFVYSXlpd2FnVnlRUXU1cFFzTVVEOFA0ZkYtbGc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnR5allHQnNuOVRzOEN0YlZIMXlkRXM4MF9VU3hHTm91bnJkZmkxaTZlWWh3TXduZC1ETFRMWWtGQzVNSk16ZmhnMVNPZTYyVTRMZmdOTklHa3o1aXQ5NTdxcF9BWmlPZTZENXdtT1JDbjhTakpjZVFHTWZaOEZoTDEyR3NiN09ud3NKNGU4X1FPUFVYSXlpd2FnVnlRUXU1cFFzTVVEOFA0ZkYtbGc?oc=5",
+      "source": "Simple Flying",
+      "category": "World",
+      "publishedAt": "2026-12-17T19:00:19Z"
+    },
+    {
+      "id": "0c43a8712c24aa725ee3",
+      "title": "What to do in face of growing ecological crises? 'Father of environmental justice' says more - National Catholic Reporter",
+      "description": "What to do in face of growing ecological crises? 'Father of environmental justice' says more National Catholic Reporter",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdk54Q0FwNXdDV2JPek9KX3JMYVAwc3lXWnkwcUlhOWdOTVBDYXJBQUR5VVUtUWNKVGt2UGo2U3dMc0N0Y1Ria3VtVlFrQnJkS2RJU2JzZXcwTmpjOEl2Sk9vVFlvUkI2TDR3ZDdmQXpYNkhMMlRHVGhSb2o0V0ctNi05eWsySnR4WVNwUk0zb0JEOFZrYTFqSXRXbXV3TGo4LWtiTTMzQWF1OWRK?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdk54Q0FwNXdDV2JPek9KX3JMYVAwc3lXWnkwcUlhOWdOTVBDYXJBQUR5VVUtUWNKVGt2UGo2U3dMc0N0Y1Ria3VtVlFrQnJkS2RJU2JzZXcwTmpjOEl2Sk9vVFlvUkI2TDR3ZDdmQXpYNkhMMlRHVGhSb2o0V0ctNi05eWsySnR4WVNwUk0zb0JEOFZrYTFqSXRXbXV3TGo4LWtiTTMzQWF1OWRK?oc=5",
+      "source": "National Catholic Reporter",
+      "category": "Environment",
+      "publishedAt": "2026-12-17T16:52:36Z"
+    },
     {
       "id": "b3875a326b34f5592917",
       "title": "BREAKING NEWS: 2027 World Bowls Championship England Team Announcement: Dream Debuts for Kernick and Morton on home soil – Bowls international - Bowls international",
@@ -286,7 +331,7 @@
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOXVBQ3JHbU5zcVVjRHdLSXMydU4xa1ZXWXR4UjFyamxTNFlIT1NTZ1EtRkR2NXB0ZUt2d2hWdU9aTVo2ZGF5QmhPT0pmeXFpYy1WVzRUQ3hfWkRiOS1aUnc2NjBsVHVscDR6WVQwWUMyaTFzN0sybnF1VENDOHRQUXlxR3A3Qm94MGhjM0NSM1hXUkl5STJVZ3pHdV8tMTl6UTJScmxwMkl6YWhINHZCaTZFQUs4Y3Y5OUZaak1ZX2hPMTJQVmtZWjhkdlJGQ01ZQ3FtQktlZzVwRWVBdFY5UllCUmw?oc=5",
       "source": "Bowls international",
       "category": "World",
-      "publishedAt": "2026-12-17T15:13:10Z"
+      "publishedAt": "2026-12-17T15:34:25Z"
     },
     {
       "id": "531dab444b28752eee83",
@@ -347,6 +392,16 @@
       "source": "WV News",
       "category": "World",
       "publishedAt": "2026-12-17T11:36:47Z"
+    },
+    {
+      "id": "7b8de9b9a21c07f8204e",
+      "title": "Badosa headlines field for Hobart International 2027 - Tennis Australia",
+      "description": "Badosa headlines field for Hobart International 2027 Tennis Australia",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVFV6U1l5cWF0V3lwS0V6RUQ4alQ4cDhxREhZbngwN0FXQlVhaHFWdS1TS0ZEWTlfOUdtSkRXeTRXNm9WbWdHZkxIRU1DNDhWZ0I5VzJRSjFlZDJJSnRQWEd4WDBRcXpNM2VJd3I0YlJjUkZJdXNOZWJwb01SQUxOMkFkeXgySThwM25nc3NnYW1mU3RKU1otNXM3TmdPNU93S3gzOW1wMkpfTHJrZWc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVFV6U1l5cWF0V3lwS0V6RUQ4alQ4cDhxREhZbngwN0FXQlVhaHFWdS1TS0ZEWTlfOUdtSkRXeTRXNm9WbWdHZkxIRU1DNDhWZ0I5VzJRSjFlZDJJSnRQWEd4WDBRcXpNM2VJd3I0YlJjUkZJdXNOZWJwb01SQUxOMkFkeXgySThwM25nc3NnYW1mU3RKU1otNXM3TmdPNU93S3gzOW1wMkpfTHJrZWc?oc=5",
+      "source": "Tennis Australia",
+      "category": "World",
+      "publishedAt": "2026-12-17T11:24:10Z"
     },
     {
       "id": "6cb17d2f4f208340c02d",
@@ -844,6 +899,16 @@
       "description": "Ocean, seas and coasts UNEP - UN Environment Programme",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rRlp2eHoyd3hCUlppUHBpRURZUU5ENEVzM3lzeUtUM055cmlaWXU5NFRjdDNSTkZhZHcxS2lGWWFyMUtSNUJPQ0lTdkRSeWt6U25vRV92SUk1VkZwOGx4UTJWR0NvaWc?oc=5",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rRlp2eHoyd3hCUlppUHBpRURZUU5ENEVzM3lzeUtUM055cmlaWXU5NFRjdDNSTkZhZHcxS2lGWWFyMUtSNUJPQ0lTdkRSeWt6U25vRV92SUk1VkZwOGx4UTJWR0NvaWc?oc=5",
+      "source": "UNEP - UN Environment Programme",
+      "category": "Environment",
+      "publishedAt": "2026-12-14T21:00:00Z"
+    },
+    {
+      "id": "6114b83337f7c2980957",
+      "title": "Cities - UNEP - UN Environment Programme",
+      "description": "Cities UNEP - UN Environment Programme",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnVE5rbl92d2tIR2JKd1E1MnAyd0xta0J0LUNDY0lMZmloTjRZb2hfVm1FVWdBTzNXbjlDUDZ0WFl3cGkycHBfZDNBQnRDMUxqaVlr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnVE5rbl92d2tIR2JKd1E1MnAyd0xta0J0LUNDY0lMZmloTjRZb2hfVm1FVWdBTzNXbjlDUDZ0WFl3cGkycHBfZDNBQnRDMUxqaVlr?oc=5",
       "source": "UNEP - UN Environment Programme",
       "category": "Environment",
       "publishedAt": "2026-12-14T21:00:00Z"
@@ -1637,58 +1702,8 @@
       "source": "World Economic Forum",
       "category": "Environment",
       "publishedAt": "2026-12-10T20:35:33Z"
-    },
-    {
-      "id": "f6c694262c6d55111cfb",
-      "title": "FIDE World U7-17 Rapid and Blitz Championships underway in Egypt – International Chess Federation - FIDE",
-      "description": "FIDE World U7-17 Rapid and Blitz Championships underway in Egypt – International Chess Federation FIDE",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMXVqNDZ2RkhxUkdqeC1UQVplajJ2R1c4M3o2TjJLTzRzWlNDaGI0NjNwWVpNLXpReGMtVU9TUG1Rc2ZjZmowd2FYOGhDVkxRZFluZWZJVE5kYjhyNG1LNWV5OFZVUWFicEh1djl1ZXRjeHZhQVdHeHF5WWVQb2tmTDNCbHAyeXotT2RrRFo5UQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMXVqNDZ2RkhxUkdqeC1UQVplajJ2R1c4M3o2TjJLTzRzWlNDaGI0NjNwWVpNLXpReGMtVU9TUG1Rc2ZjZmowd2FYOGhDVkxRZFluZWZJVE5kYjhyNG1LNWV5OFZVUWFicEh1djl1ZXRjeHZhQVdHeHF5WWVQb2tmTDNCbHAyeXotT2RrRFo5UQ?oc=5",
-      "source": "FIDE",
-      "category": "World",
-      "publishedAt": "2026-12-10T19:22:11Z"
-    },
-    {
-      "id": "18356bcafe58afade97c",
-      "title": "2027 SMX Video Pass Now Available to International Customers Around the World - Monster Energy AMA Supercross",
-      "description": "2027 SMX Video Pass Now Available to International Customers Around the World Monster Energy AMA Supercross",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX29GRGVYM1lwaFV5VFNuaVpXdkgzUVpqQUxHVmMyR19VTDhKeFVCUnFPNFJlYlpvLThVWERNZ0NJblFxME5VMTVOa1dkeU9VVjdsTnVhbDdUVnJBN0JoeGotODVFNVgxTzYzdG8tR1NCNmhJam1aUTJtLTI2UkdNeEtIYVFlMURsczhkeDc0eEhyeUdnQnBxUXdDdS14cXJkZWMyVGtWMGY0eHJkaUpabmdyZEQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX29GRGVYM1lwaFV5VFNuaVpXdkgzUVpqQUxHVmMyR19VTDhKeFVCUnFPNFJlYlpvLThVWERNZ0NJblFxME5VMTVOa1dkeU9VVjdsTnVhbDdUVnJBN0JoeGotODVFNVgxTzYzdG8tR1NCNmhJam1aUTJtLTI2UkdNeEtIYVFlMURsczhkeDc0eEhyeUdnQnBxUXdDdS14cXJkZWMyVGtWMGY0eHJkaUpabmdyZEQ?oc=5",
-      "source": "Monster Energy AMA Supercross",
-      "category": "World",
-      "publishedAt": "2026-12-10T18:14:00Z"
-    },
-    {
-      "id": "b57679012f7fb11a06fe",
-      "title": "Global Business Aircraft Flying Takes Tumble in November - Aviation International News",
-      "description": "Global Business Aircraft Flying Takes Tumble in November Aviation International News",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPamxrM1Z5RzVqYkZBV0lncVBuQmZ3djRBN2tRQnpFMzlVNmprSXJyR2xPcXQ1RFRjdE5KeE1PeFVVcW81cmVFMEtlUWRPNzIyUHh5bVN5bEV4RWowUTFxc1BOcHh0Nnd5N2VVUlVXU3FPTUhPcjQwaV95SERtNk8xZWduLVp5NklJMXRIVjBrSXdyQWtnWVZDRWN3SXcwNlZFUTQtWm53V1hXdTEwcDZVV2tnQ0lyelVaSnFFazFvUQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPamxrM1Z5RzVqYkZBV0lncVBuQmZ3djRBN2tRQnpFMzlVNmprSXJyR2xPcXQ1RFRjdE5KeE1PeFVVcW81cmVFMEtlUWRPNzIyUHh5bVN5bEV4RWowUTFxc1BOcHh0Nnd5N2VVUlVXU3FPTUhPcjQwaV95SERtNk8xZWduLVp5NklJMXRIVjBrSXdyQWtnWVZDRWN3SXcwNlZFUTQtWm53V1hXdTEwcDZVV2tnQ0lyelVaSnFFazFvUQ?oc=5",
-      "source": "Aviation International News",
-      "category": "World",
-      "publishedAt": "2026-12-10T17:36:06Z"
-    },
-    {
-      "id": "892a74faabc2fa9aee7e",
-      "title": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C. - The New York Times",
-      "description": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C. The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUmxNVkpueUVUclpoZW01SUw5STFXQ1RIRHNjQW9ieWk0aGhnWVhzQ3FXVExId0NBbllGOG1zYTc4bmNxZjRCSHdUR1FwRGNjak01LU9yQ0FtNkpuYjNjZHB3QllhQ2lLYUpBaC1RRGhsRXBsNnNZWmVIMGtjNWMybGF4eDdQQ1hqeU5EdGcyVDItNmdqc0hVUFVRRVA3UQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUmxNVkpueUVUclpoZW01SUw5STFXQ1RIRHNjQW9ieWk0aGhnWVhzQ3FXVExId0NBbllGOG1zYTc4bmNxZjRCSHdUR1FwRGNjak01LU9yQ0FtNkpuYjNjZHB3QllhQ2lLYUpBaC1RRGhsRXBsNnNZWmVIMGtjNWMybGF4eDdQQ1hqeU5EdGcyVDItNmdqc0hVUFVRRVA3UQ?oc=5",
-      "source": "The New York Times",
-      "category": "World",
-      "publishedAt": "2026-12-10T16:43:10Z"
-    },
-    {
-      "id": "59f664e6e7fc28b475b4",
-      "title": "The Friendship That Changed International Religious Freedom for America and the World - National Right to Life",
-      "description": "The Friendship That Changed International Religious Freedom for America and the World National Right to Life",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNmRpczVVOXdqZms5YW5LMURFM1lSbHRPeGttOWZ6UXBKUEllSkJVa3Z2NFJ5aS1CX3c2SjZaenRLaHl6aVlYS1ZDT3lmM3FPWk1pZEFtVTV5YTZUNV94WEhlREJUcDBLTUQwM1V6bWRPSXhnaDhjbGJFMmVwSEtkNlg2R1RUc1pqVjAyT2NpTDVyVExqS0JXSVQ2N0NBMXhMMUFUcFVtLWZuMDFQMGQ0ekV0MFZpenJNN2l6WDJJWTUxdw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNmRpczVVOXdqZms5YW5LMURFM1lSbHRPeGttOWZ6UXBKUEllSkJVa3Z2NFJ5aS1CX3c2SjZaenRLaHl6aVlYS1ZDT3lmM3FPWk1pZEFtVTV5YTZUNV94WEhlREJUcDBLTUQwM1V6bWRPSXhnaDhjbGJFMmVwSEtkNlg2R1RUc1pqVjAyT2NpTDVyVExqS0JXSVQ2N0NBMXhMMUFUcFVtLWZuMDFQMGQ0ekV0MFZpenJNN2l6WDJJWTUxdw?oc=5",
-      "source": "National Right to Life",
-      "category": "World",
-      "publishedAt": "2026-12-10T16:35:38Z"
     }
   ],
-  "lastUpdated": "2026-12-17T15:59:03Z",
-  "updatedAt": "2026-12-17T15:59:03Z"
+  "lastUpdated": "2026-12-17T20:28:56Z",
+  "updatedAt": "2026-12-17T20:28:56Z"
 }
