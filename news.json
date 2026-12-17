@@ -240,37 +240,144 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-17T09:25:52Z",
-    "lastSuccessfulRun": "2026-12-17T09:25:52Z",
-    "lastUpdated": "2026-12-17T09:25:52Z",
-    "articlesAdded": 5,
+    "lastRun": "2026-12-17T15:59:03Z",
+    "lastSuccessfulRun": "2026-12-17T15:59:03Z",
+    "lastUpdated": "2026-12-17T15:59:03Z",
+    "articlesAdded": 12,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 13,
+    "duplicatesRemoved": 10,
     "failedSources": [],
     "newArticleIds": [
-      "671fe844845040ffc2e2",
-      "0b719f82852526a65851",
-      "3c9d635d68b1f05ae1d8",
-      "cc58f4cce251a63fe82a",
-      "c5a6f93aa341ddd98cfa"
+      "b3875a326b34f5592917",
+      "531dab444b28752eee83",
+      "5ef85ac1818346c9544f",
+      "a25509dd0de1ad45f241",
+      "df43a00a028087fe984a",
+      "668b63e1b20e84957955",
+      "601b5453317fec33e44b",
+      "6cb17d2f4f208340c02d",
+      "674e97edf7b560e67476",
+      "bb39db6aaef3c722994c",
+      "1c5b685fdc27b2b5cede",
+      "dcc6b721efc1bd3451f8"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 6,
+    "articlesRemoved": 11,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 140,
+    "totalArticles": 141,
     "categories": {
-      "World": 128,
+      "World": 125,
       "India": 0,
-      "Technology": 0,
-      "Environment": 10,
+      "Technology": 2,
+      "Environment": 12,
       "Disaster": 2
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "b3875a326b34f5592917",
+      "title": "BREAKING NEWS: 2027 World Bowls Championship England Team Announcement: Dream Debuts for Kernick and Morton on home soil – Bowls international - Bowls international",
+      "description": "BREAKING NEWS: 2027 World Bowls Championship England Team Announcement: Dream Debuts for Kernick and Morton on home soil – Bowls international Bowls international",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOXVBQ3JHbU5zcVVjRHdLSXMydU4xa1ZXWXR4UjFyamxTNFlIT1NTZ1EtRkR2NXB0ZUt2d2hWdU9aTVo2ZGF5QmhPT0pmeXFpYy1WVzRUQ3hfWkRiOS1aUnc2NjBsVHVscDR6WVQwWUMyaTFzN0sybnF1VENDOHRQUXlxR3A3Qm94MGhjM0NSM1hXUkl5STJVZ3pHdV8tMTl6UTJScmxwMkl6YWhINHZCaTZFQUs4Y3Y5OUZaak1ZX2hPMTJQVmtZWjhkdlJGQ01ZQ3FtQktlZzVwRWVBdFY5UllCUmw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOXVBQ3JHbU5zcVVjRHdLSXMydU4xa1ZXWXR4UjFyamxTNFlIT1NTZ1EtRkR2NXB0ZUt2d2hWdU9aTVo2ZGF5QmhPT0pmeXFpYy1WVzRUQ3hfWkRiOS1aUnc2NjBsVHVscDR6WVQwWUMyaTFzN0sybnF1VENDOHRQUXlxR3A3Qm94MGhjM0NSM1hXUkl5STJVZ3pHdV8tMTl6UTJScmxwMkl6YWhINHZCaTZFQUs4Y3Y5OUZaak1ZX2hPMTJQVmtZWjhkdlJGQ01ZQ3FtQktlZzVwRWVBdFY5UllCUmw?oc=5",
+      "source": "Bowls international",
+      "category": "World",
+      "publishedAt": "2026-12-17T15:13:10Z"
+    },
+    {
+      "id": "531dab444b28752eee83",
+      "title": "KPC Hosts Reception in Honour of Arts Council President Muhammad Ahmed Shah, Celebrates Success of World Culture Festival and International Urdu Conference - Biz Today",
+      "description": "KPC Hosts Reception in Honour of Arts Council President Muhammad Ahmed Shah, Celebrates Success of World Culture Festival and International Urdu Conference Biz Today",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOcDh2dDVBVjVZZnNjdl8xbndFa2ZRbmptWmtMdjJFSExrVVBkTTdEQmRLN0hOdHFLRG91VFZ5VVhDdTFQVl9MQk4ya1p4QzVCWnI0WklQTDhRN1ltb1FISTVNX01fS3JZYjZxak5JUDl0NWEzOFhnRTRQamVwdTVqQ0Y1NUpiWjJqTDdtbFhqaUkxaDJtdDRDdjlCMEIzOHBXczZBUzFHX2hXNnpHZnB3bEI0UXZfOHNnSVB2bjNjcFhNQTJJNWRtenJFc3ZQUE9Od1NvYTNod0RTRWNEblA3cVJxM3M4UXVMdXJrNW1aQkYxYnNza2FpMWtYMXBPOVpTdnZOMjd5b2s0Y3pHeE4tNVNUOC1fcVhwQlF6UQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOcDh2dDVBVjVZZnNjdl8xbndFa2ZRbmptWmtMdjJFSExrVVBkTTdEQmRLN0hOdHFLRG91VFZ5VVhDdTFQVl9MQk4ya1p4QzVCWnI0WklQTDhRN1ltb1FISTVNX01fS3JZYjZxak5JUDl0NWEzOFhnRTRQamVwdTVqQ0Y1NUpiWjJqTDdtbFhqaUkxaDJtdDRDdjlCMEIzOHBXczZBUzFHX2hXNnpHZnB3bEI0UXZfOHNnSVB2bjNjcFhNQTJJNWRtenJFc3ZQUE9Od1NvYTNod0RTRWNEblA3cVJxM3M4UXVMdXJrNW1aQkYxYnNza2FpMWtYMXBPOVpTdnZOMjd5b2s0Y3pHeE4tNVNUOC1fcVhwQlF6UQ?oc=5",
+      "source": "Biz Today",
+      "category": "World",
+      "publishedAt": "2026-12-17T14:54:15Z"
+    },
+    {
+      "id": "5ef85ac1818346c9544f",
+      "title": "Weaker environmental rules shift pollution costs to families - Phys.org",
+      "description": "Weaker environmental rules shift pollution costs to families Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORm1ncDJ5VC1nTTJyTjREazRMM1pCXzM3Z2p2OTJQTmV4VElkaUJLRmdPT1ZXMndkSlZuUm0yMHB5TXc4N0hTMEVLSTdGM0ZTS0x3dnEtc3Q2LW1XSjg4TngzT05tbktWcGtoZ2RfQnltT1FSMXYwX3FTMHR5STVkbUY5bzV5NFE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORm1ncDJ5VC1nTTJyTjREazRMM1pCXzM3Z2p2OTJQTmV4VElkaUJLRmdPT1ZXMndkSlZuUm0yMHB5TXc4N0hTMEVLSTdGM0ZTS0x3dnEtc3Q2LW1XSjg4TngzT05tbktWcGtoZ2RfQnltT1FSMXYwX3FTMHR5STVkbUY5bzV5NFE?oc=5",
+      "source": "Phys.org",
+      "category": "Environment",
+      "publishedAt": "2026-12-17T13:40:01Z"
+    },
+    {
+      "id": "a25509dd0de1ad45f241",
+      "title": "DIAGENS Unveils iMed-6.0 Horus, a \"World Model of the Human Body,\" Claiming Global #1 Rankings Across Three Premier International AI Benchmarks - The Manila Times",
+      "description": "DIAGENS Unveils iMed-6.0 Horus, a \"World Model of the Human Body,\" Claiming Global #1 Rankings Across Three Premier International AI Benchmarks The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPckc1QnJLanNZd1lORERKMWpaaU54RVJtQkRibXloTmlybzR4R196SjJ1M3pCLWQ4cTZpcWhZUDNUNzA2LXRHbXJDWUpaaWl1RnJyczdiaFZfamJZdnpUUEhER1lmeFF2eWVjV2lnN01tc1UtNXN5ekU3LXZFcFFNaEpQM0NRTUlERFltd2hqTFBlZ3dDVzRVTWxUMHdJb2lYM0R1aVo4SWI3akJ3a1QyNzdVVnhQMEhTd0g2cVZmZlhIVnRCRVZYYkZ0SzVjTTFZdDdoMENPWmJSNHkyem5VYmVYeVowVWdZRnFIdTZmLXRuNEtUTWVLb29ZNlhNbldUMGhWS0RDdm8wRGJuRFJSMU0wUnlGc2tCZEI4UkhydW1RdXVyYkFIUE9OeTFmX1NSenhF0gG4AkFVX3lxTFBpT283SEZhWjNRSV82RHprMDNEVmhMSktSXzFBdDVPOVoxQkpUTGZxUXpvVUZSeXJiMzRGMmRzeUtaMDNxYmFYSUJLa2dKR2ZuVXo5dlctZEcxbTJ5UVdTVDBhVFBQMVd1TGVSeWZHd2xwRmd4V0Eyb0RTOU1NTy1QWDVhRk5Zbl90RVdZTEZ4VGpRUWtabTNuNjN1Mi1vUFdOUXl6OEZadDZlbEg2Ul9XcGZiZ3M1aGRCQW5iUkptT0Iybl85MFZoaDNlWVB6YlZ3UVdobmpGdDFhbUwzd2lGMUp5ZXBRNk1ISEZrZ1czdnJwUllSVS10NUxjcnBzOHYwMDZMU1h3bXpoUDVqUldIV0MybXJzd25vRXU4YmdraXpRRTNUTHB4LW05TzdzRllzSUYtUEM1OA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPckc1QnJLanNZd1lORERKMWpaaU54RVJtQkRibXloTmlybzR4R196SjJ1M3pCLWQ4cTZpcWhZUDNUNzA2LXRHbXJDWUpaaWl1RnJyczdiaFZfamJZdnpUUEhER1lmeFF2eWVjV2lnN01tc1UtNXN5ekU3LXZFcFFNaEpQM0NRTUlERFltd2hqTFBlZ3dDVzRVTWxUMHdJb2lYM0R1aVo4SWI3akJ3a1QyNzdVVnhQMEhTd0g2cVZmZlhIVnRCRVZYYkZ0SzVjTTFZdDdoMENPWmJSNHkyem5VYmVYeVowVWdZRnFIdTZmLXRuNEtUTWVLb29ZNlhNbldUMGhWS0RDdm8wRGJuRFJSMU0wUnlGc2tCZEI4UkhydW1RdXVyYkFIUE9OeTFmX1NSenhF0gG4AkFVX3lxTFBpT283SEZhWjNRSV82RHprMDNEVmhMSktSXzFBdDVPOVoxQkpUTGZxUXpvVUZSeXJiMzRGMmRzeUtaMDNxYmFYSUJLa2dKR2ZuVXo5dlctZEcxbTJ5UVdTVDBhVFBQMVd1TGVSeWZHd2xwRmd4V0Eyb0RTOU1NTy1QWDVhRk5Zbl90RVdZTEZ4VGpRUWtabTNuNjN1Mi1vUFdOUXl6OEZadDZlbEg2Ul9XcGZiZ3M1aGRCQW5iUkptT0Iybl85MFZoaDNlWVB6YlZ3UVdobmpGdDFhbUwzd2lGMUp5ZXBRNk1ISEZrZ1czdnJwUllSVS10NUxjcnBzOHYwMDZMU1h3bXpoUDVqUldIV0MybXJzd25vRXU4YmdraXpRRTNUTHB4LW05TzdzRllzSUYtUEM1OA?oc=5",
+      "source": "The Manila Times",
+      "category": "World",
+      "publishedAt": "2026-12-17T13:27:04Z"
+    },
+    {
+      "id": "df43a00a028087fe984a",
+      "title": "UD co-organizes the International Symposium ISSCEI - 2026: “Smart City: Innovations and Experiences” - Đại học Đà Nẵng",
+      "description": "UD co-organizes the International Symposium ISSCEI - 2026: “Smart City: Innovations and Experiences” Đại học Đà Nẵng",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSTBTRHhXdktCWHZTTVNmR0JFVWRFRDlWN0xPdi1pajVYNGxzSnJRWlhyZW1vZzdvVjhuWXZHM2tBbWdRZjBCWUxDNEVvZGJEVDEzeDBraVVaYlNvSmJfOFFDZHpRdWlwLTNleV85bTlSQWRkWHJaMzJTcnVBSFRySjJRaVB2bWtkOVk1WmZpVlpTZFF4VXRPdjBHR0VvRngzbnA4MDVldUJ2OUpubEw4ZWczQWFMNk1zT2Z3WjdsSi00aDRjaV9V?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSTBTRHhXdktCWHZTTVNmR0JFVWRFRDlWN0xPdi1pajVYNGxzSnJRWlhyZW1vZzdvVjhuWXZHM2tBbWdRZjBCWUxDNEVvZGJEVDEzeDBraVVaYlNvSmJfOFFDZHpRdWlwLTNleV85bTlSQWRkWHJaMzJTcnVBSFRySjJRaVB2bWtkOVk1WmZpVlpTZFF4VXRPdjBHR0VvRngzbnA4MDVldUJ2OUpubEw4ZWczQWFMNk1zT2Z3WjdsSi00aDRjaV9V?oc=5",
+      "source": "Đại học Đà Nẵng",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T12:12:08Z"
+    },
+    {
+      "id": "668b63e1b20e84957955",
+      "title": "Moroccan Diplomatic Forum Examines Human Rights Reforms, International Commitments - Morocco World News",
+      "description": "Moroccan Diplomatic Forum Examines Human Rights Reforms, International Commitments Morocco World News",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTUhwb2JoMC1ZbU9LVzJsREtvZ0NsNUliWXg5aDNIUjlkcU11ODdKR2U2Wjc4V181UnFhb0JvelRVSFJQZENFS3EweEUtVVdraGY4QlZiNWlFVFkwZnBnS0dkdEQ4NHU0dU5PWGVOZFc5d3ZmQUxrZVVma0ZZQmNyaTlfdkZ4WkRsekozaEF6bnlkMUxEcjhDZzEyNnptMDdTOF9rbmZjU2xQVkxnc3YxMHVJbURPZ3U4aldScmZnZld5bjYzVkpjNjNB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTUhwb2JoMC1ZbU9LVzJsREtvZ0NsNUliWXg5aDNIUjlkcU11ODdKR2U2Wjc4V181UnFhb0JvelRVSFJQZENFS3EweEUtVVdraGY4QlZiNWlFVFkwZnBnS0dkdEQ4NHU0dU5PWGVOZFc5d3ZmQUxrZVVma0ZZQmNyaTlfdkZ4WkRsekozaEF6bnlkMUxEcjhDZzEyNnptMDdTOF9rbmZjU2xQVkxnc3YxMHVJbURPZ3U4aldScmZnZld5bjYzVkpjNjNB?oc=5",
+      "source": "Morocco World News",
+      "category": "World",
+      "publishedAt": "2026-12-17T12:11:02Z"
+    },
+    {
+      "id": "601b5453317fec33e44b",
+      "title": "International Court Venezuela - WV News",
+      "description": "International Court Venezuela WV News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLTd6bkdIS3Y2dVl6alJiS1FmTDV3YjNIUnFDNjBObzE1VlZ5ZFFuR0p4ekFLdmM0bTJLUkZvaWlVNXE4ZXhpQ1dIUTdUTUUxa2RiR2dWUFlVRUZjZkdRd2Q3SlRBRGZrSTZMUy1yM0hVeUlOM3h6NFFOS19sVDNvNVUtRnZOTlpITEVtTjR1S1F2amRoOUg4cERGeW1WcDI0bkRxeUZ6cDV5RXJUcHVsTHEzbzI0dw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLTd6bkdIS3Y2dVl6alJiS1FmTDV3YjNIUnFDNjBObzE1VlZ5ZFFuR0p4ekFLdmM0bTJLUkZvaWlVNXE4ZXhpQ1dIUTdUTUUxa2RiR2dWUFlVRUZjZkdRd2Q3SlRBRGZrSTZMUy1yM0hVeUlOM3h6NFFOS19sVDNvNVUtRnZOTlpITEVtTjR1S1F2amRoOUg4cERGeW1WcDI0bkRxeUZ6cDV5RXJUcHVsTHEzbzI0dw?oc=5",
+      "source": "WV News",
+      "category": "World",
+      "publishedAt": "2026-12-17T11:36:47Z"
+    },
+    {
+      "id": "6cb17d2f4f208340c02d",
+      "title": "IEA forecasts record global coal demand in 2026 — OilPrice - UA.NEWS",
+      "description": "IEA forecasts record global coal demand in 2026 — OilPrice UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONUl1S1hxZ0hVQlNGdjJ6T05xMVBSY19yYzJ0b2dFMnRSQm9hUEdsTzNmUFRkZ1FCMjFtX3BkZFB5aDA3aHdUX0VXLXJMUkczeG5VTDdnbW9wUFd2YTRrbXJkRDdoelZ6c08yb3ZlWFQyTVZ5OUlfLVdlRWR1dzJGbDhaLWotQnJiaTBrZWRVRU9xU0RsN3pNM0xDWWNvOWZiQk9yVlctcXVpRnV0VURGYWtGVjgzUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONUl1S1hxZ0hVQlNGdjJ6T05xMVBSY19yYzJ0b2dFMnRSQm9hUEdsTzNmUFRkZ1FCMjFtX3BkZFB5aDA3aHdUX0VXLXJMUkczeG5VTDdnbW9wUFd2YTRrbXJkRDdoelZ6c08yb3ZlWFQyTVZ5OUlfLVdlRWR1dzJGbDhaLWotQnJiaTBrZWRVRU9xU0RsN3pNM0xDWWNvOWZiQk9yVlctcXVpRnV0VURGYWtGVjgzUQ?oc=5",
+      "source": "UA.NEWS",
+      "category": "World",
+      "publishedAt": "2026-12-17T10:19:03Z"
+    },
+    {
+      "id": "674e97edf7b560e67476",
+      "title": "Zayed International Airport named Asia's Best Large Airport in TIME's World's Best Airports 2027 rankings - مكتب أبوظبي الإعلامي",
+      "description": "Zayed International Airport named Asia's Best Large Airport in TIME's World's Best Airports 2027 rankings مكتب أبوظبي الإعلامي",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcE5fVV85emZoYnRCOU9vRkhLRDFCWEJLTTVoc01UZllMUTRxbFFjVnhmLWE0YXFPQnRmbVhmYzctSGwxMmtyTWZ1Q2M3bmZwTGVQVGlBZlpQWHpxOFJUd20tM2ZuNFJ3RENkVkxVMGdfTEt3ZkxiajV5clA4LXRWcFBoa2F4VUtScmtyU0FKanZKT19PaERWbmtDZko3ODZXdDFzUTFrN20wVDZFQUo0eVlVd1JiWVp5YnNleDBMZS1yWDBUaHBRU2EzQ21HOUtaX0lTUkZmMC1ERWlLRGU5Ti1MVQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcE5fVV85emZoYnRCOU9vRkhLRDFCWEJLTTVoc01UZllMUTRxbFFjVnhmLWE0YXFPQnRmbVhmYzctSGwxMmtyTWZ1Q2M3bmZwTGVQVGlBZlpQWHpxOFJUd20tM2ZuNFJ3RENkVkxVMGdfTEt3ZkxiajV5clA4LXRWcFBoa2F4VUtScmtyU0FKanZKT19PaERWbmtDZko3ODZXdDFzUTFrN20wVDZFQUo0eVlVd1JiWVp5YnNleDBMZS1yWDBUaHBRU2EzQ21HOUtaX0lTUkZmMC1ERWlLRGU5Ti1MVQ?oc=5",
+      "source": "مكتب أبوظبي الإعلامي",
+      "category": "World",
+      "publishedAt": "2026-12-17T10:06:17Z"
+    },
+    {
+      "id": "bb39db6aaef3c722994c",
+      "title": "Da Nang hosts international conference on smart city development - Vietnam Economic Times",
+      "description": "Da Nang hosts international conference on smart city development Vietnam Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNDU3aldIV2Y4NElfSDU1YU1KbEYwRmRXVmMyTkpBbTlGbmhWeW5PMVVoZVc0blAyVWoxZVJ4aC1YbkZ4ZXJSUmJvSnp3YWhNU19oTHlENmRaQ1R6TC1WU2JTeHU3WEV6a3JNWkt6TlkxSFlLVFZwS1M3MTh3bV9uWXgzTmp5S29sN2lDNjRROTBXZVBTenNn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNDU3aldIV2Y4NElfSDU1YU1KbEYwRmRXVmMyTkpBbTlGbmhWeW5PMVVoZVc0blAyVWoxZVJ4aC1YbkZ4ZXJSUmJvSnp3YWhNU19oTHlENmRaQ1R6TC1WU2JTeHU3WEV6a3JNWkt6TlkxSFlLVFZwS1M3MTh3bV9uWXgzTmp5S29sN2lDNjRROTBXZVBTenNn?oc=5",
+      "source": "Vietnam Economic Times",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T09:40:00Z"
+    },
     {
       "id": "671fe844845040ffc2e2",
       "title": "Thailand approves entry fee for international travellers, here’s what Indian tourists need to know - The Indian Express",
@@ -290,6 +397,16 @@
       "source": "thecanadianpressnews.ca",
       "category": "World",
       "publishedAt": "2026-12-17T08:48:45Z"
+    },
+    {
+      "id": "cc58f4cce251a63fe82a",
+      "title": "News : Building Global Learners at John Stanford and McDonald International Schools - Seattle Public Schools",
+      "description": "News : Building Global Learners at John Stanford and McDonald International Schools Seattle Public Schools",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOREtXNE9hc0FHcjJFMXlzbTVrZlhVendqa2NQNEJKNlFoeElYNFpDX3pyQWFfQTZfX0FwTnozMm5adzVaazgxZ2pjNE1ydWRTVVU5X0cxbVpCaVRqR3dOdmdONWNIYTdSX21CZGktdktVampud1pHcHpZWmFRejBIdWdSNEJaTmd2Zlh4dzEyY2l4djUwMVZRalJwWFVWaEdMN3VxWVpDd2swbVZLTmV1SU5iUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOREtXNE9hc0FHcjJFMXlzbTVrZlhVendqa2NQNEJKNlFoeElYNFpDX3pyQWFfQTZfX0FwTnozMm5adzVaazgxZ2pjNE1ydWRTVVU5X0cxbVpCaVRqR3dOdmdONWNIYTdSX21CZGktdktVampud1pHcHpZWmFRejBIdWdSNEJaTmd2Zlh4dzEyY2l4djUwMVZRalJwWFVWaEdMN3VxWVpDd2swbVZLTmV1SU5iUQ?oc=5",
+      "source": "Seattle Public Schools",
+      "category": "World",
+      "publishedAt": "2026-12-17T08:27:46Z"
     },
     {
       "id": "3c9d635d68b1f05ae1d8",
@@ -320,16 +437,6 @@
       "source": "VnExpress International",
       "category": "World",
       "publishedAt": "2026-12-17T00:47:37Z"
-    },
-    {
-      "id": "cc58f4cce251a63fe82a",
-      "title": "News : Building Global Learners at John Stanford and McDonald International Schools - Seattle Public Schools",
-      "description": "News : Building Global Learners at John Stanford and McDonald International Schools Seattle Public Schools",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOREtXNE9hc0FHcjJFMXlzbTVrZlhVendqa2NQNEJKNlFoeElYNFpDX3pyQWFfQTZfX0FwTnozMm5adzVaazgxZ2pjNE1ydWRTVVU5X0cxbVpCaVRqR3dOdmdONWNIYTdSX21CZGktdktVampud1pHcHpZWmFRejBIdWdSNEJaTmd2Zlh4dzEyY2l4djUwMVZRalJwWFVWaEdMN3VxWVpDd2swbVZLTmV1SU5iUQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOREtXNE9hc0FHcjJFMXlzbTVrZlhVendqa2NQNEJKNlFoeElYNFpDX3pyQWFfQTZfX0FwTnozMm5adzVaazgxZ2pjNE1ydWRTVVU5X0cxbVpCaVRqR3dOdmdONWNIYTdSX21CZGktdktVampud1pHcHpZWmFRejBIdWdSNEJaTmd2Zlh4dzEyY2l4djUwMVZRalJwWFVWaEdMN3VxWVpDd2swbVZLTmV1SU5iUQ?oc=5",
-      "source": "Seattle Public Schools",
-      "category": "World",
-      "publishedAt": "2026-12-17T00:06:56Z"
     },
     {
       "id": "c5a6f93aa341ddd98cfa",
@@ -390,6 +497,16 @@
       "source": "The Sun",
       "category": "World",
       "publishedAt": "2026-12-16T14:13:00Z"
+    },
+    {
+      "id": "1c5b685fdc27b2b5cede",
+      "title": "Nuneaton family firm's Kodak deal sparks global interest in microfilm - BBC",
+      "description": "Nuneaton family firm's Kodak deal sparks global interest in microfilm BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zX0V0MWl5MTNIMDV4MlZ6dlA5X25QTWo4MlJ0N3VvNjRLMVZaY0RmQk4zM0ZucmZ4TlJlZWhFMktnX2dqd1I4dlVmWHBsRFB0cXhmZzNvOGlBQlk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zX0V0MWl5MTNIMDV4MlZ6dlA5X25QTWo4MlJ0N3VvNjRLMVZaY0RmQk4zM0ZucmZ4TlJlZWhFMktnX2dqd1I4dlVmWHBsRFB0cXhmZzNvOGlBQlk?oc=5",
+      "source": "BBC",
+      "category": "World",
+      "publishedAt": "2026-12-16T12:39:36Z"
     },
     {
       "id": "3e831a4bee289fca0e56",
@@ -720,6 +837,16 @@
       "source": "The Times of India",
       "category": "World",
       "publishedAt": "2026-12-14T21:28:01Z"
+    },
+    {
+      "id": "dcc6b721efc1bd3451f8",
+      "title": "Ocean, seas and coasts - UNEP - UN Environment Programme",
+      "description": "Ocean, seas and coasts UNEP - UN Environment Programme",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rRlp2eHoyd3hCUlppUHBpRURZUU5ENEVzM3lzeUtUM055cmlaWXU5NFRjdDNSTkZhZHcxS2lGWWFyMUtSNUJPQ0lTdkRSeWt6U25vRV92SUk1VkZwOGx4UTJWR0NvaWc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rRlp2eHoyd3hCUlppUHBpRURZUU5ENEVzM3lzeUtUM055cmlaWXU5NFRjdDNSTkZhZHcxS2lGWWFyMUtSNUJPQ0lTdkRSeWt6U25vRV92SUk1VkZwOGx4UTJWR0NvaWc?oc=5",
+      "source": "UNEP - UN Environment Programme",
+      "category": "Environment",
+      "publishedAt": "2026-12-14T21:00:00Z"
     },
     {
       "id": "569b6933aa18bb927107",
@@ -1560,118 +1687,8 @@
       "source": "National Right to Life",
       "category": "World",
       "publishedAt": "2026-12-10T16:35:38Z"
-    },
-    {
-      "id": "b56937cfe1bad309b30c",
-      "title": "JMU center advances global security through international partnerships - James Madison University - JMU",
-      "description": "JMU center advances global security through international partnerships James Madison University - JMU",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HellMN3BmMGl4Q2ZlenA1LWs5czhZbkwwTXZINm8yWHBYdXZJV0Fxa3dXQ2F0cF9CMEtsTG1WbVo5LWtmd295ZW4zZ2o0Q0hnby1XN0d3ejNsZ2tXdFpUTV85VW9VNFV6cHdTR3kyejhwbmNnRXdqWWxsdw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HellMN3BmMGl4Q2ZlenA1LWs5czhZbkwwTXZINm8yWHBYdXZJV0Fxa3dXQ2F0cF9CMEtsTG1WbVo5LWtmd295ZW4zZ2o0Q0hnby1XN0d3ejNsZ2tXdFpUTV85VW9VNFV6cHdTR3kyejhwbmNnRXdqWWxsdw?oc=5",
-      "source": "James Madison University - JMU",
-      "category": "World",
-      "publishedAt": "2026-12-10T14:44:24Z"
-    },
-    {
-      "id": "b57a1ff3af39e8ec3c4a",
-      "title": "Nobel Peace Prize winner Pillay condemns US and Russian attacks on the International Criminal Court - The Journal Gazette",
-      "description": "Nobel Peace Prize winner Pillay condemns US and Russian attacks on the International Criminal Court The Journal Gazette",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNeVNfM0ZmWEh1MWM4YmxhSl90VlpYaXNRVmVqVWJhcWlNaHcyVlBqM3ZoRzBDVFBwbW1KenE2UmxTaXRHTzcxOUdnWTY2MUp1ZXptbWt2OHZhSUJ0Um1teEVvR0FpeTNrelZOdVB5R0VyeVgtOGRnQThLUzJ5TVF0a2M4YklJd3V0STMwZVdyaUw3a2ZZaUZvTmlyUGF1UldXR3c4OS1VZjBCTEFBa1VoY3BGOTNXM2JucVRSVERLQWdqQ1dybU85eHhpVl9vam5SOVppR095MmYzdnc1R3AzLVFEX0g1eVBZajg2N1F2cUlJODRoWGFlZWItMlljSU14VXlSQjFZUXRrWExRb1ltSzd3dFVFQnlDZVR3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNeVNfM0ZmWEh1MWM4YmxhSl90VlpYaXNRVmVqVWJhcWlNaHcyVlBqM3ZoRzBDVFBwbW1KenE2UmxTaXRHTzcxOUdnWTY2MUp1ZXptbWt2OHZhSUJ0Um1teEVvR0FpeTNrelZOdVB5R0VyeVgtOGRnQThLUzJ5TVF0a2M4YklJd3V0STMwZVdyaUw3a2ZZaUZvTmlyUGF1UldXR3c4OS1VZjBCTEFBa1VoY3BGOTNXM2JucVRSVERLQWdqQ1dybU85eHhpVl9vam5SOVppR095MmYzdnc1R3AzLVFEX0g1eVBZajg2N1F2cUlJODRoWGFlZWItMlljSU14VXlSQjFZUXRrWExRb1ltSzd3dFVFQnlDZVR3?oc=5",
-      "source": "The Journal Gazette",
-      "category": "World",
-      "publishedAt": "2026-12-10T14:25:00Z"
-    },
-    {
-      "id": "2b026776685050c383b8",
-      "title": "Nobel Peace Prize winner Pillay condemns US and Russian attacks on the International Criminal Court - Audacy",
-      "description": "Nobel Peace Prize winner Pillay condemns US and Russian attacks on the International Criminal Court Audacy",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSFBJTGxtbUZoMk5hRGxmRVFoNnJOQzJUMXY3TzdmYThTaG1NRmtzT2VkbDJPOHNXbXN5d2tNaXE0eXBMOHl3SW1sc1VfdFRraV84T3QtYTlkZ21DcEZsZkczOVR4blRlTjU1YU1fY2Z5WXNTdDQxWHRYMGJwZnUxeHNfamh6Q1BFY2tKUVcwTnVtRTdLNm05R25tSjZ2Tmc3bVZYVHE2MzFPdGVDUkRsdWVkRHR6TVdrWmhN?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSFBJTGxtbUZoMk5hRGxmRVFoNnJOQzJUMXY3TzdmYThTaG1NRmtzT2VkbDJPOHNXbXN5d2tNaXE0eXBMOHl3SW1sc1VfdFRraV84T3QtYTlkZ21DcEZsZkczOVR4blRlTjU1YU1fY2Z5WXNTdDQxWHRYMGJwZnUxeHNfamh6Q1BFY2tKUVcwTnVtRTdLNm05R25tSjZ2Tmc3bVZYVHE2MzFPdGVDUkRsdWVkRHR6TVdrWmhN?oc=5",
-      "source": "Audacy",
-      "category": "World",
-      "publishedAt": "2026-12-10T14:25:00Z"
-    },
-    {
-      "id": "cb9f1ff71e4078251254",
-      "title": "Nobel Peace Prize Winner Pillay Condemns US and Russian Attacks on the International Criminal Court - U.S. News & World Report",
-      "description": "Nobel Peace Prize Winner Pillay Condemns US and Russian Attacks on the International Criminal Court U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOXZoWWhNSy1mTWxKd0lOaVZTX09RSW1yOVhaTXNYRWhJMmk4SmJPN00zcmc1Y29odzFwVE9OLU5ZRU53dnFNTGlBWGxrQWpQOHRzWHo2UVNLaEtqem5HOVk4bjVLOWJ5T3d3Y3R6RzBWamtUNjFucE5HTWJUR0NHclFfQWp0aF9SajBHY1ZMR3ZidER1ZGlPNmptWTBKQzdDSUUzMW9fMjU0RlJual9ZR1F2NUlEVzM4OHBXVVdjSkhGUnVaYXBjYXIzQjk0NDNPQXc1V0tBZWVlVEVPaEFsZEF3dU05b2Vr?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOXZoWWhNSy1mTWxKd0lOaVZTX09RSW1yOVhaTXNYRWhJMmk4SmJPN00zcmc1Y29odzFwVE9OLU5ZRU53dnFNTGlBWGxrQWpQOHRzWHo2UVNLaEtqem5HOVk4bjVLOWJ5T3d3Y3R6RzBWamtUNjFucE5HTWJUR0NHclFfQWp0aF9SajBHY1ZMR3ZidER1ZGlPNmptWTBKQzdDSUUzMW9fMjU0RlJual9ZR1F2NUlEVzM4OHBXVVdjSkhGUnVaYXBjYXIzQjk0NDNPQXc1V0tBZWVlVEVPaEFsZEF3dU05b2Vr?oc=5",
-      "source": "U.S. News & World Report",
-      "category": "World",
-      "publishedAt": "2026-12-10T14:25:00Z"
-    },
-    {
-      "id": "7874f58391d6ce75b1cb",
-      "title": "A global school in a global city: preparing the next generation of leaders - Florida International University",
-      "description": "A global school in a global city: preparing the next generation of leaders Florida International University",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmFpeGllWS1pTzBQN25IbC1CSzFYaVV1V091cWFsOU0tYl9YQzA2WHk2ajFRYTJVVzBuX3lXQ3BvZTYtalpWbWstakE5Y0dwWjhYamJWZVlrMUJiaXpjb2MxOGNQS2t4MGh5STJYTzVNYW1qaE9CWmc1Vjc1VUJIY3ZwZ09PYzBsQkVxdFJGX1I4T3FaeUtFV3NuSkN3RXdq?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmFpeGllWS1pTzBQN25IbC1CSzFYaVV1V091cWFsOU0tYl9YQzA2WHk2ajFRYTJVVzBuX3lXQ3BvZTYtalpWbWstakE5Y0dwWjhYamJWZVlrMUJiaXpjb2MxOGNQS2t4MGh5STJYTzVNYW1qaE9CWmc1Vjc1VUJIY3ZwZ09PYzBsQkVxdFJGX1I4T3FaeUtFV3NuSkN3RXdq?oc=5",
-      "source": "Florida International University",
-      "category": "World",
-      "publishedAt": "2026-12-10T14:00:00Z"
-    },
-    {
-      "id": "8b43fca360ed4f8c0a0d",
-      "title": "Siemens to acquire operations of world's leading power system simulation software from Manitoba Hydro International - PortageOnline",
-      "description": "Siemens to acquire operations of world's leading power system simulation software from Manitoba Hydro International PortageOnline",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSjZpeUcyS0NfUS1GQTN4Sm45VUJ4UTlKZ3A3UklpWUFnbGtSNUpCcGw2SGhZMk9rUGxmcDl4N2c1Z054MG5pRnpVUllrMVByNlBOelVYQ1dIZHFpV2xwZG1ObHprY1pOS3E1dThNb2xGWVJGLXhVVVVEak5WeDIzZHFYVlVtWHZqbm50M2haU2FVNV80bmhCaGVHX3pLWnBYZldfS09RUkE2OWdFQUJ4S25DdWd0RkVrd0laek5LZmlKdUtiZDE3WFBqUjJhczdyaTFEZlVyQnRhZW1YNXBWNllmMjd2NUZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSjZpeUcyS0NfUS1GQTN4Sm45VUJ4UTlKZ3A3UklpWUFnbGtSNUpCcGw2SGhZMk9rUGxmcDl4N2c1Z054MG5pRnpVUllrMVByNlBOelVYQ1dIZHFpV2xwZG1ObHprY1pOS3E1dThNb2xGWVJGLXhVVVVEak5WeDIzZHFYVlVtWHZqbm50M2haU2FVNV80bmhCaGVHX3pLWnBYZldfS09RUkE2OWdFQUJ4S25DdWd0RkVrd0laek5LZmlKdUtiZDE3WFBqUjJhczdyaTFEZlVyQnRhZW1YNXBWNllmMjd2NUZw?oc=5",
-      "source": "PortageOnline",
-      "category": "World",
-      "publishedAt": "2026-12-10T13:53:19Z"
-    },
-    {
-      "id": "b6049ee019f817bbd3ae",
-      "title": "Nobel Peace Prize award is a win for international justice - NHKニュース",
-      "description": "Nobel Peace Prize award is a win for international justice NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YYXRlVkJiNjhnR0V4LUlEcjQySWtOMmk2OHVpRnVCWHpZUmRWdno0aDlrc1JJQm04aVdfU2RjbG5fR1B0cnJLODBBSWxpT3cyZ1ZLUk9pUC1fU0cyTjVOVTNxTS1SSHY1T3p0Si1B?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YYXRlVkJiNjhnR0V4LUlEcjQySWtOMmk2OHVpRnVCWHpZUmRWdno0aDlrc1JJQm04aVdfU2RjbG5fR1B0cnJLODBBSWxpT3cyZ1ZLUk9pUC1fU0cyTjVOVTNxTS1SSHY1T3p0Si1B?oc=5",
-      "source": "NHKニュース",
-      "category": "World",
-      "publishedAt": "2026-12-10T12:23:04Z"
-    },
-    {
-      "id": "23187e741a7573ad11e6",
-      "title": "Katy family bakery earns international honors for its Italian Christmas bread - Click2Houston",
-      "description": "Katy family bakery earns international honors for its Italian Christmas bread Click2Houston",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTF9wT2dzRkFfV3JoTFE2LW02MGVCNHpSdlJEZHExdVl5OWNaZDQyNkxhN2lhOGppeU1MUDFxRDBONGpMUFQ1OV9USTNBdUpzQjBpa2NOVDdpVjJaX29HTU1jMnpOZUpOeWdUV3BqTy1rR1BqdXVXWmthZWxxNWJBMlZpSXN3aW9jalJsZzZIVjdQQzEzVVV0d2JwUGI3YmZRTFZPcFJQQTZWcEFCZlF6blpyeUpxamZVMnhfZ3lFUWJDcXlRdmd1X0V3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTF9wT2dzRkFfV3JoTFE2LW02MGVCNHpSdlJEZHExdVl5OWNaZDQyNkxhN2lhOGppeU1MUDFxRDBONGpMUFQ1OV9USTNBdUpzQjBpa2NOVDdpVjJaX29HTU1jMnpOZUpOeWdUV3BqTy1rR1BqdXVXWmthZWxxNWJBMlZpSXN3aW9jalJsZzZIVjdQQzEzVVV0d2JwUGI3YmZRTFZPcFJQQTZWcEFCZlF6blpyeUpxamZVMnhfZ3lFUWJDcXlRdmd1X0V3?oc=5",
-      "source": "Click2Houston",
-      "category": "World",
-      "publishedAt": "2026-12-10T11:51:00Z"
-    },
-    {
-      "id": "537f03bb3f5775999b2d",
-      "title": "Busy December expected at Dubai International Airport - Airport World",
-      "description": "Busy December expected at Dubai International Airport Airport World",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ19WelRrdlptSGIzNF9BYzNKMldtc1R5RFFBb1lVUXVLdUNFZkRLYndRbkg1aDJuSkJDNWNVcVQxeEkycmdvVFBiV0VPVG1mbE5nN0x2cXZaS1FmdU5CNUxyd2p0MGZOQ2EwSUNDVUJhX3d5M3VLRV93QVlxdXRxSTlPZXFkSUk?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ19WelRrdlptSGIzNF9BYzNKMldtc1R5RFFBb1lVUXVLdUNFZkRLYndRbkg1aDJuSkJDNWNVcVQxeEkycmdvVFBiV0VPVG1mbE5nN0x2cXZaS1FmdU5CNUxyd2p0MGZOQ2EwSUNDVUJhX3d5M3VLRV93QVlxdXRxSTlPZXFkSUk?oc=5",
-      "source": "Airport World",
-      "category": "World",
-      "publishedAt": "2026-12-10T11:00:30Z"
-    },
-    {
-      "id": "ec9f2f56e91ebaef6cde",
-      "title": "Joint statement by ILO/IMO/UNHCHR: Seafarers serve the world. The world must protect them — SMI DIGITAL - https://www.shipmanagementinternational.com/",
-      "description": "Joint statement by ILO/IMO/UNHCHR: Seafarers serve the world. The world must protect them — SMI DIGITAL https://www.shipmanagementinternational.com/",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUmtLQWtFbC1vX0ZXR3h2NTJCQ210cDg0TFJiVkFvbFdtdXBqR2hmRjBZUkROb3MxdWFjUGN5QW0xMmpYMkREMjZLQUZ2RzFybHB0dHdHQWp3V2tDWjZuenBZVTl3SzZETEtnODBkRVVVdUpHZE9fYmZnR0xRLVJUMjBpeXMwaXhNbkhSN0xlU2pWNWJoMWIyUnlHUmZ0U3dMWHoyYlFTVWY5TWxPUE9fRElTYVA0Y1NkcEM0Q2pPTnNxeDhHOWNTYmh2RDcyS0U?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUmtLQWtFbC1vX0ZXR3h2NTJCQ210cDg0TFJiVkFvbFdtdXBqR2hmRjBZUkROb3MxdWFjUGN5QW0xMmpYMkREMjZLQUZ2RzFybHB0dHdHQWp3V2tDWjZuenBZVTl3SzZETEtnODBkRVVVdUpHZE9fYmZnR0xRLVJUMjBpeXMwaXhNbkhSN0xlU2pWNWJoMWIyUnlHUmZ0U3dMWHoyYlFTVWY5TWxPUE9fRElTYVA0Y1NkcEM0Q2pPTnNxeDhHOWNTYmh2RDcyS0U?oc=5",
-      "source": "https://www.shipmanagementinternational.com/",
-      "category": "World",
-      "publishedAt": "2026-12-10T10:33:45Z"
-    },
-    {
-      "id": "988ef9101ed80c36d347",
-      "title": "Nobel Peace Prize winner Navi Pillay says the international legal order she helped build will endure - NBC News",
-      "description": "Nobel Peace Prize winner Navi Pillay says the international legal order she helped build will endure NBC News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHNLU25GbHRBQzl3eEtSU1RrdnJZdllma010dW1EWnJSZ1Y3YnctUzI2RUdXY3FnYXJWOFhnbENCcTd5LUhoc1J5U2xPdDNWTURIYnhxZ05SWXhjdm1GeGRqX2dkSF9fNzhVTG1rZEkxQVZLWEpFTkNGWVY4TUQ2MFVGSVJoYmItU2Eyb1BJWkVqMlNrQW9hMzV6TnhOekk2OHl1VDNHU3FNMUEwcXhF?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHNLU25GbHRBQzl3eEtSU1RrdnJZdllma010dW1EWnJSZ1Y3YnctUzI2RUdXY3FnYXJWOFhnbENCcTd5LUhoc1J5U2xPdDNWTURIYnhxZ05SWXhjdm1GeGRqX2dkSF9fNzhVTG1rZEkxQVZLWEpFTkNGWVY4TUQ2MFVGSVJoYmItU2Eyb1BJWkVqMlNrQW9hMzV6TnhOekk2OHl1VDNHU3FNMUEwcXhF?oc=5",
-      "source": "NBC News",
-      "category": "World",
-      "publishedAt": "2026-12-10T09:57:54Z"
     }
   ],
-  "lastUpdated": "2026-12-17T09:25:52Z",
-  "updatedAt": "2026-12-17T09:25:52Z"
+  "lastUpdated": "2026-12-17T15:59:03Z",
+  "updatedAt": "2026-12-17T15:59:03Z"
 }
