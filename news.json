@@ -240,36 +240,55 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-16T22:17:38Z",
-    "lastSuccessfulRun": "2026-12-16T22:17:38Z",
-    "lastUpdated": "2026-12-16T22:17:38Z",
-    "articlesAdded": 4,
+    "lastRun": "2026-12-17T02:41:54Z",
+    "lastSuccessfulRun": "2026-12-17T02:41:54Z",
+    "lastUpdated": "2026-12-17T02:41:54Z",
+    "articlesAdded": 3,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 12,
+    "duplicatesRemoved": 16,
     "failedSources": [],
     "newArticleIds": [
-      "eee3d5e0b1ebc773fa4b",
-      "71a8b401ee73a926961b",
-      "d049505638258a2f1b34",
-      "5aca102d084e587c9654"
+      "af760e5ca6d5174308cb",
+      "4436aaa2fda8ced85c1a",
+      "4b4514682638f95363b9"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 13,
+    "articlesRemoved": 2,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 140,
+    "totalArticles": 141,
     "categories": {
-      "World": 126,
+      "World": 128,
       "India": 0,
       "Technology": 0,
       "Environment": 11,
-      "Disaster": 3
+      "Disaster": 2
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "af760e5ca6d5174308cb",
+      "title": "Full Field revealed for Hobart International 2027, led by former world No.2 Paula Badosa - The First Serve",
+      "description": "Full Field revealed for Hobart International 2027, led by former world No.2 Paula Badosa The First Serve",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUm0wSHJ0Q2dxZjBicThYNEJyT1pKeXVjUlVNN0pkU2NWNTZVZkFTd1hiRzEwZFl6bGRkeXR6RjFTTTBvck4ydWlIbzlzX0RFWnBNRFh6bVcyMVNBMm9RbW9tVmMyZGZUQWZoNzNvVmlzZ1hEM3A1Z1hEQTV5bms3WWIzaUI5Z1BJT2pJT3NadnFreXBmbnZNZHdxVmZGaHZneGd3TGczUm0yQkVLMURYNGw4NjNMTVltc1ozVERnc3ptNm8?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUm0wSHJ0Q2dxZjBicThYNEJyT1pKeXVjUlVNN0pkU2NWNTZVZkFTd1hiRzEwZFl6bGRkeXR6RjFTTTBvck4ydWlIbzlzX0RFWnBNRFh6bVcyMVNBMm9RbW9tVmMyZGZUQWZoNzNvVmlzZ1hEM3A1Z1hEQTV5bms3WWIzaUI5Z1BJT2pJT3NadnFreXBmbnZNZHdxVmZGaHZneGd3TGczUm0yQkVLMURYNGw4NjNMTVltc1ozVERnc3ptNm8?oc=5",
+      "source": "The First Serve",
+      "category": "World",
+      "publishedAt": "2026-12-17T01:42:51Z"
+    },
+    {
+      "id": "4436aaa2fda8ced85c1a",
+      "title": "Hanoi's pho shop named among world's 100 great legendary restaurants - VnExpress International",
+      "description": "Hanoi's pho shop named among world's 100 great legendary restaurants VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPS2gzZ3plVmtmQmtpRGl2ZkRiemJQQWs4QmFYZXpQMGFhamxkUnp4aEJVZm4tY1RIcC1SSzM5WGRCRG5vTWVhUXhVeF9PVzQ2aVZYYWtHd1dtVmU3NDI2d1NNN0dadEpiMGZSVVZhUFIzS2h3WUpNTDVTOGpuNEM4ZF9lcHp0OGNvTENnM2dxOGhndnZvUFllMTR0TmJWaTQ0VHRQUHdpTFdjclh3dDVXUnRNbFdGYi1VdC1iT21UWDNialFxX1FVdmNR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPS2gzZ3plVmtmQmtpRGl2ZkRiemJQQWs4QmFYZXpQMGFhamxkUnp4aEJVZm4tY1RIcC1SSzM5WGRCRG5vTWVhUXhVeF9PVzQ2aVZYYWtHd1dtVmU3NDI2d1NNN0dadEpiMGZSVVZhUFIzS2h3WUpNTDVTOGpuNEM4ZF9lcHp0OGNvTENnM2dxOGhndnZvUFllMTR0TmJWaTQ0VHRQUHdpTFdjclh3dDVXUnRNbFdGYi1VdC1iT21UWDNialFxX1FVdmNR?oc=5",
+      "source": "VnExpress International",
+      "category": "World",
+      "publishedAt": "2026-12-17T00:47:37Z"
+    },
     {
       "id": "eee3d5e0b1ebc773fa4b",
       "title": "Greenland opens new international airport to lure visitors from around the world - Houston Chronicle",
@@ -279,6 +298,16 @@
       "source": "Houston Chronicle",
       "category": "World",
       "publishedAt": "2026-12-16T19:41:56Z"
+    },
+    {
+      "id": "4b4514682638f95363b9",
+      "title": "From Morocco Fan to Atlas Lion: Ayoub Oufkir on His International Journey - Morocco World News",
+      "description": "From Morocco Fan to Atlas Lion: Ayoub Oufkir on His International Journey Morocco World News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWi0wRkFybG1GMDNkRUthbnU0RjYwZVdheW5RWVJndlpjT2I1c2p5UXhEdkY1SFczaXJrUWlIeGhIYWlNektFRFY1VnhMdlV6aERfMWlWQ29FTkhCT254M3dJUXFUZE1sc2t3OEo2MVNQd1pESzUwamxwa3dOeVhBVmFVZW1uNXM2dzljcEdsTUZ6cmNtX21aRFdyMVBSR05kUWY1WElnV090d19reDlKdldlZzZLRk5CYWNNWUdB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWi0wRkFybG1GMDNkRUthbnU0RjYwZVdheW5RWVJndlpjT2I1c2p5UXhEdkY1SFczaXJrUWlIeGhIYWlNektFRFY1VnhMdlV6aERfMWlWQ29FTkhCT254M3dJUXFUZE1sc2t3OEo2MVNQd1pESzUwamxwa3dOeVhBVmFVZW1uNXM2dzljcEdsTUZ6cmNtX21aRFdyMVBSR05kUWY1WElnV090d19reDlKdldlZzZLRk5CYWNNWUdB?oc=5",
+      "source": "Morocco World News",
+      "category": "World",
+      "publishedAt": "2026-12-16T17:47:31Z"
     },
     {
       "id": "71a8b401ee73a926961b",
@@ -398,7 +427,7 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObWJJMnJVb2EyeThQOXUtWVJiVnBiZTE5MVlxLXY5WThGbUJtYnRaTVpQR2xGM0NjWWVxOXZ5bW9Jd2FpTzhlb1pISDFfSzBMVE1MdDVUVjQ1bWZHdlNrQkY2bVRGLTRwazZKOGVpT1l6Z3hKUWVDcnBWLWlqNnNpeW5Ia0N6R01mYV9McE1Ddi03RmxrcVJ4MDJIYWtJbG9NTTF0blU5b2lsUWFjcnc?oc=5",
       "source": "ABS-CBN",
       "category": "World",
-      "publishedAt": "2026-12-15T22:46:44Z"
+      "publishedAt": "2026-12-15T22:46:45Z"
     },
     {
       "id": "3dfe261934a0f899fe45",
@@ -1649,28 +1678,8 @@
       "source": "POLITICO.eu",
       "category": "Environment",
       "publishedAt": "2026-12-10T03:01:00Z"
-    },
-    {
-      "id": "cce0caa9ce60f97d54ae",
-      "title": "Global: Amnesty’s flagship annual letter-writing campaign turns 25 - Amnesty International",
-      "description": "Global: Amnesty’s flagship annual letter-writing campaign turns 25 Amnesty International",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZGJiNEp2ZExsWjY1d19KMHJHM3ZubTJIaGFJSFBzOTd6YTZMaG84NW1TNXU1QTNyNGJ1aTQ2YV9scW9zTWxNZktmc2RDTWVCY3RpMHMxMFN1em9yYWl0ZHRkem5yUlo1NkkweUJSQmlIbHFHYm5Fa2pLVDczd25RLThPbFg4ZXh4R3BnZ0dkUTdubXNranE0cDZ6dUJVLXI5U204VGdxbkxHdkNEaEttMkpR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZGJiNEp2ZExsWjY1d19KMHJHM3ZubTJIaGFJSFBzOTd6YTZMaG84NW1TNXU1QTNyNGJ1aTQ2YV9scW9zTWxNZktmc2RDTWVCY3RpMHMxMFN1em9yYWl0ZHRkem5yUlo1NkkweUJSQmlIbHFHYm5Fa2pLVDczd25RLThPbFg4ZXh4R3BnZ0dkUTdubXNranE0cDZ6dUJVLXI5U204VGdxbkxHdkNEaEttMkpR?oc=5",
-      "source": "Amnesty International",
-      "category": "World",
-      "publishedAt": "2026-12-10T01:01:00Z"
-    },
-    {
-      "id": "77f641423bdbac12842b",
-      "title": "Severe storms, 46C heatwave: Millions in firing line of extreme weather - The Courier Mail",
-      "description": "Severe storms, 46C heatwave: Millions in firing line of extreme weather The Courier Mail",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOLWo1Q21yYXpnUmpMT3h5MVdQN2w4UmFibHZ3TjZ2dl9WZmRDUFJLMW8tQm50R2xUSUs4NzBId1JKeEtXZW00TmZYdklDMEtjZEFFczlUeHlDaHkwS2tucjRjWEh1RUhvWk41a1ZXRlhtaTBzdndFNVdNWFlkTmdEbFRlclRtam1MajNzelEyZnFfd0hkUU16ODlDVjRiTU53Z1JFMGdZcnNrLVIzVEZWNDZXQTl6Wmp6NV9OWXE5WmN4YVQ1ZWtLWlRJZVBiZWxhVXRNR1pJZVNYRkhqU1NMUHA5d3RTZTJDUFFGLXFBWFo4X1NMM05IdWhRSEpqZEVHMGgzbVRB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOLWo1Q21yYXpnUmpMT3h5MVdQN2w4UmFibHZ3TjZ2dl9WZmRDUFJLMW8tQm50R2xUSUs4NzBId1JKeEtXZW00TmZYdklDMEtjZEFFczlUeHlDaHkwS2tucjRjWEh1RUhvWk41a1ZXRlhtaTBzdndFNVdNWFlkTmdEbFRlclRtam1MajNzelEyZnFfd0hkUU16ODlDVjRiTU53Z1JFMGdZcnNrLVIzVEZWNDZXQTl6Wmp6NV9OWXE5WmN4YVQ1ZWtLWlRJZVBiZWxhVXRNR1pJZVNYRkhqU1NMUHA5d3RTZTJDUFFGLXFBWFo4X1NMM05IdWhRSEpqZEVHMGgzbVRB?oc=5",
-      "source": "The Courier Mail",
-      "category": "Disaster",
-      "publishedAt": "2026-12-09T23:21:01Z"
     }
   ],
-  "lastUpdated": "2026-12-16T22:17:38Z",
-  "updatedAt": "2026-12-16T22:17:38Z"
+  "lastUpdated": "2026-12-17T02:41:54Z",
+  "updatedAt": "2026-12-17T02:41:54Z"
 }
