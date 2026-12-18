@@ -240,42 +240,43 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-18T16:43:20Z",
-    "lastSuccessfulRun": "2026-12-18T16:43:20Z",
-    "lastUpdated": "2026-12-18T16:43:20Z",
-    "articlesAdded": 10,
+    "lastRun": "2026-12-18T20:58:58Z",
+    "lastSuccessfulRun": "2026-12-18T20:58:58Z",
+    "lastUpdated": "2026-12-18T20:58:58Z",
+    "articlesAdded": 1,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 10,
+    "duplicatesRemoved": 17,
     "failedSources": [],
     "newArticleIds": [
-      "d8b846a3b023ea8ea634",
-      "ef4a1da435bac6def9b4",
-      "d429b72c32ece153b481",
-      "0c57b121208e1a06c2f6",
-      "c4041b4d6c3e7539b86f",
-      "f0ad8576c7fb845ee9b3",
-      "b8d585ba36a9cb3a7d36",
-      "14e0de161ed637a5d08c",
-      "d9cc125965f7a08cff99",
-      "7b60254b4bd5c09b4f1f"
+      "0a4e29a9b57c9655607e"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 5,
+    "articlesRemoved": 6,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 143,
+    "totalArticles": 138,
     "categories": {
-      "World": 124,
+      "World": 120,
       "India": 0,
       "Technology": 5,
       "Environment": 11,
-      "Disaster": 3
+      "Disaster": 2
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "0a4e29a9b57c9655607e",
+      "title": "‘International legitimacy’: Eisenkot and the rebranding of a genocidal war - People's World",
+      "description": "‘International legitimacy’: Eisenkot and the rebranding of a genocidal war People's World",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc0MwTENCVGVJZUtWRXZDV05YcFJwYWk0YlU1Y3ZCd0V6NzFxTGRJSDJuN0Nibm1majNLek9MY1lmN09VVHVtNzFuLThaN1NGSVdtbkZpVEpRUkphYm9YdWl0Y0M1bm9fd1VGN1I3YWJfS2NkWUZQRUM2V1NDLVdDWFFWTGRiV0JJZ0R1Z09ydlZsTWpiTTdvM2VlSllZVWMybUZUWUlJU1FEdmhCTWc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc0MwTENCVGVJZUtWRXZDV05YcFJwYWk0YlU1Y3ZCd0V6NzFxTGRJSDJuN0Nibm1majNLek9MY1lmN09VVHVtNzFuLThaN1NGSVdtbkZpVEpRUkphYm9YdWl0Y0M1bm9fd1VGN1I3YWJfS2NkWUZQRUM2V1NDLVdDWFFWTGRiV0JJZ0R1Z09ydlZsTWpiTTdvM2VlSllZVWMybUZUWUlJU1FEdmhCTWc?oc=5",
+      "source": "People's World",
+      "category": "World",
+      "publishedAt": "2026-12-18T16:50:15Z"
+    },
     {
       "id": "d8b846a3b023ea8ea634",
       "title": "Mexico joins the International Coalition to End Violence Against Women and Girls - GOV.UK",
@@ -1645,68 +1646,8 @@
       "source": "VnExpress International",
       "category": "World",
       "publishedAt": "2026-12-11T23:04:28Z"
-    },
-    {
-      "id": "c9e66e2300fde6b69b7c",
-      "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack - UN News",
-      "description": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack UN News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94UTZHVi10cm5FQ0M3X2pQTmRPWmtzSnllRlRtV3JES0lfbUQ5RUo5dHNUa2lkc2hWNXZoZDI1bkpjM1ljM1FhYjJXb3MzczFoYndyOVhVYw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94UTZHVi10cm5FQ0M3X2pQTmRPWmtzSnllRlRtV3JES0lfbUQ5RUo5dHNUa2lkc2hWNXZoZDI1bkpjM1ljM1FhYjJXb3MzczFoYndyOVhVYw?oc=5",
-      "source": "UN News",
-      "category": "World",
-      "publishedAt": "2026-12-11T20:53:26Z"
-    },
-    {
-      "id": "436e5e2229045a3442cd",
-      "title": "France's all-time leading international, Hugo Lloris, is retiring - blue News",
-      "description": "France's all-time leading international, Hugo Lloris, is retiring blue News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY3I2eGhnS0tFczBrbXowWUk4djZfdXFvRTlJX2ZMeTAxbURYZ0xwd0J3WjJHRlJoZHczZG1nVERaT2xsc1IyUXBqeG5FUnFlMHNIempjV2lsMThFdloxeXhqUDRNU2w1V3l4TW90TmR6UERPZ2tvR2V3cnZNUjlocThDbWFHcVM1c2dkeE5iSG9rcmJQdmxfOS1rbWxrWlRLMzJJWV9VZTBwNEpvNmlpRmJLMEVyZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY3I2eGhnS0tFczBrbXowWUk4djZfdXFvRTlJX2ZMeTAxbURYZ0xwd0J3WjJHRlJoZHczZG1nVERaT2xsc1IyUXBqeG5FUnFlMHNIempjV2lsMThFdloxeXhqUDRNU2w1V3l4TW90TmR6UERPZ2tvR2V3cnZNUjlocThDbWFHcVM1c2dkeE5iSG9rcmJQdmxfOS1rbWxrWlRLMzJJWV9VZTBwNEpvNmlpRmJLMEVyZw?oc=5",
-      "source": "blue News",
-      "category": "World",
-      "publishedAt": "2026-12-11T19:57:05Z"
-    },
-    {
-      "id": "143b7a20f35d65025201",
-      "title": "What in the World? - Foreign Policy",
-      "description": "What in the World? Foreign Policy",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmFQQVZvU2xWOWl6RWtqSV9WeE1YRkNyWWRrTlFhQmR2emc3QjVqbG4wazJoaTNTZV9JRXBHZklZbWFvdmZNVGplLTV2VzY0NTAtUlctM2puM01mZ0QwRVlPYkYyeGd1UmJBZ3FDeXhmeEp4Nk5nR19fbzFNemljaV8tT2hsTVpTTmo5NDhwTlpfQVQxNEhIbkhn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmFQQVZvU2xWOWl6RWtqSV9WeE1YRkNyWWRrTlFhQmR2emc3QjVqbG4wazJoaTNTZV9JRXBHZklZbWFvdmZNVGplLTV2VzY0NTAtUlctM2puM01mZ0QwRVlPYkYyeGd1UmJBZ3FDeXhmeEp4Nk5nR19fbzFNemljaV8tT2hsTVpTTmo5NDhwTlpfQVQxNEhIbkhn?oc=5",
-      "source": "Foreign Policy",
-      "category": "World",
-      "publishedAt": "2026-12-11T19:45:35Z"
-    },
-    {
-      "id": "7e0f6f17dc508aa3ab85",
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka - BBC",
-      "description": "Cyclone lashes Maldives after triggering floods in Sri Lanka BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51Zk9ILV9vcGlGYjhFZlk0MTdkcnhhWjkyc1JKNFd6TEhGUGZZdldCMVFRbk5Va2hKRU9tRlZLTlo1dHgxMllLOXRvUGtSNEM0RHpNUGZ0WVpzSnM?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51Zk9ILV9vcGlGYjhFZlk0MTdkcnhhWjkyc1JKNFd6TEhGUGZZdldCMVFRbk5Va2hKRU9tRlZLTlo1dHgxMllLOXRvUGtSNEM0RHpNUGZ0WVpzSnM?oc=5",
-      "source": "BBC",
-      "category": "Disaster",
-      "publishedAt": "2026-12-11T17:03:26Z"
-    },
-    {
-      "id": "f922fd710b421bfa3def",
-      "title": "Why Does the World Need International Law? 6 Essential Reads on South African Nobel Winner Navi Pillay - Global Issues.org",
-      "description": "Why Does the World Need International Law? 6 Essential Reads on South African Nobel Winner Navi Pillay Global Issues.org",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYdzRLVXgzbk8tZ2xLYkhxa1ZWa3NuOGt1VlhMVUtHSno5eloxMEhhcUFvbU9qNktNeUR2cGFEVE9XMTllSi1OQ0RqdFA5a1pCR0todEtVQ3IxNlZzSFE40gFkQVVfeXFMTVhFQTkxVHpwQlFVd0JuODFNMzdVZW9jQVZ0NlB5RW5FbjVaejJmaVNfbVFaT3d1MkpwSk1VRWU1TzR0cjV1UzBSeHlXT0wwZjZITDJDT0daT1Vua1U5OG9oa3ZBNA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYdzRLVXgzbk8tZ2xLYkhxa1ZWa3NuOGt1VlhMVUtHSno5eloxMEhhcUFvbU9qNktNeUR2cGFEVE9XMTllSi1OQ0RqdFA5a1pCR0todEtVQ3IxNlZzSFE40gFkQVVfeXFMTVhFQTkxVHpwQlFVd0JuODFNMzdVZW9jQVZ0NlB5RW5FbjVaejJmaVNfbVFaT3d1MkpwSk1VRWU1TzR0cjV1UzBSeHlXT0wwZjZITDJDT0daT1Vua1U5OG9oa3ZBNA?oc=5",
-      "source": "Global Issues.org",
-      "category": "World",
-      "publishedAt": "2026-12-11T16:46:18Z"
-    },
-    {
-      "id": "233e2c4b0c8e25f7affb",
-      "title": "Oscar-winning director joins Budapest International Documentary Festival jury as world-class films screen in 15 Hungarian cities - Daily News Hungary",
-      "description": "Oscar-winning director joins Budapest International Documentary Festival jury as world-class films screen in 15 Hungarian cities Daily News Hungary",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeUdUY0FZejFEWDhEbklHdTZLdEdOQXMtbWxvRHctYTV2a0hKTzdXRUtEMEVpVjFydjFmRFVjdjVWSjFKSlBxY0N4djZwX2tYV0pJX19uQ1FQX2tDV24zZW5nMkNZN2YzUWZyU1pQNmh6MkRIcmhkS3pfRldFdTNVVQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeUdUY0FZejFEWDhEbklHdTZLdEdOQXMtbWxvRHctYTV2a0hKTzdXRUtEMEVpVjFydjFmRFVjdjVWSjFKSlBxY0N4djZwX2tYV0pJX19uQ1FQX2tDV24zZW5nMkNZN2YzUWZyU1pQNmh6MkRIcmhkS3pfRldFdTNVVQ?oc=5",
-      "source": "Daily News Hungary",
-      "category": "World",
-      "publishedAt": "2026-12-11T16:44:00Z"
     }
   ],
-  "lastUpdated": "2026-12-18T16:43:20Z",
-  "updatedAt": "2026-12-18T16:43:20Z"
+  "lastUpdated": "2026-12-18T20:58:58Z",
+  "updatedAt": "2026-12-18T20:58:58Z"
 }
