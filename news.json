@@ -240,34 +240,132 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-18T10:59:45Z",
-    "lastSuccessfulRun": "2026-12-18T10:59:45Z",
-    "lastUpdated": "2026-12-18T10:59:45Z",
-    "articlesAdded": 2,
+    "lastRun": "2026-12-18T16:43:20Z",
+    "lastSuccessfulRun": "2026-12-18T16:43:20Z",
+    "lastUpdated": "2026-12-18T16:43:20Z",
+    "articlesAdded": 10,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 16,
+    "duplicatesRemoved": 10,
     "failedSources": [],
     "newArticleIds": [
-      "bf26fe4ff1e707cac22d",
-      "2439e971817b750ef9f0"
+      "d8b846a3b023ea8ea634",
+      "ef4a1da435bac6def9b4",
+      "d429b72c32ece153b481",
+      "0c57b121208e1a06c2f6",
+      "c4041b4d6c3e7539b86f",
+      "f0ad8576c7fb845ee9b3",
+      "b8d585ba36a9cb3a7d36",
+      "14e0de161ed637a5d08c",
+      "d9cc125965f7a08cff99",
+      "7b60254b4bd5c09b4f1f"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 6,
+    "articlesRemoved": 5,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 138,
+    "totalArticles": 143,
     "categories": {
-      "World": 119,
+      "World": 124,
       "India": 0,
-      "Technology": 3,
-      "Environment": 13,
+      "Technology": 5,
+      "Environment": 11,
       "Disaster": 3
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "d8b846a3b023ea8ea634",
+      "title": "Mexico joins the International Coalition to End Violence Against Women and Girls - GOV.UK",
+      "description": "Mexico joins the International Coalition to End Violence Against Women and Girls GOV.UK",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT3JSRjFIcGs5bVdFTVBhcjZ4Uzhod2duMlY3SGhxaTFubXpUS3kzS2pZWmNyVkEyWG9fOGNjMFA2UVpVRFZLS1o0VGk3azhnR2U1SndhZG9vaFhmMTdBM0dCWTFjQ1FYUkFrUmY3VldlLUZWYlNZOTFzTmhPaGxhaDkzc0szLWVUMVN2Tm5neFMyX1VNQjYzRGMtNGJNU3hPdXRJMDJOU3NWR2V5ZHU0NmdLOEJkUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT3JSRjFIcGs5bVdFTVBhcjZ4Uzhod2duMlY3SGhxaTFubXpUS3kzS2pZWmNyVkEyWG9fOGNjMFA2UVpVRFZLS1o0VGk3azhnR2U1SndhZG9vaFhmMTdBM0dCWTFjQ1FYUkFrUmY3VldlLUZWYlNZOTFzTmhPaGxhaDkzc0szLWVUMVN2Tm5neFMyX1VNQjYzRGMtNGJNU3hPdXRJMDJOU3NWR2V5ZHU0NmdLOEJkUQ?oc=5",
+      "source": "GOV.UK",
+      "category": "World",
+      "publishedAt": "2026-12-18T16:07:46Z"
+    },
+    {
+      "id": "ef4a1da435bac6def9b4",
+      "title": "PM Wong likens today’s world to Game of Thrones, warns international system risks coming apart - 联合早报",
+      "description": "PM Wong likens today’s world to Game of Thrones, warns international system risks coming apart 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ0hkbzduZW5CalgxSFU4RUduZGdLMkdOOXJLaXlJUWwzNTFJbVB0cUNiUXF4VXRuV2NhVjEzT0k0Ym5UbTNuN0FNRUtObW1SSFNsRjN0ZkVfTk5EcXhyTWd1aW12eDUyZ2NKU0Y4anpHUnlQZGtrV1JXS0N0eTJvS0J6eXFkQUxmeGxuRlZFM3lTVFdBVGp4N01BeHdSaHlYRnJzSUV1N1pzUUVkMFREMEpRcEFZc0F1dW9FMWdrSlBVN3FEQzFLSlZR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ0hkbzduZW5CalgxSFU4RUduZGdLMkdOOXJLaXlJUWwzNTFJbVB0cUNiUXF4VXRuV2NhVjEzT0k0Ym5UbTNuN0FNRUtObW1SSFNsRjN0ZkVfTk5EcXhyTWd1aW12eDUyZ2NKU0Y4anpHUnlQZGtrV1JXS0N0eTJvS0J6eXFkQUxmeGxuRlZFM3lTVFdBVGp4N01BeHdSaHlYRnJzSUV1N1pzUUVkMFREMEpRcEFZc0F1dW9FMWdrSlBVN3FEQzFLSlZR?oc=5",
+      "source": "联合早报",
+      "category": "World",
+      "publishedAt": "2026-12-18T15:09:37Z"
+    },
+    {
+      "id": "d429b72c32ece153b481",
+      "title": "Data mining for smart city governance. - Vietnam.vn",
+      "description": "Data mining for smart city governance. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN2s4bTVQSS15X19peWhZT2ZNR19XaXhZY0d0U191QUVPRzZhUzNaS3l6NUc1M2hfZld3bFpZX0x1UnprbDA0alBRTXBnWGV2SDBzV3NUcTN6SERBWVhCa1lGM0xuNk5vT0pfWXNxQ1h2cXVENVY4VDBLUFl3SWVpcXBySm0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN2s4bTVQSS15X19peWhZT2ZNR19XaXhZY0d0U191QUVPRzZhUzNaS3l6NUc1M2hfZld3bFpZX0x1UnprbDA0alBRTXBnWGV2SDBzV3NUcTN6SERBWVhCa1lGM0xuNk5vT0pfWXNxQ1h2cXVENVY4VDBLUFl3SWVpcXBySm0?oc=5",
+      "source": "Vietnam.vn",
+      "category": "Technology",
+      "publishedAt": "2026-12-18T14:26:55Z"
+    },
+    {
+      "id": "0c57b121208e1a06c2f6",
+      "title": "School assembly news headlines for December 19, 2026: Top National, International, Sports and Business news - Education Times",
+      "description": "School assembly news headlines for December 19, 2026: Top National, International, Sports and Business news Education Times",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbmdLTy1rU0VSOFZzeU9xNEZaeHZEaGN6M2E3aVJpdlZORHJfQWhzdnRZR0E0Rl9MS043VlBwRllxUVdBY3dxTWtBQnJ6UlFDdWpOZlJtMno0UnZQaEIyU2EzZlU4NjNoLWpZT3YxWVJ5OXZrc0hZc0ZXOHZjcjdieFRXQ3A2TjlIWWE3VW16djZMNzJRbHo4N0tNVm1QUlRnYTdzejZxblY2R293Zm1DUTRvMWhhNDhucXJkTGswUldGdTE1akI1Zk5pdkJpd2tpRjNGdVRoekhicmVhTi14emU3VTlDMVQ0Sk5NS2YxUU9wYTVjUmZFZdIB_gFBVV95cUxQTXduRU9DcmRVVU41MGpoNTJOc2laZHNVWG9ycW1Dei1DcHhjUnVvMFZWbUlqUER4NUFjd3B3UTBTLWR2QXFiUkszTlZxWWJYUXZYM2hZVnU4dEhfd2pJM3lTdVhvTGZncEFuMEwtTmE1ZFQwMmE2aEIxQmYtbm90SjBtVnBKdi05TFM5M25Pc21hNlJwMGxadm41aXpsQ01PTGlpUmlHRW1aRUVzcDlqMjBWR1dwMGV6VnBLd1hSSUFxeXZvcE52R1JqWGFfOTRrU0EyMG5wVGZSbmhFTUw5dHcyLVdHS1RmcHZ1ZkdtR3J5WVRFU0EwQkszTElldw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbmdLTy1rU0VSOFZzeU9xNEZaeHZEaGN6M2E3aVJpdlZORHJfQWhzdnRZR0E0Rl9MS043VlBwRllxUVdBY3dxTWtBQnJ6UlFDdWpOZlJtMno0UnZQaEIyU2EzZlU4NjNoLWpZT3YxWVJ5OXZrc0hZc0ZXOHZjcjdieFRXQ3A2TjlIWWE3VW16djZMNzJRbHo4N0tNVm1QUlRnYTdzejZxblY2R293Zm1DUTRvMWhhNDhucXJkTGswUldGdTE1akI1Zk5pdkJpd2tpRjNGdVRoekhicmVhTi14emU3VTlDMVQ0Sk5NS2YxUU9wYTVjUmZFZdIB_gFBVV95cUxQTXduRU9DcmRVVU41MGpoNTJOc2laZHNVWG9ycW1Dei1DcHhjUnVvMFZWbUlqUER4NUFjd3B3UTBTLWR2QXFiUkszTlZxWWJYUXZYM2hZVnU4dEhfd2pJM3lTdVhvTGZncEFuMEwtTmE1ZFQwMmE2aEIxQmYtbm90SjBtVnBKdi05TFM5M25Pc21hNlJwMGxadm41aXpsQ01PTGlpUmlHRW1aRUVzcDlqMjBWR1dwMGV6VnBLd1hSSUFxeXZvcE52R1JqWGFfOTRrU0EyMG5wVGZSbmhFTUw5dHcyLVdHS1RmcHZ1ZkdtR3J5WVRFU0EwQkszTElldw?oc=5",
+      "source": "Education Times",
+      "category": "World",
+      "publishedAt": "2026-12-18T12:08:00Z"
+    },
+    {
+      "id": "c4041b4d6c3e7539b86f",
+      "title": "RBS Holds Alumni Homecoming in Paris to Celebrate International Development - Morocco World News",
+      "description": "RBS Holds Alumni Homecoming in Paris to Celebrate International Development Morocco World News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMXFHT1g5a1ItZjVYZkNkWlRnMnBPUjZub3NhaVlXMDVGaEJUVWZ2dUZJTExaYWJMdjRpZ1pqeG51amN5amRldm92WEd6UmN5SjFsQmFTdGtSX0pmVUJVR0s3TDF1UEVUbXRob1V5MWlHdmtMTWpYNlpQZVp3LUFCbVhYbEx0MGZ0bVcxalQ0Z0QtSUNKVU9hemtLMGZhR0NqVUM0cFFza3NPZlE4dnRTb2xPdlRIMUFENkF0dkFGYTV6UQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMXFHT1g5a1ItZjVYZkNkWlRnMnBPUjZub3NhaVlXMDVGaEJUVWZ2dUZJTExaYWJMdjRpZ1pqeG51amN5amRldm92WEd6UmN5SjFsQmFTdGtSX0pmVUJVR0s3TDF1UEVUbXRob1V5MWlHdmtMTWpYNlpQZVp3LUFCbVhYbEx0MGZ0bVcxalQ0Z0QtSUNKVU9hemtLMGZhR0NqVUM0cFFza3NPZlE4dnRTb2xPdlRIMUFENkF0dkFGYTV6UQ?oc=5",
+      "source": "Morocco World News",
+      "category": "World",
+      "publishedAt": "2026-12-18T11:52:09Z"
+    },
+    {
+      "id": "f0ad8576c7fb845ee9b3",
+      "title": "Institutional launching pad for smart city development. - Vietnam.vn",
+      "description": "Institutional launching pad for smart city development. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwR3VwTWlDMHBsTUlOZE8yWVVmak5kVzhVN2huVFJPUFRpTU13ZHNFbEdMMzlLN2JKVEhCNHF1WVk5TExRWU92STFTVnM4X2F4RllRWVR4U2Z5eF95WjlHMzJJRGFiTFY2bVpvMHNhYzVZU0FLalhhN0dNZ0NHVjg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwR3VwTWlDMHBsTUlOZE8yWVVmak5kVzhVN2huVFJPUFRpTU13ZHNFbEdMMzlLN2JKVEhCNHF1WVk5TExRWU92STFTVnM4X2F4RllRWVR4U2Z5eF95WjlHMzJJRGFiTFY2bVpvMHNhYzVZU0FLalhhN0dNZ0NHVjg?oc=5",
+      "source": "Vietnam.vn",
+      "category": "Technology",
+      "publishedAt": "2026-12-18T11:18:50Z"
+    },
+    {
+      "id": "b8d585ba36a9cb3a7d36",
+      "title": "Japan announces biggest military buildup since World War Two amid a 'world of wars' - The Economic Times",
+      "description": "Japan announces biggest military buildup since World War Two amid a 'world of wars' The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdHZsMnU1bmhBWVdPNVJVM1hzZDVKclVUTzRHWmNoX0ZFN0VZQ2tKTXNnOXlsSXlReG9sWFFYTV9tZzQ4VF85R1ZpSGZDVVJoN1BSQmoyVDM4Z29Mb2d5Y1VYQWVDZlVhMGpjSVlJb3E2Y3VWTWhFM1FhQjBqV1NTV0U1M2pLUVdQUUw3aEQ4elRZTl80S3ZYdUhGMWpSaXkwbHpma2NncmwzVVdBcUFzYTFtb2RpaHRQeEV0bG5oZVB2anpoeXNlcFgyNkhpQW85R3RVWDdvMF9tMGp2TnZ6NHl1UThiSXRQNjM4VjlfeUZxR2QxWkJsedIB_gFBVV95cUxNNlpNLXV1Q0p5YnYwNW0yVXhNR3JjVmRFc09WMzM2cFhaeS1KRVFWTlRMX1BfWkNfOThkcUVDRk9qY2xXajliTnNSa1pDN2dpcjJDaWZFYkJzaE52dUMwSm9tR0NhamxEbThYNzA4VnAyeGRhZGF1RE5PcXlTUG1KV2F5QnVUUzBSTkMyY0hCZHVwdkZIQXZXS2tGOUdVcE4yREQxS2xpdjFSTmpFV2MwVzFYdndYVzdIcXB6ZVI1bUgwVDVxRzhuSGVGbjZ0ZFN3WnAyMVdqNnAyN05WY2hFMmlXTzV6LUdxMHRqRGVZOHBmY2pCYVl6ekJiX1Jwdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdHZsMnU1bmhBWVdPNVJVM1hzZDVKclVUTzRHWmNoX0ZFN0VZQ2tKTXNnOXlsSXlReG9sWFFYTV9tZzQ4VF85R1ZpSGZDVVJoN1BSQmoyVDM4Z29Mb2d5Y1VYQWVDZlVhMGpjSVlJb3E2Y3VWTWhFM1FhQjBqV1NTV0U1M2pLUVdQUUw3aEQ4elRZTl80S3ZYdUhGMWpSaXkwbHpma2NncmwzVVdBcUFzYTFtb2RpaHRQeEV0bG5oZVB2anpoeXNlcFgyNkhpQW85R3RVWDdvMF9tMGp2TnZ6NHl1UThiSXRQNjM4VjlfeUZxR2QxWkJsedIB_gFBVV95cUxNNlpNLXV1Q0p5YnYwNW0yVXhNR3JjVmRFc09WMzM2cFhaeS1KRVFWTlRMX1BfWkNfOThkcUVDRk9qY2xXajliTnNSa1pDN2dpcjJDaWZFYkJzaE52dUMwSm9tR0NhamxEbThYNzA4VnAyeGRhZGF1RE5PcXlTUG1KV2F5QnVUUzBSTkMyY0hCZHVwdkZIQXZXS2tGOUdVcE4yREQxS2xpdjFSTmpFV2MwVzFYdndYVzdIcXB6ZVI1bUgwVDVxRzhuSGVGbjZ0ZFN3WnAyMVdqNnAyN05WY2hFMmlXTzV6LUdxMHRqRGVZOHBmY2pCYVl6ekJiX1Jwdw?oc=5",
+      "source": "The Economic Times",
+      "category": "World",
+      "publishedAt": "2026-12-18T10:38:04Z"
+    },
+    {
+      "id": "14e0de161ed637a5d08c",
+      "title": "Grimsby-born international singer comes home to back GY28 - North East Lincolnshire Council",
+      "description": "Grimsby-born international singer comes home to back GY28 North East Lincolnshire Council",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa1llcVFvaUp5ZTE3U0R6RXRPbkF2YUR0LXdSeUhpVW9FLWJOcHNJYmJ0QjhmaUpfbGtKdzdYZHBiblB2MmFPY3FPejJLdUtmc2F4SnBNQXpPQUJWZTJUbVFpcTcyWGxVMW5QQnBTWHQzQlZsNTBYWmJwZnJtRWRKYm9GeUZNUi12cTFnRDBR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa1llcVFvaUp5ZTE3U0R6RXRPbkF2YUR0LXdSeUhpVW9FLWJOcHNJYmJ0QjhmaUpfbGtKdzdYZHBiblB2MmFPY3FPejJLdUtmc2F4SnBNQXpPQUJWZTJUbVFpcTcyWGxVMW5QQnBTWHQzQlZsNTBYWmJwZnJtRWRKYm9GeUZNUi12cTFnRDBR?oc=5",
+      "source": "North East Lincolnshire Council",
+      "category": "World",
+      "publishedAt": "2026-12-18T09:00:00Z"
+    },
+    {
+      "id": "d9cc125965f7a08cff99",
+      "title": "International Organised Crime Cooperation Gains Importance in a Fragmented World - kalkine.co.uk",
+      "description": "International Organised Crime Cooperation Gains Importance in a Fragmented World kalkine.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaVlaeXRSd0E0YnpjZk1ibllMVkwzNVQyb2dsR3ZhQU9BT1ZKRW94WEc0NWR6MzJGbTNrR3IxcVBvR2k3R3Y3WVNlbWFKTEZ1cEI3YW5pVVd1cjRTd1NzVGFBbVNLeUQtSGtqZWM3ZFhmX1gxVHUzbGYyX0JjMzhrbDNVNjB4Ykd1RmtSaExZWU5JQ3RfZ2UtMVRFUWlWZ0hnZzk0Z3lTaGNHazhFcDV3NHotWHlyN2d3Zk02QUl3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaVlaeXRSd0E0YnpjZk1ibllMVkwzNVQyb2dsR3ZhQU9BT1ZKRW94WEc0NWR6MzJGbTNrR3IxcVBvR2k3R3Y3WVNlbWFKTEZ1cEI3YW5pVVd1cjRTd1NzVGFBbVNLeUQtSGtqZWM3ZFhmX1gxVHUzbGYyX0JjMzhrbDNVNjB4Ykd1RmtSaExZWU5JQ3RfZ2UtMVRFUWlWZ0hnZzk0Z3lTaGNHazhFcDV3NHotWHlyN2d3Zk02QUl3?oc=5",
+      "source": "kalkine.co.uk",
+      "category": "World",
+      "publishedAt": "2026-12-18T08:39:00Z"
+    },
     {
       "id": "02ab3537bae4d8fd8594",
       "title": "Saudi Arabia's Desert Rock named world's most beautiful hotel - VnExpress International",
@@ -307,6 +405,16 @@
       "source": "Hindustan Times",
       "category": "World",
       "publishedAt": "2026-12-18T00:53:39Z"
+    },
+    {
+      "id": "7b60254b4bd5c09b4f1f",
+      "title": "Federal policies may have caused irreversible damage to KU’s international enrollment, Girod says - Lawrence Journal-World",
+      "description": "Federal policies may have caused irreversible damage to KU’s international enrollment, Girod says Lawrence Journal-World",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUGF4Q1ByaVNqN2czRUJMeHJPaUhKaF90TWFwRjRlOG5TNWRTOHpoMkhwTjE0aWVaZ09DWkxmSWtzRV9FS0lsQ1lyQ2VFMURldGNweXBZckRnTnZUNndOb3VTZW42RjZ1SVNNTXBCMy1xeHM5NWZWNjEtWnVDV21RTWx4TnRCNnJpb1RFTi05bFQxa0JsdkI4QWYzcWxDb1NZc3hWeDJoaDIyeHVGZzZaZGNaeUdhbUxnSWs4am5GSURlSnNVbUFxUTM2X1JhR3RBVVQwcjRzckU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUGF4Q1ByaVNqN2czRUJMeHJPaUhKaF90TWFwRjRlOG5TNWRTOHpoMkhwTjE0aWVaZ09DWkxmSWtzRV9FS0lsQ1lyQ2VFMURldGNweXBZckRnTnZUNndOb3VTZW42RjZ1SVNNTXBCMy1xeHM5NWZWNjEtWnVDV21RTWx4TnRCNnJpb1RFTi05bFQxa0JsdkI4QWYzcWxDb1NZc3hWeDJoaDIyeHVGZzZaZGNaeUdhbUxnSWs4am5GSURlSnNVbUFxUTM2X1JhR3RBVVQwcjRzckU?oc=5",
+      "source": "Lawrence Journal-World",
+      "category": "World",
+      "publishedAt": "2026-12-18T00:22:00Z"
     },
     {
       "id": "2f68c5002a67c1749ddc",
@@ -1597,58 +1705,8 @@
       "source": "Daily News Hungary",
       "category": "World",
       "publishedAt": "2026-12-11T16:44:00Z"
-    },
-    {
-      "id": "ecaadd6711ea2b8b2e82",
-      "title": "Bihar CM Samrat Choudhary attends inauguration of International Buddhist Conference 2026 - ANI News",
-      "description": "Bihar CM Samrat Choudhary attends inauguration of International Buddhist Conference 2026 ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWVZSeHFTOVJBUnNhbnU1VWRvU1dJcFh5NUpXTEVaeUg3OEZJWGYtQlhjWVo2alpWYlZobnJMMjhfbWkzZFk0bXpXMm5WSmRqNEdKVWFvdDdOTkJaSXl5OWNlV1lkZUZiWTRIX2ZqT1hVTHZCYi1Gd25HelRpT3M0dkJRd3RWWU0zZVdlTTctLU5QUjdLRHVJX0l2NHVsMEpmRk5sM1lBVWxCak5ITmhiRE1ydDc5V2c5YTJyOXdGUVJXNUtRRmJobF9CcTFYUHdUTGZUMHRGdTJSMXFBOF9lczZURF9wTHJG?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWVZSeHFTOVJBUnNhbnU1VWRvU1dJcFh5NUpXTEVaeUg3OEZJWGYtQlhjWVo2alpWYlZobnJMMjhfbWkzZFk0bXpXMm5WSmRqNEdKVWFvdDdOTkJaSXl5OWNlV1lkZUZiWTRIX2ZqT1hVTHZCYi1Gd25HelRpT3M0dkJRd3RWWU0zZVdlTTctLU5QUjdLRHVJX0l2NHVsMEpmRk5sM1lBVWxCak5ITmhiRE1ydDc5V2c5YTJyOXdGUVJXNUtRRmJobF9CcTFYUHdUTGZUMHRGdTJSMXFBOF9lczZURF9wTHJG?oc=5",
-      "source": "ANI News",
-      "category": "World",
-      "publishedAt": "2026-12-11T15:29:00Z"
-    },
-    {
-      "id": "d309ffee88aeda7bd5ee",
-      "title": "Moore crowned World’s Best Jockey as government reaffirms commitment to racing - South China Morning Post",
-      "description": "Moore crowned World’s Best Jockey as government reaffirms commitment to racing South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOHlMa29vUUVXcHh2UW1FZkI3bklDOGJiUXd5Q0RsUFJacHZJVmhheWg0ZlFBY3d1bUVxY1VfUG1WanNqNVJDR0NiUUpPZGFqZEhOQ2pQYVVaTll1UHdrOVg0OEJEOVhoMXlTeW0zUVhRUDhiTGRXWUZvY3ctcjdWT09UZ21Ib19SNTRLLUhtT1B1SkI4cXdvV2lCS2NtTG90SkF0WHNpQ1VRZkg1b2tmMW1JUHg5Z0hvaFVUTkpteHR3VVFX0gHEAUFVX3lxTE9zZ1pqZzVpamtxREpwZDBQQzhRTTNPTWhTd0UzUVdDclhXVEYxSXUtLW1BQVVsQllNeURTNWpFUVV2SWhyS2hEUWJIVDBnODVLbjR4TVJOZ19FbmFLYTNkazREajJzblB2dTRQZ21QNzFWVkFzMDBqWVNCREJoRzJQeG1RYVh6Q09IOVUwS2FpWWFHazJNT09uMzV2SURGejZsZ0xxSkRua0FMRjJPZmxrWVBTM1dvRmdXeVNKa2IzaXZVMkU?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOHlMa29vUUVXcHh2UW1FZkI3bklDOGJiUXd5Q0RsUFJacHZJVmhheWg0ZlFBY3d1bUVxY1VfUG1WanNqNVJDR0NiUUpPZGFqZEhOQ2pQYVVaTll1UHdrOVg0OEJEOVhoMXlTeW0zUVhRUDhiTGRXWUZvY3ctcjdWT09UZ21Ib19SNTRLLUhtT1B1SkI4cXdvV2lCS2NtTG90SkF0WHNpQ1VRZkg1b2tmMW1JUHg5Z0hvaFVUTkpteHR3VVFX0gHEAUFVX3lxTE9zZ1pqZzVpamtxREpwZDBQQzhRTTNPTWhTd0UzUVdDclhXVEYxSXUtLW1BQVVsQllNeURTNWpFUVV2SWhyS2hEUWJIVDBnODVLbjR4TVJOZ19FbmFLYTNkazREajJzblB2dTRQZ21QNzFWVkFzMDBqWVNCREJoRzJQeG1RYVh6Q09IOVUwS2FpWWFHazJNT09uMzV2SURGejZsZ0xxSkRua0FMRjJPZmxrWVBTM1dvRmdXeVNKa2IzaXZVMkU?oc=5",
-      "source": "South China Morning Post",
-      "category": "World",
-      "publishedAt": "2026-12-11T14:17:38Z"
-    },
-    {
-      "id": "5d285defbea9e7a4f6a1",
-      "title": "Climate change health risks growing, review of 400 studies finds - The Hill",
-      "description": "Climate change health risks growing, review of 400 studies finds The Hill",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObTFpYmxuRjRON05HQlhTSXQxREZ2T0N0ZTUxVlhIdXBsb0xtMGhsNENmOGVsUUhwLXhKazkwb0RobjZOaWx0RHVtck13Z0NHZ3dzNzBreERkMmRLRXYzSVRLRzJCRXFWUkE4ZHR0RXR1NGdEcjRfaEo3NmVnWTB4bmtaNmVRMHRxeXR1Y1BnUmh6Z9IBlwFBVV95cUxPb1JIQ1l1Q3ZvenMyWjRwR3R6dDVJUWpsWFY2clVGYm5nWWFYQzE2QXI4ZWxNV1p3anFTektPWXhZUHd5eEdvbm9DRkdLaXQyMDROSDJtVk1jQ0Rjd1pqMHdqZ1hUQjc3eklHUWRoc2VpTFBaZ1E2X0VrN1JmdjltY210Y3I5aEQtTWQ4OTEwUUdHbFlYNVVV?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObTFpYmxuRjRON05HQlhTSXQxREZ2T0N0ZTUxVlhIdXBsb0xtMGhsNENmOGVsUUhwLXhKazkwb0RobjZOaWx0RHVtck13Z0NHZ3dzNzBreERkMmRLRXYzSVRLRzJCRXFWUkE4ZHR0RXR1NGdEcjRfaEo3NmVnWTB4bmtaNmVRMHRxeXR1Y1BnUmh6Z9IBlwFBVV95cUxPb1JIQ1l1Q3ZvenMyWjRwR3R6dDVJUWpsWFY2clVGYm5nWWFYQzE2QXI4ZWxNV1p3anFTektPWXhZUHd5eEdvbm9DRkdLaXQyMDROSDJtVk1jQ0Rjd1pqMHdqZ1hUQjc3eklHUWRoc2VpTFBaZ1E2X0VrN1JmdjltY210Y3I5aEQtTWQ4OTEwUUdHbFlYNVVV?oc=5",
-      "source": "The Hill",
-      "category": "Environment",
-      "publishedAt": "2026-12-11T14:07:00Z"
-    },
-    {
-      "id": "bc969edfbfb3d0905211",
-      "title": "Five at the double as Zaplotinsky joins the winners in Vuokatti - International Biathlon Union",
-      "description": "Five at the double as Zaplotinsky joins the winners in Vuokatti International Biathlon Union",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2FwMHRZQzc0b2VBLWF6dG9VUGlJUEZ5SnJ6bzgzWWJFOGgtT2Z2UGZXdnkwekRXb3lxQTZnNmxOeGNTelJkRjNXUHdYbUNKWWZnelkySzBxSHBvb2JtVXZJVXQ2LXdfZDQ1UUFUXzZnREtLRVRzREZxbjlYU3FsZURfSFQ3bEh1MVJhZTQ1d2tuTEJ2NER0ZkhCcnBhS1R2Y0E?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2FwMHRZQzc0b2VBLWF6dG9VUGlJUEZ5SnJ6bzgzWWJFOGgtT2Z2UGZXdnkwekRXb3lxQTZnNmxOeGNTelJkRjNXUHdYbUNKWWZnelkySzBxSHBvb2JtVXZJVXQ2LXdfZDQ1UUFUXzZnREtLRVRzREZxbjlYU3FsZURfSFQ3bEh1MVJhZTQ1d2tuTEJ2NER0ZkhCcnBhS1R2Y0E?oc=5",
-      "source": "International Biathlon Union",
-      "category": "World",
-      "publishedAt": "2026-12-11T13:43:07Z"
-    },
-    {
-      "id": "3c99eea967593ddc161f",
-      "title": "EU makes some progress towards 2030 environment goals, but overall outlook remains challenging - European Environment Agency (EEA)",
-      "description": "EU makes some progress towards 2030 environment goals, but overall outlook remains challenging European Environment Agency (EEA)",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUTV2XzVUa2ZaZl81QjBnTE54cHh6ZlNDYkZ5N19rTElYZ2JVNmZZNkxJMXEwSEZabzFJVTZpMmhUUmszTExKTDN6SEpvdzBqNG9YYTIzYVktdmN0TTVxVlVtdEhRMzd5OHN4UjB0aFRyVG45WnBCbDktN2R0VEZnOWVMT1p5T3lpWWpPSWZ0YlBySDVrcnN3MWhYd1E5ckFYN3VXZFNfSGxNSjlhenItZjVZS3MwT2NDN2hjTnFuazdvb1RQY0xwZTIxTDNESzVUa0E?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUTV2XzVUa2ZaZl81QjBnTE54cHh6ZlNDYkZ5N19rTElYZ2JVNmZZNkxJMXEwSEZabzFJVTZpMmhUUmszTExKTDN6SEpvdzBqNG9YYTIzYVktdmN0TTVxVlVtdEhRMzd5OHN4UjB0aFRyVG45WnBCbDktN2R0VEZnOWVMT1p5T3lpWWpPSWZ0YlBySDVrcnN3MWhYd1E5ckFYN3VXZFNfSGxNSjlhenItZjVZS3MwT2NDN2hjTnFuazdvb1RQY0xwZTIxTDNESzVUa0E?oc=5",
-      "source": "European Environment Agency (EEA)",
-      "category": "Environment",
-      "publishedAt": "2026-12-11T11:00:00Z"
     }
   ],
-  "lastUpdated": "2026-12-18T10:59:45Z",
-  "updatedAt": "2026-12-18T10:59:45Z"
+  "lastUpdated": "2026-12-18T16:43:20Z",
+  "updatedAt": "2026-12-18T16:43:20Z"
 }
