@@ -240,31 +240,27 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-18T04:38:34Z",
-    "lastSuccessfulRun": "2026-12-18T04:38:34Z",
-    "lastUpdated": "2026-12-18T04:38:34Z",
-    "articlesAdded": 6,
+    "lastRun": "2026-12-18T10:59:45Z",
+    "lastSuccessfulRun": "2026-12-18T10:59:45Z",
+    "lastUpdated": "2026-12-18T10:59:45Z",
+    "articlesAdded": 2,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 15,
+    "duplicatesRemoved": 16,
     "failedSources": [],
     "newArticleIds": [
-      "02ab3537bae4d8fd8594",
-      "c250a13ad3146cbe3cbb",
-      "f99af61c89d4318fe233",
-      "b7f23d1c97b3f8ad0afc",
-      "b9bb1f241f350c63bbde",
-      "9f117a247bedc1e8bd85"
+      "bf26fe4ff1e707cac22d",
+      "2439e971817b750ef9f0"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 2,
+    "articlesRemoved": 6,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 142,
+    "totalArticles": 138,
     "categories": {
-      "World": 124,
+      "World": 119,
       "India": 0,
-      "Technology": 2,
+      "Technology": 3,
       "Environment": 13,
       "Disaster": 3
     },
@@ -291,6 +287,16 @@
       "source": "VnExpress International",
       "category": "World",
       "publishedAt": "2026-12-18T02:17:28Z"
+    },
+    {
+      "id": "b9bb1f241f350c63bbde",
+      "title": "International Criminal Court Unseals Arrest Warrants for Two Venezuelan Officials - WSJ",
+      "description": "International Criminal Court Unseals Arrest Warrants for Two Venezuelan Officials WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWEVQVnVQNDdyRXhIUmM3cm56UDFhNlo2U3pmSVVsSUJqR3U4b253dUtCY1RtUzBrakdfNURCMGpjNjNlNS1WWFJzZ2Nnd0tLQWNHandYdXNVbUh2V2xUYjVfUW1kSlhzNm5XanFxT3pkRXJPRUV6SGo0bEpTeFVkRF82N0hEM3FldTJNRUlXZGhncU8ybE9hVzdHZTQ4NV85YzJxZDFSMV91WFphUVRpLWFrSndqTW9fcXdKa1dmVExtZnM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWEVQVnVQNDdyRXhIUmM3cm56UDFhNlo2U3pmSVVsSUJqR3U4b253dUtCY1RtUzBrakdfNURCMGpjNjNlNS1WWFJzZ2Nnd0tLQWNHandYdXNVbUh2V2xUYjVfUW1kSlhzNm5XanFxT3pkRXJPRUV6SGo0bEpTeFVkRF82N0hEM3FldTJNRUlXZGhncU8ybE9hVzdHZTQ4NV85YzJxZDFSMV91WFphUVRpLWFrSndqTW9fcXdKa1dmVExtZnM?oc=5",
+      "source": "WSJ",
+      "category": "World",
+      "publishedAt": "2026-12-18T01:05:01Z"
     },
     {
       "id": "f99af61c89d4318fe233",
@@ -353,16 +359,6 @@
       "publishedAt": "2026-12-17T18:41:42Z"
     },
     {
-      "id": "b9bb1f241f350c63bbde",
-      "title": "International Criminal Court Unseals Arrest Warrants for Two Venezuelan Officials - WSJ",
-      "description": "International Criminal Court Unseals Arrest Warrants for Two Venezuelan Officials WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWEVQVnVQNDdyRXhIUmM3cm56UDFhNlo2U3pmSVVsSUJqR3U4b253dUtCY1RtUzBrakdfNURCMGpjNjNlNS1WWFJzZ2Nnd0tLQWNHandYdXNVbUh2V2xUYjVfUW1kSlhzNm5XanFxT3pkRXJPRUV6SGo0bEpTeFVkRF82N0hEM3FldTJNRUlXZGhncU8ybE9hVzdHZTQ4NV85YzJxZDFSMV91WFphUVRpLWFrSndqTW9fcXdKa1dmVExtZnM?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWEVQVnVQNDdyRXhIUmM3cm56UDFhNlo2U3pmSVVsSUJqR3U4b253dUtCY1RtUzBrakdfNURCMGpjNjNlNS1WWFJzZ2Nnd0tLQWNHandYdXNVbUh2V2xUYjVfUW1kSlhzNm5XanFxT3pkRXJPRUV6SGo0bEpTeFVkRF82N0hEM3FldTJNRUlXZGhncU8ybE9hVzdHZTQ4NV85YzJxZDFSMV91WFphUVRpLWFrSndqTW9fcXdKa1dmVExtZnM?oc=5",
-      "source": "WSJ",
-      "category": "World",
-      "publishedAt": "2026-12-17T17:26:00Z"
-    },
-    {
       "id": "0c43a8712c24aa725ee3",
       "title": "What to do in face of growing ecological crises? 'Father of environmental justice' says more - National Catholic Reporter",
       "description": "What to do in face of growing ecological crises? 'Father of environmental justice' says more National Catholic Reporter",
@@ -371,6 +367,16 @@
       "source": "National Catholic Reporter",
       "category": "Environment",
       "publishedAt": "2026-12-17T16:52:36Z"
+    },
+    {
+      "id": "bf26fe4ff1e707cac22d",
+      "title": "BIT Showcases Digital Transformation Projects at Barcelona’s Smart City Expo Stand - Ajuntament de Barcelona",
+      "description": "BIT Showcases Digital Transformation Projects at Barcelona’s Smart City Expo Stand Ajuntament de Barcelona",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSkhsTERjT1Vzd2VyRnBDY2FlTERoUE1ERlRxdldOWlBGRnhGNEQ0aVFXeGhCM21JdU9RU2d4bzNzUzNwMVM4YzlSak5KdWk3a2lqQlZmVmhHMjdmMXV6WERMNWwtNEp3dEZicUx4U1RlY3gyWS1CdTlDQWpubmEwRTRfY3hMbERHZWc0VGdxQ0UxaW5yTFZNU0IxTkJOZ0xXYnpZa0ZXQU1wdERjR1c2RDdOeWJkcmR1ZDJ4Mm9rUFJPSEZoQW96SmZPUG9wczFtRzh0M29Ed0JVc0sxMDlTMkpxWUFLcmlH?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSkhsTERjT1Vzd2VyRnBDY2FlTERoUE1ERlRxdldOWlBGRnhGNEQ0aVFXeGhCM21JdU9RU2d4bzNzUzNwMVM4YzlSak5KdWk3a2lqQlZmVmhHMjdmMXV6WERMNWwtNEp3dEZicUx4U1RlY3gyWS1CdTlDQWpubmEwRTRfY3hMbERHZWc0VGdxQ0UxaW5yTFZNU0IxTkJOZ0xXYnpZa0ZXQU1wdERjR1c2RDdOeWJkcmR1ZDJ4Mm9rUFJPSEZoQW96SmZPUG9wczFtRzh0M29Ed0JVc0sxMDlTMkpxWUFLcmlH?oc=5",
+      "source": "Ajuntament de Barcelona",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T15:52:07Z"
     },
     {
       "id": "b3875a326b34f5592917",
@@ -531,6 +537,16 @@
       "source": "VnExpress International",
       "category": "World",
       "publishedAt": "2026-12-17T08:03:26Z"
+    },
+    {
+      "id": "2439e971817b750ef9f0",
+      "title": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices - IEA - International Energy Agency",
+      "description": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices IEA - International Energy Agency",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0ZEMjhzS053UFlVU1V0U2dSUHhyNlZ1T0lLa1NTNDdnU0FIT0JnRGVucUpHRGl1ZDhla3pHcHc4MFVLN29mQUFiWGtNMllWLWV3djlaT0FuUk83eGxKanVHYVQtWTZiM1EtcTJtZkZNendubTYtbldVVmttcFdzc3ZPay1ubFY5aDUwY3FiSGNUUUt3OTUxMGV1TDdRRVJpS3pQRUdB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0ZEMjhzS053UFlVU1V0U2dSUHhyNlZ1T0lLa1NTNDdnU0FIT0JnRGVucUpHRGl1ZDhla3pHcHc4MFVLN29mQUFiWGtNMllWLWV3djlaT0FuUk83eGxKanVHYVQtWTZiM1EtcTJtZkZNendubTYtbldVVmttcFdzc3ZPay1ubFY5aDUwY3FiSGNUUUt3OTUxMGV1TDdRRVJpS3pQRUdB?oc=5",
+      "source": "IEA - International Energy Agency",
+      "category": "World",
+      "publishedAt": "2026-12-17T06:00:00Z"
     },
     {
       "id": "af760e5ca6d5174308cb",
@@ -1631,68 +1647,8 @@
       "source": "European Environment Agency (EEA)",
       "category": "Environment",
       "publishedAt": "2026-12-11T11:00:00Z"
-    },
-    {
-      "id": "9c33a921efd2a14c3a35",
-      "title": "International Mountain Day: 6 fascinating historical facts about the world’s peaks - The Indian Express",
-      "description": "International Mountain Day: 6 fascinating historical facts about the world’s peaks The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVEhGTDdtWDNiTFpaa0QwRmloTG8xVHdYOEN1YnpKdG1oODJkeEFGck8yemZ4UHlUMDhrY3lOXzU4VjhyU1ZfU0FqWFFISEdiWUQzTmpHMmFEYVZVOWtGRFQ0WnhvVE9udVB2Wmk3bnFMcjBLZ2xhTWNlRUtBUmVqbG9uVUt6dHpLaEpCME4wOWZTSVNFYUJIOEktdWx2Y2xSSUFQMTFTOWLSAa8BQVVfeXFMTmlBRGZtXzFseUpFdzFwdlhqVW9Mbm1UUjRjYVRXSEd5cUhORVRMclNHXzZ2S2tkWjBBLVBja1p3Mk5PVVJoM2ZJTUJxYlUtb1BZU3BTMmJnSU9TeXJWaWxOUDhFVEtMbW9kRGJ5VEZtcFB4S19ERnhsendIMzI3VFFaa2Y2SXZyQ01KRUphV3Z3a1lJQklPX2s4MGVidFVTcUxTbGg1eV91Y1RFd0tGNA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVEhGTDdtWDNiTFpaa0QwRmloTG8xVHdYOEN1YnpKdG1oODJkeEFGck8yemZ4UHlUMDhrY3lOXzU4VjhyU1ZfU0FqWFFISEdiWUQzTmpHMmFEYVZVOWtGRFQ0WnhvVE9udVB2Wmk3bnFMcjBLZ2xhTWNlRUtBUmVqbG9uVUt6dHpLaEpCME4wOWZTSVNFYUJIOEktdWx2Y2xSSUFQMTFTOWLSAa8BQVVfeXFMTmlBRGZtXzFseUpFdzFwdlhqVW9Mbm1UUjRjYVRXSEd5cUhORVRMclNHXzZ2S2tkWjBBLVBja1p3Mk5PVVJoM2ZJTUJxYlUtb1BZU3BTMmJnSU9TeXJWaWxOUDhFVEtMbW9kRGJ5VEZtcFB4S19ERnhsendIMzI3VFFaa2Y2SXZyQ01KRUphV3Z3a1lJQklPX2s4MGVidFVTcUxTbGg1eV91Y1RFd0tGNA?oc=5",
-      "source": "The Indian Express",
-      "category": "World",
-      "publishedAt": "2026-12-11T10:30:16Z"
-    },
-    {
-      "id": "537aeae1c6d724010e8e",
-      "title": "World leaders congratulate Israel’s new prime minister as challenges loom on his first day in office | International - WBOC TV",
-      "description": "World leaders congratulate Israel’s new prime minister as challenges loom on his first day in office | International WBOC TV",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPSkk4YnluamY0YVVnQ3FrNWpfR2QwVjdGMlB2eGJjRERfbUlBSDV0NUxjN0hNdWcwOURrTHBFQjUtdVAwaG5WRUhZdnZKZ0ptZlAzYjlXLWMzZjlpdDI2OUd0WlJyUUJLdHE5UTJJTFNiWlpSZGcxcmwwLXVjQVZPZjhpVWZpVi1SclI1dXpJeFJiQmVZLUpIeGl1Q2NCXzc2NVN3M0stVEJib1Y3X3dFdDhlU3dld25vZnlZM1dCOWQ4c3MyUWJpWk9rRW5WaHJBUnp5dnNlRmJmRzJheUhxTHVfQmFtQjU3ZW9FWlBpMGdDYkc4aE5fZ3VGeVY4NlFXQXdwbzl5cUMwbzQ2?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPSkk4YnluamY0YVVnQ3FrNWpfR2QwVjdGMlB2eGJjRERfbUlBSDV0NUxjN0hNdWcwOURrTHBFQjUtdVAwaG5WRUhZdnZKZ0ptZlAzYjlXLWMzZjlpdDI2OUd0WlJyUUJLdHE5UTJJTFNiWlpSZGcxcmwwLXVjQVZPZjhpVWZpVi1SclI1dXpJeFJiQmVZLUpIeGl1Q2NCXzc2NVN3M0stVEJib1Y3X3dFdDhlU3dld25vZnlZM1dCOWQ4c3MyUWJpWk9rRW5WaHJBUnp5dnNlRmJmRzJheUhxTHVfQmFtQjU3ZW9FWlBpMGdDYkc4aE5fZ3VGeVY4NlFXQXdwbzl5cUMwbzQ2?oc=5",
-      "source": "WBOC TV",
-      "category": "World",
-      "publishedAt": "2026-12-11T10:13:18Z"
-    },
-    {
-      "id": "bca5a725d3df537c5e2d",
-      "title": "Oil Market Report - December 2026 - IEA - International Energy Agency",
-      "description": "Oil Market Report - December 2026 IEA - International Energy Agency",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tQXowWXFuNVBmRWE2anY5QkZaZFNFb2E3UmhHRUZTNEpFUVBGZzNnVFV6YUluczd3NE9qZFNyMmFDNlhQQTZwRnZsd0JDQXVGM0tVVzFacFQtVXBFYURMS25NQTVFM1RRNUVn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tQXowWXFuNVBmRWE2anY5QkZaZFNFb2E3UmhHRUZTNEpFUVBGZzNnVFV6YUluczd3NE9qZFNyMmFDNlhQQTZwRnZsd0JDQXVGM0tVVzFacFQtVXBFYURMS25NQTVFM1RRNUVn?oc=5",
-      "source": "IEA - International Energy Agency",
-      "category": "World",
-      "publishedAt": "2026-12-11T09:00:00Z"
-    },
-    {
-      "id": "fc655fe56cd513bfad14",
-      "title": "From Trump to Modi: How world leaders reacted to Gadi Eisenkot becoming new Israeli PM - The Hindu",
-      "description": "From Trump to Modi: How world leaders reacted to Gadi Eisenkot becoming new Israeli PM The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1owVUtON1dKeEM5S2c4R0VLUXIwSDBteGhlWWhxVElHWGplRWFTSFNmM29PZkdXTlRVd3pQRTVtM1hGZkd4eGc3QnBhRnFacmxYUE8tbXhOb0lHc2Y5ZUtpZ19UVHJNd1NwcGNWSHVHeU1OY0lXb0xyUzVIS3R6M0VVTkxaTHJoTFpvWWNYbUJ6WFNEQmxnQkhvUG9DUnFWdXhpdWpkem0zanBYVE9TNTBhSFQ1eXZUSkxsRlEzSXNmNEM0cXVLSDB5MDDSAdMBQVVfeXFMTUhBbHhXd2VncFgxUFVQNlBZQlNzcEp3bUsxRG56dGN0M2pUV1V5Z08tWm9hLW9GVWZ0Ympackt1bU9GaVpOVWlrQVpQZ2FHYlJNTk1GcGplOVNocHJmVkxuR0dhdnFqQ3RFb2lvQlhDV0s4QU1HY3lMdzdTQXJNM2pvTnpUNTJXNVU5dUpUQS1mYlVLS2pYZnJIaTFrQlRFVWJ1VlZIVV9WSnlZaldnc1VEZGd0LV81NmZkTmxXbDE5UER6MXpDN3NYTjJSVHZ3eC1vTQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1owVUtON1dKeEM5S2c4R0VLUXIwSDBteGhlWWhxVElHWGplRWFTSFNmM29PZkdXTlRVd3pQRTVtM1hGZkd4eGc3QnBhRnFacmxYUE8tbXhOb0lHc2Y5ZUtpZ19UVHJNd1NwcGNWSHVHeU1OY0lXb0xyUzVIS3R6M0VVTkxaTHJoTFpvWWNYbUJ6WFNEQmxnQkhvUG9DUnFWdXhpdWpkem0zanBYVE9TNTBhSFQ1eXZUSkxsRlEzSXNmNEM0cXVLSDB5MDDSAdMBQVVfeXFMTUhBbHhXd2VncFgxUFVQNlBZQlNzcEp3bUsxRG56dGN0M2pUV1V5Z08tWm9hLW9GVWZ0Ympackt1bU9GaVpOVWlrQVpQZ2FHYlJNTk1GcGplOVNocHJmVkxuR0dhdnFqQ3RFb2lvQlhDV0s4QU1HY3lMdzdTQXJNM2pvTnpUNTJXNVU5dUpUQS1mYlVLS2pYZnJIaTFrQlRFVWJ1VlZIVV9WSnlZaldnc1VEZGd0LV81NmZkTmxXbDE5UER6MXpDN3NYTjJSVHZ3eC1vTQ?oc=5",
-      "source": "The Hindu",
-      "category": "World",
-      "publishedAt": "2026-12-11T07:32:26Z"
-    },
-    {
-      "id": "6978a5fbc8a04da7a1af",
-      "title": "International Mountain Day: Celebrating life in the world’s highest places - Mongabay",
-      "description": "International Mountain Day: Celebrating life in the world’s highest places Mongabay",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWTFGRlJiMWQ2ZnduZ0JRUVllU3R5X1AyejFXV2Y1b2V4Y0VUd1g4YW9qcDV2dW1SWkJ5ZGJydER2YXlncUwzQ2tVUWFkVXJmcm5HUjBHZHlCc2RYSWswRFc4ZFpFNHRWeEhFbDh5bjJCRnNSQ2QxdGtPZXdzVzF3VDNhS25yYmk0RzBJdUhTMTdoYTdxQTRMaXpYdkRpX1JnenJVQ0phdTB2cjdldGpudE1RY0xjVE5PTlg3OXhB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWTFGRlJiMWQ2ZnduZ0JRUVllU3R5X1AyejFXV2Y1b2V4Y0VUd1g4YW9qcDV2dW1SWkJ5ZGJydER2YXlncUwzQ2tVUWFkVXJmcm5HUjBHZHlCc2RYSWswRFc4ZFpFNHRWeEhFbDh5bjJCRnNSQ2QxdGtPZXdzVzF3VDNhS25yYmk0RzBJdUhTMTdoYTdxQTRMaXpYdkRpX1JnenJVQ0phdTB2cjdldGpudE1RY0xjVE5PTlg3OXhB?oc=5",
-      "source": "Mongabay",
-      "category": "World",
-      "publishedAt": "2026-12-11T05:50:11Z"
-    },
-    {
-      "id": "776f9e3ef6ea2bbf2325",
-      "title": "At UNSC, India condemns Pakistan \"weaponising\" Afghanistan's access to world in breach of international standards - The Hindu",
-      "description": "At UNSC, India condemns Pakistan \"weaponising\" Afghanistan's access to world in breach of international standards The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZTE1amRNam91U0dLQlhEQXM0aGVkb3VYeXZsTm8xRkNLM2hIdDFqZUQtOExxWFdhRzdiUjlxN0JiZkZnWjlQSWFiR3hKSkJrR3E3akRBZ3JOTDdaWE5KNHhkeXZaMHBaZ3JTcmpwTGFYN0JENDhlS3BicHg2dVZ3NW9UTm5lMUpjNlNZekUyNnVrY24xYXdpcE5qU2wzUDYtRFhTZVRLTk9Ic1R4ckxxWjlnXzBZekI2d2poSkVnMHAxU1pyakZWbS1xRm0zb3RXdkRRSXZqaXRldUVaT2NOQk1RQ24tTjFyS2I3WVV3SHZQQXNsb0c4Q0FVUGjSAYMCQVVfeXFMT3BySmsyZ2lTaVRVT0RSQ0tUdGRhaTBMX3JvUzJVenJFdXZ0dzUySXdURUNLUkc5YWxoVXZzckVoZ3JmN3dON2lpX3JVWFNkOTM4cXhWQU1GR0RNd2xRa0tnUk9UdGQ5T0M3a3NIS3luTnJIUElDa2FaSDdUYVktempwdkUxM1FVZFIxVlc1NzV3Z3dQZTVqakdSY3FXQXBlMVhwdTBjRzZKbVJ4Y0ZSYXhsNzhXaE1OaldKWElxdVFIeWV3TVNyU3lNc1N0bTBzNFA1X3BKdThmM2M1THduSHVpS0ZCX1diek1wUHRUQTNjUWh3LURISW0xbURrRDUwQjhVNA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZTE1amRNam91U0dLQlhEQXM0aGVkb3VYeXZsTm8xRkNLM2hIdDFqZUQtOExxWFdhRzdiUjlxN0JiZkZnWjlQSWFiR3hKSkJrR3E3akRBZ3JOTDdaWE5KNHhkeXZaMHBaZ3JTcmpwTGFYN0JENDhlS3BicHg2dVZ3NW9UTm5lMUpjNlNZekUyNnVrY24xYXdpcE5qU2wzUDYtRFhTZVRLTk9Ic1R4ckxxWjlnXzBZekI2d2poSkVnMHAxU1pyakZWbS1xRm0zb3RXdkRRSXZqaXRldUVaT2NOQk1RQ24tTjFyS2I3WVV3SHZQQXNsb0c4Q0FVUGjSAYMCQVVfeXFMT3BySmsyZ2lTaVRVT0RSQ0tUdGRhaTBMX3JvUzJVenJFdXZ0dzUySXdURUNLUkc5YWxoVXZzckVoZ3JmN3dON2lpX3JVWFNkOTM4cXhWQU1GR0RNd2xRa0tnUk9UdGQ5T0M3a3NIS3luTnJIUElDa2FaSDdUYVktempwdkUxM1FVZFIxVlc1NzV3Z3dQZTVqakdSY3FXQXBlMVhwdTBjRzZKbVJ4Y0ZSYXhsNzhXaE1OaldKWElxdVFIeWV3TVNyU3lNc1N0bTBzNFA1X3BKdThmM2M1THduSHVpS0ZCX1diek1wUHRUQTNjUWh3LURISW0xbURrRDUwQjhVNA?oc=5",
-      "source": "The Hindu",
-      "category": "World",
-      "publishedAt": "2026-12-11T05:45:26Z"
     }
   ],
-  "lastUpdated": "2026-12-18T04:38:34Z",
-  "updatedAt": "2026-12-18T04:38:34Z"
+  "lastUpdated": "2026-12-18T10:59:45Z",
+  "updatedAt": "2026-12-18T10:59:45Z"
 }
