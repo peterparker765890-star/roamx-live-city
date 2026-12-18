@@ -240,31 +240,68 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-17T23:49:14Z",
-    "lastSuccessfulRun": "2026-12-17T23:49:14Z",
-    "lastUpdated": "2026-12-17T23:49:14Z",
-    "articlesAdded": 0,
+    "lastRun": "2026-12-18T04:38:34Z",
+    "lastSuccessfulRun": "2026-12-18T04:38:34Z",
+    "lastUpdated": "2026-12-18T04:38:34Z",
+    "articlesAdded": 6,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 18,
+    "duplicatesRemoved": 15,
     "failedSources": [],
-    "newArticleIds": [],
+    "newArticleIds": [
+      "02ab3537bae4d8fd8594",
+      "c250a13ad3146cbe3cbb",
+      "f99af61c89d4318fe233",
+      "b7f23d1c97b3f8ad0afc",
+      "b9bb1f241f350c63bbde",
+      "9f117a247bedc1e8bd85"
+    ],
     "updatedArticleIds": [],
-    "articlesRemoved": 5,
+    "articlesRemoved": 2,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 138,
+    "totalArticles": 142,
     "categories": {
-      "World": 121,
+      "World": 124,
       "India": 0,
       "Technology": 2,
       "Environment": 13,
-      "Disaster": 2
+      "Disaster": 3
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "02ab3537bae4d8fd8594",
+      "title": "Saudi Arabia's Desert Rock named world's most beautiful hotel - VnExpress International",
+      "description": "Saudi Arabia's Desert Rock named world's most beautiful hotel VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVGxTV2JmTFZiUlA0Ny1sMnM5OWNfeTR2YVFZbjNiUlJuTUlkN2lLQmVHd0FsZV9SSEFjbE1ueUkzeFBIUjRDZzVLR3hrYTlnWGpkRnUwU1RYbHRXOFRGVWhPOEp1QUgwODZNakFzMFIzVUN1YWlGOXVsLVA2MXNUcEtubkZ6LVE0eHpWMnYxSVQ3LWpfOWJkbGE0MHRJZFRTVFlod1VvZ1NkcHRXZERBZ1AzdjlCbUZQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVGxTV2JmTFZiUlA0Ny1sMnM5OWNfeTR2YVFZbjNiUlJuTUlkN2lLQmVHd0FsZV9SSEFjbE1ueUkzeFBIUjRDZzVLR3hrYTlnWGpkRnUwU1RYbHRXOFRGVWhPOEp1QUgwODZNakFzMFIzVUN1YWlGOXVsLVA2MXNUcEtubkZ6LVE0eHpWMnYxSVQ3LWpfOWJkbGE0MHRJZFRTVFlod1VvZ1NkcHRXZERBZ1AzdjlCbUZQ?oc=5",
+      "source": "VnExpress International",
+      "category": "World",
+      "publishedAt": "2026-12-18T03:52:31Z"
+    },
+    {
+      "id": "c250a13ad3146cbe3cbb",
+      "title": "Netflix confirms deal for World Cup US broadcasting rights - VnExpress International",
+      "description": "Netflix confirms deal for World Cup US broadcasting rights VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTZBVWFaZF9mQWJOT3Aza3FHa0RqWUlqeHVVNVpLSmhjVkZkWXF6d1Y5VjBqNE4zVDBHQ0dzRkdKeUtqdzViOXdkZzdVdFpwMTJaR3d5cGVYem5hR2RQSFQwMldNUk1fNVpDUFFYdFN5MzBxeTNIYWpJYUhDeXBpOGVua3M3Y2M3c0VIMnp1dS1PMGhSc01CcUJPcHBhd1ZRUEtjVTdacVhydjg4RjAtQnNkM01BQnc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTZBVWFaZF9mQWJOT3Aza3FHa0RqWUlqeHVVNVpLSmhjVkZkWXF6d1Y5VjBqNE4zVDBHQ0dzRkdKeUtqdzViOXdkZzdVdFpwMTJaR3d5cGVYem5hR2RQSFQwMldNUk1fNVpDUFFYdFN5MzBxeTNIYWpJYUhDeXBpOGVua3M3Y2M3c0VIMnp1dS1PMGhSc01CcUJPcHBhd1ZRUEtjVTdacVhydjg4RjAtQnNkM01BQnc?oc=5",
+      "source": "VnExpress International",
+      "category": "World",
+      "publishedAt": "2026-12-18T02:17:28Z"
+    },
+    {
+      "id": "f99af61c89d4318fe233",
+      "title": "US senators introduce bill to permanently protect OPT program for international students | Hindustan Times - Hindustan Times",
+      "description": "US senators introduce bill to permanently protect OPT program for international students | Hindustan Times Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQelVoNEkyWG9QYmpDanl6bU9ZX1J4WXJkTDBJSGRaaGJxZVJiV0tNRHpwSWthY2JDaEhJTHI5dnpjYlpSM0NPY1RyRURSNktVemtBVkNZclBzR0lsT0NZTXJvY3djQVRJa1FhenlET1FtUE9rYkVmMW9QenlJMEJBUFBQLWRpTVVuX3VSbHhwaXZyVFFndlBiZjBwMVdhbG9uNlpLN05ZaDF5aFFrLW1JWVNZZnJ4clk5d3RYeDlFaUEyU25IRVdfMkJoTUswdkIteUdZaGdHWC1odU5PczBRUk13VkQxemdMSFp5MzBWcnPSAfYBQVVfeXFMT1VUcGE2WWp2VnFTQ0lkc0tGLWQxSFFtUXotUl9ORXpPeHpVc1ZLSnFlbFI4OXQ0ZGJrRUNoS0pfQW1qaElhemNkRXp6dmZKVHJNVlpBbDg1MHhiQ2lqYTBORHI1ZmtpOXhIRXd0RzFZTl9PUm1aZlpnVnl6bTRFV1RuSWx4YnFHNXFya2R4MjRMZFMzRGc4M2toSDBDb1l5Y0poRlk3TXRFMFIxWFlGODJseW81R2RmaExDR1haWEhCMVg5Z2ZhTGVUaThWZ0dkT1dEYW5mektYTWZKUExJYmxmMlFlOWtyZktodUM2ZXR4WjZCSHJn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQelVoNEkyWG9QYmpDanl6bU9ZX1J4WXJkTDBJSGRaaGJxZVJiV0tNRHpwSWthY2JDaEhJTHI5dnpjYlpSM0NPY1RyRURSNktVemtBVkNZclBzR0lsT0NZTXJvY3djQVRJa1FhenlET1FtUE9rYkVmMW9QenlJMEJBUFBQLWRpTVVuX3VSbHhwaXZyVFFndlBiZjBwMVdhbG9uNlpLN05ZaDF5aFFrLW1JWVNZZnJ4clk5d3RYeDlFaUEyU25IRVdfMkJoTUswdkIteUdZaGdHWC1odU5PczBRUk13VkQxemdMSFp5MzBWcnPSAfYBQVVfeXFMT1VUcGE2WWp2VnFTQ0lkc0tGLWQxSFFtUXotUl9ORXpPeHpVc1ZLSnFlbFI4OXQ0ZGJrRUNoS0pfQW1qaElhemNkRXp6dmZKVHJNVlpBbDg1MHhiQ2lqYTBORHI1ZmtpOXhIRXd0RzFZTl9PUm1aZlpnVnl6bTRFV1RuSWx4YnFHNXFya2R4MjRMZFMzRGc4M2toSDBDb1l5Y0poRlk3TXRFMFIxWFlGODJseW81R2RmaExDR1haWEhCMVg5Z2ZhTGVUaThWZ0dkT1dEYW5mektYTWZKUExJYmxmMlFlOWtyZktodUM2ZXR4WjZCSHJn?oc=5",
+      "source": "Hindustan Times",
+      "category": "World",
+      "publishedAt": "2026-12-18T00:53:39Z"
+    },
     {
       "id": "2f68c5002a67c1749ddc",
       "title": "Nation ranked 101 in the world to host international tournament next summer - talkSPORT",
@@ -304,6 +341,26 @@
       "source": "Simple Flying",
       "category": "World",
       "publishedAt": "2026-12-17T19:00:19Z"
+    },
+    {
+      "id": "b7f23d1c97b3f8ad0afc",
+      "title": "Morocco Calls for Greater African Role in Global Trade Governance - Morocco World News",
+      "description": "Morocco Calls for Greater African Role in Global Trade Governance Morocco World News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV3lyVTkxLVE2Y05veFZkS0QwYXVlMmNnSDVyb1FvREJ3U0gzRXk1Zkx3aVRKQnQ3TnlIS01FOUNjNk0zUEhwWUJQS2FwTXRCdHlXcEhQUl9XZmJSYi04VDVQcC1ub1cteGh4WTc2REVIY1dzOHBQNGg2ZmE3czZINkFKcGs1algtUkFnc2RfVnl3XzdWR1lkamNhbDU3WmJ2UTZITk5oSk02czc1aWk0WENYSnM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV3lyVTkxLVE2Y05veFZkS0QwYXVlMmNnSDVyb1FvREJ3U0gzRXk1Zkx3aVRKQnQ3TnlIS01FOUNjNk0zUEhwWUJQS2FwTXRCdHlXcEhQUl9XZmJSYi04VDVQcC1ub1cteGh4WTc2REVIY1dzOHBQNGg2ZmE3czZINkFKcGs1algtUkFnc2RfVnl3XzdWR1lkamNhbDU3WmJ2UTZITk5oSk02czc1aWk0WENYSnM?oc=5",
+      "source": "Morocco World News",
+      "category": "World",
+      "publishedAt": "2026-12-17T18:41:42Z"
+    },
+    {
+      "id": "b9bb1f241f350c63bbde",
+      "title": "International Criminal Court Unseals Arrest Warrants for Two Venezuelan Officials - WSJ",
+      "description": "International Criminal Court Unseals Arrest Warrants for Two Venezuelan Officials WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWEVQVnVQNDdyRXhIUmM3cm56UDFhNlo2U3pmSVVsSUJqR3U4b253dUtCY1RtUzBrakdfNURCMGpjNjNlNS1WWFJzZ2Nnd0tLQWNHandYdXNVbUh2V2xUYjVfUW1kSlhzNm5XanFxT3pkRXJPRUV6SGo0bEpTeFVkRF82N0hEM3FldTJNRUlXZGhncU8ybE9hVzdHZTQ4NV85YzJxZDFSMV91WFphUVRpLWFrSndqTW9fcXdKa1dmVExtZnM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWEVQVnVQNDdyRXhIUmM3cm56UDFhNlo2U3pmSVVsSUJqR3U4b253dUtCY1RtUzBrakdfNURCMGpjNjNlNS1WWFJzZ2Nnd0tLQWNHandYdXNVbUh2V2xUYjVfUW1kSlhzNm5XanFxT3pkRXJPRUV6SGo0bEpTeFVkRF82N0hEM3FldTJNRUlXZGhncU8ybE9hVzdHZTQ4NV85YzJxZDFSMV91WFphUVRpLWFrSndqTW9fcXdKa1dmVExtZnM?oc=5",
+      "source": "WSJ",
+      "category": "World",
+      "publishedAt": "2026-12-17T17:26:00Z"
     },
     {
       "id": "0c43a8712c24aa725ee3",
@@ -394,6 +451,16 @@
       "source": "Tennis Australia",
       "category": "World",
       "publishedAt": "2026-12-17T11:24:10Z"
+    },
+    {
+      "id": "9f117a247bedc1e8bd85",
+      "title": "Heatwaves, coldwaves, typhoons: China steps up extreme weather warnings for 2027 - The Times of India",
+      "description": "Heatwaves, coldwaves, typhoons: China steps up extreme weather warnings for 2027 The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONzhVbEJyTVVGZ29SdEFOV0hZOV9tREdpZVJxT1NnQ2tjVmJQS29RdmNqQWZGaGFtMUJnVERyeUp2TE1BU2xnX2tsYnpZRGdEbXIxM0x2eEJBempRbmc5dHBoMDhYTlZGRjNYQXhoQ1ZEbWdMUXgwUy1KVF9QVXZUQkd4QUo1NEJVOUxJYnExZ3pTUFhJZDJIczQzVDN1eldMc2pkSGc3WjhrVzdqSkhMbVQxUDBhZHltaUJlR0RvREtiS1p6NEpWd3YtOTNDMld3WEpjaFpzS19kS0lURi1EWWhXNWRSZ9IB6wFBVV95cUxQQk9OaUplbzBjM2I4TGZFMkhTcVVMLVFEUmZldEc3STlITGNkQUlvX0MwYmZrWnJLTnJ4ZVpxZk5aQ0F6LUdvWGphdjVlWU5tX3F6Mk0weHdOSUc1VU04RGwxOUhNUGszSUJuLXdjQ0N6ejhtc1lwMzI4bTRsZjN3QTVET1NWbUNabm9aVVplcG02bjlIMk9VLUU4SWR4QXREeEtncVBIbWUtWGVGRURfaURSU0lhZzVLVEdkM1I3RHI2SmlZaEpOMU1vb3p2eEJZc1hyUjdJSzBaQ0JoYWRmMnRKbGgycHFFVjhJ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONzhVbEJyTVVGZ29SdEFOV0hZOV9tREdpZVJxT1NnQ2tjVmJQS29RdmNqQWZGaGFtMUJnVERyeUp2TE1BU2xnX2tsYnpZRGdEbXIxM0x2eEJBempRbmc5dHBoMDhYTlZGRjNYQXhoQ1ZEbWdMUXgwUy1KVF9QVXZUQkd4QUo1NEJVOUxJYnExZ3pTUFhJZDJIczQzVDN1eldMc2pkSGc3WjhrVzdqSkhMbVQxUDBhZHltaUJlR0RvREtiS1p6NEpWd3YtOTNDMld3WEpjaFpzS19kS0lURi1EWWhXNWRSZ9IB6wFBVV95cUxQQk9OaUplbzBjM2I4TGZFMkhTcVVMLVFEUmZldEc3STlITGNkQUlvX0MwYmZrWnJLTnJ4ZVpxZk5aQ0F6LUdvWGphdjVlWU5tX3F6Mk0weHdOSUc1VU04RGwxOUhNUGszSUJuLXdjQ0N6ejhtc1lwMzI4bTRsZjN3QTVET1NWbUNabm9aVVplcG02bjlIMk9VLUU4SWR4QXREeEtncVBIbWUtWGVGRURfaURSU0lhZzVLVEdkM1I3RHI2SmlZaEpOMU1vb3p2eEJZc1hyUjdJSzBaQ0JoYWRmMnRKbGgycHFFVjhJ?oc=5",
+      "source": "The Times of India",
+      "category": "Disaster",
+      "publishedAt": "2026-12-17T11:01:00Z"
     },
     {
       "id": "6cb17d2f4f208340c02d",
@@ -1624,28 +1691,8 @@
       "source": "The Hindu",
       "category": "World",
       "publishedAt": "2026-12-11T05:45:26Z"
-    },
-    {
-      "id": "5b6cd186a1e4e7cb04d8",
-      "title": "Incheon Airport sets new annual international passenger record, eyes world's No. 2 spot - Korea JoongAng Daily",
-      "description": "Incheon Airport sets new annual international passenger record, eyes world's No. 2 spot Korea JoongAng Daily",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeWw0QnZnT2stelVrbW5VVV9hVkxFUEljWlBBblpDU2htQktEc1VQU2w2NUJKbTJkUUdnaWFWQzBCVFJ2cUNvbHBsQjNUQjNhWHVxVG51dzRkdENqdWtWeHJiM0lPM19XQ3dNdkhkeGI4ZkNiX29tc3lpQnYxOTFyOGRpcXU1Y2dDMkVhQ0xad1hqVE11dlFPNFpianJqdFFManl1ekhNd1BiMmxfWkRLeU14Q292Y0dTQnNWNXZndTN6RHNxUDFTdWNTRmhlTmc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeWw0QnZnT2stelVrbW5VVV9hVkxFUEljWlBBblpDU2htQktEc1VQU2w2NUJKbTJkUUdnaWFWQzBCVFJ2cUNvbHBsQjNUQjNhWHVxVG51dzRkdENqdWtWeHJiM0lPM19XQ3dNdkhkeGI4ZkNiX29tc3lpQnYxOTFyOGRpcXU1Y2dDMkVhQ0xad1hqVE11dlFPNFpianJqdFFManl1ekhNd1BiMmxfWkRLeU14Q292Y0dTQnNWNXZndTN6RHNxUDFTdWNTRmhlTmc?oc=5",
-      "source": "Korea JoongAng Daily",
-      "category": "World",
-      "publishedAt": "2026-12-11T02:43:45Z"
-    },
-    {
-      "id": "c21a98d1f5f5689307f8",
-      "title": "At UNSC, India condemns Pakistan \"weaponising\" Afghanistan's access to world in breach of international standards - ANI News",
-      "description": "At UNSC, India condemns Pakistan \"weaponising\" Afghanistan's access to world in breach of international standards ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQekd5eFkwODk2S1pRQ291SXAyWnE1ZlNvZlhQY1BPRUFPeXk5WXh5ck5BOFgzdWRGOG9YVHk1b3MxYWlSWkQ3bGhTblFnNXVCVmRuWEwyNDVsdWt4cEhtODNFRWZiUkV0RDkxdW1odUpaOXN1cUlkUXVxbDI2VGR5RFFQRXlzMXVpcS1LeGpWeVktVlZCM3FyOGN6RmlJRGZUXzZGR3BCXzRVc3BnVU9iaGhjcnNwd3BEc2ItcV9Jb3BkNXJnMl9aVU1UdjZCeVh3YVVZS0ZIQ2xRYmxhcUIxekplRXhNMTdYcWFJUzlIdmNteDQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQekd5eFkwODk2S1pRQ291SXAyWnE1ZlNvZlhQY1BPRUFPeXk5WXh5ck5BOFgzdWRGOG9YVHk1b3MxYWlSWkQ3bGhTblFnNXVCVmRuWEwyNDVsdWt4cEhtODNFRWZiUkV0RDkxdW1odUpaOXN1cUlkUXVxbDI2VGR5RFFQRXlzMXVpcS1LeGpWeVktVlZCM3FyOGN6RmlJRGZUXzZGR3BCXzRVc3BnVU9iaGhjcnNwd3BEc2ItcV9Jb3BkNXJnMl9aVU1UdjZCeVh3YVVZS0ZIQ2xRYmxhcUIxekplRXhNMTdYcWFJUzlIdmNteDQ?oc=5",
-      "source": "ANI News",
-      "category": "World",
-      "publishedAt": "2026-12-11T02:34:00Z"
     }
   ],
-  "lastUpdated": "2026-12-17T23:49:14Z",
-  "updatedAt": "2026-12-17T23:49:14Z"
+  "lastUpdated": "2026-12-18T04:38:34Z",
+  "updatedAt": "2026-12-18T04:38:34Z"
 }
