@@ -240,25 +240,27 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-19T11:41:30Z",
-    "lastSuccessfulRun": "2026-12-19T11:41:30Z",
-    "lastUpdated": "2026-12-19T11:41:30Z",
-    "articlesAdded": 2,
+    "lastRun": "2026-12-19T16:44:50Z",
+    "lastSuccessfulRun": "2026-12-19T16:44:50Z",
+    "lastUpdated": "2026-12-19T16:44:50Z",
+    "articlesAdded": 4,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 20,
+    "duplicatesRemoved": 16,
     "failedSources": [],
     "newArticleIds": [
-      "97af2e0b7bbab2bed2a3",
-      "78ddca879c4c57f133ef"
+      "1d4607d7817cf891beed",
+      "2763e1e1395b5717f7a1",
+      "f11a6fb59251f1524c44",
+      "53b3ab50350efdf8c8ee"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 12,
+    "articlesRemoved": 5,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 127,
+    "totalArticles": 126,
     "categories": {
-      "World": 108,
+      "World": 107,
       "India": 0,
       "Technology": 5,
       "Environment": 12,
@@ -269,6 +271,26 @@
   },
   "articles": [
     {
+      "id": "1d4607d7817cf891beed",
+      "title": "Sold-out World Juniors exhibition game brings international hockey to Cold Lake - LakelandToday.ca",
+      "description": "Sold-out World Juniors exhibition game brings international hockey to Cold Lake LakelandToday.ca",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN1UwUFpKaDRwN0hldGkzbEFJNzRfUU9scUc2RmpIb0Eyd3VkeXFzeThtTFN4YUtvS2ZzUHNNSHk1cDRteHIzT3dwaDRValFMckNfSTNTMmZlaTA3d0dkQUtxQ2RpbV9ZQl9NWlk4VFc2eE1tX1VvNl9EdUtUNl9CaEd1TzhtQmhQQWxicVNRckpOU0cyT2dZRFE1a0tsOEp3NHpvaGx3WV9VYmxGV2hzZmxNLTNxZlZKbnA0ZlhLSXFYWE9vVWpObmRB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN1UwUFpKaDRwN0hldGkzbEFJNzRfUU9scUc2RmpIb0Eyd3VkeXFzeThtTFN4YUtvS2ZzUHNNSHk1cDRteHIzT3dwaDRValFMckNfSTNTMmZlaTA3d0dkQUtxQ2RpbV9ZQl9NWlk4VFc2eE1tX1VvNl9EdUtUNl9CaEd1TzhtQmhQQWxicVNRckpOU0cyT2dZRFE1a0tsOEp3NHpvaGx3WV9VYmxGV2hzZmxNLTNxZlZKbnA0ZlhLSXFYWE9vVWpObmRB?oc=5",
+      "source": "LakelandToday.ca",
+      "category": "World",
+      "publishedAt": "2026-12-19T15:02:00Z"
+    },
+    {
+      "id": "2763e1e1395b5717f7a1",
+      "title": "Japan pledges $3.5 billion to Ukraine’s budget via World Bank: Zelensky - The News International",
+      "description": "Japan pledges $3.5 billion to Ukraine’s budget via World Bank: Zelensky The News International",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR2V6eG5lT3VtV1FGZFdTQ1JNd2FlWDdfaTFQUHVNRFRLRWo4dm04N0h0M0p6TWRKYjJtcWpZSHozM3ZCS1lpRE1jdlpGZk4xdE9qZFg5NzUxUzlLd1hjVVYtSDNJRk8xbWdYa3RYbGFwcDctV3JfZUtPTW8wdUV1NWFtT3pqSEt2UnBoUVpWcFJPOWtoNFZQQUEza0hYb004aXgxTUlydzZFRGxfZnfSAaoBQVVfeXFMTTN4ZmNQNk9CWHlLYUpvX21JUFRuME1DamJuaWNaR3ZsNEdwa2ZRQ1BlM1NzakpMd1p1dlYxWkxScUZ1d0hHZWxtODhJRHp3M0JYNE9MZVNWT3VESWpuOGdOdktoeWdZajB3dUxvcF9vNVVuNkEwT3ZERjFLLURZOWQ5UFBLbzZHS0k5aHkzUnBPU244YWxHWlhuMk1YSnIycnR1VFA0ZHJDcUE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR2V6eG5lT3VtV1FGZFdTQ1JNd2FlWDdfaTFQUHVNRFRLRWo4dm04N0h0M0p6TWRKYjJtcWpZSHozM3ZCS1lpRE1jdlpGZk4xdE9qZFg5NzUxUzlLd1hjVVYtSDNJRk8xbWdYa3RYbGFwcDctV3JfZUtPTW8wdUV1NWFtT3pqSEt2UnBoUVpWcFJPOWtoNFZQQUEza0hYb004aXgxTUlydzZFRGxfZnfSAaoBQVVfeXFMTTN4ZmNQNk9CWHlLYUpvX21JUFRuME1DamJuaWNaR3ZsNEdwa2ZRQ1BlM1NzakpMd1p1dlYxWkxScUZ1d0hHZWxtODhJRHp3M0JYNE9MZVNWT3VESWpuOGdOdktoeWdZajB3dUxvcF9vNVVuNkEwT3ZERjFLLURZOWQ5UFBLbzZHS0k5aHkzUnBPU244YWxHWlhuMk1YSnIycnR1VFA0ZHJDcUE?oc=5",
+      "source": "The News International",
+      "category": "World",
+      "publishedAt": "2026-12-19T13:29:00Z"
+    },
+    {
       "id": "51d4468019a7159f8d2a",
       "title": "2 beef pho varieties among world's 5 best meat soups - VnExpress International",
       "description": "2 beef pho varieties among world's 5 best meat soups VnExpress International",
@@ -277,6 +299,16 @@
       "source": "VnExpress International",
       "category": "World",
       "publishedAt": "2026-12-19T09:43:36Z"
+    },
+    {
+      "id": "f11a6fb59251f1524c44",
+      "title": "Energy and heating prices to rise in Czechia in 2027 — Radio Prague International - UA.NEWS",
+      "description": "Energy and heating prices to rise in Czechia in 2027 — Radio Prague International UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGNUSXZoQTFCSXVRT1UxQS1qQ1lpWEdtUTZVemw0VU1vYU1wUDZva0NWUFBfMWFCVUFwdXd6T0U4MEV3YVE0VE93QkltZXBpbHNYaTFEM01YODZuQjNRU2Z1VkdRdER3Vm5XRnVfckdYaGFQMGdyeGc3b0wyWVlGMlVOaDJXNmZ4dHN3cFBJNk5COE13ekxQNldtWXhpX2xwcGlCblF4ejg2a0wwbHJSajlDV3JwR0YxeGlN?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGNUSXZoQTFCSXVRT1UxQS1qQ1lpWEdtUTZVemw0VU1vYU1wUDZva0NWUFBfMWFCVUFwdXd6T0U4MEV3YVE0VE93QkltZXBpbHNYaTFEM01YODZuQjNRU2Z1VkdRdER3Vm5XRnVfckdYaGFQMGdyeGc3b0wyWVlGMlVOaDJXNmZ4dHN3cFBJNk5COE13ekxQNldtWXhpX2xwcGlCblF4ejg2a0wwbHJSajlDV3JwR0YxeGlN?oc=5",
+      "source": "UA.NEWS",
+      "category": "World",
+      "publishedAt": "2026-12-19T07:03:17Z"
     },
     {
       "id": "97af2e0b7bbab2bed2a3",
@@ -407,6 +439,16 @@
       "source": "The Economic Times",
       "category": "World",
       "publishedAt": "2026-12-18T10:38:04Z"
+    },
+    {
+      "id": "53b3ab50350efdf8c8ee",
+      "title": "US environmental agency EPA to shut down searchable archive of decades of pollution records - Down To Earth",
+      "description": "US environmental agency EPA to shut down searchable archive of decades of pollution records Down To Earth",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLXpkaWJBdm5QcVg1SWstVXMxakVQOG1pZkw1a3ZFNWJOYTZtaHB2dnVQTTlza1V1ak5NYXZTcjNYTEZJbzNNZzR3Mm9tZ3ZqX3k2YXdXOVljODlYdTFMV3ROWHplR2NSMHQ4MGtWaERKQlNvZ2RTSTdUck55NVJhZktkZGJrb0l2dHNTbFFsMWItYnRtUExQUjVhZkw2bDZVd0hQVGxJdUVaWGlDeDIxYWc2NVhQOFQ5RFVzT3ItbkwtaHBkVjJoMW930gHXAUFVX3lxTE94azZjMVRkZlVHeWRLWjFPYWxTbXJqZDJONTJFS3pTX3lvYWxaSlB0MmwxNWxmVnFZRmtjMWFwdnZicXFPdzJqN1UtYzBYc21WZ2hrRjhhbGEzNlhxMWw3TzkwanhvMEZ6OGhEY0Z6RjFLbG5KNTM3NXlEZUtzSjdzMUd0UmlqQjRGNEotSVFPQ1ZsQWp6ajZxYUFQUTNucjg2b09BMTNvVXcxUGFKaGR4aDVFNVhhdDFlekQzZzYzYXB2ZWdvM0gzN0t3eFF0WlBGQlFTTGFz?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLXpkaWJBdm5QcVg1SWstVXMxakVQOG1pZkw1a3ZFNWJOYTZtaHB2dnVQTTlza1V1ak5NYXZTcjNYTEZJbzNNZzR3Mm9tZ3ZqX3k2YXdXOVljODlYdTFMV3ROWHplR2NSMHQ4MGtWaERKQlNvZ2RTSTdUck55NVJhZktkZGJrb0l2dHNTbFFsMWItYnRtUExQUjVhZkw2bDZVd0hQVGxJdUVaWGlDeDIxYWc2NVhQOFQ5RFVzT3ItbkwtaHBkVjJoMW930gHXAUFVX3lxTE94azZjMVRkZlVHeWRLWjFPYWxTbXJqZDJONTJFS3pTX3lvYWxaSlB0MmwxNWxmVnFZRmtjMWFwdnZicXFPdzJqN1UtYzBYc21WZ2hrRjhhbGEzNlhxMWw3TzkwanhvMEZ6OGhEY0Z6RjFLbG5KNTM3NXlEZUtzSjdzMUd0UmlqQjRGNEotSVFPQ1ZsQWp6ajZxYUFQUTNucjg2b09BMTNvVXcxUGFKaGR4aDVFNVhhdDFlekQzZzYzYXB2ZWdvM0gzN0t3eFF0WlBGQlFTTGFz?oc=5",
+      "source": "Down To Earth",
+      "category": "Environment",
+      "publishedAt": "2026-12-18T09:32:00Z"
     },
     {
       "id": "14e0de161ed637a5d08c",
@@ -1487,58 +1529,8 @@
       "source": "thecanadianpressnews.ca",
       "category": "World",
       "publishedAt": "2026-12-13T00:06:29Z"
-    },
-    {
-      "id": "a2a9dcf57cf1c7912759",
-      "title": "“Thailand is here!”: World Cup debutants make their mark on the international Baseball5 stage - World Baseball Softball Confederation (WBSC)",
-      "description": "“Thailand is here!”: World Cup debutants make their mark on the international Baseball5 stage World Baseball Softball Confederation (WBSC)",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT2hnTk9pT2FpemJqNUtKNFZqQ1FGQlRlZ1pZQjRha2k4UFRibWt6a3QycEpZenFUSmxZQ2RpVlZmMWVkcUJWM2NDVjB1VGE1bWdoMEhrS1ZiQ0lZQzFodnRBY29XSXctYnoyMVd4YVVVWDc5SW9rYTJlU0ZIcXVXdFhOZDUtdEZnT1kzRHN2NEJiODZaZXlfanpPRDFNczFzcWZCYkxUMi1hZFdLc2p5LWhKS3JtbTdHRVE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT2hnTk9pT2FpemJqNUtKNFZqQ1FGQlRlZ1pZQjRha2k4UFRibWt6a3QycEpZenFUSmxZQ2RpVlZmMWVkcUJWM2NDVjB1VGE1bWdoMEhrS1ZiQ0lZQzFodnRBY29XSXctYnoyMVd4YVVVWDc5SW9rYTJlU0ZIcXVXdFhOZDUtdEZnT1kzRHN2NEJiODZaZXlfanpPRDFNczFzcWZCYkxUMi1hZFdLc2p5LWhKS3JtbTdHRVE?oc=5",
-      "source": "World Baseball Softball Confederation (WBSC)",
-      "category": "World",
-      "publishedAt": "2026-12-12T16:32:34Z"
-    },
-    {
-      "id": "449d364f9f85f9926931",
-      "title": "Saudi Arabia has won five medals at the World Robot Olympiad (WRO) International Final 2026. - Saudi Gazette",
-      "description": "Saudi Arabia has won five medals at the World Robot Olympiad (WRO) International Final 2026. Saudi Gazette",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMklFRjJURVVockdSR1hFXzdwSDZFd29EZ0xFVGpiRmxHdFJnckR0YmloOUw0ZWhhWkwtU2Q5VVFPaWR6TXFzTHo1WGtWSG5UcGlwUGE2UVhGQzRQLWVoV3ZZd2gzWFQ4U1RlakcyenNuSkVIWFFiVERvWTBGUXVla29kSWo2LVdpNnpaR1NGcXRxV0tDTTJuQ1Y1Tlg0bjcyVkFzcHdsd1FpQ1JOZjB6NDZKRzFrVXFFdUtjdi1QNGhFeGFFeGRfSWhNcTlRVG9oX0hsT3FCTlh4eWZZQXc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMklFRjJURVVockdSR1hFXzdwSDZFd29EZ0xFVGpiRmxHdFJnckR0YmloOUw0ZWhhWkwtU2Q5VVFPaWR6TXFzTHo1WGtWSG5UcGlwUGE2UVhGQzRQLWVoV3ZZd2gzWFQ4U1RlakcyenNuSkVIWFFiVERvWTBGUXVla29kSWo2LVdpNnpaR1NGcXRxV0tDTTJuQ1Y1Tlg0bjcyVkFzcHdsd1FpQ1JOZjB6NDZKRzFrVXFFdUtjdi1QNGhFeGFFeGRfSWhNcTlRVG9oX0hsT3FCTlh4eWZZQXc?oc=5",
-      "source": "Saudi Gazette",
-      "category": "World",
-      "publishedAt": "2026-12-12T15:05:00Z"
-    },
-    {
-      "id": "57f45d054ad3df1f756b",
-      "title": "World leaders begin arriving at Miami International Airport as G20 summit security intensifies - WPLG Local 10",
-      "description": "World leaders begin arriving at Miami International Airport as G20 summit security intensifies WPLG Local 10",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX0pCYXdqTzN1cHM4OWtiMUd1QmktY0lzQ0xWdWFOMC1KOEF2Q1YtVHg1elNBdi15TXpZV1R3Ym03U1pvMEdxRnhJc2p5c19ONk4zS1ZSMHYwVUNOaFVISUxfQ2kyam83Qlg4SFVJejl5ZGpiVmpMV0hlbDNOUHdhNk1mVk1WT01pWFlNcjBrdnpJNlhnRXF6WTZqRnA3UnoxYkNkVVN5N0hxLUZtaUxPdEJwZlFnczJqVWkwbTFaVmhJVEZYaFpadjZiTXhzak5wYkE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX0pCYXdqTzN1cHM4OWtiMUd1QmktY0lzQ0xWdWFOMC1KOEF2Q1YtVHg1elNBdi15TXpZV1R3Ym03U1pvMEdxRnhJc2p5c19ONk4zS1ZSMHYwVUNOaFVISUxfQ2kyam83Qlg4SFVJejl5ZGpiVmpMV0hlbDNOUHdhNk1mVk1WT01pWFlNcjBrdnpJNlhnRXF6WTZqRnA3UnoxYkNkVVN5N0hxLUZtaUxPdEJwZlFnczJqVWkwbTFaVmhJVEZYaFpadjZiTXhzak5wYkE?oc=5",
-      "source": "WPLG Local 10",
-      "category": "World",
-      "publishedAt": "2026-12-12T14:51:50Z"
-    },
-    {
-      "id": "eb23f16aee95f6125718",
-      "title": "Climate change health risks growing, review of 400 studies finds - WOODTV.com",
-      "description": "Climate change health risks growing, review of 400 studies finds WOODTV.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUnFiZmEydGtHLWNUXzY5bU1ncGJNd0JYUHRVOUdBYzhvRmxmaGIzcmxTN18wRUQ5UWlLeFRjdUtUMHUzNGFjbWlPd0Q1S2ZJZ1hLeVJWa09ORTBuTTk3S3RZQ1ZiQXlxcldOaC13dV9kbjkzZ1BnOGxBY1dUdmpkbThPNjRsWW5TU3JKNGdKWEZOVUpGY1lF0gGcAUFVX3lxTE9WRjF0LXVvRm1uR0FyX3lOMzFnY1QzcFlPci1SVGJ6VXZjUmVPQ0xnRVFPdTJyaU5KWHhhb2U5MlJvelZHM0xtdGxpVTctVlB1ZDF5MnpnQ2h4QktnQlVPRUFsODZxZ0JzRTBBbXBJMzFNczVEZ19qVmU1S3Q3d0tVbENGXzZfTTlLamNSODFYN0tWa05KakpHRkVmUg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUnFiZmEydGtHLWNUXzY5bU1ncGJNd0JYUHRVOUdBYzhvRmxmaGIzcmxTN18wRUQ5UWlLeFRjdUtUMHUzNGFjbWlPd0Q1S2ZJZ1hLeVJWa09ORTBuTTk3S3RZQ1ZiQXlxcldOaC13dV9kbjkzZ1BnOGxBY1dUdmpkbThPNjRsWW5TU3JKNGdKWEZOVUpGY1lF0gGcAUFVX3lxTE9WRjF0LXVvRm1uR0FyX3lOMzFnY1QzcFlPci1SVGJ6VXZjUmVPQ0xnRVFPdTJyaU5KWHhhb2U5MlJvelZHM0xtdGxpVTctVlB1ZDF5MnpnQ2h4QktnQlVPRUFsODZxZ0JzRTBBbXBJMzFNczVEZ19qVmU1S3Q3d0tVbENGXzZfTTlLamNSODFYN0tWa05KakpHRkVmUg?oc=5",
-      "source": "WOODTV.com",
-      "category": "Environment",
-      "publishedAt": "2026-12-12T14:00:56Z"
-    },
-    {
-      "id": "ea4f706b4637f8f1efbb",
-      "title": "5 Asian airports among world's 10 busiest international hubs in 2026 - VnExpress International",
-      "description": "5 Asian airports among world's 10 busiest international hubs in 2026 VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTU84bHlSaXh5NlQxSkI1b3BiT1NLODNhNm5MSVI5Ui1FbVVXNV9pRWU3NTM4NkNwdHB1bnkycGRCeFcxd0ZXbmlRbFpLRHp0UDVqSmNaUURweUFMa1JsZWw2VnFWa1hGSzJHWGhYNGZieDIwX2J1bi04bEhFR0xnWVZzRzVHM3VGdEhRcjBPNHludlN4a3dyWF93UjNRblZ1akpPUlg2RnM4bUpYeTFqeThmSm5vMmxnSXJfSmI5eUxvdw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTU84bHlSaXh5NlQxSkI1b3BiT1NLODNhNm5MSVI5Ui1FbVVXNV9pRWU3NTM4NkNwdHB1bnkycGRCeFcxd0ZXbmlRbFpLRHp0UDVqSmNaUURweUFMa1JsZWw2VnFWa1hGSzJHWGhYNGZieDIwX2J1bi04bEhFR0xnWVZzRzVHM3VGdEhRcjBPNHludlN4a3dyWF93UjNRblZ1akpPUlg2RnM4bUpYeTFqeThmSm5vMmxnSXJfSmI5eUxvdw?oc=5",
-      "source": "VnExpress International",
-      "category": "World",
-      "publishedAt": "2026-12-12T12:19:54Z"
     }
   ],
-  "lastUpdated": "2026-12-19T11:41:30Z",
-  "updatedAt": "2026-12-19T11:41:30Z"
+  "lastUpdated": "2026-12-19T16:44:50Z",
+  "updatedAt": "2026-12-19T16:44:50Z"
 }
