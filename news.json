@@ -240,36 +240,56 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-19T20:06:58Z",
-    "lastSuccessfulRun": "2026-12-19T20:06:58Z",
-    "lastUpdated": "2026-12-19T20:06:58Z",
+    "lastRun": "2026-12-19T23:19:59Z",
+    "lastSuccessfulRun": "2026-12-19T23:19:59Z",
+    "lastUpdated": "2026-12-19T23:19:59Z",
     "articlesAdded": 4,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 18,
+    "duplicatesRemoved": 17,
     "failedSources": [],
     "newArticleIds": [
-      "0627f5b18338c6facf44",
-      "8f84ad1d14b8fd3a2a47",
-      "5a80e6b88bbc5b8025d6",
-      "a5c36e80991a60eda992"
+      "231a1b3be390fbcdda9e",
+      "185bd93e888605b75ff2",
+      "9dde4911b3bfdfe67d7d",
+      "8fa09883833b415d70ce"
     ],
     "updatedArticleIds": [],
     "articlesRemoved": 0,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 130,
+    "totalArticles": 134,
     "categories": {
-      "World": 111,
+      "World": 114,
       "India": 0,
       "Technology": 5,
-      "Environment": 12,
+      "Environment": 13,
       "Disaster": 2
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "231a1b3be390fbcdda9e",
+      "title": "World FairField International Festival planned for Feb. 13 - Southeast Iowa Union",
+      "description": "World FairField International Festival planned for Feb. 13 Southeast Iowa Union",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOGk3d3NFZDVkemt2REx0dGcxb2ZRSHJnbElLSklnTkZfaXdfUUZsbUdGQlBRQWkwSEZIUjdQakNob1RoX2N3ZUR4Z3ZSYmlPdmR1YmNQNThGY05NMWZsYlVURUFxV1lPQUFzN0hvYTN3MUo1MXpfLThZUGF6QWQxV0dRQ1hBRDR2Y1BZZDFIRlcxeENiV2U0ajdUMC16ZlVTT1RlZUhvWWt2R2t6cVlOeFlfQXh1SzZHTXIyV0FlRUNHaUpDc3VmTTVWLVIybUd6aFl3UVlSTWlmbVZkVGNWeDktcFREWlViRkZOamh3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOGk3d3NFZDVkemt2REx0dGcxb2ZRSHJnbElLSklnTkZfaXdfUUZsbUdGQlBRQWkwSEZIUjdQakNob1RoX2N3ZUR4Z3ZSYmlPdmR1YmNQNThGY05NMWZsYlVURUFxV1lPQUFzN0hvYTN3MUo1MXpfLThZUGF6QWQxV0dRQ1hBRDR2Y1BZZDFIRlcxeENiV2U0ajdUMC16ZlVTT1RlZUhvWWt2R2t6cVlOeFlfQXh1SzZHTXIyV0FlRUNHaUpDc3VmTTVWLVIybUd6aFl3UVlSTWlmbVZkVGNWeDktcFREWlViRkZOamh3?oc=5",
+      "source": "Southeast Iowa Union",
+      "category": "World",
+      "publishedAt": "2026-12-19T21:10:00Z"
+    },
+    {
+      "id": "185bd93e888605b75ff2",
+      "title": "Oxfordshire bowler selected for major international tournament - Yahoo News UK",
+      "description": "Oxfordshire bowler selected for major international tournament Yahoo News UK",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUnZqZnFfV1pkeGtpZkk5SlVidFJXejZra1RPMmp6R1Fmcl9oeWVaNGdGTFRsNzVkYlVwdXQyM1pGS2lEVVE3RWM3S1g3d3FhN25MclVmQmRoc29hUUJNektMQkNCOHo4M2F0UG9LTHVPQmxYdW9TaXlSVGtSQzFneXBGbDFhT0dBd0t1QkJ4NVhYUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUnZqZnFfV1pkeGtpZkk5SlVidFJXejZra1RPMmp6R1Fmcl9oeWVaNGdGTFRsNzVkYlVwdXQyM1pGS2lEVVE3RWM3S1g3d3FhN25MclVmQmRoc29hUUJNektMQkNCOHo4M2F0UG9LTHVPQmxYdW9TaXlSVGtSQzFneXBGbDFhT0dBd0t1QkJ4NVhYUQ?oc=5",
+      "source": "Yahoo News UK",
+      "category": "World",
+      "publishedAt": "2026-12-19T20:00:00Z"
+    },
     {
       "id": "0627f5b18338c6facf44",
       "title": "Serbia seeks international help to investigate blasts at an explosives factory - WV News",
@@ -299,6 +319,16 @@
       "source": "Hindustan Times",
       "category": "World",
       "publishedAt": "2026-12-19T18:45:13Z"
+    },
+    {
+      "id": "9dde4911b3bfdfe67d7d",
+      "title": "Serbia seeks international help to investigate blasts at an explosives factory - News4JAX",
+      "description": "Serbia seeks international help to investigate blasts at an explosives factory News4JAX",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMU1PUFMxbXRKQ0pSZkNSbkJIYTRHZWgzOTA1dHdJM1NHaUNrcE81cjB3UEVrLVZGOWpQejY2YTVyYWdGZnBKMl9fOE9LNlkzZVBGdkRZbFpfZ0c2bkRha0l0WlVFOEs4WHNqYXd4S0VnQjN2NTRnUTZQVzQwbkZVS1d2TFNIYWk0QlZWQkRaOTRUMzBtWWd2QVFkVGZ1aHpXbzF2SkxPeC1IZWlwbm5TSGtpMGdvMVJwNjlmODcwX3RDMWxOMlpn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMU1PUFMxbXRKQ0pSZkNSbkJIYTRHZWgzOTA1dHdJM1NHaUNrcE81cjB3UEVrLVZGOWpQejY2YTVyYWdGZnBKMl9fOE9LNlkzZVBGdkRZbFpfZ0c2bkRha0l0WlVFOEs4WHNqYXd4S0VnQjN2NTRnUTZQVzQwbkZVS1d2TFNIYWk0QlZWQkRaOTRUMzBtWWd2QVFkVGZ1aHpXbzF2SkxPeC1IZWlwbm5TSGtpMGdvMVJwNjlmODcwX3RDMWxOMlpn?oc=5",
+      "source": "News4JAX",
+      "category": "World",
+      "publishedAt": "2026-12-19T18:44:00Z"
     },
     {
       "id": "a5c36e80991a60eda992",
@@ -1261,6 +1291,16 @@
       "publishedAt": "2026-12-14T21:00:00Z"
     },
     {
+      "id": "8fa09883833b415d70ce",
+      "title": "Air quality - UNEP - UN Environment Programme",
+      "description": "Air quality UNEP - UN Environment Programme",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kem1WbDg1YThUazFFVmhuTlhPMDB1SzhaM3ZPVDFnWEJNMGZvdXdWY0szaXBCd0l1YnNZby1GbGtueTJENV8wNnNERjZVdVdXdEJhVG9hZm5udw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kem1WbDg1YThUazFFVmhuTlhPMDB1SzhaM3ZPVDFnWEJNMGZvdXdWY0szaXBCd0l1YnNZby1GbGtueTJENV8wNnNERjZVdVdXdEJhVG9hZm5udw?oc=5",
+      "source": "UNEP - UN Environment Programme",
+      "category": "Environment",
+      "publishedAt": "2026-12-14T21:00:00Z"
+    },
+    {
       "id": "569b6933aa18bb927107",
       "title": "The EPA is about to pull the plug on 30 years of environmental records - The Verge",
       "description": "The EPA is about to pull the plug on 30 years of environmental records The Verge",
@@ -1571,6 +1611,6 @@
       "publishedAt": "2026-12-13T00:06:29Z"
     }
   ],
-  "lastUpdated": "2026-12-19T20:06:58Z",
-  "updatedAt": "2026-12-19T20:06:58Z"
+  "lastUpdated": "2026-12-19T23:19:59Z",
+  "updatedAt": "2026-12-19T23:19:59Z"
 }
