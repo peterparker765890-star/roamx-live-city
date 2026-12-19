@@ -240,18 +240,22 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-19T00:19:40Z",
-    "lastSuccessfulRun": "2026-12-19T00:19:40Z",
-    "lastUpdated": "2026-12-19T00:19:40Z",
-    "articlesAdded": 1,
+    "lastRun": "2026-12-19T05:37:43Z",
+    "lastSuccessfulRun": "2026-12-19T05:37:43Z",
+    "lastUpdated": "2026-12-19T05:37:43Z",
+    "articlesAdded": 5,
     "articlesUpdated": 0,
     "duplicatesRemoved": 15,
     "failedSources": [],
     "newArticleIds": [
-      "e7637763df7c1331da78"
+      "b101faf70651101510cb",
+      "51d4468019a7159f8d2a",
+      "16001c407f0d98883d92",
+      "1862f362cbf41cd6322a",
+      "fd461269888fdf41d9b2"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 2,
+    "articlesRemoved": 5,
     "successfulSources": 9
   },
   "statistics": {
@@ -267,6 +271,46 @@
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "b101faf70651101510cb",
+      "title": "Algiers International Half Marathon 2026 Results: Maywa and Cherop Defend Titles - World-Track",
+      "description": "Algiers International Half Marathon 2026 Results: Maywa and Cherop Defend Titles World-Track",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeUp0emlwVVB2YTlwQlJfVWFQRWN1b0pSMGNxUjVtMC14M2tFclhNYjRDWVZ5Z09XWHUzeExEcFdyLWN0cjQzbUF2REVDTFZxWkpyNjhNWmpaeGhRNGFrZ2ZXY1JrS2ZVTFZxQnYzbHdTaE9uZHpHOXluQ0FWOHROWEhjTXcxYjBFcVZlQzlRQXpvMEpFOENIOW9B?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeUp0emlwVVB2YTlwQlJfVWFQRWN1b0pSMGNxUjVtMC14M2tFclhNYjRDWVZ5Z09XWHUzeExEcFdyLWN0cjQzbUF2REVDTFZxWkpyNjhNWmpaeGhRNGFrZ2ZXY1JrS2ZVTFZxQnYzbHdTaE9uZHpHOXluQ0FWOHROWEhjTXcxYjBFcVZlQzlRQXpvMEpFOENIOW9B?oc=5",
+      "source": "World-Track",
+      "category": "World",
+      "publishedAt": "2026-12-19T03:04:47Z"
+    },
+    {
+      "id": "51d4468019a7159f8d2a",
+      "title": "2 beef pho varieties among world's 5 best meat soups - VnExpress International",
+      "description": "2 beef pho varieties among world's 5 best meat soups VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazg4dDhhYVBWMW1ReGVHWGtlY0F1enFIcHhITWdJMEc3X0tNcTNEWnRFcmNqU0EwUDRaYnVnU25yN01FX0hIUnNyaG0wMDg2UDJxU0R3SXBIYTJHYzViRVNOMGVKRDNkMnVNSlNNYlVwaEs1SjBZbFdlek8tYk5TM3ZhczJDQ2gtTXNBeGRIMTEyV0Zab2lPX19McGo1UXllZjl3QkF2aTZjbkNyMjYwOHBjSUs?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazg4dDhhYVBWMW1ReGVHWGtlY0F1enFIcHhITWdJMEc3X0tNcTNEWnRFcmNqU0EwUDRaYnVnU25yN01FX0hIUnNyaG0wMDg2UDJxU0R3SXBIYTJHYzViRVNOMGVKRDNkMnVNSlNNYlVwaEs1SjBZbFdlek8tYk5TM3ZhczJDQ2gtTXNBeGRIMTEyV0Zab2lPX19McGo1UXllZjl3QkF2aTZjbkNyMjYwOHBjSUs?oc=5",
+      "source": "VnExpress International",
+      "category": "World",
+      "publishedAt": "2026-12-19T03:00:00Z"
+    },
+    {
+      "id": "16001c407f0d98883d92",
+      "title": "US lawmakers propose new immigration plan for foreign workers, international students | Hindustan Times - Hindustan Times",
+      "description": "US lawmakers propose new immigration plan for foreign workers, international students | Hindustan Times Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNc19maXJZN3pSS3JIUFVKQXVxTU5EQVU2VXdtSWhqTnJ3bm81eG56eXRtMnpHQ01VXzhUMy1xdWRqTGhycVdFNW1ORlh1bDZPS2hCT2ZiU0pSeGg0RVRiSGdJN2NsRDNORlNPMWNPNGhMVjQ1NUk4bTRWeW9Kb1FST0Fad0YxQ0R2aUpwOW54Q0Fzb1JQWVlyTEdBa0I0YXprejZzanlNQXA0Q3JPaHhCTVIzbFdHSkUxcnlicVJ2SGlFUU5uUnlKT05BS0YyZlhBX09vcmNwYzBpckZsRy1fMUxDeTBHR2p4OGNj0gHwAUFVX3lxTFBSZ0xwdEg0ck9oV0VwR1ZiQXVpOFk0aDZFazhPMVlDN0ZaZVp2TWg2TFl3UXUxN2ZhSEhaakQ5Uk80Ry0tNFBhV29YX1YzZ01qSzJFVEktZWpCSWl0eEhMb3BvNi1haU8xYlk3NmhDRmlZdC04SGdjUmlsakJCSDhVaWtDSDBEam5oRFhCdVA5YU5SZFFQYm1wNWxKeVFVSkdNTlBlNEJWVEN3TS1FTkJ6dnQ4THJfbi1CcEM0RVVfa3p3TTlvYnVPZjVXVjBsQnZUSUtQb1EzS3FYdGdEdFg4Z19pTmF3eHN2SXFtelBMNQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNc19maXJZN3pSS3JIUFVKQXVxTU5EQVU2VXdtSWhqTnJ3bm81eG56eXRtMnpHQ01VXzhUMy1xdWRqTGhycVdFNW1ORlh1bDZPS2hCT2ZiU0pSeGg0RVRiSGdJN2NsRDNORlNPMWNPNGhMVjQ1NUk4bTRWeW9Kb1FST0Fad0YxQ0R2aUpwOW54Q0Fzb1JQWVlyTEdBa0I0YXprejZzanlNQXA0Q3JPaHhCTVIzbFdHSkUxcnlicVJ2SGlFUU5uUnlKT05BS0YyZlhBX09vcmNwYzBpckZsRy1fMUxDeTBHR2p4OGNj0gHwAUFVX3lxTFBSZ0xwdEg0ck9oV0VwR1ZiQXVpOFk0aDZFazhPMVlDN0ZaZVp2TWg2TFl3UXUxN2ZhSEhaakQ5Uk80Ry0tNFBhV29YX1YzZ01qSzJFVEktZWpCSWl0eEhMb3BvNi1haU8xYlk3NmhDRmlZdC04SGdjUmlsakJCSDhVaWtDSDBEam5oRFhCdVA5YU5SZFFQYm1wNWxKeVFVSkdNTlBlNEJWVEN3TS1FTkJ6dnQ4THJfbi1CcEM0RVVfa3p3TTlvYnVPZjVXVjBsQnZUSUtQb1EzS3FYdGdEdFg4Z19pTmF3eHN2SXFtelBMNQ?oc=5",
+      "source": "Hindustan Times",
+      "category": "World",
+      "publishedAt": "2026-12-19T01:26:20Z"
+    },
+    {
+      "id": "1862f362cbf41cd6322a",
+      "title": "International Migrants Day Highlights Millions’ Search for Safety and Better Lives - ShiaWaves",
+      "description": "International Migrants Day Highlights Millions’ Search for Safety and Better Lives ShiaWaves",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPamVwd3JLRlhQbmlmUEZpdFN2TURQZ0d4WHNfLWw0MW8zNTN2ZlJCS0ZvQm9rWDVFa2VCX3lQNG5VSGFETXE2UHpzVlJ2V3B6SU4zVWhuNWhyZjVJTHZzSGJWMDczcWxFQ1pLSzVBMjNlMkx5dzhfSlNYSFNad1JxeGFaemRjbHpvX29ORkQybHFrY3Q2NGtPd0tqczZmUVk0S1htOE5UbWVzRzBTajBpU2dOSGJBVnJCSXA4TUhKSkttUDBzRURUYnZjbWJjTzN0TlU3NFg1bUpDLXVpZEE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPamVwd3JLRlhQbmlmUEZpdFN2TURQZ0d4WHNfLWw0MW8zNTN2ZlJCS0ZvQm9rWDVFa2VCX3lQNG5VSGFETXE2UHpzVlJ2V3B6SU4zVWhuNWhyZjVJTHZzSGJWMDczcWxFQ1pLSzVBMjNlMkx5dzhfSlNYSFNad1JxeGFaemRjbHpvX29ORkQybHFrY3Q2NGtPd0tqczZmUVk0S1htOE5UbWVzRzBTajBpU2dOSGJBVnJCSXA4TUhKSkttUDBzRURUYnZjbWJjTzN0TlU3NFg1bUpDLXVpZEE?oc=5",
+      "source": "ShiaWaves",
+      "category": "World",
+      "publishedAt": "2026-12-18T21:43:12Z"
+    },
     {
       "id": "e7637763df7c1331da78",
       "title": "What in the World? - Foreign Policy",
@@ -556,6 +600,16 @@
       "source": "Morocco World News",
       "category": "World",
       "publishedAt": "2026-12-17T12:11:02Z"
+    },
+    {
+      "id": "fd461269888fdf41d9b2",
+      "title": "The best environmental journalism of 2026 - Greenpeace",
+      "description": "The best environmental journalism of 2026 Greenpeace",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcDg1N3FXc3FYOFVtNjZNaWFEZU9kY0xYMTEzY0t5N1Z4RmQ1RGVqcGFlaVhRcURxbzBfQkhfRU50bVBUUXpURG1uYkwyMUpzMFdpUHgxZEQ0S3h4LWJXdE5JaE5WVW03dnZVek85bV9DaGhyNVhPYnBkS2NrTm43TVh2VUZkaEtIeGF1WXh0MA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcDg1N3FXc3FYOFVtNjZNaWFEZU9kY0xYMTEzY0t5N1Z4RmQ1RGVqcGFlaVhRcURxbzBfQkhfRU50bVBUUXpURG1uYkwyMUpzMFdpUHgxZEQ0S3h4LWJXdE5JaE5WVW03dnZVek85bV9DaGhyNVhPYnBkS2NrTm43TVh2VUZkaEtIeGF1WXh0MA?oc=5",
+      "source": "Greenpeace",
+      "category": "Environment",
+      "publishedAt": "2026-12-17T11:59:32Z"
     },
     {
       "id": "601b5453317fec33e44b",
@@ -1586,58 +1640,8 @@
       "source": "VnExpress International",
       "category": "World",
       "publishedAt": "2026-12-12T06:14:29Z"
-    },
-    {
-      "id": "63462d4913c38decb2c8",
-      "title": "Myanmar Genocide Ruling Exposes Limits of International Law - Tempo.co English",
-      "description": "Myanmar Genocide Ruling Exposes Limits of International Law Tempo.co English",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdUFWZTF1VmNFaGNnQmlIcFVGUjFac2w3TVl3SmlYakJoNnBxYVdkSXhKRWEzTG1xVVNNZUxSTFhWaDZaSnVGRk53UUUwQlQtSHFNTzVxaHhkQUx6dzdyRVp1S0ZhbTB6bU90WHczcThzU2xYcXVXX20zQVJoMXJfTUIyeV9PS1ZQbHVRQnBwS0Yyd1U3LUtN?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdUFWZTF1VmNFaGNnQmlIcFVGUjFac2w3TVl3SmlYakJoNnBxYVdkSXhKRWEzTG1xVVNNZUxSTFhWaDZaSnVGRk53UUUwQlQtSHFNTzVxaHhkQUx6dzdyRVp1S0ZhbTB6bU90WHczcThzU2xYcXVXX20zQVJoMXJfTUIyeV9PS1ZQbHVRQnBwS0Yyd1U3LUtN?oc=5",
-      "source": "Tempo.co English",
-      "category": "World",
-      "publishedAt": "2026-12-12T02:30:19Z"
-    },
-    {
-      "id": "b123ecc9036150bf15c8",
-      "title": "2027 Legislative Agenda - Environment America",
-      "description": "2027 Legislative Agenda Environment America",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vMXAwUlQwZkxlaDR0blFQNzIyUU9oeFB3VXlHbzZidWpWVWNmSXpFMHhUWk9mSUxVWHBzUTl3OUM2QnVQQktoWnhsdDBqVmdhdXRBZWgwbGk4WWFLMnVfM3c0U2NkbWVERkFkSHFjTUtOTDA3RzN0Zkh3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vMXAwUlQwZkxlaDR0blFQNzIyUU9oeFB3VXlHbzZidWpWVWNmSXpFMHhUWk9mSUxVWHBzUTl3OUM2QnVQQktoWnhsdDBqVmdhdXRBZWgwbGk4WWFLMnVfM3c0U2NkbWVERkFkSHFjTUtOTDA3RzN0Zkh3?oc=5",
-      "source": "Environment America",
-      "category": "Environment",
-      "publishedAt": "2026-12-12T01:04:53Z"
-    },
-    {
-      "id": "362782f31bf5d686a5da",
-      "title": "Javokhir Sindarov is the new World Champion – International Chess Federation - FIDE",
-      "description": "Javokhir Sindarov is the new World Champion – International Chess Federation FIDE",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xQTZNbHJSd3E3ejlRcDBkRnRKdDlPd0x6Tmp2WlVDV0VYNGNWMnBmWkVTYkViS0xxWEdOTEozYngtRXA1QnpPWi1vUTRnSmxEZHZ5QVFqZTJiWEpxbV9nWWtpaURtcEVGcmFBU010alVqeGs?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xQTZNbHJSd3E3ejlRcDBkRnRKdDlPd0x6Tmp2WlVDV0VYNGNWMnBmWkVTYkViS0xxWEdOTEozYngtRXA1QnpPWi1vUTRnSmxEZHZ5QVFqZTJiWEpxbV9nWWtpaURtcEVGcmFBU010alVqeGs?oc=5",
-      "source": "FIDE",
-      "category": "World",
-      "publishedAt": "2026-12-12T01:04:40Z"
-    },
-    {
-      "id": "1ecc7e2a29f09f618c77",
-      "title": "Massive international hack exposes passports of world leaders - NBC News",
-      "description": "Massive international hack exposes passports of world leaders NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbUZxSzd4VEhFRFZ3UmV3Qi02TFItNDdIa3ZIajdlcTJmbEgyUGdnRkNtTVE2V2RBRTZGUXRXX1Q4OTc5Vl9FYWxSWFhhakZhQUZ3SHNSZHI5Y0V5MS1maHBWWlBFbk0wYXM3MlBmanpRTEhSSzdkMUNxV1FkeVNhTHpJVEJKRHNUT05hWTBPZDlPN0JaLVUyRHFRUFM3TTJpSktneEdFZWNpYUI3UVl1V1g1NDhSd1BZ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbUZxSzd4VEhFRFZ3UmV3Qi02TFItNDdIa3ZIajdlcTJmbEgyUGdnRkNtTVE2V2RBRTZGUXRXX1Q4OTc5Vl9FYWxSWFhhakZhQUZ3SHNSZHI5Y0V5MS1maHBWWlBFbk0wYXM3MlBmanpRTEhSSzdkMUNxV1FkeVNhTHpJVEJKRHNUT05hWTBPZDlPN0JaLVUyRHFRUFM3TTJpSktneEdFZWNpYUI3UVl1V1g1NDhSd1BZ?oc=5",
-      "source": "NBC News",
-      "category": "World",
-      "publishedAt": "2026-12-12T00:27:55Z"
-    },
-    {
-      "id": "ae1212f2417a6e384aae",
-      "title": "World's oldest person Ethel Caterham dies at 117 - VnExpress International",
-      "description": "World's oldest person Ethel Caterham dies at 117 VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNEVnQmVQNF9haENJbk1FS0tqQWFZSnBpMG5FdFhBN0xGQWtkY1JyTk1kOGJSdnp3bFJhQXBQV01BNzAyQlRqOXR3akhMTklhZ3Y2T2ZMX1FDSzJoNzdLYWg3V2pVaDFraFRwTExxUnE3bkVORzZwYUl1R3ZEckFTRGdMeG5fV3NqeUZhZ0ZUYkFnUzRrRW5sV2ZQLWE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNEVnQmVQNF9haENJbk1FS0tqQWFZSnBpMG5FdFhBN0xGQWtkY1JyTk1kOGJSdnp3bFJhQXBQV01BNzAyQlRqOXR3akhMTklhZ3Y2T2ZMX1FDSzJoNzdLYWg3V2pVaDFraFRwTExxUnE3bkVORzZwYUl1R3ZEckFTRGdMeG5fV3NqeUZhZ0ZUYkFnUzRrRW5sV2ZQLWE?oc=5",
-      "source": "VnExpress International",
-      "category": "World",
-      "publishedAt": "2026-12-12T00:23:30Z"
     }
   ],
-  "lastUpdated": "2026-12-19T00:19:40Z",
-  "updatedAt": "2026-12-19T00:19:40Z"
+  "lastUpdated": "2026-12-19T05:37:43Z",
+  "updatedAt": "2026-12-19T05:37:43Z"
 }
