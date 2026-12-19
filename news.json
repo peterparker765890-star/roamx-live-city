@@ -240,27 +240,27 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-19T16:44:50Z",
-    "lastSuccessfulRun": "2026-12-19T16:44:50Z",
-    "lastUpdated": "2026-12-19T16:44:50Z",
+    "lastRun": "2026-12-19T20:06:58Z",
+    "lastSuccessfulRun": "2026-12-19T20:06:58Z",
+    "lastUpdated": "2026-12-19T20:06:58Z",
     "articlesAdded": 4,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 16,
+    "duplicatesRemoved": 18,
     "failedSources": [],
     "newArticleIds": [
-      "1d4607d7817cf891beed",
-      "2763e1e1395b5717f7a1",
-      "f11a6fb59251f1524c44",
-      "53b3ab50350efdf8c8ee"
+      "0627f5b18338c6facf44",
+      "8f84ad1d14b8fd3a2a47",
+      "5a80e6b88bbc5b8025d6",
+      "a5c36e80991a60eda992"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 5,
+    "articlesRemoved": 0,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 126,
+    "totalArticles": 130,
     "categories": {
-      "World": 107,
+      "World": 111,
       "India": 0,
       "Technology": 5,
       "Environment": 12,
@@ -270,6 +270,46 @@
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "0627f5b18338c6facf44",
+      "title": "Serbia seeks international help to investigate blasts at an explosives factory - WV News",
+      "description": "Serbia seeks international help to investigate blasts at an explosives factory WV News",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQmxHYzlsQVAwUU1Ma3BwVkFBMEpDWndHdnZGZDlzckw4RC1aNmk1Rm8ybEdkcUNNazBjRlMyOHNmNWNwblNhai1Rd3lsRFAxbDhXSEk4aVVqWnpUaGdhcjZKUnEtQXdBTkdpQWdWQkQzM3dWZEtzcFY3QVdySEpkdlFFcE5ib2F2M1FoZnQ2alNjREdfMklxaUNrOUVMR0tYWDNDS3dpU3JoNDVuenRIaUlJRjM4aTRvRVZrNjdlRGxvZ0dtdENiODJEZEdEODZlMkZ0bDBLdnpSM3RTZVJEVVdKVzRlRFB0dW1PdW1JNGl4M0lSUDJZSVBR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQmxHYzlsQVAwUU1Ma3BwVkFBMEpDWndHdnZGZDlzckw4RC1aNmk1Rm8ybEdkcUNNazBjRlMyOHNmNWNwblNhai1Rd3lsRFAxbDhXSEk4aVVqWnpUaGdhcjZKUnEtQXdBTkdpQWdWQkQzM3dWZEtzcFY3QVdySEpkdlFFcE5ib2F2M1FoZnQ2alNjREdfMklxaUNrOUVMR0tYWDNDS3dpU3JoNDVuenRIaUlJRjM4aTRvRVZrNjdlRGxvZ0dtdENiODJEZEdEODZlMkZ0bDBLdnpSM3RTZVJEVVdKVzRlRFB0dW1PdW1JNGl4M0lSUDJZSVBR?oc=5",
+      "source": "WV News",
+      "category": "World",
+      "publishedAt": "2026-12-19T19:04:41Z"
+    },
+    {
+      "id": "8f84ad1d14b8fd3a2a47",
+      "title": "Serbia seeks international help to investigate blasts at an explosives factory - Henry Herald",
+      "description": "Serbia seeks international help to investigate blasts at an explosives factory Henry Herald",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNM05DR0RwT3dJTmNNUS1qakZNNmwtTldEYmFhYjNCN24zRmtoa25OTGExZmRoaW8wMkdKeklPdExlbDFfcXlZaWhmSnZld2tyeWpZcmlNcWhaY0Z6VjJsZlBBcUxJYWFLUVhPbjRtZFpWa1UtMHc3bi12WThPUENFNU5OSE44OU9qeEtPcGJiVFktdXRhbTJOTTFKU25Na1FJaGJ1Vl9JTklaS1UzbHk2MFcwWFFucDFoMk1kandqd0RJdGViUVk3OERRc2FDY0V6YVozOERQX1ROU2MzRlEwUlBOTkVpa1pTTDc4Y3BYWHM0YjNWZE5uNHo4NkZOM09Edmtzcw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNM05DR0RwT3dJTmNNUS1qakZNNmwtTldEYmFhYjNCN24zRmtoa25OTGExZmRoaW8wMkdKeklPdExlbDFfcXlZaWhmSnZld2tyeWpZcmlNcWhaY0Z6VjJsZlBBcUxJYWFLUVhPbjRtZFpWa1UtMHc3bi12WThPUENFNU5OSE44OU9qeEtPcGJiVFktdXRhbTJOTTFKU25Na1FJaGJ1Vl9JTklaS1UzbHk2MFcwWFFucDFoMk1kandqd0RJdGViUVk3OERRc2FDY0V6YVozOERQX1ROU2MzRlEwUlBOTkVpa1pTTDc4Y3BYWHM0YjNWZE5uNHo4NkZOM09Edmtzcw?oc=5",
+      "source": "Henry Herald",
+      "category": "World",
+      "publishedAt": "2026-12-19T19:04:41Z"
+    },
+    {
+      "id": "5a80e6b88bbc5b8025d6",
+      "title": "Serbia to seek international help for probe into blasts at an explosives factory | World News - Hindustan Times",
+      "description": "Serbia to seek international help for probe into blasts at an explosives factory | World News Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNzhud2pOazNVcjJUcDczTHpIV21mcURPdDQ5ZmQ1cjZVbWMwb0VkbVdJZjB2bGhLdU1vTF94UkJOYm1xZXoxM3dQVm5pNmFDbmFjVWY0UGJJUG04d0xRTDl3dEFQZjU5Q2tLcVJ4bEFBLUVpYVdBVC1waVAzbE5sdjRtZG5URUgtTDZvcnVnck9iZGRJVXVJU1ZFa2g0bXRvNnFFN0plWWpTaXdBU0NoWEx3VXJhakJPa2RFSHA5YURlSTY1OG8tT0VEMWNTdGwzdHB2bWZvZGlTaFXSAeABQVVfeXFMUFdRMk13RmlsaEtFZ0JfMFRkbkVZVFNVcUI4bXVoSFZWV19FNGsybE5fNXFiaUJ6RzBZN2VDbUNfY2ljczNJQ0JwNkg2QVFhbDROcEJ0MmlHZDBYQWFYRk96ZjhmNFFLcExlOXR6Ti1SZklVa3BBcWVKRDZnRFp2MWJaajR3QmQ2Z0NYTFdZNmdqMEpKU0NVVGJHbHplZl96Mk1wM3Z1LUpNYTRELWxCYm1pc2d3QjAzY3kwZHdJY0JTMWJyNjRIVnhaV1VOS3NNMHEwYzV1dzg1Rzlndjk0QVY?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNzhud2pOazNVcjJUcDczTHpIV21mcURPdDQ5ZmQ1cjZVbWMwb0VkbVdJZjB2bGhLdU1vTF94UkJOYm1xZXoxM3dQVm5pNmFDbmFjVWY0UGJJUG04d0xRTDl3dEFQZjU5Q2tLcVJ4bEFBLUVpYVdBVC1waVAzbE5sdjRtZG5URUgtTDZvcnVnck9iZGRJVXVJU1ZFa2g0bXRvNnFFN0plWWpTaXdBU0NoWEx3VXJhakJPa2RFSHA5YURlSTY1OG8tT0VEMWNTdGwzdHB2bWZvZGlTaFXSAeABQVVfeXFMUFdRMk13RmlsaEtFZ0JfMFRkbkVZVFNVcUI4bXVoSFZWV19FNGsybE5fNXFiaUJ6RzBZN2VDbUNfY2ljczNJQ0JwNkg2QVFhbDROcEJ0MmlHZDBYQWFYRk96ZjhmNFFLcExlOXR6Ti1SZklVa3BBcWVKRDZnRFp2MWJaajR3QmQ2Z0NYTFdZNmdqMEpKU0NVVGJHbHplZl96Mk1wM3Z1LUpNYTRELWxCYm1pc2d3QjAzY3kwZHdJY0JTMWJyNjRIVnhaV1VOS3NNMHEwYzV1dzg1Rzlndjk0QVY?oc=5",
+      "source": "Hindustan Times",
+      "category": "World",
+      "publishedAt": "2026-12-19T18:45:13Z"
+    },
+    {
+      "id": "a5c36e80991a60eda992",
+      "title": "International Swimming League 2026: American Men Set World Record in 200 Free Relay - Swimming World",
+      "description": "International Swimming League 2026: American Men Set World Record in 200 Free Relay Swimming World",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM0N1U25HeTg1Mko0c1Q5bEZpY0hEbmhvSmtlRzd3dUNTTUM1cHk1OW1xS3l4MFRIallBU0hLMlY0OUQtVDNfNDc4VHBrUTJxdGNEQ1VlNHdTaG5ZcjhTLVhEVUNoTmhRNW5EaGh4S3lLNm5adWp6R1VWWHpySU1MZ2FZdXJieTJkQUhlNUxmMUJkVUpGNUdPYV80eG5aUW1DOXY1NUUtU3RVM3BNdi1YeGNQeU5sYWtvNDZHcy1hVVB3TTdi?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM0N1U25HeTg1Mko0c1Q5bEZpY0hEbmhvSmtlRzd3dUNTTUM1cHk1OW1xS3l4MFRIallBU0hLMlY0OUQtVDNfNDc4VHBrUTJxdGNEQ1VlNHdTaG5ZcjhTLVhEVUNoTmhRNW5EaGh4S3lLNm5adWp6R1VWWHpySU1MZ2FZdXJieTJkQUhlNUxmMUJkVUpGNUdPYV80eG5aUW1DOXY1NUUtU3RVM3BNdi1YeGNQeU5sYWtvNDZHcy1hVVB3TTdi?oc=5",
+      "source": "Swimming World",
+      "category": "World",
+      "publishedAt": "2026-12-19T16:19:00Z"
+    },
     {
       "id": "1d4607d7817cf891beed",
       "title": "Sold-out World Juniors exhibition game brings international hockey to Cold Lake - LakelandToday.ca",
@@ -1531,6 +1571,6 @@
       "publishedAt": "2026-12-13T00:06:29Z"
     }
   ],
-  "lastUpdated": "2026-12-19T16:44:50Z",
-  "updatedAt": "2026-12-19T16:44:50Z"
+  "lastUpdated": "2026-12-19T20:06:58Z",
+  "updatedAt": "2026-12-19T20:06:58Z"
 }
