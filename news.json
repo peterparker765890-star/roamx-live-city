@@ -240,24 +240,24 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-18T20:58:58Z",
-    "lastSuccessfulRun": "2026-12-18T20:58:58Z",
-    "lastUpdated": "2026-12-18T20:58:58Z",
+    "lastRun": "2026-12-19T00:19:40Z",
+    "lastSuccessfulRun": "2026-12-19T00:19:40Z",
+    "lastUpdated": "2026-12-19T00:19:40Z",
     "articlesAdded": 1,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 17,
+    "duplicatesRemoved": 15,
     "failedSources": [],
     "newArticleIds": [
-      "0a4e29a9b57c9655607e"
+      "e7637763df7c1331da78"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 6,
+    "articlesRemoved": 2,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 138,
+    "totalArticles": 137,
     "categories": {
-      "World": 120,
+      "World": 119,
       "India": 0,
       "Technology": 5,
       "Environment": 11,
@@ -267,6 +267,16 @@
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "e7637763df7c1331da78",
+      "title": "What in the World? - Foreign Policy",
+      "description": "What in the World? Foreign Policy",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS0hrYnUtRkx4TGFlbEVmdnN5azlGY3Q5NUxrcnVzeW10NW1TdFZ6YWxSb012NVByR05ZQjJCcWJsbDg1WGdWRGZBV1JhNTQ5anYyTHUya1Y2bi0yRXlLSWJuRGFPZkZJVjBuTWlWRDVBMEFadGxHanlQY1R2UFh4alB4ZUJ2QjRUWk9Qd0hqMDdHdDN1N2drS2trYk1RZFZ5dnc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS0hrYnUtRkx4TGFlbEVmdnN5azlGY3Q5NUxrcnVzeW10NW1TdFZ6YWxSb012NVByR05ZQjJCcWJsbDg1WGdWRGZBV1JhNTQ5anYyTHUya1Y2bi0yRXlLSWJuRGFPZkZJVjBuTWlWRDVBMEFadGxHanlQY1R2UFh4alB4ZUJ2QjRUWk9Qd0hqMDdHdDN1N2drS2trYk1RZFZ5dnc?oc=5",
+      "source": "Foreign Policy",
+      "category": "World",
+      "publishedAt": "2026-12-18T19:20:57Z"
+    },
     {
       "id": "0a4e29a9b57c9655607e",
       "title": "‘International legitimacy’: Eisenkot and the rebranding of a genocidal war - People's World",
@@ -285,7 +295,7 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT3JSRjFIcGs5bVdFTVBhcjZ4Uzhod2duMlY3SGhxaTFubXpUS3kzS2pZWmNyVkEyWG9fOGNjMFA2UVpVRFZLS1o0VGk3azhnR2U1SndhZG9vaFhmMTdBM0dCWTFjQ1FYUkFrUmY3VldlLUZWYlNZOTFzTmhPaGxhaDkzc0szLWVUMVN2Tm5neFMyX1VNQjYzRGMtNGJNU3hPdXRJMDJOU3NWR2V5ZHU0NmdLOEJkUQ?oc=5",
       "source": "GOV.UK",
       "category": "World",
-      "publishedAt": "2026-12-18T16:07:46Z"
+      "publishedAt": "2026-12-18T16:14:57Z"
     },
     {
       "id": "ef4a1da435bac6def9b4",
@@ -1626,28 +1636,8 @@
       "source": "VnExpress International",
       "category": "World",
       "publishedAt": "2026-12-12T00:23:30Z"
-    },
-    {
-      "id": "a260aeb7131de0ee2965",
-      "title": "G20 security preparations extend to Miami International Airport as world leaders arrive - WPLG Local 10",
-      "description": "G20 security preparations extend to Miami International Airport as world leaders arrive WPLG Local 10",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQd2VINi1rWWVmOEZEZGkwVlpKZUxBMTdXT3YyQjVCbk1Ubk1kWjJNaVNqanI0eGcyWGgyX3ZZTy03V1FSY3UzSVl0QzFBRlFoNmtGNGN6NF9HSEdnSGJtT0xheTk5Y3JMc0hwRGR4ZVlkWTRvak9jOVlKOXUzQ0lkcTJtUlhocjN2dldXd3plUGJzaWR2dmRLWmZxZEtFWERWTTgzN3pRSFo3OGdBeGd2aTBOd1d2SVdNbEZRYU1sUHFld0x4VmpNSmpaTTJuM05JeVBwSTljVQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQd2VINi1rWWVmOEZEZGkwVlpKZUxBMTdXT3YyQjVCbk1Ubk1kWjJNaVNqanI0eGcyWGgyX3ZZTy03V1FSY3UzSVl0QzFBRlFoNmtGNGN6NF9HSEdnSGJtT0xheTk5Y3JMc0hwRGR4ZVlkWTRvak9jOVlKOXUzQ0lkcTJtUlhocjN2dldXd3plUGJzaWR2dmRLWmZxZEtFWERWTTgzN3pRSFo3OGdBeGd2aTBOd1d2SVdNbEZRYU1sUHFld0x4VmpNSmpaTTJuM05JeVBwSTljVQ?oc=5",
-      "source": "WPLG Local 10",
-      "category": "World",
-      "publishedAt": "2026-12-11T23:18:39Z"
-    },
-    {
-      "id": "3651e7493ffd85470aee",
-      "title": "Financial advisory firm ranks Malaysian, Singaporean passports 2nd strongest in the world - VnExpress International",
-      "description": "Financial advisory firm ranks Malaysian, Singaporean passports 2nd strongest in the world VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQld5Qk5raVQ1Vk9lenFNeS1kYjVRNlgxZEk2WUV4Q2NURkcyUjBHcE54RjNiSEVFWGcxT014Y29vdHlyY2g3ZDc4VDZaLXBaZmsyR2dlT3dvdThmTnZ5MG8yLUM4RlpXSUJ5cVZPSjhUbnhld1hYVGJhRHMxU0lGaklxRmZlcmpPLTl3WkY0SzdYc1ZEVWVrU1VGaU9Zb3RHZlBPM0lBSE91a1ZzcG9tbm5GcWpSSTlvbm1iQWlrM3NfMEI2bER6d1dCMWVTSmszZDlSdC1NbmxxZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQld5Qk5raVQ1Vk9lenFNeS1kYjVRNlgxZEk2WUV4Q2NURkcyUjBHcE54RjNiSEVFWGcxT014Y29vdHlyY2g3ZDc4VDZaLXBaZmsyR2dlT3dvdThmTnZ5MG8yLUM4RlpXSUJ5cVZPSjhUbnhld1hYVGJhRHMxU0lGaklxRmZlcmpPLTl3WkY0SzdYc1ZEVWVrU1VGaU9Zb3RHZlBPM0lBSE91a1ZzcG9tbm5GcWpSSTlvbm1iQWlrM3NfMEI2bER6d1dCMWVTSmszZDlSdC1NbmxxZw?oc=5",
-      "source": "VnExpress International",
-      "category": "World",
-      "publishedAt": "2026-12-11T23:04:28Z"
     }
   ],
-  "lastUpdated": "2026-12-18T20:58:58Z",
-  "updatedAt": "2026-12-18T20:58:58Z"
+  "lastUpdated": "2026-12-19T00:19:40Z",
+  "updatedAt": "2026-12-19T00:19:40Z"
 }
