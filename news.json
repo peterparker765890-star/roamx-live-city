@@ -240,33 +240,30 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-20T15:08:09Z",
-    "lastSuccessfulRun": "2026-12-20T15:08:09Z",
-    "lastUpdated": "2026-12-20T15:08:09Z",
-    "articlesAdded": 10,
-    "articlesUpdated": 0,
-    "duplicatesRemoved": 20,
+    "lastRun": "2026-12-20T19:29:21Z",
+    "lastSuccessfulRun": "2026-12-20T19:29:21Z",
+    "lastUpdated": "2026-12-20T19:29:21Z",
+    "articlesAdded": 5,
+    "articlesUpdated": 1,
+    "duplicatesRemoved": 28,
     "failedSources": [],
     "newArticleIds": [
-      "c9cba113f751d7b4bb1c",
-      "ce7429ec85c85e063a05",
-      "1b770a6cca75e38802b5",
-      "85ce14d786abffc2a6a4",
-      "39d133561ba426444a79",
-      "8ab750076c414202d1f9",
-      "c553c88a8288a88eaa42",
-      "62bb9badbd606d1f0281",
-      "cb2e3e8c223c2ee60f74",
-      "e88551d01a9c93ad77f9"
+      "0aef81acbb43e94d6a72",
+      "065b2eb963c45d7c31b8",
+      "ba7bb1baf379a354043e",
+      "0ba8d147cd7e290ad3d6",
+      "7c349052d11d924da4eb"
     ],
-    "updatedArticleIds": [],
-    "articlesRemoved": 2,
+    "updatedArticleIds": [
+      "ce7429ec85c85e063a05"
+    ],
+    "articlesRemoved": 3,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 146,
+    "totalArticles": 148,
     "categories": {
-      "World": 122,
+      "World": 124,
       "India": 0,
       "Technology": 6,
       "Environment": 15,
@@ -276,6 +273,46 @@
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "ce7429ec85c85e063a05",
+      "title": "Iraqi, Kurdish Authorities Strike International Borders Deal After Tensions - U.S. News & World Report",
+      "description": "Iraqi, Kurdish Authorities Strike International Borders Deal After Tensions U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ0RfUFNkSTJIaHk2TjVCRFQ3cDFjRVliY243aDBSNVNpd3VLeXJJNVRNeTlmUmJUYlYwR21PWV9yZXlzZExnMW1PdlRybkVPRVRCLXEwLTQ0MlNLZ1NTS0FmYXhRbGdwM3ZRUFJHcGE3eDJrSkZ2TmJIODlQeU15VDdBUnUtY1RhMTVKaVR0TzA2RWRpV3JUYk11MFhLWTdTTG1YeGF0aUxOSjBXcTR2d2FlQ2ZtbW40a3EwX3BMUmh4TzRNdkctMg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ0RfUFNkSTJIaHk2TjVCRFQ3cDFjRVliY243aDBSNVNpd3VLeXJJNVRNeTlmUmJUYlYwR21PWV9yZXlzZExnMW1PdlRybkVPRVRCLXEwLTQ0MlNLZ1NTS0FmYXhRbGdwM3ZRUFJHcGE3eDJrSkZ2TmJIODlQeU15VDdBUnUtY1RhMTVKaVR0TzA2RWRpV3JUYk11MFhLWTdTTG1YeGF0aUxOSjBXcTR2d2FlQ2ZtbW40a3EwX3BMUmh4TzRNdkctMg?oc=5",
+      "source": "U.S. News & World Report",
+      "category": "World",
+      "publishedAt": "2026-12-20T19:06:50Z"
+    },
+    {
+      "id": "0aef81acbb43e94d6a72",
+      "title": "Paula Badosa headlines Hobart International field of 14 top-60 players - Pulse Tasmania",
+      "description": "Paula Badosa headlines Hobart International field of 14 top-60 players Pulse Tasmania",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdTFGeFJIUGZqQURoc19GdHptVEQzVlVnbVQ4OFhiS2I2eW42ZmpaX3gzQVE1UUZXRTJ6VTVyVzNTSFhYWGZVT3RfV29OTE1sbEF2Q1NUbjlnX0ZyaXRZNjdpQ1AzcmZNR1U3eHNTaUFlTHh5M2I1YW5XQlVXdlRoTUhFdUpYcm1OTzhfVzVVbWdxWXNSZDZoRHJxNVppMlBhcFF1SDljeDU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdTFGeFJIUGZqQURoc19GdHptVEQzVlVnbVQ4OFhiS2I2eW42ZmpaX3gzQVE1UUZXRTJ6VTVyVzNTSFhYWGZVT3RfV29OTE1sbEF2Q1NUbjlnX0ZyaXRZNjdpQ1AzcmZNR1U3eHNTaUFlTHh5M2I1YW5XQlVXdlRoTUhFdUpYcm1OTzhfVzVVbWdxWXNSZDZoRHJxNVppMlBhcFF1SDljeDU?oc=5",
+      "source": "Pulse Tasmania",
+      "category": "World",
+      "publishedAt": "2026-12-20T18:00:00Z"
+    },
+    {
+      "id": "065b2eb963c45d7c31b8",
+      "title": "World Boxing appoints Sting International as equipment supplier for LA28 cycle - Inside The Games",
+      "description": "World Boxing appoints Sting International as equipment supplier for LA28 cycle Inside The Games",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1dRaTFIcE84SzU2SzZGNnIwLXptVnJDRDJSSEZ2WWRRZDFLQ1NEN3JnYnFzUzZLMHY1cWswYTVmUE04Z2lra0s5S3ZuZWdnYUREUHhXMEdUM0VqSDNSN2FmRG5pRC11VDFNVTVqNEY2UzJNamlsUHhqdnZxa2Zkb1pPRGhlN1RMN2NXRXlmRFAwZElWVGF5dXQzMXhkOXVGU3llZWJ4eXFKUEtmMXpJUUluQTYtVGpCYnc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1dRaTFIcE84SzU2SzZGNnIwLXptVnJDRDJSSEZ2WWRRZDFLQ1NEN3JnYnFzUzZLMHY1cWswYTVmUE04Z2lra0s5S3ZuZWdnYUREUHhXMEdUM0VqSDNSN2FmRG5pRC11VDFNVTVqNEY2UzJNamlsUHhqdnZxa2Zkb1pPRGhlN1RMN2NXRXlmRFAwZElWVGF5dXQzMXhkOXVGU3llZWJ4eXFKUEtmMXpJUUluQTYtVGpCYnc?oc=5",
+      "source": "Inside The Games",
+      "category": "World",
+      "publishedAt": "2026-12-20T16:48:41Z"
+    },
+    {
+      "id": "ba7bb1baf379a354043e",
+      "title": "Robert Whitaker Leads All-British Podium in London World Cup! - Equnews International",
+      "description": "Robert Whitaker Leads All-British Podium in London World Cup! Equnews International",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2k0ZWV6aTFXa3loVl9UOXVoZlRIcUVTZDdRMXlUQ0R4TGNWaE9fRG5maDQzV25xYjhWdGxKV051M3AzU0Q1SmRnOC1kbUZZYklnbFJ2cHgyb1J6alowQUVsMXRhQUV3T3oxOWhpX1ZDazJ1bGRkaWc1dzJFUE1NTGZzdWJmNzhEYi0zM09FTkRSNDVqbXlCQ2FNM0FLdXZ6YWtUQWd3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2k0ZWV6aTFXa3loVl9UOXVoZlRIcUVTZDdRMXlUQ0R4TGNWaE9fRG5maDQzV25xYjhWdGxKV051M3AzU0Q1SmRnOC1kbUZZYklnbFJ2cHgyb1J6alowQUVsMXRhQUV3T3oxOWhpX1ZDazJ1bGRkaWc1dzJFUE1NTGZzdWJmNzhEYi0zM09FTkRSNDVqbXlCQ2FNM0FLdXZ6YWtUQWd3?oc=5",
+      "source": "Equnews International",
+      "category": "World",
+      "publishedAt": "2026-12-20T16:48:00Z"
+    },
     {
       "id": "c9cba113f751d7b4bb1c",
       "title": "Hasina Accuses Bangladesh Regime Of 'Massacre', Calls For International Probe - NDTV",
@@ -287,14 +324,14 @@
       "publishedAt": "2026-12-20T14:59:53Z"
     },
     {
-      "id": "ce7429ec85c85e063a05",
-      "title": "Iraqi, Kurdish Authorities Agree to Coordinate International Border Security - U.S. News & World Report",
-      "description": "Iraqi, Kurdish Authorities Agree to Coordinate International Border Security U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ0RfUFNkSTJIaHk2TjVCRFQ3cDFjRVliY243aDBSNVNpd3VLeXJJNVRNeTlmUmJUYlYwR21PWV9yZXlzZExnMW1PdlRybkVPRVRCLXEwLTQ0MlNLZ1NTS0FmYXhRbGdwM3ZRUFJHcGE3eDJrSkZ2TmJIODlQeU15VDdBUnUtY1RhMTVKaVR0TzA2RWRpV3JUYk11MFhLWTdTTG1YeGF0aUxOSjBXcTR2d2FlQ2ZtbW40a3EwX3BMUmh4TzRNdkctMg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ0RfUFNkSTJIaHk2TjVCRFQ3cDFjRVliY243aDBSNVNpd3VLeXJJNVRNeTlmUmJUYlYwR21PWV9yZXlzZExnMW1PdlRybkVPRVRCLXEwLTQ0MlNLZ1NTS0FmYXhRbGdwM3ZRUFJHcGE3eDJrSkZ2TmJIODlQeU15VDdBUnUtY1RhMTVKaVR0TzA2RWRpV3JUYk11MFhLWTdTTG1YeGF0aUxOSjBXcTR2d2FlQ2ZtbW40a3EwX3BMUmh4TzRNdkctMg?oc=5",
-      "source": "U.S. News & World Report",
+      "id": "0ba8d147cd7e290ad3d6",
+      "title": "\"Rule of law prevails over law of force\": Mauritius President Dharambeer Gokhool warns against decline of multilateralism - ANI News",
+      "description": "\"Rule of law prevails over law of force\": Mauritius President Dharambeer Gokhool warns against decline of multilateralism ANI News",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTWU1R0ozTUZsdDdMNGtBeURMVG1lTU5GN0hUN2wwLVNPRll2X2FzUThOdmpkX3FNcGthc0xyUkMtQTRiZmNrd2NXQlU0WjlXWUxsUGhoUGtUR0tHTFQ4OW5WOHgzVkFsUjRDWFBzNzNfYVU4NVV1LURMQ2pfZlRaRGc3cTRvd2JwZFZ2cEVvdFpQRURXd2RNbFR5VUFudS1IcEVUMTRLX0NTTGZTLUVJNFZ1VmhCVXo2bG1ma1J5VDN5UTJzdXI4UkFFcVJ4bWxYaHBkRWN2ZXZacl9IZWxUeFFuc05CRm5YeF9aZXVia04zdnZzeXctSTgxOFJXY0NjUVE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTWU1R0ozTUZsdDdMNGtBeURMVG1lTU5GN0hUN2wwLVNPRll2X2FzUThOdmpkX3FNcGthc0xyUkMtQTRiZmNrd2NXQlU0WjlXWUxsUGhoUGtUR0tHTFQ4OW5WOHgzVkFsUjRDWFBzNzNfYVU4NVV1LURMQ2pfZlRaRGc3cTRvd2JwZFZ2cEVvdFpQRURXd2RNbFR5VUFudS1IcEVUMTRLX0NTTGZTLUVJNFZ1VmhCVXo2bG1ma1J5VDN5UTJzdXI4UkFFcVJ4bWxYaHBkRWN2ZXZacl9IZWxUeFFuc05CRm5YeF9aZXVia04zdnZzeXctSTgxOFJXY0NjUVE?oc=5",
+      "source": "ANI News",
       "category": "World",
-      "publishedAt": "2026-12-20T14:37:49Z"
+      "publishedAt": "2026-12-20T14:41:00Z"
     },
     {
       "id": "1b770a6cca75e38802b5",
@@ -435,6 +472,16 @@
       "source": "Yahoo News UK",
       "category": "World",
       "publishedAt": "2026-12-19T20:00:00Z"
+    },
+    {
+      "id": "7c349052d11d924da4eb",
+      "title": "World endurance title source of pride for UAE: International Equestrian Federation - www.wam.ae",
+      "description": "World endurance title source of pride for UAE: International Equestrian Federation www.wam.ae",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS3owQzNCZ05GOW1GYUdBX2ZjM21DUDBKN3ZPWHlJV1Y5VkdUQXJ4SENVNG1ad2J5dW5rcWRJUHVLQVQxakpIX3hHdUpqakVBaEU5TTVBOUpBeE9aMXhhcmNYbUJ2Q2tfSGY1ODVKcGRlQ0Y4WjRoV24xcmVXTjNwMmFaWDBtdW8?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS3owQzNCZ05GOW1GYUdBX2ZjM21DUDBKN3ZPWHlJV1Y5VkdUQXJ4SENVNG1ad2J5dW5rcWRJUHVLQVQxakpIX3hHdUpqakVBaEU5TTVBOUpBeE9aMXhhcmNYbUJ2Q2tfSGY1ODVKcGRlQ0Y4WjRoV24xcmVXTjNwMmFaWDBtdW8?oc=5",
+      "source": "www.wam.ae",
+      "category": "World",
+      "publishedAt": "2026-12-19T19:10:34Z"
     },
     {
       "id": "2fb214169438f2ae94a1",
@@ -1705,38 +1752,8 @@
       "source": "Scripps News",
       "category": "World",
       "publishedAt": "2026-12-13T19:44:57Z"
-    },
-    {
-      "id": "edfab703fd59766dfebf",
-      "title": "Thousands evacuated near Haiti's capital as international forces battle gangs - Stuff",
-      "description": "Thousands evacuated near Haiti's capital as international forces battle gangs Stuff",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOHNpQkJfeTNSdXlWamk3UUVaYjhPLVVkTWl2dUFHYW1yLVEyanJOaE9XRDdyczNlRVI2RXpsTFZ1dnphb0p1UmVZUWpRWDFwWVVnSjc3YkZqNzV3X0xVYkY4Y3ZtVnRWdXZmOHRkNVg1VVRXb2FIZWt0RXhVVHdaT3NOME5ISUd4bDNHMkNXZkZOOVZLSmRJUjU0YVk4STFuUjlXbGdVWWFQZGVVQVBJYk1JOHhLbVg0Y2c?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOHNpQkJfeTNSdXlWamk3UUVaYjhPLVVkTWl2dUFHYW1yLVEyanJOaE9XRDdyczNlRVI2RXpsTFZ1dnphb0p1UmVZUWpRWDFwWVVnSjc3YkZqNzV3X0xVYkY4Y3ZtVnRWdXZmOHRkNVg1VVRXb2FIZWt0RXhVVHdaT3NOME5ISUd4bDNHMkNXZkZOOVZLSmRJUjU0YVk4STFuUjlXbGdVWWFQZGVVQVBJYk1JOHhLbVg0Y2c?oc=5",
-      "source": "Stuff",
-      "category": "World",
-      "publishedAt": "2026-12-13T18:20:37Z"
-    },
-    {
-      "id": "d3d1577989312d462b0c",
-      "title": "Khmer heritage takes flight as Techo International Airport wins world’s top design honour - Khmer Times",
-      "description": "Khmer heritage takes flight as Techo International Airport wins world’s top design honour Khmer Times",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbWQ0a1ZpYk5paFBHMGJqeVhia2ZSVllwaXFvM0Z2N1JPWUhrc2NaOWYtekwxNHJYOFFxeGdMT01sNnFxMDhwVndtYVVMaUhxME5uQlpkSk1HakxLczFRZmtfdFpwSWUyOTBMdkNRc1VULUwxMVlxc0hXdDlCcW1Ocmp4TkcwRV9DUzRxVnYtblVQQ3VQNWJ4ejJuUTlnRmdjbWk3ZW5aa3ZUeFdpNjRNSEJTbXVFTzVYRkIzQkMtekhUaldTN2ZN?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbWQ0a1ZpYk5paFBHMGJqeVhia2ZSVllwaXFvM0Z2N1JPWUhrc2NaOWYtekwxNHJYOFFxeGdMT01sNnFxMDhwVndtYVVMaUhxME5uQlpkSk1HakxLczFRZmtfdFpwSWUyOTBMdkNRc1VULUwxMVlxc0hXdDlCcW1Ocmp4TkcwRV9DUzRxVnYtblVQQ3VQNWJ4ejJuUTlnRmdjbWk3ZW5aa3ZUeFdpNjRNSEJTbXVFTzVYRkIzQkMtekhUaldTN2ZN?oc=5",
-      "source": "Khmer Times",
-      "category": "World",
-      "publishedAt": "2026-12-13T17:21:14Z"
-    },
-    {
-      "id": "ee1410b0fd7e600847ad",
-      "title": "Naga Wrestling to make international debut at UWW World C’ship in Goa - MorungExpress",
-      "description": "Naga Wrestling to make international debut at UWW World C’ship in Goa MorungExpress",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVl4b19oS0Q3bHlzR2trU2h6T08wSnNzWl8xa29reGFVWGRKT3ZIdjFJVzFVd3pLcUNCTS1weldrdW9GNzNZXzhKWFFwVDdmOUJJaTJhU2R4S3FiczZqemlBSlVibG45Z0JTU1VWZWo2TmhCTmJ2RS1Cei1PMnBPMjY4Vk1fTkZxV1hjTEl0U3hJdUpRaWhOUmNOLWVyV28?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVl4b19oS0Q3bHlzR2trU2h6T08wSnNzWl8xa29reGFVWGRKT3ZIdjFJVzFVd3pLcUNCTS1weldrdW9GNzNZXzhKWFFwVDdmOUJJaTJhU2R4S3FiczZqemlBSlVibG45Z0JTU1VWZWo2TmhCTmJ2RS1Cei1PMnBPMjY4Vk1fTkZxV1hjTEl0U3hJdUpRaWhOUmNOLWVyV28?oc=5",
-      "source": "MorungExpress",
-      "category": "World",
-      "publishedAt": "2026-12-13T15:17:09Z"
     }
   ],
-  "lastUpdated": "2026-12-20T15:08:09Z",
-  "updatedAt": "2026-12-20T15:08:09Z"
+  "lastUpdated": "2026-12-20T19:29:21Z",
+  "updatedAt": "2026-12-20T19:29:21Z"
 }
