@@ -240,36 +240,56 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-20T02:12:19Z",
-    "lastSuccessfulRun": "2026-12-20T02:12:19Z",
-    "lastUpdated": "2026-12-20T02:12:19Z",
+    "lastRun": "2026-12-20T08:38:52Z",
+    "lastSuccessfulRun": "2026-12-20T08:38:52Z",
+    "lastUpdated": "2026-12-20T08:38:52Z",
     "articlesAdded": 4,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 23,
+    "duplicatesRemoved": 20,
     "failedSources": [],
     "newArticleIds": [
-      "08650d02adf90dcc956b",
-      "f297112a82fbf51a103e",
-      "b2b3efa95b65127ac0e6",
-      "2fb214169438f2ae94a1"
+      "11d493cf6765c1383d75",
+      "0b6cfe4ae163f8e9fb95",
+      "6cd51a7f2498fd69184a",
+      "5714f2d91a3eef928ce2"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 3,
+    "articlesRemoved": 1,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 135,
+    "totalArticles": 138,
     "categories": {
-      "World": 114,
+      "World": 116,
       "India": 0,
       "Technology": 5,
-      "Environment": 13,
+      "Environment": 14,
       "Disaster": 3
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "11d493cf6765c1383d75",
+      "title": "Why the Kashmir Cause Needs a Comprehensive International Advocacy Strategy...Dr. Ghulam Nabi Fai Chairman World Forum for peace & Justice - sabahnews.net",
+      "description": "Why the Kashmir Cause Needs a Comprehensive International Advocacy Strategy...Dr. Ghulam Nabi Fai Chairman World Forum for peace & Justice sabahnews.net",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVUxOQnJ4bDhPVndjWXdHczFlMzMtNGFoVnNpaUN1T2N4YjRLcGZtdWRjbkNXaEwwVzJHbklHQXluTlpoa0lhM2Q4VFN1SFFES3dhMUpWNUJoZ3pReFExc0xsbDdjeTJtQjBsUHNRbUtBaVRvZVh2d2hvUHk0TFIzYjJVeFVMTTZWTl9XaUd2TjFDalh1VVpSdGRwN2VRTVh0enhiVHo5RVd0dld3NWlSb0o2bFh3aHVMRVV2TzNHXzliU1VMVzF1alFEdnBHb1VYWnN2TlVpTEQwRW1oWnBlOU5IZ2pGOFhXUlpqem81OW9lcVN2WTY2SGgxRDQ2Zw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVUxOQnJ4bDhPVndjWXdHczFlMzMtNGFoVnNpaUN1T2N4YjRLcGZtdWRjbkNXaEwwVzJHbklHQXluTlpoa0lhM2Q4VFN1SFFES3dhMUpWNUJoZ3pReFExc0xsbDdjeTJtQjBsUHNRbUtBaVRvZVh2d2hvUHk0TFIzYjJVeFVMTTZWTl9XaUd2TjFDalh1VVpSdGRwN2VRTVh0enhiVHo5RVd0dld3NWlSb0o2bFh3aHVMRVV2TzNHXzliU1VMVzF1alFEdnBHb1VYWnN2TlVpTEQwRW1oWnBlOU5IZ2pGOFhXUlpqem81OW9lcVN2WTY2SGgxRDQ2Zw?oc=5",
+      "source": "sabahnews.net",
+      "category": "World",
+      "publishedAt": "2026-12-20T05:26:22Z"
+    },
+    {
+      "id": "0b6cfe4ae163f8e9fb95",
+      "title": "Trump administration loses appeal over Harvard ban on international students | Hindustan Times - Hindustan Times",
+      "description": "Trump administration loses appeal over Harvard ban on international students | Hindustan Times Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOY0ZoQUhESi1UaW1aYzRQa1lFV25ZU3VvMjVaVmt2em40aExvVGJadVpvWWVKVEtwNWtRWHkzRzZUOFplaFJiOUxtOHFibUxQeEJGRm4yWHBkN0EzUEEwZUVibTlHcDI0Rm9WNUlUN1VVWmJZNno5NDhqX0NzMVZrWXJPcE5ERDNCTng0eHk2UmpsUFhCT0EtTGRhTm9QbUVIeUpZUTRTZHNpUEluSUxObnB1LWc5bVVkc2tsNHJqa3hJOXFqN3NYUU5ZNEswTUpYRUdIQ2IwcWR2NDhBMlNZVtIB5gFBVV95cUxPelJpMzVmYWpRd0NBUVNZTFBBYW5yWUVEQUtubG5ZNDdSWUZDbklZQ19NREtZMUlmQW9kdHI1c3RpM3ZWbXVZblk2MlB1azdkTWd3MmEwSzlhZEFJRUZlY1RjcWxsWU5fYUwtVmx3ckNjRDFnanBySnJTc2w5TXBwc1Q3c3k1Z3l5b2FQa1dheWxPV21CYWt5UnJkUmgwUjV5TU8yYTFPZ2NlcnFacm1RZWtMcDE1bzZrWm9HdzhQVFRSTXVPV1RaXzlVT3RXdEE5U0wxd19oTEk4S2hZRkxVWVZpQ2VMQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOY0ZoQUhESi1UaW1aYzRQa1lFV25ZU3VvMjVaVmt2em40aExvVGJadVpvWWVKVEtwNWtRWHkzRzZUOFplaFJiOUxtOHFibUxQeEJGRm4yWHBkN0EzUEEwZUVibTlHcDI0Rm9WNUlUN1VVWmJZNno5NDhqX0NzMVZrWXJPcE5ERDNCTng0eHk2UmpsUFhCT0EtTGRhTm9QbUVIeUpZUTRTZHNpUEluSUxObnB1LWc5bVVkc2tsNHJqa3hJOXFqN3NYUU5ZNEswTUpYRUdIQ2IwcWR2NDhBMlNZVtIB5gFBVV95cUxPelJpMzVmYWpRd0NBUVNZTFBBYW5yWUVEQUtubG5ZNDdSWUZDbklZQ19NREtZMUlmQW9kdHI1c3RpM3ZWbXVZblk2MlB1azdkTWd3MmEwSzlhZEFJRUZlY1RjcWxsWU5fYUwtVmx3ckNjRDFnanBySnJTc2w5TXBwc1Q3c3k1Z3l5b2FQa1dheWxPV21CYWt5UnJkUmgwUjV5TU8yYTFPZ2NlcnFacm1RZWtMcDE1bzZrWm9HdzhQVFRSTXVPV1RaXzlVT3RXdEE5U0wxd19oTEk4S2hZRkxVWVZpQ2VMQQ?oc=5",
+      "source": "Hindustan Times",
+      "category": "World",
+      "publishedAt": "2026-12-20T04:27:05Z"
+    },
     {
       "id": "08650d02adf90dcc956b",
       "title": "Cyber safety needs squeeze world’s strained public purse - Awani International",
@@ -279,6 +299,16 @@
       "source": "Awani International",
       "category": "World",
       "publishedAt": "2026-12-20T01:49:01Z"
+    },
+    {
+      "id": "6cd51a7f2498fd69184a",
+      "title": "Sold-out World Juniors exhibition game brings international hockey to Cold Lake - Airdrie City View",
+      "description": "Sold-out World Juniors exhibition game brings international hockey to Cold Lake Airdrie City View",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMUVhdXlpcjAyeXdKRmVfZTdRako1SjhfbGt2QUNRS0Z4enNmeXBkXzRXYmhGTHhqalBJVFVGSE9uNWtzLXlmTUhsR1RjUHV1b0k4N0Y5amFxaVdZMkxYRFR1Nk42bkxaTU11ekItUWtUUDl5VG5IcXNqWVBla1pra2gtSFo3MnJyNHBWXy1rNE9WOWdDVzdVNkNXT1VuRmdMUFN0dUpJNjBLN09USnMzWEJ4d21yU2NwaEJrY3VNeEt0R0lHRkM4ejFKSlV2RWRGaHJqXw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMUVhdXlpcjAyeXdKRmVfZTdRako1SjhfbGt2QUNRS0Z4enNmeXBkXzRXYmhGTHhqalBJVFVGSE9uNWtzLXlmTUhsR1RjUHV1b0k4N0Y5amFxaVdZMkxYRFR1Nk42bkxaTU11ekItUWtUUDl5VG5IcXNqWVBla1pra2gtSFo3MnJyNHBWXy1rNE9WOWdDVzdVNkNXT1VuRmdMUFN0dUpJNjBLN09USnMzWEJ4d21yU2NwaEJrY3VNeEt0R0lHRkM4ejFKSlV2RWRGaHJqXw?oc=5",
+      "source": "Airdrie City View",
+      "category": "World",
+      "publishedAt": "2026-12-20T00:01:46Z"
     },
     {
       "id": "f297112a82fbf51a103e",
@@ -389,6 +419,16 @@
       "source": "LakelandToday.ca",
       "category": "World",
       "publishedAt": "2026-12-19T15:02:00Z"
+    },
+    {
+      "id": "5714f2d91a3eef928ce2",
+      "title": "Environmentalists are warming up to geoengineering - Grist",
+      "description": "Environmentalists are warming up to geoengineering Grist",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR19nZzdhbXNvVFE3aVdIanRFTVhqR2I0MTlDS09DLUhCY2FFaUpMSGFiRFZHb3IyY0tvMkdqSF9WYUtQY0ZGNlRuVHhkTjV4VEVoN010azZaZmY4UkFxWXBvRUdvUXdSZkZpTFpxaWpueWpKOVpvbXB5Um9Iam4tclRvOA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR19nZzdhbXNvVFE3aVdIanRFTVhqR2I0MTlDS09DLUhCY2FFaUpMSGFiRFZHb3IyY0tvMkdqSF9WYUtQY0ZGNlRuVHhkTjV4VEVoN010azZaZmY4UkFxWXBvRUdvUXdSZkZpTFpxaWpueWpKOVpvbXB5Um9Iam4tclRvOA?oc=5",
+      "source": "Grist",
+      "category": "Environment",
+      "publishedAt": "2026-12-19T14:02:04Z"
     },
     {
       "id": "2763e1e1395b5717f7a1",
@@ -1609,18 +1649,8 @@
       "source": "World Surf League",
       "category": "World",
       "publishedAt": "2026-12-13T10:31:47Z"
-    },
-    {
-      "id": "e869e30a48f42f86374e",
-      "title": "From the world stage to suburban grounds: The international footballers heading to Australia's state leagues in 2027 - www.highpressau.com",
-      "description": "From the world stage to suburban grounds: The international footballers heading to Australia's state leagues in 2027 www.highpressau.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmhVa3ZaTWhYNnlUWVJqelNYQ1c2SVVuaDNHSnlTanhHVlRrN25VME9VWHllaUItZ2t4QU5TZi1UX1hiZ0RGa1RmdnE0REhLVUtWTlRJUmhNbFpVYzdHYWRNWEJNNkxlYVpfSEswM3UyRFB3WXhnUW1SMC1Da2tIUWtaR3pnODloVGF4RjlMcVkzU2RBaTlSb1lKYWZvVmV4QndqZ1hyUERwZ1g0M3l4dQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmhVa3ZaTWhYNnlUWVJqelNYQ1c2SVVuaDNHSnlTanhHVlRrN25VME9VWHllaUItZ2t4QU5TZi1UX1hiZ0RGa1RmdnE0REhLVUtWTlRJUmhNbFpVYzdHYWRNWEJNNkxlYVpfSEswM3UyRFB3WXhnUW1SMC1Da2tIUWtaR3pnODloVGF4RjlMcVkzU2RBaTlSb1lKYWZvVmV4QndqZ1hyUERwZ1g0M3l4dQ?oc=5",
-      "source": "www.highpressau.com",
-      "category": "World",
-      "publishedAt": "2026-12-13T05:04:38Z"
     }
   ],
-  "lastUpdated": "2026-12-20T02:12:19Z",
-  "updatedAt": "2026-12-20T02:12:19Z"
+  "lastUpdated": "2026-12-20T08:38:52Z",
+  "updatedAt": "2026-12-20T08:38:52Z"
 }
