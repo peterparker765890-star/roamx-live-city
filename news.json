@@ -240,36 +240,66 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-19T23:19:59Z",
-    "lastSuccessfulRun": "2026-12-19T23:19:59Z",
-    "lastUpdated": "2026-12-19T23:19:59Z",
+    "lastRun": "2026-12-20T02:12:19Z",
+    "lastSuccessfulRun": "2026-12-20T02:12:19Z",
+    "lastUpdated": "2026-12-20T02:12:19Z",
     "articlesAdded": 4,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 17,
+    "duplicatesRemoved": 23,
     "failedSources": [],
     "newArticleIds": [
-      "231a1b3be390fbcdda9e",
-      "185bd93e888605b75ff2",
-      "9dde4911b3bfdfe67d7d",
-      "8fa09883833b415d70ce"
+      "08650d02adf90dcc956b",
+      "f297112a82fbf51a103e",
+      "b2b3efa95b65127ac0e6",
+      "2fb214169438f2ae94a1"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 0,
+    "articlesRemoved": 3,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 134,
+    "totalArticles": 135,
     "categories": {
       "World": 114,
       "India": 0,
       "Technology": 5,
       "Environment": 13,
-      "Disaster": 2
+      "Disaster": 3
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "08650d02adf90dcc956b",
+      "title": "Cyber safety needs squeeze world’s strained public purse - Awani International",
+      "description": "Cyber safety needs squeeze world’s strained public purse Awani International",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNem82LXlpS3MyTHVpVE5uc2p0S1dLNklUbUxtLVQ0QVhVQ01hbnBNYkFrQ1d6SjE0T1UyckNzTWNnaC0xSmJMRzB4cGN0eFZBYWVVSm5ZVEhHXzQyRTUtc1YxWW5TQUxuc253ZnVvMVFOV2NBdXZZdnRGY05paEhRazhSUUpFZGFXOFEwQlNIWl93d2ctNmNOcEZIblBuQWRIUEFLZGsweHBydw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNem82LXlpS3MyTHVpVE5uc2p0S1dLNklUbUxtLVQ0QVhVQ01hbnBNYkFrQ1d6SjE0T1UyckNzTWNnaC0xSmJMRzB4cGN0eFZBYWVVSm5ZVEhHXzQyRTUtc1YxWW5TQUxuc253ZnVvMVFOV2NBdXZZdnRGY05paEhRazhSUUpFZGFXOFEwQlNIWl93d2ctNmNOcEZIblBuQWRIUEFLZGsweHBydw?oc=5",
+      "source": "Awani International",
+      "category": "World",
+      "publishedAt": "2026-12-20T01:49:01Z"
+    },
+    {
+      "id": "f297112a82fbf51a103e",
+      "title": "Buddhist Quote Of The Day, December 20, 2026: On International Human Solidarity Day, Stand With Those Who - The Times of India",
+      "description": "Buddhist Quote Of The Day, December 20, 2026: On International Human Solidarity Day, Stand With Those Who The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOMzA2XzRrLUIwSmw1Q0RCSGNLaV9qc25yLTdiMTM2YkQ3Q2tfV3ZBbGtJc3FCanFvOWE3eHlYQWNPMXoxSm1JenFqRXdWdVZTX0hPaGtzUEZFdU9DdUFUN1lVb2MxUHl4TzNmeV80c1pRVG9OdnFBVnZEVDdwMk1rX0NjaUZmT2Eyam1DZGgxQTUwR0RVaWtTNV9BaWZWdElHbjRrdm84MFRoSDByTWhCRlJLY1psVzNGd2FuUllEazUwQ0h0REVsbnhJajFkYk9FYWV4QTdoVlFRT2dURjh3encxVm4tMnBZa1Z1bjZqd0JYSG0xcm1XbE9BZDJuQk5tLWNsRDlpOExHcDk3dlJDUlYtZmdxUXRIeG9oam1LSjhGdEdva0dCblNXS08zelUxTEZKdVNYMkJHak44S0h2b1dlbGtzdVduZmM4TVlUb9IB1AJBVV95cUxPX2ZJOTVoZ2hyWDd0N20xekNxUjgzUmdBZ0tVQ3AxNjFlZ0gxMXVCZWhzNjJkb1hUZ19helBEdTl4ZnZlUmN1MU9sTlRPYTdMUC04ckJ3TG93bG1Ebmd3T3ZId0NzWXE1amliMC04d0NKSzRpaVlGOWNTZm4yWC1QSThqQ29Ec3lIaUp1bGVkZW1Tck9lQkpSQndfT0h5ME8yR21nUVd0S1hLMFdvWmxYSFRIWnhJVjZpZ2lHTGMzaFI5b0lreDNVVTI3elhtR0d1eHkxUlpyQTZZRklSVjJfUG82QXlzMm1iWTZsbjVZQWlUbnFkbFdZVEFlT2VMMk9qYVJDUVV3b3N5YkNRZ2RGVFRJQUNmWUx3dEtvRU96Nm81bFk4TUFJb2FIRTNnaXQxUmZBRlA3Ri05a1l3OEQ3elM0RjJMeTRWUXIyNjdGNHJYajVm?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOMzA2XzRrLUIwSmw1Q0RCSGNLaV9qc25yLTdiMTM2YkQ3Q2tfV3ZBbGtJc3FCanFvOWE3eHlYQWNPMXoxSm1JenFqRXdWdVZTX0hPaGtzUEZFdU9DdUFUN1lVb2MxUHl4TzNmeV80c1pRVG9OdnFBVnZEVDdwMk1rX0NjaUZmT2Eyam1DZGgxQTUwR0RVaWtTNV9BaWZWdElHbjRrdm84MFRoSDByTWhCRlJLY1psVzNGd2FuUllEazUwQ0h0REVsbnhJajFkYk9FYWV4QTdoVlFRT2dURjh3encxVm4tMnBZa1Z1bjZqd0JYSG0xcm1XbE9BZDJuQk5tLWNsRDlpOExHcDk3dlJDUlYtZmdxUXRIeG9oam1LSjhGdEdva0dCblNXS08zelUxTEZKdVNYMkJHak44S0h2b1dlbGtzdVduZmM4TVlUb9IB1AJBVV95cUxPX2ZJOTVoZ2hyWDd0N20xekNxUjgzUmdBZ0tVQ3AxNjFlZ0gxMXVCZWhzNjJkb1hUZ19helBEdTl4ZnZlUmN1MU9sTlRPYTdMUC04ckJ3TG93bG1Ebmd3T3ZId0NzWXE1amliMC04d0NKSzRpaVlGOWNTZm4yWC1QSThqQ29Ec3lIaUp1bGVkZW1Tck9lQkpSQndfT0h5ME8yR21nUVd0S1hLMFdvWmxYSFRIWnhJVjZpZ2lHTGMzaFI5b0lreDNVVTI3elhtR0d1eHkxUlpyQTZZRklSVjJfUG82QXlzMm1iWTZsbjVZQWlUbnFkbFdZVEFlT2VMMk9qYVJDUVV3b3N5YkNRZ2RGVFRJQUNmWUx3dEtvRU96Nm81bFk4TUFJb2FIRTNnaXQxUmZBRlA3Ri05a1l3OEQ3elM0RjJMeTRWUXIyNjdGNHJYajVm?oc=5",
+      "source": "The Times of India",
+      "category": "World",
+      "publishedAt": "2026-12-19T23:20:00Z"
+    },
+    {
+      "id": "b2b3efa95b65127ac0e6",
+      "title": "AccuWeather Forecast: Partly cloudy today with Coastal Flood Advisory; rain returns Sunday evening - ABC7 Bay Area",
+      "description": "AccuWeather Forecast: Partly cloudy today with Coastal Flood Advisory; rain returns Sunday evening ABC7 Bay Area",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NMC1vaHF6bzNMaWRMVXJVMzBLWmN2ai1tcVVfUDVORjNSQXFNSXF5c2VzZ1JadFVpc2d6QU1QV0lpOXprTUJEYmJmOTdscmRoQmVkTWZoWEtxOUIzRkxja1luNFFWRkMzZ3BEMXgtMjhUZWFpWVkzd0kyZ9IBgAFBVV95cUxOWUlqWFp5X2otVDRzc0M3di1QRC1jV1BwaXBxeERwMzlobDF5OFVUNjlpVWQ0YVhzQjl6VzJqZHNrVHRiWXRzRDdTMC0wVm1GOG4wOWNaaF9WU2s2YlRlMElqTnFWNDNkNVFUWFM2V0ZMN3I4a25OelFndHdPNm44cw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NMC1vaHF6bzNMaWRMVXJVMzBLWmN2ai1tcVVfUDVORjNSQXFNSXF5c2VzZ1JadFVpc2d6QU1QV0lpOXprTUJEYmJmOTdscmRoQmVkTWZoWEtxOUIzRkxja1luNFFWRkMzZ3BEMXgtMjhUZWFpWVkzd0kyZ9IBgAFBVV95cUxOWUlqWFp5X2otVDRzc0M3di1QRC1jV1BwaXBxeERwMzlobDF5OFVUNjlpVWQ0YVhzQjl6VzJqZHNrVHRiWXRzRDdTMC0wVm1GOG4wOWNaaF9WU2s2YlRlMElqTnFWNDNkNVFUWFM2V0ZMN3I4a25OelFndHdPNm44cw?oc=5",
+      "source": "ABC7 Bay Area",
+      "category": "Disaster",
+      "publishedAt": "2026-12-19T22:31:04Z"
+    },
     {
       "id": "231a1b3be390fbcdda9e",
       "title": "World FairField International Festival planned for Feb. 13 - Southeast Iowa Union",
@@ -289,6 +319,16 @@
       "source": "Yahoo News UK",
       "category": "World",
       "publishedAt": "2026-12-19T20:00:00Z"
+    },
+    {
+      "id": "2fb214169438f2ae94a1",
+      "title": "16-year-old wildlife photographer captures \"Tree of Life\" and wins major international nature award - Digital Camera World",
+      "description": "16-year-old wildlife photographer captures \"Tree of Life\" and wins major international nature award Digital Camera World",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQeXVtbV9ZQS1NWXpqV3k0ZWxqbERaSXd5VE9mVGNTMjNDUFVjMURhbkxfVDJHX0UxenJHNHp4WkFCTlFKLWV4cUVCMkdxT0xlZGxRVTZyNmswSGIwZW1QNm1GUkVlNzJUbTBuQndkZkxacGJrZWp1ZmZsb29FVTk1SWtJUlU2NVpYSzAtdGNxd09lNEdWOUI0dDIwZ09qZXJKSHpVbWNGUklQQ2pwQU1RRXc2TzZCbVRWdjg1dWR3VGJoSmdUR01TVTVyT3E1dHFGN0NfbE1zdE1GN2lON1c4N0NjbEpvY1JnMUtMMll4dTRiMkV1VzEta0dvNVg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQeXVtbV9ZQS1NWXpqV3k0ZWxqbERaSXd5VE9mVGNTMjNDUFVjMURhbkxfVDJHX0UxenJHNHp4WkFCTlFKLWV4cUVCMkdxT0xlZGxRVTZyNmswSGIwZW1QNm1GUkVlNzJUbTBuQndkZkxacGJrZWp1ZmZsb29FVTk1SWtJUlU2NVpYSzAtdGNxd09lNEdWOUI0dDIwZ09qZXJKSHpVbWNGUklQQ2pwQU1RRXc2TzZCbVRWdjg1dWR3VGJoSmdUR01TVTVyT3E1dHFGN0NfbE1zdE1GN2lON1c4N0NjbEpvY1JnMUtMMll4dTRiMkV1VzEta0dvNVg?oc=5",
+      "source": "Digital Camera World",
+      "category": "World",
+      "publishedAt": "2026-12-19T19:10:00Z"
     },
     {
       "id": "0627f5b18338c6facf44",
@@ -1579,38 +1619,8 @@
       "source": "www.highpressau.com",
       "category": "World",
       "publishedAt": "2026-12-13T05:04:38Z"
-    },
-    {
-      "id": "56abd1e9d303831960c7",
-      "title": "Photos show evacuated families arriving in Haiti’s capital as international forces battle gangs - WV News",
-      "description": "Photos show evacuated families arriving in Haiti’s capital as international forces battle gangs WV News",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPaVVVQ3QyR3BDUmNHRGt0TkhsWlh4cXdLWDBNUTQ4R3pyZXJYNVBwMlJzNjh1bmIyS2FvbDRuanh0R3NCQXk5cG5aM3RKcmFONzktTjJJeGFCR3Q5MUhUemRaWGRKcWdnUXpUdElXNjJsWGJnLWNiWmJSV2NiV0UybWdMT0l4SmhXNlJIWlNBZERaQmZYOUt3X1JWY0lSM0J2bHZOVTd2TEpVV3hFQW5KVWNMYkxRdkZxcUxWdHp6dXUtWENhY0hhSkhJTmMxTlpleTF5aXNoVzI5dUZoR21XclVaVmhHd0dhMUJFYlZzWE9aMkRSempHMzZlSExackxydHViaGFvcHVkLUNoU01jTA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPaVVVQ3QyR3BDUmNHRGt0TkhsWlh4cXdLWDBNUTQ4R3pyZXJYNVBwMlJzNjh1bmIyS2FvbDRuanh0R3NCQXk5cG5aM3RKcmFONzktTjJJeGFCR3Q5MUhUemRaWGRKcWdnUXpUdElXNjJsWGJnLWNiWmJSV2NiV0UybWdMT0l4SmhXNlJIWlNBZERaQmZYOUt3X1JWY0lSM0J2bHZOVTd2TEpVV3hFQW5KVWNMYkxRdkZxcUxWdHp6dXUtWENhY0hhSkhJTmMxTlpleTF5aXNoVzI5dUZoR21XclVaVmhHd0dhMUJFYlZzWE9aMkRSempHMzZlSExackxydHViaGFvcHVkLUNoU01jTA?oc=5",
-      "source": "WV News",
-      "category": "World",
-      "publishedAt": "2026-12-13T01:13:37Z"
-    },
-    {
-      "id": "9b7b4ebf7fd3a4fb5e3e",
-      "title": "Thousands evacuated from a city near Haiti's capital as international forces battle local gangs - CTV News",
-      "description": "Thousands evacuated from a city near Haiti's capital as international forces battle local gangs CTV News",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRDdDcVcwX0pvLXJkWFFrTHA2N3paZUt5MmtrMkJNbEtTLVJTZkw0V1RuMlliWjBYcmZPUUFJRzhrcTQ1UzJzTnl6RU1EdTRTTDlZeEJCTThPdWtNMzBST0RocDNaZ0w5ZExiMXNTODk5UnZDc3J1MHZVdmJZY3dPMVBPYi1kNmZVWXh1RFNOT2E4aXpoNGxZc1VwSFo2WTM1SWNuRUJNNzhsZ05ScUtoSzhFLTd2dmVYQUlBQTN6cERxSjctUl9uWXdaUVA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRDdDcVcwX0pvLXJkWFFrTHA2N3paZUt5MmtrMkJNbEtTLVJTZkw0V1RuMlliWjBYcmZPUUFJRzhrcTQ1UzJzTnl6RU1EdTRTTDlZeEJCTThPdWtNMzBST0RocDNaZ0w5ZExiMXNTODk5UnZDc3J1MHZVdmJZY3dPMVBPYi1kNmZVWXh1RFNOT2E4aXpoNGxZc1VwSFo2WTM1SWNuRUJNNzhsZ05ScUtoSzhFLTd2dmVYQUlBQTN6cERxSjctUl9uWXdaUVA?oc=5",
-      "source": "CTV News",
-      "category": "World",
-      "publishedAt": "2026-12-13T00:18:00Z"
-    },
-    {
-      "id": "be074accb6ff06efd71f",
-      "title": "Thousands evacuated from a city near Haiti's capital as international forces battle local gangs - thecanadianpressnews.ca",
-      "description": "Thousands evacuated from a city near Haiti's capital as international forces battle local gangs thecanadianpressnews.ca",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNaE00dWFydUgxVWR6U1NzS2tjVjRTQ2dGejdCbUR0V082SGc3MTBlNjdQbU5LS2NQQVEzeWlPTVY3NERqM2xDaVF5SkQ1eUxCY1lXRVBwNTd1bUVKMWZvNkxSYTBOYlhkU0JPbVJHY1R3bUNGY2YzSkJ5RDNfcGdRSUp3eGpsUVFpMWxKRGRzNnl6cnJhdzFsZVY1S1Z2QUtkNjZFaGxsaDExaF94T0dsangxQlZRTFhTTXgyNEdBM0NYcFJaV21Uc0hvWmdUWTRySDk0OW1lU2hxejBjakNXVHpaT3ZDOHBBcFNnMDUxQllGbHlOUlpyb2FHOE1SODIwMkVLYWtrTVh2eUJtemJQZkpkakI?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNaE00dWFydUgxVWR6U1NzS2tjVjRTQ2dGejdCbUR0V082SGc3MTBlNjdQbU5LS2NQQVEzeWlPTVY3NERqM2xDaVF5SkQ1eUxCY1lXRVBwNTd1bUVKMWZvNkxSYTBOYlhkU0JPbVJHY1R3bUNGY2YzSkJ5RDNfcGdRSUp3eGpsUVFpMWxKRGRzNnl6cnJhdzFsZVY1S1Z2QUtkNjZFaGxsaDExaF94T0dsangxQlZRTFhTTXgyNEdBM0NYcFJaV21Uc0hvWmdUWTRySDk0OW1lU2hxejBjakNXVHpaT3ZDOHBBcFNnMDUxQllGbHlOUlpyb2FHOE1SODIwMkVLYWtrTVh2eUJtemJQZkpkakI?oc=5",
-      "source": "thecanadianpressnews.ca",
-      "category": "World",
-      "publishedAt": "2026-12-13T00:06:29Z"
     }
   ],
-  "lastUpdated": "2026-12-19T23:19:59Z",
-  "updatedAt": "2026-12-19T23:19:59Z"
+  "lastUpdated": "2026-12-20T02:12:19Z",
+  "updatedAt": "2026-12-20T02:12:19Z"
 }
