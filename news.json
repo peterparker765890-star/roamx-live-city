@@ -240,39 +240,69 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-20T19:29:21Z",
-    "lastSuccessfulRun": "2026-12-20T19:29:21Z",
-    "lastUpdated": "2026-12-20T19:29:21Z",
-    "articlesAdded": 5,
-    "articlesUpdated": 1,
-    "duplicatesRemoved": 28,
+    "lastRun": "2026-12-20T22:44:24Z",
+    "lastSuccessfulRun": "2026-12-20T22:44:24Z",
+    "lastUpdated": "2026-12-20T22:44:24Z",
+    "articlesAdded": 7,
+    "articlesUpdated": 0,
+    "duplicatesRemoved": 26,
     "failedSources": [],
     "newArticleIds": [
-      "0aef81acbb43e94d6a72",
-      "065b2eb963c45d7c31b8",
-      "ba7bb1baf379a354043e",
-      "0ba8d147cd7e290ad3d6",
-      "7c349052d11d924da4eb"
+      "2864dd1bb7175f300396",
+      "068de98fb8f86e086a32",
+      "bcaa78e769180476097e",
+      "c3d2bf5c02aa519d155d",
+      "9b9bfaf38df38a600ff3",
+      "a89763f3c0fbb9c6e35a",
+      "b90c3825a3214835282c"
     ],
-    "updatedArticleIds": [
-      "ce7429ec85c85e063a05"
-    ],
-    "articlesRemoved": 3,
+    "updatedArticleIds": [],
+    "articlesRemoved": 2,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 148,
+    "totalArticles": 153,
     "categories": {
-      "World": 124,
+      "World": 128,
       "India": 0,
       "Technology": 6,
       "Environment": 15,
-      "Disaster": 3
+      "Disaster": 4
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "ba7bb1baf379a354043e",
+      "title": "Robert Whitaker Leads All-British Podium in London World Cup! - Equnews International",
+      "description": "Robert Whitaker Leads All-British Podium in London World Cup! Equnews International",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2k0ZWV6aTFXa3loVl9UOXVoZlRIcUVTZDdRMXlUQ0R4TGNWaE9fRG5maDQzV25xYjhWdGxKV051M3AzU0Q1SmRnOC1kbUZZYklnbFJ2cHgyb1J6alowQUVsMXRhQUV3T3oxOWhpX1ZDazJ1bGRkaWc1dzJFUE1NTGZzdWJmNzhEYi0zM09FTkRSNDVqbXlCQ2FNM0FLdXZ6YWtUQWd3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2k0ZWV6aTFXa3loVl9UOXVoZlRIcUVTZDdRMXlUQ0R4TGNWaE9fRG5maDQzV25xYjhWdGxKV051M3AzU0Q1SmRnOC1kbUZZYklnbFJ2cHgyb1J6alowQUVsMXRhQUV3T3oxOWhpX1ZDazJ1bGRkaWc1dzJFUE1NTGZzdWJmNzhEYi0zM09FTkRSNDVqbXlCQ2FNM0FLdXZ6YWtUQWd3?oc=5",
+      "source": "Equnews International",
+      "category": "World",
+      "publishedAt": "2026-12-20T21:17:08Z"
+    },
+    {
+      "id": "2864dd1bb7175f300396",
+      "title": "Zelenskyy thanks Canada for $3.15 billion budget commitment, urges international partners to follow suit - ANI News",
+      "description": "Zelenskyy thanks Canada for $3.15 billion budget commitment, urges international partners to follow suit ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNDNWVXVRNnY3b3U1QkFITkQxXzV6cDVpdjRadlhiVXpPZE1yR0d0SzdwUWFmZzR4UjVkMDBnU2Q4dWo4S2Q4aDNCYjZEeG1sUEM2TGowakd1Zmkzb2VmNzR3U3cweXJNcXY5bXRfQWJrbkFkOFVBVkJ2SVZYS1NZRFJ6QlBqZWRJVXlrM0R1WlNHdVlKcElQcFlKeDZRSlFYVWp3d0ZIQnFodDJtUDlWYWhaSFB5bk1ELXlicmVudmZXaFhWUm9JR2NLMkdJbndybXNUY1k5S0ZoSE9Id1E1Z1BPNWYyZGNMVmxQTVNn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNDNWVXVRNnY3b3U1QkFITkQxXzV6cDVpdjRadlhiVXpPZE1yR0d0SzdwUWFmZzR4UjVkMDBnU2Q4dWo4S2Q4aDNCYjZEeG1sUEM2TGowakd1Zmkzb2VmNzR3U3cweXJNcXY5bXRfQWJrbkFkOFVBVkJ2SVZYS1NZRFJ6QlBqZWRJVXlrM0R1WlNHdVlKcElQcFlKeDZRSlFYVWp3d0ZIQnFodDJtUDlWYWhaSFB5bk1ELXlicmVudmZXaFhWUm9JR2NLMkdJbndybXNUY1k5S0ZoSE9Id1E1Z1BPNWYyZGNMVmxQTVNn?oc=5",
+      "source": "ANI News",
+      "category": "World",
+      "publishedAt": "2026-12-20T20:07:00Z"
+    },
+    {
+      "id": "068de98fb8f86e086a32",
+      "title": "Newcastle photographer earns place among world’s best in international awards - Newcastle Weekly",
+      "description": "Newcastle photographer earns place among world’s best in international awards Newcastle Weekly",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdWVPNXBFSW9JUF8yRks5Z0dJLXVHZ0tTSG1naWp0Mk5sZ3VFc2dmLWNFVWhSZmk5dnNNMENzREF6cXE5MmVFYk9RbHJJS0JuQWRTSVhxWVdraVlTcWw3bzVqd3FFSEZmbFJaN0c3Z0hGYlV5aU5KLVpFNjNkd01xTy1Sc3RlZWlMQmFaSTBkUmhRaEFraklTOFAyNkVRRl9RVEhjV1Q1VTZ1OUpD?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdWVPNXBFSW9JUF8yRks5Z0dJLXVHZ0tTSG1naWp0Mk5sZ3VFc2dmLWNFVWhSZmk5dnNNMENzREF6cXE5MmVFYk9RbHJJS0JuQWRTSVhxWVdraVlTcWw3bzVqd3FFSEZmbFJaN0c3Z0hGYlV5aU5KLVpFNjNkd01xTy1Sc3RlZWlMQmFaSTBkUmhRaEFraklTOFAyNkVRRl9RVEhjV1Q1VTZ1OUpD?oc=5",
+      "source": "Newcastle Weekly",
+      "category": "World",
+      "publishedAt": "2026-12-20T20:00:00Z"
+    },
     {
       "id": "ce7429ec85c85e063a05",
       "title": "Iraqi, Kurdish Authorities Strike International Borders Deal After Tensions - U.S. News & World Report",
@@ -294,6 +324,16 @@
       "publishedAt": "2026-12-20T18:00:00Z"
     },
     {
+      "id": "bcaa78e769180476097e",
+      "title": "Protect College Sports Act’s international athlete limit could dramatically impact several KU sports teams - Lawrence Journal-World",
+      "description": "Protect College Sports Act’s international athlete limit could dramatically impact several KU sports teams Lawrence Journal-World",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNc2pqTE5xdHRhOFlwMzRyTmhZei1EdnBNeEhoc1k1TE8zeloySnUxMkZON0pqeEtreFJzQTlhOWh2TnBqMXZxWmlwY0xtbFpJRmFyVmxrb2VwOWJFN2gtNEk5dklnSF9IVkk5T1AtY1RvdmlZM3Y0WkNheWg3LVYtZmUzbzBRVlRsODdQa3F3TjRXaWJEMUhOVXNzR1BzQU1UMG95YU5pODNGd0lmSmllWGNIY194MnVOUFRnRmdJZ1BuOTJBbFA3NU5XenNYQm1ZeXRLQ1NSM2JGOWVXN2RLUVlLUlA4TFg5ZEtnUmg5SjZxdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNc2pqTE5xdHRhOFlwMzRyTmhZei1EdnBNeEhoc1k1TE8zeloySnUxMkZON0pqeEtreFJzQTlhOWh2TnBqMXZxWmlwY0xtbFpJRmFyVmxrb2VwOWJFN2gtNEk5dklnSF9IVkk5T1AtY1RvdmlZM3Y0WkNheWg3LVYtZmUzbzBRVlRsODdQa3F3TjRXaWJEMUhOVXNzR1BzQU1UMG95YU5pODNGd0lmSmllWGNIY194MnVOUFRnRmdJZ1BuOTJBbFA3NU5XenNYQm1ZeXRLQ1NSM2JGOWVXN2RLUVlLUlA4TFg5ZEtnUmg5SjZxdw?oc=5",
+      "source": "Lawrence Journal-World",
+      "category": "World",
+      "publishedAt": "2026-12-20T17:09:00Z"
+    },
+    {
       "id": "065b2eb963c45d7c31b8",
       "title": "World Boxing appoints Sting International as equipment supplier for LA28 cycle - Inside The Games",
       "description": "World Boxing appoints Sting International as equipment supplier for LA28 cycle Inside The Games",
@@ -302,16 +342,6 @@
       "source": "Inside The Games",
       "category": "World",
       "publishedAt": "2026-12-20T16:48:41Z"
-    },
-    {
-      "id": "ba7bb1baf379a354043e",
-      "title": "Robert Whitaker Leads All-British Podium in London World Cup! - Equnews International",
-      "description": "Robert Whitaker Leads All-British Podium in London World Cup! Equnews International",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2k0ZWV6aTFXa3loVl9UOXVoZlRIcUVTZDdRMXlUQ0R4TGNWaE9fRG5maDQzV25xYjhWdGxKV051M3AzU0Q1SmRnOC1kbUZZYklnbFJ2cHgyb1J6alowQUVsMXRhQUV3T3oxOWhpX1ZDazJ1bGRkaWc1dzJFUE1NTGZzdWJmNzhEYi0zM09FTkRSNDVqbXlCQ2FNM0FLdXZ6YWtUQWd3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2k0ZWV6aTFXa3loVl9UOXVoZlRIcUVTZDdRMXlUQ0R4TGNWaE9fRG5maDQzV25xYjhWdGxKV051M3AzU0Q1SmRnOC1kbUZZYklnbFJ2cHgyb1J6alowQUVsMXRhQUV3T3oxOWhpX1ZDazJ1bGRkaWc1dzJFUE1NTGZzdWJmNzhEYi0zM09FTkRSNDVqbXlCQ2FNM0FLdXZ6YWtUQWd3?oc=5",
-      "source": "Equnews International",
-      "category": "World",
-      "publishedAt": "2026-12-20T16:48:00Z"
     },
     {
       "id": "c9cba113f751d7b4bb1c",
@@ -342,6 +372,16 @@
       "source": "Gulf News",
       "category": "World",
       "publishedAt": "2026-12-20T13:04:30Z"
+    },
+    {
+      "id": "c3d2bf5c02aa519d155d",
+      "title": "AI Is Causing an Absolutely Staggering Increase in Global Carbon Emissions, New Paper Finds - Futurism",
+      "description": "AI Is Causing an Absolutely Staggering Increase in Global Carbon Emissions, New Paper Finds Futurism",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTEdybTRIUHhrNDVJUERFZm1MNHBRTzhGMW01STcxS2NGQnlvNHhmc1YteWJiS0RlMDJwb1p4OEs5Vl8wcHJGMnA0U2lQeGNCWlVIMU1Yc2dTTlJmaU5EZnVQZDYyNGVuTnpMMjBTVHpsNkRodXNITGNFUEYtMVlBM29qZjMxTTltbmRnYU12Z184REFT?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTEdybTRIUHhrNDVJUERFZm1MNHBRTzhGMW01STcxS2NGQnlvNHhmc1YteWJiS0RlMDJwb1p4OEs5Vl8wcHJGMnA0U2lQeGNCWlVIMU1Yc2dTTlJmaU5EZnVQZDYyNGVuTnpMMjBTVHpsNkRodXNITGNFUEYtMVlBM29qZjMxTTltbmRnYU12Z184REFT?oc=5",
+      "source": "Futurism",
+      "category": "Environment",
+      "publishedAt": "2026-12-20T12:50:00Z"
     },
     {
       "id": "85ce14d786abffc2a6a4",
@@ -382,6 +422,16 @@
       "source": "ANI News",
       "category": "World",
       "publishedAt": "2026-12-20T09:07:00Z"
+    },
+    {
+      "id": "9b9bfaf38df38a600ff3",
+      "title": "Serbia seeks international help to investigate massive blasts at explosives factory; sabotage not ruled out - CBS News",
+      "description": "Serbia seeks international help to investigate massive blasts at explosives factory; sabotage not ruled out CBS News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1LTVsM2tvRklnbjRyTDVhV3VqYnA1M2FnQ0pwVjlEVzduLUJBVkliWFFhaGc5Z1p4dTltZzh6dU9HYzhpVUZsQU9CekF0Q3Mxa2wxcGx2UDNnV1dGXzE5cC1qMTBnX210N2dQZG5mbzJ4WWZ0UEE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1LTVsM2tvRklnbjRyTDVhV3VqYnA1M2FnQ0pwVjlEVzduLUJBVkliWFFhaGc5Z1p4dTltZzh6dU9HYzhpVUZsQU9CekF0Q3Mxa2wxcGx2UDNnV1dGXzE5cC1qMTBnX210N2dQZG5mbzJ4WWZ0UEE?oc=5",
+      "source": "CBS News",
+      "category": "World",
+      "publishedAt": "2026-12-20T06:37:04Z"
     },
     {
       "id": "11d493cf6765c1383d75",
@@ -430,6 +480,16 @@
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQXBfcTRxRy1BMzZfdUlaYmNXVGtvUEVWSFhsZ1o5Z0pXZm4zZF8yRklsWDVYNllOQllyemk1T2N3NXVySG92ZzZ6S0tlV21JWi1iOHdEUTdEbDVady1KYlV5TEQ4R0s3ZDVZZVNJYUt0MFVSYUtzbjBFek1iVm1UMVo2eWlNbXg0Z3lub2k4dXVYLXVLYnprYk9BaGxJSnRpZ1dld1JTbmttb3NvNVBla0E4MmRtc0hZWGhDU2RZUm5BUWp5aHRBajZsRXFiM0pw?oc=5",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQXBfcTRxRy1BMzZfdUlaYmNXVGtvUEVWSFhsZ1o5Z0pXZm4zZF8yRklsWDVYNllOQllyemk1T2N3NXVySG92ZzZ6S0tlV21JWi1iOHdEUTdEbDVady1KYlV5TEQ4R0s3ZDVZZVNJYUt0MFVSYUtzbjBFek1iVm1UMVo2eWlNbXg0Z3lub2k4dXVYLXVLYnprYk9BaGxJSnRpZ1dld1JTbmttb3NvNVBla0E4MmRtc0hZWGhDU2RZUm5BUWp5aHRBajZsRXFiM0pw?oc=5",
       "source": "Cochrane Eagle",
+      "category": "World",
+      "publishedAt": "2026-12-20T00:01:46Z"
+    },
+    {
+      "id": "a89763f3c0fbb9c6e35a",
+      "title": "Sold-out World Juniors exhibition game brings international hockey to Cold Lake - TownAndCountryToday.com",
+      "description": "Sold-out World Juniors exhibition game brings international hockey to Cold Lake TownAndCountryToday.com",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUWZ2NlUzSlVpbm04Nm1iYTZNRkJaWlZQcXBQNnN6N055WlRUM1pFOHpPSG45Z1pvaU9iNXVKUzhzTmlqcW9NbGdHV2k2a1RoSVh1aEpTZWxpdTRpd0RKX2lLc3hBc2dLaVpIQlBnRlFMRkw3SVh5UTI5ZmtqYllrYjdwYTRkSXFKekNjRmxWLWlRNXJfcjF6NjRyd0NuaHpRNE9ZYUhaV0UtcENNcWU1Umx6ck14cm4zTlpJOF9FTXh2dV92MVNZZ0Q2Q2tGNWdIUjVNcjVMRzRkdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUWZ2NlUzSlVpbm04Nm1iYTZNRkJaWlZQcXBQNnN6N055WlRUM1pFOHpPSG45Z1pvaU9iNXVKUzhzTmlqcW9NbGdHV2k2a1RoSVh1aEpTZWxpdTRpd0RKX2lLc3hBc2dLaVpIQlBnRlFMRkw3SVh5UTI5ZmtqYllrYjdwYTRkSXFKekNjRmxWLWlRNXJfcjF6NjRyd0NuaHpRNE9ZYUhaV0UtcENNcWU1Umx6ck14cm4zTlpJOF9FTXh2dV92MVNZZ0Q2Q2tGNWdIUjVNcjVMRzRkdw?oc=5",
+      "source": "TownAndCountryToday.com",
       "category": "World",
       "publishedAt": "2026-12-20T00:01:46Z"
     },
@@ -582,6 +642,16 @@
       "source": "VnExpress International",
       "category": "World",
       "publishedAt": "2026-12-19T09:43:36Z"
+    },
+    {
+      "id": "b90c3825a3214835282c",
+      "title": "Indian Ocean tsunami of 2004 | Facts, Death Toll, Post-Disaster Policy Changes, & Commemorative Monuments - Britannica",
+      "description": "Indian Ocean tsunami of 2004 | Facts, Death Toll, Post-Disaster Policy Changes, & Commemorative Monuments Britannica",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HTTczcnRXSERtc04tb1VFTk44TXVqZk9fYTNsd0ZteWxJMjdqMUNxVTFuXzFuVnBRZFdnN1JTdmpxeUpLdkVjRVNXZzZKdDl2bVVjNFlRY05yR2kyQk9DeDBKcjJMUUVwZzAtZ2Vn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HTTczcnRXSERtc04tb1VFTk44TXVqZk9fYTNsd0ZteWxJMjdqMUNxVTFuXzFuVnBRZFdnN1JTdmpxeUpLdkVjRVNXZzZKdDl2bVVjNFlRY05yR2kyQk9DeDBKcjJMUUVwZzAtZ2Vn?oc=5",
+      "source": "Britannica",
+      "category": "Disaster",
+      "publishedAt": "2026-12-19T08:00:00Z"
     },
     {
       "id": "f11a6fb59251f1524c44",
@@ -1732,28 +1802,8 @@
       "source": "The Hindu",
       "category": "World",
       "publishedAt": "2026-12-13T22:45:00Z"
-    },
-    {
-      "id": "7bcc517998e08878f526",
-      "title": "Climate change health risks growing, review of 400 studies finds - KXAN Austin",
-      "description": "Climate change health risks growing, review of 400 studies finds KXAN Austin",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ2hlRUtjLXdLZ0ZCOGRxSWV3U0Y1akl2S2VxVUdRbGZ5Vko3LXdmREZ2NzRGYXd2SzV0dnZacTJzc0EyLUd4UEk2eUtBT1VpWmhRQ3RYSGRrc19KSVdrZGowVFpYVlRUWE8wbl9lODAtUEdEeDN3dVB2bXdJUVgyV2FCRC1wLXdQaHZPRHBYU1JCUmd30gGaAUFVX3lxTFBiT3Vhd1B3OTducENDeXJSY2VFRTdNN2QycWM2bW1iVURYalFFSmtrekNnVkpPbnZUSUtjZDZ4T3V6RlpNMFNiaWxBZDRoRWo3SEpnVHlRZXhNUnlTdllFcmgyV1hfdGt4VmpXUC1zRG9jc2wzSjlmbENELUdTRGdYbGIwV2tZN3llek9YMjd0bmZLdFZoMHF6MWc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ2hlRUtjLXdLZ0ZCOGRxSWV3U0Y1akl2S2VxVUdRbGZ5Vko3LXdmREZ2NzRGYXd2SzV0dnZacTJzc0EyLUd4UEk2eUtBT1VpWmhRQ3RYSGRrc19KSVdrZGowVFpYVlRUWE8wbl9lODAtUEdEeDN3dVB2bXdJUVgyV2FCRC1wLXdQaHZPRHBYU1JCUmd30gGaAUFVX3lxTFBiT3Vhd1B3OTducENDeXJSY2VFRTdNN2QycWM2bW1iVURYalFFSmtrekNnVkpPbnZUSUtjZDZ4T3V6RlpNMFNiaWxBZDRoRWo3SEpnVHlRZXhNUnlTdllFcmgyV1hfdGt4VmpXUC1zRG9jc2wzSjlmbENELUdTRGdYbGIwV2tZN3llek9YMjd0bmZLdFZoMHF6MWc?oc=5",
-      "source": "KXAN Austin",
-      "category": "Environment",
-      "publishedAt": "2026-12-13T21:54:20Z"
-    },
-    {
-      "id": "3202f071e1671831f260",
-      "title": "Israel’s new foreign minister promises dramatic changes in first remarks - Scripps News",
-      "description": "Israel’s new foreign minister promises dramatic changes in first remarks Scripps News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONGo2Wmwtd09DMGxrSEN2Wlc5Qy00TTREVThGNnNxNW92STl0cWZvcGFISjc0YU5scUYwRFFnanQwRlIzbmRvQXBmZ3Uzd0JQQkU1c2VpWW0wYktWdVo4cm93cEt4dVN4TmdDRXVWVVFqaS1jMjRCYXZNczQtWDlSN0Mzei15TEkzWHFUc1BsTm53ekREcUJqcTFQRjVvWVg4NmZTYnZyREV1MWROWXBydmJkQXRNYVZL?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONGo2Wmwtd09DMGxrSEN2Wlc5Qy00TTREVThGNnNxNW92STl0cWZvcGFISjc0YU5scUYwRFFnanQwRlIzbmRvQXBmZ3Uzd0JQQkU1c2VpWW0wYktWdVo4cm93cEt4dVN4TmdDRXVWVVFqaS1jMjRCYXZNczQtWDlSN0Mzei15TEkzWHFUc1BsTm53ekREcUJqcTFQRjVvWVg4NmZTYnZyREV1MWROWXBydmJkQXRNYVZL?oc=5",
-      "source": "Scripps News",
-      "category": "World",
-      "publishedAt": "2026-12-13T19:44:57Z"
     }
   ],
-  "lastUpdated": "2026-12-20T19:29:21Z",
-  "updatedAt": "2026-12-20T19:29:21Z"
+  "lastUpdated": "2026-12-20T22:44:24Z",
+  "updatedAt": "2026-12-20T22:44:24Z"
 }
