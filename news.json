@@ -240,36 +240,112 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-20T08:38:52Z",
-    "lastSuccessfulRun": "2026-12-20T08:38:52Z",
-    "lastUpdated": "2026-12-20T08:38:52Z",
-    "articlesAdded": 4,
+    "lastRun": "2026-12-20T15:08:09Z",
+    "lastSuccessfulRun": "2026-12-20T15:08:09Z",
+    "lastUpdated": "2026-12-20T15:08:09Z",
+    "articlesAdded": 10,
     "articlesUpdated": 0,
     "duplicatesRemoved": 20,
     "failedSources": [],
     "newArticleIds": [
-      "11d493cf6765c1383d75",
-      "0b6cfe4ae163f8e9fb95",
-      "6cd51a7f2498fd69184a",
-      "5714f2d91a3eef928ce2"
+      "c9cba113f751d7b4bb1c",
+      "ce7429ec85c85e063a05",
+      "1b770a6cca75e38802b5",
+      "85ce14d786abffc2a6a4",
+      "39d133561ba426444a79",
+      "8ab750076c414202d1f9",
+      "c553c88a8288a88eaa42",
+      "62bb9badbd606d1f0281",
+      "cb2e3e8c223c2ee60f74",
+      "e88551d01a9c93ad77f9"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 1,
+    "articlesRemoved": 2,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 138,
+    "totalArticles": 146,
     "categories": {
-      "World": 116,
+      "World": 122,
       "India": 0,
-      "Technology": 5,
-      "Environment": 14,
+      "Technology": 6,
+      "Environment": 15,
       "Disaster": 3
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "c9cba113f751d7b4bb1c",
+      "title": "Hasina Accuses Bangladesh Regime Of 'Massacre', Calls For International Probe - NDTV",
+      "description": "Hasina Accuses Bangladesh Regime Of 'Massacre', Calls For International Probe NDTV",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRWRQNUo5Q1E2elBJQzJ6Z2o1c3JORkNkZXRPS2FyVWh5Z2xiTFYxT3VFMUEyYXpKMy0yc1E2QnU1Zno2UFVhTEhPMk5yMHZrM1A5NUJnMEd2YmswRWdub2JnY1Axc1lCX1VWWTZrWDMzTEVxcFpyeV9pMlJpNnpxUEU3bmxLQ2dJMTA0eW00ejB3dUxVSkR4YWQ1eVBwRU9lRFVlaFhpd3l4QXVtczN6czB6SUt0QdIBvgFBVV95cUxPenJmbU1jYWhZck12Z1RRa1RKTF8tZkozdWtmTFpXU3JDcERoZjkwc3l2bUY4VWphUjA4c1J2ZHhETWZBMjRDckN1cjJOLTBUTldsVXpZTk9hY3B4R08ybEtVejVpa2pFTVFmaDZEc0lXVHBpcE1KcDBleTdzUmluaFVXaVRaLVdwLTliQ2lLV3UyTWF0VjVndDlFU1ZFcVFTS2x6RTBPUWlnOTF3cXNhZXRHM1M0SjlBR0FtTHd3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRWRQNUo5Q1E2elBJQzJ6Z2o1c3JORkNkZXRPS2FyVWh5Z2xiTFYxT3VFMUEyYXpKMy0yc1E2QnU1Zno2UFVhTEhPMk5yMHZrM1A5NUJnMEd2YmswRWdub2JnY1Axc1lCX1VWWTZrWDMzTEVxcFpyeV9pMlJpNnpxUEU3bmxLQ2dJMTA0eW00ejB3dUxVSkR4YWQ1eVBwRU9lRFVlaFhpd3l4QXVtczN6czB6SUt0QdIBvgFBVV95cUxPenJmbU1jYWhZck12Z1RRa1RKTF8tZkozdWtmTFpXU3JDcERoZjkwc3l2bUY4VWphUjA4c1J2ZHhETWZBMjRDckN1cjJOLTBUTldsVXpZTk9hY3B4R08ybEtVejVpa2pFTVFmaDZEc0lXVHBpcE1KcDBleTdzUmluaFVXaVRaLVdwLTliQ2lLV3UyTWF0VjVndDlFU1ZFcVFTS2x6RTBPUWlnOTF3cXNhZXRHM1M0SjlBR0FtTHd3?oc=5",
+      "source": "NDTV",
+      "category": "World",
+      "publishedAt": "2026-12-20T14:59:53Z"
+    },
+    {
+      "id": "ce7429ec85c85e063a05",
+      "title": "Iraqi, Kurdish Authorities Agree to Coordinate International Border Security - U.S. News & World Report",
+      "description": "Iraqi, Kurdish Authorities Agree to Coordinate International Border Security U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ0RfUFNkSTJIaHk2TjVCRFQ3cDFjRVliY243aDBSNVNpd3VLeXJJNVRNeTlmUmJUYlYwR21PWV9yZXlzZExnMW1PdlRybkVPRVRCLXEwLTQ0MlNLZ1NTS0FmYXhRbGdwM3ZRUFJHcGE3eDJrSkZ2TmJIODlQeU15VDdBUnUtY1RhMTVKaVR0TzA2RWRpV3JUYk11MFhLWTdTTG1YeGF0aUxOSjBXcTR2d2FlQ2ZtbW40a3EwX3BMUmh4TzRNdkctMg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ0RfUFNkSTJIaHk2TjVCRFQ3cDFjRVliY243aDBSNVNpd3VLeXJJNVRNeTlmUmJUYlYwR21PWV9yZXlzZExnMW1PdlRybkVPRVRCLXEwLTQ0MlNLZ1NTS0FmYXhRbGdwM3ZRUFJHcGE3eDJrSkZ2TmJIODlQeU15VDdBUnUtY1RhMTVKaVR0TzA2RWRpV3JUYk11MFhLWTdTTG1YeGF0aUxOSjBXcTR2d2FlQ2ZtbW40a3EwX3BMUmh4TzRNdkctMg?oc=5",
+      "source": "U.S. News & World Report",
+      "category": "World",
+      "publishedAt": "2026-12-20T14:37:49Z"
+    },
+    {
+      "id": "1b770a6cca75e38802b5",
+      "title": "Oman ratifies global AI agreement, seeks greater role in shaping international policy - Gulf News",
+      "description": "Oman ratifies global AI agreement, seeks greater role in shaping international policy Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUnl0X1Z2VWhjdGlHcHdWd1c5aFhOZWJLa1FlSWZtdHRReGRmUWNjeGNOcHpYcDBqdnctZWxkR2E1ZFR1aHZNNmdHTF9lUjdBUVVhYVZNOHBWYzBpSmE4bGdDSHE2VHZmN0xRM0VMbjFmdXBONjlhTFZ6UXZEaWRKaDVQYml6XzJ0a2NlOTN6TnJrRkt4dmU0T3d3Tjc5dERLODVOektmRENJTmFJUXJSQmV5Z0RQdF9PUWlveWV1Z2VKVldQUFIwR3QtMkFNUdIB4wFBVV95cUxQYVVmWU0xZUFfNWpWY3NiakdyRjJWTi1uWDhmdUEyLXRqZno1XzFGWl8tMXR0UzZjLXhsVU5uRVh0ZHRUTUtoR0xTMzEwUC1OYjFmSXRsZ1kxdDNVeENKME1LZnh2WEY5Z19tbHJJUjQzNU5sRnNuRkZXR3l5X2xZYmpfYlJKM0JpVFdVaFl6c201OGMxaGxYYnByUGk5R0t0ajVYVElOS1V5QUF6MUpzSW1JZkRhOTVjLWJRWm1QTnJwd3dyZi1Ha0dCQkgyNjcxMXdtVDc2RlQ5RHFDT1NnUUh3SQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUnl0X1Z2VWhjdGlHcHdWd1c5aFhOZWJLa1FlSWZtdHRReGRmUWNjeGNOcHpYcDBqdnctZWxkR2E1ZFR1aHZNNmdHTF9lUjdBUVVhYVZNOHBWYzBpSmE4bGdDSHE2VHZmN0xRM0VMbjFmdXBONjlhTFZ6UXZEaWRKaDVQYml6XzJ0a2NlOTN6TnJrRkt4dmU0T3d3Tjc5dERLODVOektmRENJTmFJUXJSQmV5Z0RQdF9PUWlveWV1Z2VKVldQUFIwR3QtMkFNUdIB4wFBVV95cUxQYVVmWU0xZUFfNWpWY3NiakdyRjJWTi1uWDhmdUEyLXRqZno1XzFGWl8tMXR0UzZjLXhsVU5uRVh0ZHRUTUtoR0xTMzEwUC1OYjFmSXRsZ1kxdDNVeENKME1LZnh2WEY5Z19tbHJJUjQzNU5sRnNuRkZXR3l5X2xZYmpfYlJKM0JpVFdVaFl6c201OGMxaGxYYnByUGk5R0t0ajVYVElOS1V5QUF6MUpzSW1JZkRhOTVjLWJRWm1QTnJwd3dyZi1Ha0dCQkgyNjcxMXdtVDc2RlQ5RHFDT1NnUUh3SQ?oc=5",
+      "source": "Gulf News",
+      "category": "World",
+      "publishedAt": "2026-12-20T13:04:30Z"
+    },
+    {
+      "id": "85ce14d786abffc2a6a4",
+      "title": "Nikhat Zareen set to return to international arena with National title - The Indian Express",
+      "description": "Nikhat Zareen set to return to international arena with National title The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX2dmQ25hM05jZGVoT2I1S2hEWl84NFVQZVpyb0kzcnkwUTd4SzNnN3FPTmMtdElJaHZ2dGIyYjdGRUNXSllLZWlXSE9aUkowRzkxT1EyTi1yeDBSemo5cmpHWXRtYnB2bERicTllZUhWSGVRM1NKRTk5aUIzMm9MRWlxdnlBbTRBWU1WQ1RjOTNPU3l3b1RBOGU2WmdZOWs0c3g0ZTYzeHQ4VDhuMEpneXpmRHZXZ9IBvAFBVV95cUxQMEo5WF95clI4RWd6QTFsZDlPTXRRakJHV3pBc1hvdHUwcmlrY0NRWnRIa3hXamVKU0pocUZTckpwWXFqT0lsbGE0ejFIR2EtU01tRVdEUEp3SHNWa0NxeHF1eG9LbC1SbGZFMkZMSmRFVE9nRkxZa0VGUXRSODctaUZsTnlMWklDUHhoTDM1cmFZV1JPT1FDWnhHVzdtN29WOEN1WlRjTXpnUzQ3VmM1R1hYT212UUZHLUVPNw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX2dmQ25hM05jZGVoT2I1S2hEWl84NFVQZVpyb0kzcnkwUTd4SzNnN3FPTmMtdElJaHZ2dGIyYjdGRUNXSllLZWlXSE9aUkowRzkxT1EyTi1yeDBSemo5cmpHWXRtYnB2bERicTllZUhWSGVRM1NKRTk5aUIzMm9MRWlxdnlBbTRBWU1WQ1RjOTNPU3l3b1RBOGU2WmdZOWs0c3g0ZTYzeHQ4VDhuMEpneXpmRHZXZ9IBvAFBVV95cUxQMEo5WF95clI4RWd6QTFsZDlPTXRRakJHV3pBc1hvdHUwcmlrY0NRWnRIa3hXamVKU0pocUZTckpwWXFqT0lsbGE0ejFIR2EtU01tRVdEUEp3SHNWa0NxeHF1eG9LbC1SbGZFMkZMSmRFVE9nRkxZa0VGUXRSODctaUZsTnlMWklDUHhoTDM1cmFZV1JPT1FDWnhHVzdtN29WOEN1WlRjTXpnUzQ3VmM1R1hYT212UUZHLUVPNw?oc=5",
+      "source": "The Indian Express",
+      "category": "World",
+      "publishedAt": "2026-12-20T11:34:01Z"
+    },
+    {
+      "id": "39d133561ba426444a79",
+      "title": "Malaysian Islamic Organisation Warns: No President Is Above International Law; World Must Act to Prevent Military Aggression Against Iran - ABNA English",
+      "description": "Malaysian Islamic Organisation Warns: No President Is Above International Law; World Must Act to Prevent Military Aggression Against Iran ABNA English",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1IwS0dDSjd0dXUtWGpZb2ZDeDhBaFVQNzA3bTJqcVF3VXVYcXZsNk41ODZLOTJxN1FaaGVIMkl6b2ZhOEFIem9Ia2xOXzU5MTh1VW90RFFxaUxzaW9teEFfQ1duUkhXeEVCSjRrMjY3ZWQxRnRONzBoSENVQ1cwUWJMdmZNUjJnMkoxdXNTM3RXa2xKa0J6SVlsT0RxR3FnUVBJZDRqNEdZT2s?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1IwS0dDSjd0dXUtWGpZb2ZDeDhBaFVQNzA3bTJqcVF3VXVYcXZsNk41ODZLOTJxN1FaaGVIMkl6b2ZhOEFIem9Ia2xOXzU5MTh1VW90RFFxaUxzaW9teEFfQ1duUkhXeEVCSjRrMjY3ZWQxRnRONzBoSENVQ1cwUWJMdmZNUjJnMkoxdXNTM3RXa2xKa0J6SVlsT0RxR3FnUVBJZDRqNEdZT2s?oc=5",
+      "source": "ABNA English",
+      "category": "World",
+      "publishedAt": "2026-12-20T09:17:00Z"
+    },
+    {
+      "id": "8ab750076c414202d1f9",
+      "title": "The World’s Best Bourbon—According To The 2026 International Whisky Competition - Forbes",
+      "description": "The World’s Best Bourbon—According To The 2026 International Whisky Competition Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcG0zVFJDUXVSVDJvcFBMZ3ljV0loSkhpQlRnUlZqOF96RzlMdVBPREJUWWVuRjJtTk9LMGdqVWxwMnV0WGc5R1A4NTNQZkRBZVpqenI0bThpSEtnX2QxUkJzVlF1RlBDX0l2eGZyRnZEZlY1b0ZzM3ctOEpSVzh5Yl9kYzRXQ1N3dXNnYy1pNEVKdDB4STRKcXhGS29uX2R0WnBLZTF0VFVFRGRUNGZtZEpyX1NZTmdpUEdBNWxmbWZ1V0pvSzhJVw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcG0zVFJDUXVSVDJvcFBMZ3ljV0loSkhpQlRnUlZqOF96RzlMdVBPREJUWWVuRjJtTk9LMGdqVWxwMnV0WGc5R1A4NTNQZkRBZVpqenI0bThpSEtnX2QxUkJzVlF1RlBDX0l2eGZyRnZEZlY1b0ZzM3ctOEpSVzh5Yl9kYzRXQ1N3dXNnYy1pNEVKdDB4STRKcXhGS29uX2R0WnBLZTF0VFVFRGRUNGZtZEpyX1NZTmdpUEdBNWxmbWZ1V0pvSzhJVw?oc=5",
+      "source": "Forbes",
+      "category": "World",
+      "publishedAt": "2026-12-20T09:15:00Z"
+    },
+    {
+      "id": "c553c88a8288a88eaa42",
+      "title": "“Ensure respect for sanctity of International Border\": MEA summons Pak HC diplomat; lodges demarche over infiltration attempt - ANI News",
+      "description": "“Ensure respect for sanctity of International Border\": MEA summons Pak HC diplomat; lodges demarche over infiltration attempt ANI News",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZk5MZnE5MHBHbW90aThIcUlGc2JvUm5telVsNlJHZjlEemxseHNFdnpmeEhYN3E4NXJ3RXJ2RHl3VlRLQVpILVowaWRsWTlWaWNPV3cxN2lZNDFWYmVrckFuazdFcjdVTFNEWWtvdFFaZE5HRlZvS183OGxmOW8xeldyekZEOUlla3lKTGtvNE1rN2hoWjRjYjhmSDAydFBRMFZXZ2h1ZWlUY0hWc2RjeHJTYVdFVHc1WE4zSmRqQndIQWhodUZYdHY5dG00YXdqNHBQVlVWZnJMLTAyWWdrVE03cUhvbUZlS3BKLXJZNkZOOFFIRTBEWHBzY1pwSG1SU0dtS0p2N1h5R1k?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZk5MZnE5MHBHbW90aThIcUlGc2JvUm5telVsNlJHZjlEemxseHNFdnpmeEhYN3E4NXJ3RXJ2RHl3VlRLQVpILVowaWRsWTlWaWNPV3cxN2lZNDFWYmVrckFuazdFcjdVTFNEWWtvdFFaZE5HRlZvS183OGxmOW8xeldyekZEOUlla3lKTGtvNE1rN2hoWjRjYjhmSDAydFBRMFZXZ2h1ZWlUY0hWc2RjeHJTYVdFVHc1WE4zSmRqQndIQWhodUZYdHY5dG00YXdqNHBQVlVWZnJMLTAyWWdrVE03cUhvbUZlS3BKLXJZNkZOOFFIRTBEWHBzY1pwSG1SU0dtS0p2N1h5R1k?oc=5",
+      "source": "ANI News",
+      "category": "World",
+      "publishedAt": "2026-12-20T09:07:00Z"
+    },
     {
       "id": "11d493cf6765c1383d75",
       "title": "Why the Kashmir Cause Needs a Comprehensive International Advocacy Strategy...Dr. Ghulam Nabi Fai Chairman World Forum for peace & Justice - sabahnews.net",
@@ -311,6 +387,16 @@
       "publishedAt": "2026-12-20T00:01:46Z"
     },
     {
+      "id": "62bb9badbd606d1f0281",
+      "title": "Sold-out World Juniors exhibition game brings international hockey to Cold Lake - Cochrane Eagle",
+      "description": "Sold-out World Juniors exhibition game brings international hockey to Cold Lake Cochrane Eagle",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQXBfcTRxRy1BMzZfdUlaYmNXVGtvUEVWSFhsZ1o5Z0pXZm4zZF8yRklsWDVYNllOQllyemk1T2N3NXVySG92ZzZ6S0tlV21JWi1iOHdEUTdEbDVady1KYlV5TEQ4R0s3ZDVZZVNJYUt0MFVSYUtzbjBFek1iVm1UMVo2eWlNbXg0Z3lub2k4dXVYLXVLYnprYk9BaGxJSnRpZ1dld1JTbmttb3NvNVBla0E4MmRtc0hZWGhDU2RZUm5BUWp5aHRBajZsRXFiM0pw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQXBfcTRxRy1BMzZfdUlaYmNXVGtvUEVWSFhsZ1o5Z0pXZm4zZF8yRklsWDVYNllOQllyemk1T2N3NXVySG92ZzZ6S0tlV21JWi1iOHdEUTdEbDVady1KYlV5TEQ4R0s3ZDVZZVNJYUt0MFVSYUtzbjBFek1iVm1UMVo2eWlNbXg0Z3lub2k4dXVYLXVLYnprYk9BaGxJSnRpZ1dld1JTbmttb3NvNVBla0E4MmRtc0hZWGhDU2RZUm5BUWp5aHRBajZsRXFiM0pw?oc=5",
+      "source": "Cochrane Eagle",
+      "category": "World",
+      "publishedAt": "2026-12-20T00:01:46Z"
+    },
+    {
       "id": "f297112a82fbf51a103e",
       "title": "Buddhist Quote Of The Day, December 20, 2026: On International Human Solidarity Day, Stand With Those Who - The Times of India",
       "description": "Buddhist Quote Of The Day, December 20, 2026: On International Human Solidarity Day, Stand With Those Who The Times of India",
@@ -338,7 +424,7 @@
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOGk3d3NFZDVkemt2REx0dGcxb2ZRSHJnbElLSklnTkZfaXdfUUZsbUdGQlBRQWkwSEZIUjdQakNob1RoX2N3ZUR4Z3ZSYmlPdmR1YmNQNThGY05NMWZsYlVURUFxV1lPQUFzN0hvYTN3MUo1MXpfLThZUGF6QWQxV0dRQ1hBRDR2Y1BZZDFIRlcxeENiV2U0ajdUMC16ZlVTT1RlZUhvWWt2R2t6cVlOeFlfQXh1SzZHTXIyV0FlRUNHaUpDc3VmTTVWLVIybUd6aFl3UVlSTWlmbVZkVGNWeDktcFREWlViRkZOamh3?oc=5",
       "source": "Southeast Iowa Union",
       "category": "World",
-      "publishedAt": "2026-12-19T21:10:00Z"
+      "publishedAt": "2026-12-19T21:33:08Z"
     },
     {
       "id": "185bd93e888605b75ff2",
@@ -529,6 +615,16 @@
       "source": "GOV.UK",
       "category": "World",
       "publishedAt": "2026-12-18T16:14:57Z"
+    },
+    {
+      "id": "cb2e3e8c223c2ee60f74",
+      "title": "Everything About Climate Change is at Record Levels - CounterPunch.org",
+      "description": "Everything About Climate Change is at Record Levels CounterPunch.org",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnBGNW42azkxMEdOMFBMbWhLQi1sT2xKMDBxTTRaZ0ptS0UzQnJjaUdfQXRuWURwalV5LVRxcDMxT08zcEV6QjJXMVVtTk5OMTNCSlhseXhYRXZ0SVdaRlQ2bXJLZDB2dG5weTFWY0J5MTAxWXlqN2hOQ3NESVhaOFBEanlHckxPSklnZG1HVXpwcGFjdHZB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnBGNW42azkxMEdOMFBMbWhLQi1sT2xKMDBxTTRaZ0ptS0UzQnJjaUdfQXRuWURwalV5LVRxcDMxT08zcEV6QjJXMVVtTk5OMTNCSlhseXhYRXZ0SVdaRlQ2bXJLZDB2dG5weTFWY0J5MTAxWXlqN2hOQ3NESVhaOFBEanlHckxPSklnZG1HVXpwcGFjdHZB?oc=5",
+      "source": "CounterPunch.org",
+      "category": "Environment",
+      "publishedAt": "2026-12-18T15:34:35Z"
     },
     {
       "id": "ef4a1da435bac6def9b4",
@@ -1059,6 +1155,16 @@
       "source": "The Guardian",
       "category": "World",
       "publishedAt": "2026-12-16T09:27:00Z"
+    },
+    {
+      "id": "e88551d01a9c93ad77f9",
+      "title": "Ho Chi Minh City aims to become international-scale innovation, technology hub - SGGP English Edition",
+      "description": "Ho Chi Minh City aims to become international-scale innovation, technology hub SGGP English Edition",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPczlMb0lvNWlMZFJiNEdJYktXby1UbllNM0lpTnBNOUplei1wcUtyblQzZVBFaWl3OE9Pb05jdi1kRjh1bUZyaFQ1aksyZmxxN1A1bHRLSzRmOUh5M0lTbmVaT3BfUDNsS1hFQVRPMXgzTEJsQWthenFUaF9HVHFRc1hWZzU0Zm5nUHZGcEkyTDZVeERYNUY4cElGdjB6RmlXdFMyWTZ5UDk3eHdPenNtbW1Jc1hoT0U?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPczlMb0lvNWlMZFJiNEdJYktXby1UbllNM0lpTnBNOUplei1wcUtyblQzZVBFaWl3OE9Pb05jdi1kRjh1bUZyaFQ1aksyZmxxN1A1bHRLSzRmOUh5M0lTbmVaT3BfUDNsS1hFQVRPMXgzTEJsQWthenFUaF9HVHFRc1hWZzU0Zm5nUHZGcEkyTDZVeERYNUY4cElGdjB6RmlXdFMyWTZ5UDk3eHdPenNtbW1Jc1hoT0U?oc=5",
+      "source": "SGGP English Edition",
+      "category": "Technology",
+      "publishedAt": "2026-12-16T03:13:21Z"
     },
     {
       "id": "047fe75b992aecda884b",
@@ -1629,28 +1735,8 @@
       "source": "MorungExpress",
       "category": "World",
       "publishedAt": "2026-12-13T15:17:09Z"
-    },
-    {
-      "id": "0c31889fdf647558d3e5",
-      "title": "The Finnish Prime Minister acknowledged Ukraine's right to launch attacks in international waters - UA.NEWS",
-      "description": "The Finnish Prime Minister acknowledged Ukraine's right to launch attacks in international waters UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYkQ2V1ZjX3BYN09oVzhMclZjclEzYWg2aWlxUGhiUGJUTVI1NXJHSHM5OV9BQWpzSHZROUxyTkRxRUl3aDViM2xxWnM2V0RaZEJUV1FLcE5pWFRSQUFnN2JwZ2g5aFlRRVA4TTIwRlRrVW1YVGpUSV9XSXIzMVlVUFlocndSQVhTQ0hJVHdaRlpVckNTVE51SGUyRVNhS1gy?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYkQ2V1ZjX3BYN09oVzhMclZjclEzYWg2aWlxUGhiUGJUTVI1NXJHSHM5OV9BQWpzSHZROUxyTkRxRUl3aDViM2xxWnM2V0RaZEJUV1FLcE5pWFRSQUFnN2JwZ2g5aFlRRVA4TTIwRlRrVW1YVGpUSV9XSXIzMVlVUFlocndSQVhTQ0hJVHdaRlpVckNTVE51SGUyRVNhS1gy?oc=5",
-      "source": "UA.NEWS",
-      "category": "World",
-      "publishedAt": "2026-12-13T14:42:23Z"
-    },
-    {
-      "id": "9c2fa8c03160398b0781",
-      "title": "Homegrown Talent and International Standouts Rise to the Top at Hainan Corona Cero Pro QS 6000 - World Surf League",
-      "description": "Homegrown Talent and International Standouts Rise to the Top at Hainan Corona Cero Pro QS 6000 World Surf League",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT05mYlZ5V09CT1BMQ19NYzEzcjlsQzczcjZGeUVXRGI5QlJzWEdCSmxBS1FPZ1pXTF9GOElmYm5JbjgtUWlxZ2sxSzBCSmFwZTZtbVJ1VXk1NlR5VU1qSDdjUDdIWDQ5UWs2SmYxNFNqNGhjQ2xiM28yMzJWcUZfUENXblpYYTVGT1VQalFtVlRsbmM4YnlFX2JhRlBjaTgtNncwQTllWGg4MWY5c2FQSDlPNl90T0E5eTN0WVhlM1BXQUhNb2VmUWRDVUpzSVlIc2N0NUFB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT05mYlZ5V09CT1BMQ19NYzEzcjlsQzczcjZGeUVXRGI5QlJzWEdCSmxBS1FPZ1pXTF9GOElmYm5JbjgtUWlxZ2sxSzBCSmFwZTZtbVJ1VXk1NlR5VU1qSDdjUDdIWDQ5UWs2SmYxNFNqNGhjQ2xiM28yMzJWcUZfUENXblpYYTVGT1VQalFtVlRsbmM4YnlFX2JhRlBjaTgtNncwQTllWGg4MWY5c2FQSDlPNl90T0E5eTN0WVhlM1BXQUhNb2VmUWRDVUpzSVlIc2N0NUFB?oc=5",
-      "source": "World Surf League",
-      "category": "World",
-      "publishedAt": "2026-12-13T10:31:47Z"
     }
   ],
-  "lastUpdated": "2026-12-20T08:38:52Z",
-  "updatedAt": "2026-12-20T08:38:52Z"
+  "lastUpdated": "2026-12-20T15:08:09Z",
+  "updatedAt": "2026-12-20T15:08:09Z"
 }
