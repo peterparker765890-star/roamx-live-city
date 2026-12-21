@@ -240,40 +240,177 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-21T08:35:47Z",
-    "lastSuccessfulRun": "2026-12-21T08:35:47Z",
-    "lastUpdated": "2026-12-21T08:35:47Z",
-    "articlesAdded": 8,
+    "lastRun": "2026-12-21T18:44:13Z",
+    "lastSuccessfulRun": "2026-12-21T18:44:13Z",
+    "lastUpdated": "2026-12-21T18:44:13Z",
+    "articlesAdded": 15,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 22,
+    "duplicatesRemoved": 14,
     "failedSources": [],
     "newArticleIds": [
-      "747625c97a86e4e4f851",
-      "15ef033f25b3ef3781df",
-      "93ac1b707c97a65651dd",
-      "ef67a3879e2ec8af202c",
-      "5ba6dd8eea7a0beb0308",
-      "e6d42e43b47f472dffbc",
-      "e96778b392989c14d663",
-      "8a18995f0c32b80722f8"
+      "ad42c5ba94b6638bdc78",
+      "3dccf6f40a24d2b11945",
+      "5f3e7bb1162bb2258c9d",
+      "b2393936faf3c50c3de5",
+      "93478a4b536b1ded1b2d",
+      "ed3c1ab191d70bb0d1af",
+      "d5b3b5a1bc8a17c6b32a",
+      "71cf2be70e64a78b220d",
+      "4ac21ad03b36f9a0a53a",
+      "acf12c10f9aa8dc57cd2",
+      "2457922765a78accbe0a",
+      "b198e68ec7878c18ecc9",
+      "08357c3dd271b85203a3",
+      "869bfb5cc1dba5773e51",
+      "309f71305c73ddb95f99"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 7,
+    "articlesRemoved": 8,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 152,
+    "totalArticles": 159,
     "categories": {
-      "World": 123,
-      "India": 1,
+      "World": 129,
+      "India": 2,
       "Technology": 6,
-      "Environment": 15,
-      "Disaster": 7
+      "Environment": 14,
+      "Disaster": 8
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "ad42c5ba94b6638bdc78",
+      "title": "Sold-out World Juniors exhibition game brings international hockey to Cold Lake - Penticton Herald",
+      "description": "Sold-out World Juniors exhibition game brings international hockey to Cold Lake Penticton Herald",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTU1QQXpvT29uUXJYN3UzVGN4aHZOWUVBbWk2b013d2hRSjBoeTF2WWJLa0RmaFQwWWRKX0lwREctSnEzSWJVeVU1bzEtX3JQZnQ5QTlCR2F6WDZQZkF4VXJibjkxRmVHOXFqNTdVVVNvWTg3X1BxbUw3dEtUUm1FeFFHZVA5dUNIMjRrZEY0c29fai03cEE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTU1QQXpvT29uUXJYN3UzVGN4aHZOWUVBbWk2b013d2hRSjBoeTF2WWJLa0RmaFQwWWRKX0lwREctSnEzSWJVeVU1bzEtX3JQZnQ5QTlCR2F6WDZQZkF4VXJibjkxRmVHOXFqNTdVVVNvWTg3X1BxbUw3dEtUUm1FeFFHZVA5dUNIMjRrZEY0c29fai03cEE?oc=5",
+      "source": "Penticton Herald",
+      "category": "World",
+      "publishedAt": "2026-12-21T16:51:08Z"
+    },
+    {
+      "id": "3dccf6f40a24d2b11945",
+      "title": "Seven-cap England international kicked out of Ally Pally during World Darts Championship for misconduct - Goal.com",
+      "description": "Seven-cap England international kicked out of Ally Pally during World Darts Championship for misconduct Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTVBnNkVCZFMxQlVWSjJ0R3NSRGxxY0w4aW9FaDhIdDc5QjFlalJCMXkzNTIwZE5BNHNhbXBSWTZVOUtYTVVaNXl5cm9kVnlSai10NGluZDlvVG1jbnNGQ3pYZVZqMFpMUWtZUlE3M2FWUU83VG1NN2Q1UThlbzRBZVFRTEtYSGc5ZjZMUWs3bGhSOGVGWUVZWVZKRXFGczAtZ1lVQzdEeXM5c3ZxSF9ud0sxaEVENWtFQTBPVVVoYXhvUmR3Y0JQS0RNVHE0S24yMnNncTBlY0hmZFpHeEJKQm5CMTI4c2c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTVBnNkVCZFMxQlVWSjJ0R3NSRGxxY0w4aW9FaDhIdDc5QjFlalJCMXkzNTIwZE5BNHNhbXBSWTZVOUtYTVVaNXl5cm9kVnlSai10NGluZDlvVG1jbnNGQ3pYZVZqMFpMUWtZUlE3M2FWUU83VG1NN2Q1UThlbzRBZVFRTEtYSGc5ZjZMUWs3bGhSOGVGWUVZWVZKRXFGczAtZ1lVQzdEeXM5c3ZxSF9ud0sxaEVENWtFQTBPVVVoYXhvUmR3Y0JQS0RNVHE0S24yMnNncTBlY0hmZFpHeEJKQm5CMTI4c2c?oc=5",
+      "source": "Goal.com",
+      "category": "World",
+      "publishedAt": "2026-12-21T15:25:22Z"
+    },
+    {
+      "id": "5f3e7bb1162bb2258c9d",
+      "title": "SIGEP World 2027, IEG Doubles International Buyers With Specialised Expertise - The Manila Times",
+      "description": "SIGEP World 2027, IEG Doubles International Buyers With Specialised Expertise The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRHBub3Ixa3dZb3RUbFNVdWh1VGY2Q2ROeW5xSjJ1dE93ZWZ1b2lubUdFd0ZSU203d08wNmt1Uk9QVWFDTFp1a1ltRDVjenhTTU5sVFhmUnBVWXQ2dDlybjBFa3hnWkY5S1VpekNGcVUwbDZqdkJEVlF0aG8tX29xSF9wWk9WVDFfSXI1eUZNaGJ5SGdJU2tUNVpma0xSN0diMlpHSkRqcmdublg2a0FGeUtqcV9yaC1lRV91ckpJZWk3TS1pZExlb1VDZHZXMndMSHNmeWQ2Q0xDd1BXa0FhbHRXb0vSAeoBQVVfeXFMTVduam1qYkkwdEc2c1ptNGVUb3d5LUJlVm90cWQxTU9HeGhJNFlxY1UzcXVlMS1NVnhGWWZTcUk5RWhQTjlpV0N0bkVYUDZoR0tkaTBlRDF6TE5VcmpYbF91dnZ2UktUQXo2RktZYm1LTUF4S2t3Q1VCaVQwMGQxUVN4ZFpNbWFZTXFualdQbF96ZVFvUUdVZEtjU0lLc1NEckxIZEhKOEtsRUlyTmFrbG92eDdKd1Z3NjFTSGJDclpaTG82WWpHNG5IU25RcWtVTGhZQ2h2b3BvMlVOX1JXTEJLOEdyaEZjVzBB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRHBub3Ixa3dZb3RUbFNVdWh1VGY2Q2ROeW5xSjJ1dE93ZWZ1b2lubUdFd0ZSU203d08wNmt1Uk9QVWFDTFp1a1ltRDVjenhTTU5sVFhmUnBVWXQ2dDlybjBFa3hnWkY5S1VpekNGcVUwbDZqdkJEVlF0aG8tX29xSF9wWk9WVDFfSXI1eUZNaGJ5SGdJU2tUNVpma0xSN0diMlpHSkRqcmdublg2a0FGeUtqcV9yaC1lRV91ckpJZWk3TS1pZExlb1VDZHZXMndMSHNmeWQ2Q0xDd1BXa0FhbHRXb0vSAeoBQVVfeXFMTVduam1qYkkwdEc2c1ptNGVUb3d5LUJlVm90cWQxTU9HeGhJNFlxY1UzcXVlMS1NVnhGWWZTcUk5RWhQTjlpV0N0bkVYUDZoR0tkaTBlRDF6TE5VcmpYbF91dnZ2UktUQXo2RktZYm1LTUF4S2t3Q1VCaVQwMGQxUVN4ZFpNbWFZTXFualdQbF96ZVFvUUdVZEtjU0lLc1NEckxIZEhKOEtsRUlyTmFrbG92eDdKd1Z3NjFTSGJDclpaTG82WWpHNG5IU25RcWtVTGhZQ2h2b3BvMlVOX1JXTEJLOEdyaEZjVzBB?oc=5",
+      "source": "The Manila Times",
+      "category": "World",
+      "publishedAt": "2026-12-21T15:17:11Z"
+    },
+    {
+      "id": "b2393936faf3c50c3de5",
+      "title": "Victoria Heatwave Brings Extreme Fire Danger and Storms - www.suaralandak.co.id",
+      "description": "Victoria Heatwave Brings Extreme Fire Danger and Storms www.suaralandak.co.id",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZZHN1OE5YdEtwTFhaVkR5LTVOMVhaa1hncDNTRXZqaGFrSkhxd1J5bFVhZEpYMzBPYWd5QkI4SjBiTGFxM29YUTItNG52dnpWOHV6bXh2RmthWkZNUUlUREdNbXBfbk1VX2ppVU9HVVRLZjZFcFdpVA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZZHN1OE5YdEtwTFhaVkR5LTVOMVhaa1hncDNTRXZqaGFrSkhxd1J5bFVhZEpYMzBPYWd5QkI4SjBiTGFxM29YUTItNG52dnpWOHV6bXh2RmthWkZNUUlUREdNbXBfbk1VX2ppVU9HVVRLZjZFcFdpVA?oc=5",
+      "source": "www.suaralandak.co.id",
+      "category": "Disaster",
+      "publishedAt": "2026-12-21T14:32:28Z"
+    },
+    {
+      "id": "93478a4b536b1ded1b2d",
+      "title": "Russia demands role in international inquiry into Serbia blast - Winnipeg Sun",
+      "description": "Russia demands role in international inquiry into Serbia blast Winnipeg Sun",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdXhXMXppMGVhWGpXcWNvS203M2VMUG40Yko2OVctLVdKdXpySWF2Tm5pMnhkQnpVMUZKYTVKa3dlNnFUVXdsVFY4WGNzaW4ydlVudjZYR3ViSnVBb1FNSWV2Tmtwc0dEcHRadHJTOE5TbDlyZzdfMjdNbWVQNDBrSk5ya01fQ1Y2Y3pfckdRVTFUaW1YWnFWblFYWWo5dFlwN0hjTjZiMmNqdlZDSmhhZ0RLUFI1TTMxX2JLT1J3M2xJTk0xa05Mamtqd1JuZWUyZjR5WjhYLXdVU1hMY0Zkc1BfV2FIQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdXhXMXppMGVhWGpXcWNvS203M2VMUG40Yko2OVctLVdKdXpySWF2Tm5pMnhkQnpVMUZKYTVKa3dlNnFUVXdsVFY4WGNzaW4ydlVudjZYR3ViSnVBb1FNSWV2Tmtwc0dEcHRadHJTOE5TbDlyZzdfMjdNbWVQNDBrSk5ya01fQ1Y2Y3pfckdRVTFUaW1YWnFWblFYWWo5dFlwN0hjTjZiMmNqdlZDSmhhZ0RLUFI1TTMxX2JLT1J3M2xJTk0xa05Mamtqd1JuZWUyZjR5WjhYLXdVU1hMY0Zkc1BfV2FIQQ?oc=5",
+      "source": "Winnipeg Sun",
+      "category": "World",
+      "publishedAt": "2026-12-21T13:48:34Z"
+    },
+    {
+      "id": "ed3c1ab191d70bb0d1af",
+      "title": "Chinmaya Mission concludes international Gita chanting competition with 74 finalists - ANI News",
+      "description": "Chinmaya Mission concludes international Gita chanting competition with 74 finalists ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR0ltSTR1aGQ0LVNnZkJsU053RGdIUDBYQ1NyVC1sdFBlczNBd1ZxMUFKZ2YwMG9NRWJONThmZXlPeVhPNUNDRGZKZjNuVkJUOEgwaWtRY21QTGdVUE1XbzVaQllOTjlHcXFNNU14bUVXQmE4OUJzb2xvNTlnZ2c0MU1YX2hnYWE3TkNpTFZmY3lxTGVkaDVkc1JSaXE5dGdaOG93ZlI4NVJUcXFyT21Sbi1GRGpiaVVXRzkyNnpKSWtSTXYtNkdtcmhZek1PUllWMFUyTQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR0ltSTR1aGQ0LVNnZkJsU053RGdIUDBYQ1NyVC1sdFBlczNBd1ZxMUFKZ2YwMG9NRWJONThmZXlPeVhPNUNDRGZKZjNuVkJUOEgwaWtRY21QTGdVUE1XbzVaQllOTjlHcXFNNU14bUVXQmE4OUJzb2xvNTlnZ2c0MU1YX2hnYWE3TkNpTFZmY3lxTGVkaDVkc1JSaXE5dGdaOG93ZlI4NVJUcXFyT21Sbi1GRGpiaVVXRzkyNnpKSWtSTXYtNkdtcmhZek1PUllWMFUyTQ?oc=5",
+      "source": "ANI News",
+      "category": "World",
+      "publishedAt": "2026-12-21T13:27:00Z"
+    },
+    {
+      "id": "d5b3b5a1bc8a17c6b32a",
+      "title": "Speed skater Metoděj Jílek named Czech Athlete of the Year — Radio Prague International - UA.NEWS",
+      "description": "Speed skater Metoděj Jílek named Czech Athlete of the Year — Radio Prague International UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObERLOTRjcmEtREFDR29SMlpGV1dmY1RUY3NrMldrMF83MWFxZ203V1o4bjk3eDBxOXlDUzN5enhNdllkTFc3cFRPd25DU3NiNFZrWHk3UENoQjlsdHI1cXNGVDFkVHFmeXhIWjNPY2l6WlF0eEdEV2NvSFdWQVVjRUdla3dEN1ZBRGRyVTBRdXdaSlIxMzlCLXNHeTB2UU03QmRwVkR6UlhpTnpUeHp3aDQzMG04QmM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObERLOTRjcmEtREFDR29SMlpGV1dmY1RUY3NrMldrMF83MWFxZ203V1o4bjk3eDBxOXlDUzN5enhNdllkTFc3cFRPd25DU3NiNFZrWHk3UENoQjlsdHI1cXNGVDFkVHFmeXhIWjNPY2l6WlF0eEdEV2NvSFdWQVVjRUdla3dEN1ZBRGRyVTBRdXdaSlIxMzlCLXNHeTB2UU03QmRwVkR6UlhpTnpUeHp3aDQzMG04QmM?oc=5",
+      "source": "UA.NEWS",
+      "category": "World",
+      "publishedAt": "2026-12-21T13:19:04Z"
+    },
+    {
+      "id": "71cf2be70e64a78b220d",
+      "title": "World Horti Center picks India for its third international hub - Hortidaily",
+      "description": "World Horti Center picks India for its third international hub Hortidaily",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSlp1VHktLW5yTXIwdFpOMFYzN1lqQmhOQkxRXzZ0TGpmTHJMWnA1anY5b2Uta1JSWFdMWXJ2ZGZoT2t6UG9xaTQzaG5MSUh6a25VMGJsRENmclBQTFdpOVd4Y1FUdXhQZWY2cm9UWjczYmEyZnhVck52X05HSEdQMHpzNk5jRjRfNzBVRDhEUDg0SE1CcUpOT0NDRDBwVjIxTmQwU3FWM0U5dw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSlp1VHktLW5yTXIwdFpOMFYzN1lqQmhOQkxRXzZ0TGpmTHJMWnA1anY5b2Uta1JSWFdMWXJ2ZGZoT2t6UG9xaTQzaG5MSUh6a25VMGJsRENmclBQTFdpOVd4Y1FUdXhQZWY2cm9UWjczYmEyZnhVck52X05HSEdQMHpzNk5jRjRfNzBVRDhEUDg0SE1CcUpOT0NDRDBwVjIxTmQwU3FWM0U5dw?oc=5",
+      "source": "Hortidaily",
+      "category": "World",
+      "publishedAt": "2026-12-21T13:06:12Z"
+    },
+    {
+      "id": "4ac21ad03b36f9a0a53a",
+      "title": "World must insist Israel resets its policies in line with international law - Arab News",
+      "description": "World must insist Israel resets its policies in line with international law Arab News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1d1UnZFMDVkTEZEc3BZbGZZR0RHWFc4YTlHUTVsSFEzMnhpWThieFFVVkwyZzNXV25YNWRmZmZ4WGZidXgxY25SSWlWYW9xREFvb2RGOTQ3LVJ4Q0p2a3YzQ0V4QnRKdHhKNzVlTGh1QTlLd3U4Q1VDS3RVLV9oZDEydFBHYWljRnVOUHl3ZV94SDBNd1BZVVZ3TVoxdk9PY2ttN0RuazhiNVpwblN1elM1R3dmTG8?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1d1UnZFMDVkTEZEc3BZbGZZR0RHWFc4YTlHUTVsSFEzMnhpWThieFFVVkwyZzNXV25YNWRmZmZ4WGZidXgxY25SSWlWYW9xREFvb2RGOTQ3LVJ4Q0p2a3YzQ0V4QnRKdHhKNzVlTGh1QTlLd3U4Q1VDS3RVLV9oZDEydFBHYWljRnVOUHl3ZV94SDBNd1BZVVZ3TVoxdk9PY2ttN0RuazhiNVpwblN1elM1R3dmTG8?oc=5",
+      "source": "Arab News",
+      "category": "World",
+      "publishedAt": "2026-12-21T12:36:59Z"
+    },
+    {
+      "id": "acf12c10f9aa8dc57cd2",
+      "title": "Equipping Cities for Developed India - Centre for Public Policy Research (CPPR)",
+      "description": "Equipping Cities for Developed India Centre for Public Policy Research (CPPR)",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN0c4bEpvRGRJU01JV193SFE0RWhVRFdUNklVdU9mTnNINTlvUFFZcExYbldfVEIzQ3RGNGZ2M0RobGFQOXp4blY0a3BYOHlYbC1RQWhiX2RreFlTM1F5R2UtTjY5eld3dlR4MGM1eWdrQWxiZnVFODNKRV8wN0l3eWlR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN0c4bEpvRGRJU01JV193SFE0RWhVRFdUNklVdU9mTnNINTlvUFFZcExYbldfVEIzQ3RGNGZ2M0RobGFQOXp4blY0a3BYOHlYbC1RQWhiX2RreFlTM1F5R2UtTjY5eld3dlR4MGM1eWdrQWxiZnVFODNKRV8wN0l3eWlR?oc=5",
+      "source": "Centre for Public Policy Research (CPPR)",
+      "category": "India",
+      "publishedAt": "2026-12-21T12:28:21Z"
+    },
+    {
+      "id": "2457922765a78accbe0a",
+      "title": "PM Modi proposed 10 G20 initiatives to benefit Global South, strengthen global cooperation: EAM Jaishankar - ANI News",
+      "description": "PM Modi proposed 10 G20 initiatives to benefit Global South, strengthen global cooperation: EAM Jaishankar ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQR1RyYUMtTE1ZZFA2YWVrclBZUE4xUEJmdUFtLWZaekVNQWpWaEZjUG9ZN25pWlZ4TDAwamk0akN0VUtUemwtSm1ocGprcTV4ajFxTGJ3YW9aYWZ6T21FT3VxZmNqV016Ym1tUXdzMjFFV1VESEY5aDdTZFBKczdNZGZjdEFDcTZUbXdzaS1waW9jZnNvbWREazZIQnMxemYwZ0lWXzNUT2J4bXg1U0NHTHFFelFxRHRWemk0U0xoR3NGX2o5aGY0M2dTeGF4N0w0ZzlzdDBUYmdpT1NIOVItY0l0QTNnYTRHckVKVUdwSQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQR1RyYUMtTE1ZZFA2YWVrclBZUE4xUEJmdUFtLWZaekVNQWpWaEZjUG9ZN25pWlZ4TDAwamk0akN0VUtUemwtSm1ocGprcTV4ajFxTGJ3YW9aYWZ6T21FT3VxZmNqV016Ym1tUXdzMjFFV1VESEY5aDdTZFBKczdNZGZjdEFDcTZUbXdzaS1waW9jZnNvbWREazZIQnMxemYwZ0lWXzNUT2J4bXg1U0NHTHFFelFxRHRWemk0U0xoR3NGX2o5aGY0M2dTeGF4N0w0ZzlzdDBUYmdpT1NIOVItY0l0QTNnYTRHckVKVUdwSQ?oc=5",
+      "source": "ANI News",
+      "category": "World",
+      "publishedAt": "2026-12-21T11:01:00Z"
+    },
+    {
+      "id": "b198e68ec7878c18ecc9",
+      "title": "Hong Kong International Airport: The World’s Leading Gateway – Where Exceptional Travel Begins - Breaking Travel News",
+      "description": "Hong Kong International Airport: The World’s Leading Gateway – Where Exceptional Travel Begins Breaking Travel News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSkw5ZDZESGxod2Z4SHlpakRwTkswTFdscXFMbGRJMzNfMGRDSUI0aFRrczhSMk4tdEVXSlJxTzFHTVFLUkg5OUh2UElfWDQzZTJsTDBnQ1NqQW9qV1dEZWFLenNCdExIVTlDSHJ3NkZBeVNjQWlzZm1xZ1V0Yjd1MnB0alFJaHhuV01Sa0RZY0pKM2FNVUxpU1U4dXlBUDFOY1UxUk9Sd1lOX3hJOG5EbmVqRWEyZ09wNTliY3kzR2JsOFU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSkw5ZDZESGxod2Z4SHlpakRwTkswTFdscXFMbGRJMzNfMGRDSUI0aFRrczhSMk4tdEVXSlJxTzFHTVFLUkg5OUh2UElfWDQzZTJsTDBnQ1NqQW9qV1dEZWFLenNCdExIVTlDSHJ3NkZBeVNjQWlzZm1xZ1V0Yjd1MnB0alFJaHhuV01Sa0RZY0pKM2FNVUxpU1U4dXlBUDFOY1UxUk9Sd1lOX3hJOG5EbmVqRWEyZ09wNTliY3kzR2JsOFU?oc=5",
+      "source": "Breaking Travel News",
+      "category": "World",
+      "publishedAt": "2026-12-21T10:44:58Z"
+    },
+    {
+      "id": "08357c3dd271b85203a3",
+      "title": "EU remains the world’s largest producer of rapeseed oil - Biofuels International Magazine",
+      "description": "EU remains the world’s largest producer of rapeseed oil Biofuels International Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWEk3aWdteU9OOFV2VEIwRC12Y0NkSU9hSWw1a0xhNHFpQjR3S2k3eFZ0ek1MUnlkbjdzdDZTb2Y2OVpIenRyNE5UMVNPa2YxTlQ5VlN4aW4yS1J2Z3RwVGRYQS1uTnNHcHB5TGxZR2VydFlKSjNNYURtNXJCWVFjSllUMDJiUU5zdW90N2VTRQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWEk3aWdteU9OOFV2VEIwRC12Y0NkSU9hSWw1a0xhNHFpQjR3S2k3eFZ0ek1MUnlkbjdzdDZTb2Y2OVpIenRyNE5UMVNPa2YxTlQ5VlN4aW4yS1J2Z3RwVGRYQS1uTnNHcHB5TGxZR2VydFlKSjNNYURtNXJCWVFjSllUMDJiUU5zdW90N2VTRQ?oc=5",
+      "source": "Biofuels International Magazine",
+      "category": "World",
+      "publishedAt": "2026-12-21T09:22:56Z"
+    },
     {
       "id": "747625c97a86e4e4f851",
       "title": "Heatwave strikes Victoria, but conditions ease for cooler Christmas - The Age",
@@ -505,6 +642,16 @@
       "publishedAt": "2026-12-20T09:07:00Z"
     },
     {
+      "id": "869bfb5cc1dba5773e51",
+      "title": "British universities can no longer take international students for granted - Al Jazeera",
+      "description": "British universities can no longer take international students for granted Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSElUc04tSjMySW5JWUlheFg0cm42WlJUSlRBWFkwUlQ0eGFnM1BiMUVmSkZvVkZRSUlwRHR5dlFEMWJrM1VtMDV2UDZMblVvYWhrRlRta19FamszNE5RWVhUcEJiTGVuVjc0QkNVQUZpYmstVDZPYUxhdFpRT0Q5aUkzaVQxSjVkTVFndC1nbmN1b3V2SGtMU2RULTNvRmVYMnYwQ3J0YzZCTng5Tk02WTVvTGRpRVoxb0lXUtIBwgFBVV95cUxOOERqM1lNMVFYMzFQNVlJTnRTemhhd2I1d2xPZVB4LWEtSnVlanJ3RldGT0lGZm9xd2NBQ3hKWlVSVmt4N2F2LUswVU9XV2I1XzVHQWhqQW5yclE2cFFJclhUcHhOTGMtajB5eVdEZ29yeHdyb0dKQ3E0UUFmWThuNnJuczN3UF9ZWHY5NFBxRnNpV1llYmM2RjBXYzF4WTBHZ1Z4YWpsTHJtU1RKN1J4aEU2ZUxQOVdfWUJuZ0tCRU5Ddw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSElUc04tSjMySW5JWUlheFg0cm42WlJUSlRBWFkwUlQ0eGFnM1BiMUVmSkZvVkZRSUlwRHR5dlFEMWJrM1VtMDV2UDZMblVvYWhrRlRta19FamszNE5RWVhUcEJiTGVuVjc0QkNVQUZpYmstVDZPYUxhdFpRT0Q5aUkzaVQxSjVkTVFndC1nbmN1b3V2SGtMU2RULTNvRmVYMnYwQ3J0YzZCTng5Tk02WTVvTGRpRVoxb0lXUtIBwgFBVV95cUxOOERqM1lNMVFYMzFQNVlJTnRTemhhd2I1d2xPZVB4LWEtSnVlanJ3RldGT0lGZm9xd2NBQ3hKWlVSVmt4N2F2LUswVU9XV2I1XzVHQWhqQW5yclE2cFFJclhUcHhOTGMtajB5eVdEZ29yeHdyb0dKQ3E0UUFmWThuNnJuczN3UF9ZWHY5NFBxRnNpV1llYmM2RjBXYzF4WTBHZ1Z4YWpsTHJtU1RKN1J4aEU2ZUxQOVdfWUJuZ0tCRU5Ddw?oc=5",
+      "source": "Al Jazeera",
+      "category": "World",
+      "publishedAt": "2026-12-20T07:49:16Z"
+    },
+    {
       "id": "9b9bfaf38df38a600ff3",
       "title": "Serbia seeks international help to investigate massive blasts at explosives factory; sabotage not ruled out - CBS News",
       "description": "Serbia seeks international help to investigate massive blasts at explosives factory; sabotage not ruled out CBS News",
@@ -681,6 +828,16 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMU1PUFMxbXRKQ0pSZkNSbkJIYTRHZWgzOTA1dHdJM1NHaUNrcE81cjB3UEVrLVZGOWpQejY2YTVyYWdGZnBKMl9fOE9LNlkzZVBGdkRZbFpfZ0c2bkRha0l0WlVFOEs4WHNqYXd4S0VnQjN2NTRnUTZQVzQwbkZVS1d2TFNIYWk0QlZWQkRaOTRUMzBtWWd2QVFkVGZ1aHpXbzF2SkxPeC1IZWlwbm5TSGtpMGdvMVJwNjlmODcwX3RDMWxOMlpn?oc=5",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMU1PUFMxbXRKQ0pSZkNSbkJIYTRHZWgzOTA1dHdJM1NHaUNrcE81cjB3UEVrLVZGOWpQejY2YTVyYWdGZnBKMl9fOE9LNlkzZVBGdkRZbFpfZ0c2bkRha0l0WlVFOEs4WHNqYXd4S0VnQjN2NTRnUTZQVzQwbkZVS1d2TFNIYWk0QlZWQkRaOTRUMzBtWWd2QVFkVGZ1aHpXbzF2SkxPeC1IZWlwbm5TSGtpMGdvMVJwNjlmODcwX3RDMWxOMlpn?oc=5",
       "source": "News4JAX",
+      "category": "World",
+      "publishedAt": "2026-12-19T18:44:00Z"
+    },
+    {
+      "id": "309f71305c73ddb95f99",
+      "title": "Serbia seeks international help to investigate blasts at an explosives factory - KSAT",
+      "description": "Serbia seeks international help to investigate blasts at an explosives factory KSAT",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeFZMb1ZsQjBxOU9zbUFBbkh3TFF1T3dkb0traXhKUFpXMFI5eWRrRFptMEowUm1zdUVxeVVlTHFmdmhySm5oWlFIQVVrcmVUUE80azVveVdRcVd2enNHQW5DZmp5bzN6V1d0SFNqczBkUkZGUjVVSERGdUpmRWQxU3d1ZUNLODUwdVBjVTFYQzhtV0hULXQyQkRjYzZiNUFZYjRCY0RqSG1adkZUeFJwYTlscmZ5bDl5RFhqdkprQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeFZMb1ZsQjBxOU9zbUFBbkh3TFF1T3dkb0traXhKUFpXMFI5eWRrRFptMEowUm1zdUVxeVVlTHFmdmhySm5oWlFIQVVrcmVUUE80azVveVdRcVd2enNHQW5DZmp5bzN6V1d0SFNqczBkUkZGUjVVSERGdUpmRWQxU3d1ZUNLODUwdVBjVTFYQzhtV0hULXQyQkRjYzZiNUFZYjRCY0RqSG1adkZUeFJwYTlscmZ5bDl5RFhqdkprQQ?oc=5",
+      "source": "KSAT",
       "category": "World",
       "publishedAt": "2026-12-19T18:44:00Z"
     },
@@ -1713,88 +1870,8 @@
       "source": "Joby Aviation",
       "category": "World",
       "publishedAt": "2026-12-14T18:46:17Z"
-    },
-    {
-      "id": "2a3aab73e1122df6c134",
-      "title": "Melania Trump takes 'fostering the future together' to G20 Miami, hosts spouses of world leaders - The Economic Times",
-      "description": "Melania Trump takes 'fostering the future together' to G20 Miami, hosts spouses of world leaders The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOWXp3bE40Y2JjMDVfc1cxbEtMLWtyQm15dDFBUGtrTmhnTEYybkY3eGMtXzNDb0tGeUcxUEdlSWhTNm1PQmFMY3hSY2xJMjR5NHRUQzUyU0s5VzRReGpkc3NFWkMzaDFQRXVKZXB6eGR3Nl9wMkcyVWFRTkJ1MlNKU0RPenB0T1VIR3FIck5FaUxROUZVdFZVU0FzMkN5MnBFSWVYbURUUnhmMElTZUZuLTREZzJQR0dnT3dCdXhqdmtHdEJha3h3OG4wVXVKQ3MzblNuYWdwVk1JdmxaT0NPNlF3VW9keWMwdTZfNXF5SDZURFJTQmdKSXpOaVpQYndaMHJKRktR0gGLAkFVX3lxTE03akJpYkJHZU5pWjIzei0yWm9fN0kyT2thVG1EMXJuQVhqNXROVEJHWFRPREpoOFY0R09Jb25nd0xZUVUzcWJpVVEyWnVXdXVHREpqclJxOVgwaVMxRXBSTzh3VHRoVFI0cmpFZXZGOUxSNDBSMk1ZYVZBc1QxQjNUYXpXQjk0bTZ5Z0N3NVdWdWxHVFJ2eTZXX0VsQ2sxcTNDUjRNSnJOb3JuVmpCWnJDNEFZNG8tR1BkSGhwcGpOUHVkN0hUV0VEc3pDWFh5WnQzblZpZE5vS0dpZEJVQXZJa01VM00tdWhGbFJZOFMyX01aZjVCVEhacEhiVGtPMmJuaTlrcXk3REhIbw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOWXp3bE40Y2JjMDVfc1cxbEtMLWtyQm15dDFBUGtrTmhnTEYybkY3eGMtXzNDb0tGeUcxUEdlSWhTNm1PQmFMY3hSY2xJMjR5NHRUQzUyU0s5VzRReGpkc3NFWkMzaDFQRXVKZXB6eGR3Nl9wMkcyVWFRTkJ1MlNKU0RPenB0T1VIR3FIck5FaUxROUZVdFZVU0FzMkN5MnBFSWVYbURUUnhmMElTZUZuLTREZzJQR0dnT3dCdXhqdmtHdEJha3h3OG4wVXVKQ3MzblNuYWdwVk1JdmxaT0NPNlF3VW9keWMwdTZfNXF5SDZURFJTQmdKSXpOaVpQYndaMHJKRktR0gGLAkFVX3lxTE03akJpYkJHZU5pWjIzei0yWm9fN0kyT2thVG1EMXJuQVhqNXROVEJHWFRPREpoOFY0R09Jb25nd0xZUVUzcWJpVVEyWnVXdXVHREpqclJxOVgwaVMxRXBSTzh3VHRoVFI0cmpFZXZGOUxSNDBSMk1ZYVZBc1QxQjNUYXpXQjk0bTZ5Z0N3NVdWdWxHVFJ2eTZXX0VsQ2sxcTNDUjRNSnJOb3JuVmpCWnJDNEFZNG8tR1BkSGhwcGpOUHVkN0hUV0VEc3pDWFh5WnQzblZpZE5vS0dpZEJVQXZJa01VM00tdWhGbFJZOFMyX01aZjVCVEhacEhiVGtPMmJuaTlrcXk3REhIbw?oc=5",
-      "source": "The Economic Times",
-      "category": "World",
-      "publishedAt": "2026-12-14T18:35:35Z"
-    },
-    {
-      "id": "cb7363b474b54aa0ea59",
-      "title": "Stubb says Finland seeks stronger international cooperation on AI safety - Trend News Agency",
-      "description": "Stubb says Finland seeks stronger international cooperation on AI safety Trend News Agency",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xTXh5LU1UVUl4MHpqOVZ6RDBSVVpGT2JvS3lFb2p1Sm5UYWkzdVJIVVAwRmJZTGZzUXM5RFJkZ0xrbGpnRENnUE9vcm5lQm5t?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xTXh5LU1UVUl4MHpqOVZ6RDBSVVpGT2JvS3lFb2p1Sm5UYWkzdVJIVVAwRmJZTGZzUXM5RFJkZ0xrbGpnRENnUE9vcm5lQm5t?oc=5",
-      "source": "Trend News Agency",
-      "category": "World",
-      "publishedAt": "2026-12-14T17:46:40Z"
-    },
-    {
-      "id": "b6d2d7dc6c4e47636cad",
-      "title": "How is Nvidia changing its international business in the wake of scandal? - The Week",
-      "description": "How is Nvidia changing its international business in the wake of scandal? The Week",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUUdYbjVOOEtRWlNSel9aYWZBMnRuMEFvUHdNYkNNaGJ6dUgzZ0RkTXIyeFhUQUpESmNNX1I1bzhubXFUU19yMW5vdmVBQ0ZOc05HSDhvWVBreDlzbklmNnR3dW52eTJhejE1ZUJCSEx6RHR6Tm1vVFd1NW9aeUt1bFRDZWE0bXM?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUUdYbjVOOEtRWlNSel9aYWZBMnRuMEFvUHdNYkNNaGJ6dUgzZ0RkTXIyeFhUQUpESmNNX1I1bzhubXFUU19yMW5vdmVBQ0ZOc05HSDhvWVBreDlzbklmNnR3dW52eTJhejE1ZUJCSEx6RHR6Tm1vVFd1NW9aeUt1bFRDZWE0bXM?oc=5",
-      "source": "The Week",
-      "category": "World",
-      "publishedAt": "2026-12-14T17:41:27Z"
-    },
-    {
-      "id": "135bf9ed0a16afb36612",
-      "title": "Daytona International Speedway Expands Admission Options for 2027 Rolex 24 At Daytona - IMSA",
-      "description": "Daytona International Speedway Expands Admission Options for 2027 Rolex 24 At Daytona IMSA",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc3U3MVlEOU0tdE9ja3QxRGpfZ1BRX2Iwcm40Z3BGcnprdzNKU2FpSVZsMUlmVXVhZnZfZHZxNWRoNUhjSUVwTV9tZHV2cE9tQVNvNEVhNmpvV2J4S2x0NnhtS3RWR1N2WnN3cDM3ejdRbUR0a3Y5Y2lCMklqaUZORF9MM25wSGp1M3F1UlJwdl9tVkJHWnhsbkU5NkxDS3RaSklmZnNLak1Va3RTWHhVZTB2UW9zM0RiVjkxWktKR2lQb2NZZU9n?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc3U3MVlEOU0tdE9ja3QxRGpfZ1BRX2Iwcm40Z3BGcnprdzNKU2FpSVZsMUlmVXVhZnZfZHZxNWRoNUhjSUVwTV9tZHV2cE9tQVNvNEVhNmpvV2J4S2x0NnhtS3RWR1N2WnN3cDM3ejdRbUR0a3Y5Y2lCMklqaUZORF9MM25wSGp1M3F1UlJwdl9tVkJHWnhsbkU5NkxDS3RaSklmZnNLak1Va3RTWHhVZTB2UW9zM0RiVjkxWktKR2lQb2NZZU9n?oc=5",
-      "source": "IMSA",
-      "category": "World",
-      "publishedAt": "2026-12-14T16:47:37Z"
-    },
-    {
-      "id": "7a48935f7ba187f4b136",
-      "title": "G20 LIVE | Trump hosts world leaders in Florida; Summit kicks off at POTUS' golf resort - The Economic Times",
-      "description": "G20 LIVE | Trump hosts world leaders in Florida; Summit kicks off at POTUS' golf resort The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWkxGRzdOTHFEckxJRWxDNENjdGpoZXBqU0l5b3dUNTNGYkV0YnZCT0tCSTNQdUptNm9WTkxtUWZMSjUyX1Uyd2lHeWdiajEzMEI3SU1mZFRBUkl0eEtXMFpleVNMcEtfTldVTUh0R3VmS0UwMGc2dXMtRkNJU1Y2bmFkQzdLSVhXc3RYaUFKTGlPZGYyYTRtN2ZNVEJpNjM0Vm9KdEVOTXdfZ0htSHNjUzNtX2tFT1UtX0lsV3ZDMkxVc29haG8tMzd5M09LXzNLdENwNTJhQWladUZSYnRXb3pKRVg1Uy1aZ2UwWmVUcDlCZ1ZONXV3etIB_gFBVV95cUxQckVrakxOSFhERGh5a1hRbFJzRmVJRGh5N1VzT2VVZUZDTXpZT3RkY2l4RkVUUXR0NmQwSURsUFB6bzN6cnRzbE5UemszRG51RDRzanhoNWFhRjlybnE5NzRUWHd0SXhHZUZ3ZGlPenlBd2Y0SFRlS3BKcjZHMndWMkhJc0Z5c0VfaTJZenA4MWpOb0pWbElNd2RKc2NMcU5JZlZyMW94MWd3dVY4R0g3VVg4blhnczVwVGstWW55c3R2ZlFuVnlMRHRYODAyLVNNWm56bF91SWFPVmV5NWZMY1JtY0psS3BMdmlTYThrY3ZTR3czQ1dMcGxubUVWdw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWkxGRzdOTHFEckxJRWxDNENjdGpoZXBqU0l5b3dUNTNGYkV0YnZCT0tCSTNQdUptNm9WTkxtUWZMSjUyX1Uyd2lHeWdiajEzMEI3SU1mZFRBUkl0eEtXMFpleVNMcEtfTldVTUh0R3VmS0UwMGc2dXMtRkNJU1Y2bmFkQzdLSVhXc3RYaUFKTGlPZGYyYTRtN2ZNVEJpNjM0Vm9KdEVOTXdfZ0htSHNjUzNtX2tFT1UtX0lsV3ZDMkxVc29haG8tMzd5M09LXzNLdENwNTJhQWladUZSYnRXb3pKRVg1Uy1aZ2UwWmVUcDlCZ1ZONXV3etIB_gFBVV95cUxQckVrakxOSFhERGh5a1hRbFJzRmVJRGh5N1VzT2VVZUZDTXpZT3RkY2l4RkVUUXR0NmQwSURsUFB6bzN6cnRzbE5UemszRG51RDRzanhoNWFhRjlybnE5NzRUWHd0SXhHZUZ3ZGlPenlBd2Y0SFRlS3BKcjZHMndWMkhJc0Z5c0VfaTJZenA4MWpOb0pWbElNd2RKc2NMcU5JZlZyMW94MWd3dVY4R0g3VVg4blhnczVwVGstWW55c3R2ZlFuVnlMRHRYODAyLVNNWm56bF91SWFPVmV5NWZMY1JtY0psS3BMdmlTYThrY3ZTR3czQ1dMcGxubUVWdw?oc=5",
-      "source": "The Economic Times",
-      "category": "World",
-      "publishedAt": "2026-12-14T14:53:39Z"
-    },
-    {
-      "id": "84e1b9067bd2da7df3b8",
-      "title": "EU sanctions on Russian athletes deepen crisis in international sport - Reuters",
-      "description": "EU sanctions on Russian athletes deepen crisis in international sport Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTZHenRnZGl0Yjg2SjNDd0pWc3lKMG5FbmFpVFV4dlYxaGtQb08wdzlpMXYxcXZ4ZVM2cHFGekp0RjYyVU8wS0xwd3lZekFmeTNTNGhZV1JnVy1NV2cwTFdfRy1zWEVMazliNGFyNmZjS2xfRHBlYS1relItdG96Q3h5TXNPQWxuWWZua19fSDk3cDRkRjBoYXk4RmFiR3BwRVgycE9Fb0tqY00?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTZHenRnZGl0Yjg2SjNDd0pWc3lKMG5FbmFpVFV4dlYxaGtQb08wdzlpMXYxcXZ4ZVM2cHFGekp0RjYyVU8wS0xwd3lZekFmeTNTNGhZV1JnVy1NV2cwTFdfRy1zWEVMazliNGFyNmZjS2xfRHBlYS1relItdG96Q3h5TXNPQWxuWWZua19fSDk3cDRkRjBoYXk4RmFiR3BwRVgycE9Fb0tqY00?oc=5",
-      "source": "Reuters",
-      "category": "World",
-      "publishedAt": "2026-12-14T14:11:32Z"
-    },
-    {
-      "id": "03d335f5ccc05e2d8cb0",
-      "title": "Putin virtual, Zelenskyy absent: A look at high-profile no-shows at Donald Trump's G20 summit - The Economic Times",
-      "description": "Putin virtual, Zelenskyy absent: A look at high-profile no-shows at Donald Trump's G20 summit The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQbk12bWpyVG1FOHdabW14MFNHQjh0NGhUWVBEQ1lxeU40NUZYejZxX2VuU3BNcjd6UWtfcVctaUJNTWF2bzJVampiOG90dkJVUFBObkdpSkNKMVVwUEZZeUhhUjljUmJROFhmdGZZTnpxVnRyOXFrU1JhMUtUQy1EbVJRel8tZHA5eUoydlY4Wmh3a2VtblVyN0l6YzBXVTBRbDc4QXV5S25LUlZLY1pzSlM4QktsX0diTHdCenBQMEsyQkRaOFRJRHBmWF9aRGRJYmppald1WlkwMFRpUmRzQ0hCeVMzZUVXaWVOTFNYS3ZkNTRhbG0tQ000YjFBR2t1YkVWT9IBigJBVV95cUxPY3lJRVc1NlFKckFUM3lJUXF0RFpRNV9mT0NIb1B5d3J5UFh4TVhCcUVhRm5WSFBOQWZ5ZEg0bUpsTGtGRkJEUUJYMkQ3bHdZQTdESlVXRnpUV2lObUlYWVNGMXJLMVhPd2x4UjNzdWgwMFBuaXl0bTk4M2EtSkYyXzdDNTNacklibFo2QTZVSTFRS19fNjNWMU5FRndVQ3AyLVJVdHhSckNlakRpRG1GZjJCVkhjNWtwR3dFajFqdWhwcTdnXzcwWlpLOFNaczBFSFdFSXhaMzhDTUFCa2swd1FXZHlmZnZaa0h0U0ViMUppeVRNV2FKUDEwaF9MSHdyT1BjUVNHb2d6UQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQbk12bWpyVG1FOHdabW14MFNHQjh0NGhUWVBEQ1lxeU40NUZYejZxX2VuU3BNcjd6UWtfcVctaUJNTWF2bzJVampiOG90dkJVUFBObkdpSkNKMVVwUEZZeUhhUjljUmJROFhmdGZZTnpxVnRyOXFrU1JhMUtUQy1EbVJRel8tZHA5eUoydlY4Wmh3a2VtblVyN0l6YzBXVTBRbDc4QXV5S25LUlZLY1pzSlM4QktsX0diTHdCenBQMEsyQkRaOFRJRHBmWF9aRGRJYmppald1WlkwMFRpUmRzQ0hCeVMzZUVXaWVOTFNYS3ZkNTRhbG0tQ000YjFBR2t1YkVWT9IBigJBVV95cUxPY3lJRVc1NlFKckFUM3lJUXF0RFpRNV9mT0NIb1B5d3J5UFh4TVhCcUVhRm5WSFBOQWZ5ZEg0bUpsTGtGRkJEUUJYMkQ3bHdZQTdESlVXRnpUV2lObUlYWVNGMXJLMVhPd2x4UjNzdWgwMFBuaXl0bTk4M2EtSkYyXzdDNTNacklibFo2QTZVSTFRS19fNjNWMU5FRndVQ3AyLVJVdHhSckNlakRpRG1GZjJCVkhjNWtwR3dFajFqdWhwcTdnXzcwWlpLOFNaczBFSFdFSXhaMzhDTUFCa2swd1FXZHlmZnZaa0h0U0ViMUppeVRNV2FKUDEwaF9MSHdyT1BjUVNHb2d6UQ?oc=5",
-      "source": "The Economic Times",
-      "category": "World",
-      "publishedAt": "2026-12-14T14:07:29Z"
-    },
-    {
-      "id": "85e056b71b9497202acb",
-      "title": "Indoor Air Quality Alert: Florida and Southeast USA Flooding - IQAir",
-      "description": "Indoor Air Quality Alert: Florida and Southeast USA Flooding IQAir",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWEJGOHVoQWpxUmt5OTMtY0UybDVHSjZDanYtaFJac2JGOW5EVlAzYnR3aHBlQjhlZUpfY0tjWmVpUE9GM0lKU1ZQeURUdDRyQ3Nacks5V1pLWXhqV3k2QVNuM1FVZWpfU3A3U09hWGNoT1BNVm9uZTVKUzlUQWVIRkdKWVNnU1oteEJPVk5VV3czV3N4ZXdZUXFBWnU?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWEJGOHVoQWpxUmt5OTMtY0UybDVHSjZDanYtaFJac2JGOW5EVlAzYnR3aHBlQjhlZUpfY0tjWmVpUE9GM0lKU1ZQeURUdDRyQ3Nacks5V1pLWXhqV3k2QVNuM1FVZWpfU3A3U09hWGNoT1BNVm9uZTVKUzlUQWVIRkdKWVNnU1oteEJPVk5VV3czV3N4ZXdZUXFBWnU?oc=5",
-      "source": "IQAir",
-      "category": "Environment",
-      "publishedAt": "2026-12-14T11:12:55Z"
     }
   ],
-  "lastUpdated": "2026-12-21T08:35:47Z",
-  "updatedAt": "2026-12-21T08:35:47Z"
+  "lastUpdated": "2026-12-21T18:44:13Z",
+  "updatedAt": "2026-12-21T18:44:13Z"
 }
