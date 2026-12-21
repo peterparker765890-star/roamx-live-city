@@ -240,42 +240,79 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-21T01:55:16Z",
-    "lastSuccessfulRun": "2026-12-21T01:55:16Z",
-    "lastUpdated": "2026-12-21T01:55:16Z",
-    "articlesAdded": 1,
+    "lastRun": "2026-12-21T08:35:47Z",
+    "lastSuccessfulRun": "2026-12-21T08:35:47Z",
+    "lastUpdated": "2026-12-21T08:35:47Z",
+    "articlesAdded": 8,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 28,
+    "duplicatesRemoved": 22,
     "failedSources": [],
     "newArticleIds": [
-      "2e7a5c4766cc29e75320"
+      "747625c97a86e4e4f851",
+      "15ef033f25b3ef3781df",
+      "93ac1b707c97a65651dd",
+      "ef67a3879e2ec8af202c",
+      "5ba6dd8eea7a0beb0308",
+      "e6d42e43b47f472dffbc",
+      "e96778b392989c14d663",
+      "8a18995f0c32b80722f8"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 3,
+    "articlesRemoved": 7,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 151,
+    "totalArticles": 152,
     "categories": {
-      "World": 126,
-      "India": 0,
+      "World": 123,
+      "India": 1,
       "Technology": 6,
       "Environment": 15,
-      "Disaster": 4
+      "Disaster": 7
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
     {
-      "id": "2e7a5c4766cc29e75320",
-      "title": "Serbia to Seek International Help Over Arms Factory Blast - Tempo.co English",
-      "description": "Serbia to Seek International Help Over Arms Factory Blast Tempo.co English",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXE0aUhOcXRtQXB6OFA4azVTWWtaN2doaUc5SjJRTXBJYktGX2Rwc2NzVkpsMjB0cENxY1Y0dHpmYXVmaUhXQnVCYU45SkV0dkMxajVXelQ4QUYtdGlsNERYSXRnZDZYOFByZHpvQ2liYXhDYjhYX3V1Y0hOWnA3UkU3NnhHVTJQZDJKNndJQVVhYXhQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXE0aUhOcXRtQXB6OFA4azVTWWtaN2doaUc5SjJRTXBJYktGX2Rwc2NzVkpsMjB0cENxY1Y0dHpmYXVmaUhXQnVCYU45SkV0dkMxajVXelQ4QUYtdGlsNERYSXRnZDZYOFByZHpvQ2liYXhDYjhYX3V1Y0hOWnA3UkU3NnhHVTJQZDJKNndJQVVhYXhQ?oc=5",
-      "source": "Tempo.co English",
+      "id": "747625c97a86e4e4f851",
+      "title": "Heatwave strikes Victoria, but conditions ease for cooler Christmas - The Age",
+      "description": "Heatwave strikes Victoria, but conditions ease for cooler Christmas The Age",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd2c0YVVBYlRQdmtyUEc4WXVjcFFiVHZJUzM1Mk5xeGhoZ3ZKUkJMQmlDdDFUSEs4U3BzMkhMS1lURHUwdVhxMS05QTVyaGFrSGM5ZUl3NzB6THhiUWlMcl9WeGhGR25EX25FakRLQjJBRGM3enA5UGVzYmVCV2lXb1Y5OVJNUGVDcElBNXVWalhCR082d0UwVzB2RmpicDlGd3ZnUmRmcll0eDJWTFI4UzVvRXNIWEc3c2U0T09GQTRuSDQtZC1scmlQVQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd2c0YVVBYlRQdmtyUEc4WXVjcFFiVHZJUzM1Mk5xeGhoZ3ZKUkJMQmlDdDFUSEs4U3BzMkhMS1lURHUwdVhxMS05QTVyaGFrSGM5ZUl3NzB6THhiUWlMcl9WeGhGR25EX25FakRLQjJBRGM3enA5UGVzYmVCV2lXb1Y5OVJNUGVDcElBNXVWalhCR082d0UwVzB2RmpicDlGd3ZnUmRmcll0eDJWTFI4UzVvRXNIWEc3c2U0T09GQTRuSDQtZC1scmlQVQ?oc=5",
+      "source": "The Age",
+      "category": "Disaster",
+      "publishedAt": "2026-12-21T07:23:41Z"
+    },
+    {
+      "id": "15ef033f25b3ef3781df",
+      "title": "Incheon Airport Expected to Rank Second in World for International Passengers - 조선일보",
+      "description": "Incheon Airport Expected to Rank Second in World for International Passengers 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRHl1M3JkY01pN0lNbEItWkpuQmliSzhMRVZjenNxZXdDN0NlVDY2c1E4MFFoQlFVeF9aa2xDYVZocFN0MDYyMEl0dWZKanlsTmlnVGZ1cDU1RXBZakszcWk0U2tITHZMcjFvSTYzOURWU19EdDZ5MWpEZGktNXVRWkJ2QUtfcW9Z?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRHl1M3JkY01pN0lNbEItWkpuQmliSzhMRVZjenNxZXdDN0NlVDY2c1E4MFFoQlFVeF9aa2xDYVZocFN0MDYyMEl0dWZKanlsTmlnVGZ1cDU1RXBZakszcWk0U2tITHZMcjFvSTYzOURWU19EdDZ5MWpEZGktNXVRWkJ2QUtfcW9Z?oc=5",
+      "source": "조선일보",
       "category": "World",
-      "publishedAt": "2026-12-21T00:54:52Z"
+      "publishedAt": "2026-12-21T07:22:19Z"
+    },
+    {
+      "id": "93ac1b707c97a65651dd",
+      "title": "Rome's Colosseo - Fori Imperiali named world's most beautiful passenger station - VnExpress International",
+      "description": "Rome's Colosseo - Fori Imperiali named world's most beautiful passenger station VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRjV5VnlPV2UwRUJIT3VHd0p2MTg5YS1XeUt1dnJWTHJxVHdEUVFVMjlBcGdMcmZ6OXRDdmF0QlNvRkhCekxYMjFVUVlHaXQzdFVXTURxaHFEaTk3bkNLRGh3bnVFWTJmSWJRalR2dU1GWEtWU3dsTXVSYUw4cjVCMlVGblBGV1BBdWFQdTB2RXV4YV9jLTNVZ1BvRk5zckQtdHprV090bWZxdHg5OXp4Ym9IeHlQZWVIczQzY0JOdmEtVU1MMDRfSzU2LTNpQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRjV5VnlPV2UwRUJIT3VHd0p2MTg5YS1XeUt1dnJWTHJxVHdEUVFVMjlBcGdMcmZ6OXRDdmF0QlNvRkhCekxYMjFVUVlHaXQzdFVXTURxaHFEaTk3bkNLRGh3bnVFWTJmSWJRalR2dU1GWEtWU3dsTXVSYUw4cjVCMlVGblBGV1BBdWFQdTB2RXV4YV9jLTNVZ1BvRk5zckQtdHprV090bWZxdHg5OXp4Ym9IeHlQZWVIczQzY0JOdmEtVU1MMDRfSzU2LTNpQQ?oc=5",
+      "source": "VnExpress International",
+      "category": "World",
+      "publishedAt": "2026-12-21T06:52:03Z"
+    },
+    {
+      "id": "ef67a3879e2ec8af202c",
+      "title": "Nagaland: Naga Wrestling Makes Historic International Debut At UWW World Belt Wrestling Championship 2026 - Northeast Today",
+      "description": "Nagaland: Naga Wrestling Makes Historic International Debut At UWW World Belt Wrestling Championship 2026 Northeast Today",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMU04c3FFZUlKZmZxeTVIOUl1NmprX0daeTczOFNXSEJkYy1HMlA4Rk9SVFBnRDBCUjU0eVZpNVBIcVA1aDRfcmYzMEF6d2N2bUQ0bXROWUZuSVVmemY5LXo2UGNEak53SjAwQ3oyQk9FaV85dkpFUnhGZjdxRkFyaEtoalNYU0tMMWRVVU50WF95aUVzOElvR09WMXBJQTV3M3dsMzl2LUJtWk9VRHk4SHYtQXZzYkhmdm02VklaLTZCRm50TS02YW1ialdwNUh5R1JNcms2LUo?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMU04c3FFZUlKZmZxeTVIOUl1NmprX0daeTczOFNXSEJkYy1HMlA4Rk9SVFBnRDBCUjU0eVZpNVBIcVA1aDRfcmYzMEF6d2N2bUQ0bXROWUZuSVVmemY5LXo2UGNEak53SjAwQ3oyQk9FaV85dkpFUnhGZjdxRkFyaEtoalNYU0tMMWRVVU50WF95aUVzOElvR09WMXBJQTV3M3dsMzl2LUJtWk9VRHk4SHYtQXZzYkhmdm02VklaLTZCRm50TS02YW1ialdwNUh5R1JNcms2LUo?oc=5",
+      "source": "Northeast Today",
+      "category": "World",
+      "publishedAt": "2026-12-21T06:50:44Z"
     },
     {
       "id": "ba7bb1baf379a354043e",
@@ -285,7 +322,47 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2k0ZWV6aTFXa3loVl9UOXVoZlRIcUVTZDdRMXlUQ0R4TGNWaE9fRG5maDQzV25xYjhWdGxKV051M3AzU0Q1SmRnOC1kbUZZYklnbFJ2cHgyb1J6alowQUVsMXRhQUV3T3oxOWhpX1ZDazJ1bGRkaWc1dzJFUE1NTGZzdWJmNzhEYi0zM09FTkRSNDVqbXlCQ2FNM0FLdXZ6YWtUQWd3?oc=5",
       "source": "Equnews International",
       "category": "World",
-      "publishedAt": "2026-12-20T22:51:21Z"
+      "publishedAt": "2026-12-21T04:51:21Z"
+    },
+    {
+      "id": "5ba6dd8eea7a0beb0308",
+      "title": "Natural disasters of 2026: A year of earthquakes, floods and cyclones - Business Standard",
+      "description": "Natural disasters of 2026: A year of earthquakes, floods and cyclones Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa24yZk10SmpUUTRzOHFia1pvSVhUT1F5RFllcDNjak5nUUZhLTdBU3A5N1RiQkkzSElxSHZ0ZkQ2QXEwTFF3a01kSGplY3lnbkJHUnNCejBSS3JDM3dPWWk5c1Z4VGJ5N3JUY2FkVDRrMERna09qcHp1NkVOR1g1WFE3TUFaT3o4bHQtNWNOc3o3LXpmUnRacXh3S1J0aTNQejBudmFBT3lKdmFjaEU4eXBCRTl0dlU4eWVpNnpOTVFoN2Z3M0JzNHBFdmI?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa24yZk10SmpUUTRzOHFia1pvSVhUT1F5RFllcDNjak5nUUZhLTdBU3A5N1RiQkkzSElxSHZ0ZkQ2QXEwTFF3a01kSGplY3lnbkJHUnNCejBSS3JDM3dPWWk5c1Z4VGJ5N3JUY2FkVDRrMERna09qcHp1NkVOR1g1WFE3TUFaT3o4bHQtNWNOc3o3LXpmUnRacXh3S1J0aTNQejBudmFBT3lKdmFjaEU4eXBCRTl0dlU4eWVpNnpOTVFoN2Z3M0JzNHBFdmI?oc=5",
+      "source": "Business Standard",
+      "category": "Disaster",
+      "publishedAt": "2026-12-21T04:30:00Z"
+    },
+    {
+      "id": "e6d42e43b47f472dffbc",
+      "title": "Beyond Disaster Mapping: Why India Needs Infrastructure Intelligence for National Resilience - Indian Masterminds",
+      "description": "Beyond Disaster Mapping: Why India Needs Infrastructure Intelligence for National Resilience Indian Masterminds",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOaUpVR3M4NTF0eXY3LTk2T3pXOTlEVUNIYlJXRnBJVkRSa3BDLTZTVll3LTVxLWtIMGNzeUdJSFRVZ19jSjNWcXRSTzJtRlhveWhuenBLbVc1TDlwUWRFQzlVYWVLWU91dHN0RmRPY2FnV3NRLXhIcWx2WEJxUkxtV3A1dmM5RHdkU2s2RHV3a0FaVmZVSUZaeWtST0hVNEJhYVozUDZUbkVkaHpYWFo0a1NEUEw5NWI3aVRFbGpXaldGcGIyeFVzVEdLTnVhVEFrRWo4RVk4V3E3THpsdDkzSlNFOVJzZG4tVVkwVU5DRENfZVpVV0tJSWw4UUlNQ0NOWmw4?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOaUpVR3M4NTF0eXY3LTk2T3pXOTlEVUNIYlJXRnBJVkRSa3BDLTZTVll3LTVxLWtIMGNzeUdJSFRVZ19jSjNWcXRSTzJtRlhveWhuenBLbVc1TDlwUWRFQzlVYWVLWU91dHN0RmRPY2FnV3NRLXhIcWx2WEJxUkxtV3A1dmM5RHdkU2s2RHV3a0FaVmZVSUZaeWtST0hVNEJhYVozUDZUbkVkaHpYWFo0a1NEUEw5NWI3aVRFbGpXaldGcGIyeFVzVEdLTnVhVEFrRWo4RVk4V3E3THpsdDkzSlNFOVJzZG4tVVkwVU5DRENfZVpVV0tJSWw4UUlNQ0NOWmw4?oc=5",
+      "source": "Indian Masterminds",
+      "category": "Disaster",
+      "publishedAt": "2026-12-21T03:25:43Z"
+    },
+    {
+      "id": "e96778b392989c14d663",
+      "title": "India’s Richest City Body Eyes Foreign Debt in Infrastructure Push - Bloomberg.com",
+      "description": "India’s Richest City Body Eyes Foreign Debt in Infrastructure Push Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMkV1X3JkUGR0cnI4djJhZ1dJNUxnUGZpa2Q5V3dxNGUtQUxpamZ6RFFCZlVTQ0E3TlNoUG5JLVdpdWxVdTVTclE4ZlFmUDducjJTcnJTQlQ3QnpvOU5VODl1LTJTeGdWa3VmY05WdEM1MXVLS2t3bUlKRE1UYm5mYzBzeGRHdjNMbmZyUWRPVlNxbnAyR0g3djNGdGZjaDdPZG1QZ1d3NXRnUlg4dXBZbzhFY0pqcUxr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMkV1X3JkUGR0cnI4djJhZ1dJNUxnUGZpa2Q5V3dxNGUtQUxpamZ6RFFCZlVTQ0E3TlNoUG5JLVdpdWxVdTVTclE4ZlFmUDducjJTcnJTQlQ3QnpvOU5VODl1LTJTeGdWa3VmY05WdEM1MXVLS2t3bUlKRE1UYm5mYzBzeGRHdjNMbmZyUWRPVlNxbnAyR0g3djNGdGZjaDdPZG1QZ1d3NXRnUlg4dXBZbzhFY0pqcUxr?oc=5",
+      "source": "Bloomberg.com",
+      "category": "India",
+      "publishedAt": "2026-12-21T01:30:00Z"
+    },
+    {
+      "id": "2e7a5c4766cc29e75320",
+      "title": "Serbia to Seek International Help Over Arms Factory Blast - Tempo.co English",
+      "description": "Serbia to Seek International Help Over Arms Factory Blast Tempo.co English",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXE0aUhOcXRtQXB6OFA4azVTWWtaN2doaUc5SjJRTXBJYktGX2Rwc2NzVkpsMjB0cENxY1Y0dHpmYXVmaUhXQnVCYU45SkV0dkMxajVXelQ4QUYtdGlsNERYSXRnZDZYOFByZHpvQ2liYXhDYjhYX3V1Y0hOWnA3UkU3NnhHVTJQZDJKNndJQVVhYXhQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXE0aUhOcXRtQXB6OFA4azVTWWtaN2doaUc5SjJRTXBJYktGX2Rwc2NzVkpsMjB0cENxY1Y0dHpmYXVmaUhXQnVCYU45SkV0dkMxajVXelQ4QUYtdGlsNERYSXRnZDZYOFByZHpvQ2liYXhDYjhYX3V1Y0hOWnA3UkU3NnhHVTJQZDJKNndJQVVhYXhQ?oc=5",
+      "source": "Tempo.co English",
+      "category": "World",
+      "publishedAt": "2026-12-21T00:54:52Z"
     },
     {
       "id": "2864dd1bb7175f300396",
@@ -456,6 +533,16 @@
       "source": "Hindustan Times",
       "category": "World",
       "publishedAt": "2026-12-20T04:27:05Z"
+    },
+    {
+      "id": "8a18995f0c32b80722f8",
+      "title": "Serbia seeks international help to investigate factory explosion - BBC",
+      "description": "Serbia seeks international help to investigate factory explosion BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lNGlfdjJwYzRMeFFxM1R4c1BoRjdvdEgwcnFyRW5vclBJakJ4a1pMM3lrMVBBTHdMb2xYQmVoNlJXRWlvR1BGWjBIQkJQTXI4QV9xNmZma1BXV1U?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lNGlfdjJwYzRMeFFxM1R4c1BoRjdvdEgwcnFyRW5vclBJakJ4a1pMM3lrMVBBTHdMb2xYQmVoNlJXRWlvR1BGWjBIQkJQTXI4QV9xNmZma1BXV1U?oc=5",
+      "source": "BBC",
+      "category": "World",
+      "publishedAt": "2026-12-20T02:00:53Z"
     },
     {
       "id": "08650d02adf90dcc956b",
@@ -1706,78 +1793,8 @@
       "source": "IQAir",
       "category": "Environment",
       "publishedAt": "2026-12-14T11:12:55Z"
-    },
-    {
-      "id": "3604ecb0928009115d68",
-      "title": "Outages hit Instagram, WhatsApp, other Meta platforms - International - World - Ahram Online",
-      "description": "Outages hit Instagram, WhatsApp, other Meta platforms - International - World Ahram Online",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVnQwUzJJSFNOdlZMd054X3lEY0puTnNRbUN2emdLS1o1dkp2NTdGMFV2R0hLTHU2OWF6czM2U1BmTHNzNUJGSnhEQVJOTEp5Wm1EbE94NDVKb2o2MUhPVTd2NlhkWFF5X292eTVQbVVDUnZZYkVfVzh3QXgzMUE3OXY4dURLa0tVLW5CdTZwdDdrWDlaWi1XUDFUeTBEWkpxS2xrZ0dzLWxsVFpqNlAtZG1n?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVnQwUzJJSFNOdlZMd054X3lEY0puTnNRbUN2emdLS1o1dkp2NTdGMFV2R0hLTHU2OWF6czM2U1BmTHNzNUJGSnhEQVJOTEp5Wm1EbE94NDVKb2o2MUhPVTd2NlhkWFF5X292eTVQbVVDUnZZYkVfVzh3QXgzMUE3OXY4dURLa0tVLW5CdTZwdDdrWDlaWi1XUDFUeTBEWkpxS2xrZ0dzLWxsVFpqNlAtZG1n?oc=5",
-      "source": "Ahram Online",
-      "category": "World",
-      "publishedAt": "2026-12-14T07:20:26Z"
-    },
-    {
-      "id": "bf335333982f5b984e92",
-      "title": "Trump gathers world leaders in south Florida for G20 summit - Awani International",
-      "description": "Trump gathers world leaders in south Florida for G20 summit Awani International",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV3poaWFkZVJDOU1ia3AwWFg3UzNfNnRoOThRYjFjd3BRby14VWhGb3V1emtFV250YTg4WUswaHVBel9rUmxrY3pGS0lTdmNNc2FJZUNmVnZBMEl2X3NwY3hQM2lubVBKQml5MW5DSkc2SmtSeXN2aWtDRE1DMWdKbXI4TW5yX0tiVThndUdpQkUzYmN3SUdfR0lMQ3VwOWFDWUJR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV3poaWFkZVJDOU1ia3AwWFg3UzNfNnRoOThRYjFjd3BRby14VWhGb3V1emtFV250YTg4WUswaHVBel9rUmxrY3pGS0lTdmNNc2FJZUNmVnZBMEl2X3NwY3hQM2lubVBKQml5MW5DSkc2SmtSeXN2aWtDRE1DMWdKbXI4TW5yX0tiVThndUdpQkUzYmN3SUdfR0lMQ3VwOWFDWUJR?oc=5",
-      "source": "Awani International",
-      "category": "World",
-      "publishedAt": "2026-12-14T07:10:19Z"
-    },
-    {
-      "id": "10fa7744d50bce805db2",
-      "title": "World Bowls Series rankings update - Bowls international",
-      "description": "World Bowls Series rankings update Bowls international",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tVGpVbUQ1LVAyS0c0RUc2NHMxRmVIeENhYkhETnhhWlF6bnRTYnFCNmdNNXZDMHQzeEM2V2FNSkRSTXhkYnhlbGUxZ3ZoaDdNanhVTi1BZzBmV1RJVHF2QlF0M1hiSWxLbVlDZEZKcFlnVGEyWFlB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tVGpVbUQ1LVAyS0c0RUc2NHMxRmVIeENhYkhETnhhWlF6bnRTYnFCNmdNNXZDMHQzeEM2V2FNSkRSTXhkYnhlbGUxZ3ZoaDdNanhVTi1BZzBmV1RJVHF2QlF0M1hiSWxLbVlDZEZKcFlnVGEyWFlB?oc=5",
-      "source": "Bowls international",
-      "category": "World",
-      "publishedAt": "2026-12-14T06:52:13Z"
-    },
-    {
-      "id": "c1739aabd7836bd70259",
-      "title": "World rail contract news round-up - Railway Gazette International",
-      "description": "World rail contract news round-up Railway Gazette International",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcjNzcXE4LThjN1R2ODRWS2FPOF9aVWM2TEx3dU56VGZveTF3YkphNXFKZmFaNzF3UlQwVVVTUVlMNGFkaUtCaWRxU1R3SG8tQnlUYjFFcWw3a3VRR0V5RTQtc2x1bnU4aFJNR0taSFd2TzFRTGFud0dHbWlDODRzT09PR1JrX0NMVUtF?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcjNzcXE4LThjN1R2ODRWS2FPOF9aVWM2TEx3dU56VGZveTF3YkphNXFKZmFaNzF3UlQwVVVTUVlMNGFkaUtCaWRxU1R3SG8tQnlUYjFFcWw3a3VRR0V5RTQtc2x1bnU4aFJNR0taSFd2TzFRTGFud0dHbWlDODRzT09PR1JrX0NMVUtF?oc=5",
-      "source": "Railway Gazette International",
-      "category": "World",
-      "publishedAt": "2026-12-14T06:04:08Z"
-    },
-    {
-      "id": "7a5cc260ddf3fe0055bc",
-      "title": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda? - Al Jazeera",
-      "description": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda? Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNck1maGM3dUJuN1hlWTVXQjNIc1Z1cXJpTXFRZEdKcW1EMjA0cFlROE5uM0cxRTk1SjROcmMtR040ZjZ2b0pXT1BGNjZ4TUx6Sld0bjhDZG5DNUFxTXBBQ2p2LWxGbGxHelhISUMxakE3X1k4SnliVDhJYm1vUlU2cG9MNVBGUy1YT1ZUS0NySWI2d2VkS1pxWVg0VzZ0MjQwUnRTV0otMTluZ9IBrwFBVV95cUxPZ0VacGlpeTRUdzRVQ2RiNHN3SHRtS0llNTM5MnNZVEtjTVVxTVA2TXEzeW9ZV0FjQTZhcWxhaWJncXZFS3pPVTNqOEVaWWV4S2FiV01UTk5XY0RralFGdkxYN2dMZWRBV3BQNU41aVp2anFVQVpIRXg0R095NmYtSEpnTFRfSE1LcFFXWTR2dkRHa1dTdHNJMk5BRmV0NW40clpVWkdWQ2NHaTV0d2E4?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNck1maGM3dUJuN1hlWTVXQjNIc1Z1cXJpTXFRZEdKcW1EMjA0cFlROE5uM0cxRTk1SjROcmMtR040ZjZ2b0pXT1BGNjZ4TUx6Sld0bjhDZG5DNUFxTXBBQ2p2LWxGbGxHelhISUMxakE3X1k4SnliVDhJYm1vUlU2cG9MNVBGUy1YT1ZUS0NySWI2d2VkS1pxWVg0VzZ0MjQwUnRTV0otMTluZ9IBrwFBVV95cUxPZ0VacGlpeTRUdzRVQ2RiNHN3SHRtS0llNTM5MnNZVEtjTVVxTVA2TXEzeW9ZV0FjQTZhcWxhaWJncXZFS3pPVTNqOEVaWWV4S2FiV01UTk5XY0RralFGdkxYN2dMZWRBV3BQNU41aVp2anFVQVpIRXg0R095NmYtSEpnTFRfSE1LcFFXWTR2dkRHa1dTdHNJMk5BRmV0NW40clpVWkdWQ2NHaTV0d2E4?oc=5",
-      "source": "Al Jazeera",
-      "category": "World",
-      "publishedAt": "2026-12-14T05:40:45Z"
-    },
-    {
-      "id": "c1052333a174542f7bec",
-      "title": "LGT Brings \"Christmas at the Liechtenstein Palace\" to Hong Kong International Airport for the First Time, Extending Warm Festive Wishes to Travellers from Around the World - The Manila Times",
-      "description": "LGT Brings \"Christmas at the Liechtenstein Palace\" to Hong Kong International Airport for the First Time, Extending Warm Festive Wishes to Travellers from Around the World The Manila Times",
-      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOMGZwWmRwMTNtaWlZaDQ4eTVHZzlfdGc3Q1VwTEwySTlnOV9nampnREx3dlF5blZqMXNoVEdPa09ldXl1SW1wZmoySUY2Z2h2cGJGN3prQXZYaDF0RWpmMXN4dGVaczE3SU1VdU1abjRLazV5al9XcGxDMTlJMVVHUllfT1F3VkRLOFUyckFKUVpoek03WEpwOHdQVjZmbjNhV2h0RUl6d2FWcVZ3Szc0T2YtMUMyRnpKc3ZxVm1LX3Z2OXl1WkExcE5CU2x3Y21LeFBRbzVOQUhVVzl0YlF2bFhuWmxkX2dpUndURGZ2elJUaEVCcU1kc1FlN2o3a19oTHR5S1FpVU1lMzA4Z21qMXgxb2c2RHNDVjFfLUswNUE5OGxsSEVIamFvUmJfZ2RBTEJ0UGxzVmhXMWhneUxTWGRzUnozbDhiS2dXalV6Q1E1LU9pV0RCRTc5T3nSAeICQVVfeXFMUG5IV3U4c0VTOUpqc1hYSFIwd3pDWGgtYnpUU0NXNzlSc0N0QTZWbFROSUlGNW1OcUtINWNIczc3dHA4bWc2c2xHNW1scDN0ZjZLeWpibExucTg2NGVJQU5ZME1CVHZHSEVYZDVBVWhtUWd1Q0hGRjQ1NEdLMXQ2OUdMbmdwTkhPN3JWc1MtYTQyTVhGc3BoUmQwaDc3Ny1XX0V0LUpOSUoydWpNTDB0dW1Ia3p1V09kdnk5V1JNeTZ1U3F4VDNqQ0MyLThaNWhrUndVbVlYUVBqSENJbjZINVg2VlVTQXJTbFcxUEhXV0QwenZZQUpLeElHVGlfZ2VXbTFvU1hMVUs5OHZvYjhKMXh5T010eVhGbzNPSk1WMHRRN21IVUtVYU43OFdvVFJRSEttRDItcGM1X3FVTzZXbTg4WkNZYTBvdnVCVVhvYWd5RE5lSGNPd3FvdWpNMmVXM2ln?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOMGZwWmRwMTNtaWlZaDQ4eTVHZzlfdGc3Q1VwTEwySTlnOV9nampnREx3dlF5blZqMXNoVEdPa09ldXl1SW1wZmoySUY2Z2h2cGJGN3prQXZYaDF0RWpmMXN4dGVaczE3SU1VdU1abjRLazV5al9XcGxDMTlJMVVHUllfT1F3VkRLOFUyckFKUVpoek03WEpwOHdQVjZmbjNhV2h0RUl6d2FWcVZ3Szc0T2YtMUMyRnpKc3ZxVm1LX3Z2OXl1WkExcE5CU2x3Y21LeFBRbzVOQUhVVzl0YlF2bFhuWmxkX2dpUndURGZ2elJUaEVCcU1kc1FlN2o3a19oTHR5S1FpVU1lMzA4Z21qMXgxb2c2RHNDVjFfLUswNUE5OGxsSEVIamFvUmJfZ2RBTEJ0UGxzVmhXMWhneUxTWGRzUnozbDhiS2dXalV6Q1E1LU9pV0RCRTc5T3nSAeICQVVfeXFMUG5IV3U4c0VTOUpqc1hYSFIwd3pDWGgtYnpUU0NXNzlSc0N0QTZWbFROSUlGNW1OcUtINWNIczc3dHA4bWc2c2xHNW1scDN0ZjZLeWpibExucTg2NGVJQU5ZME1CVHZHSEVYZDVBVWhtUWd1Q0hGRjQ1NEdLMXQ2OUdMbmdwTkhPN3JWc1MtYTQyTVhGc3BoUmQwaDc3Ny1XX0V0LUpOSUoydWpNTDB0dW1Ia3p1V09kdnk5V1JNeTZ1U3F4VDNqQ0MyLThaNWhrUndVbVlYUVBqSENJbjZINVg2VlVTQXJTbFcxUEhXV0QwenZZQUpLeElHVGlfZ2VXbTFvU1hMVUs5OHZvYjhKMXh5T010eVhGbzNPSk1WMHRRN21IVUtVYU43OFdvVFJRSEttRDItcGM1X3FVTzZXbTg4WkNZYTBvdnVCVVhvYWd5RE5lSGNPd3FvdWpNMmVXM2ln?oc=5",
-      "source": "The Manila Times",
-      "category": "World",
-      "publishedAt": "2026-12-14T03:18:45Z"
-    },
-    {
-      "id": "15ab8462e539dc678149",
-      "title": "Hong Kong ends Dubai's 6-year reign as world's leading airport - VnExpress International",
-      "description": "Hong Kong ends Dubai's 6-year reign as world's leading airport VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTFktdWloOW12X1RxR0RjbVhDRGVXWXRlOUlxMDV4OFJwRndpallEcWoxS01uMGEyeE5NdVk4LVNqdlFrTHFyRWZ4VmFMQ3lvWVQ3b0YtRUNwNy1ERFVncDFpTmN3MUV0UTYxMTNhX2JoR2pldC1DMzJpXzFHUUhCNnFwaktJU1hNc2xWYnh1T2FMdXl2M0RiOWJoYXF2bWlkQUpPN213MWo4NGw2Mi1jb2stVExvMUtQRFE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTFktdWloOW12X1RxR0RjbVhDRGVXWXRlOUlxMDV4OFJwRndpallEcWoxS01uMGEyeE5NdVk4LVNqdlFrTHFyRWZ4VmFMQ3lvWVQ3b0YtRUNwNy1ERFVncDFpTmN3MUV0UTYxMTNhX2JoR2pldC1DMzJpXzFHUUhCNnFwaktJU1hNc2xWYnh1T2FMdXl2M0RiOWJoYXF2bWlkQUpPN213MWo4NGw2Mi1jb2stVExvMUtQRFE?oc=5",
-      "source": "VnExpress International",
-      "category": "World",
-      "publishedAt": "2026-12-14T03:18:08Z"
     }
   ],
-  "lastUpdated": "2026-12-21T01:55:16Z",
-  "updatedAt": "2026-12-21T01:55:16Z"
+  "lastUpdated": "2026-12-21T08:35:47Z",
+  "updatedAt": "2026-12-21T08:35:47Z"
 }
