@@ -240,30 +240,24 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-20T22:44:24Z",
-    "lastSuccessfulRun": "2026-12-20T22:44:24Z",
-    "lastUpdated": "2026-12-20T22:44:24Z",
-    "articlesAdded": 7,
+    "lastRun": "2026-12-21T01:55:16Z",
+    "lastSuccessfulRun": "2026-12-21T01:55:16Z",
+    "lastUpdated": "2026-12-21T01:55:16Z",
+    "articlesAdded": 1,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 26,
+    "duplicatesRemoved": 28,
     "failedSources": [],
     "newArticleIds": [
-      "2864dd1bb7175f300396",
-      "068de98fb8f86e086a32",
-      "bcaa78e769180476097e",
-      "c3d2bf5c02aa519d155d",
-      "9b9bfaf38df38a600ff3",
-      "a89763f3c0fbb9c6e35a",
-      "b90c3825a3214835282c"
+      "2e7a5c4766cc29e75320"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 2,
+    "articlesRemoved": 3,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 153,
+    "totalArticles": 151,
     "categories": {
-      "World": 128,
+      "World": 126,
       "India": 0,
       "Technology": 6,
       "Environment": 15,
@@ -274,6 +268,16 @@
   },
   "articles": [
     {
+      "id": "2e7a5c4766cc29e75320",
+      "title": "Serbia to Seek International Help Over Arms Factory Blast - Tempo.co English",
+      "description": "Serbia to Seek International Help Over Arms Factory Blast Tempo.co English",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXE0aUhOcXRtQXB6OFA4azVTWWtaN2doaUc5SjJRTXBJYktGX2Rwc2NzVkpsMjB0cENxY1Y0dHpmYXVmaUhXQnVCYU45SkV0dkMxajVXelQ4QUYtdGlsNERYSXRnZDZYOFByZHpvQ2liYXhDYjhYX3V1Y0hOWnA3UkU3NnhHVTJQZDJKNndJQVVhYXhQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXE0aUhOcXRtQXB6OFA4azVTWWtaN2doaUc5SjJRTXBJYktGX2Rwc2NzVkpsMjB0cENxY1Y0dHpmYXVmaUhXQnVCYU45SkV0dkMxajVXelQ4QUYtdGlsNERYSXRnZDZYOFByZHpvQ2liYXhDYjhYX3V1Y0hOWnA3UkU3NnhHVTJQZDJKNndJQVVhYXhQ?oc=5",
+      "source": "Tempo.co English",
+      "category": "World",
+      "publishedAt": "2026-12-21T00:54:52Z"
+    },
+    {
       "id": "ba7bb1baf379a354043e",
       "title": "Robert Whitaker Leads All-British Podium in London World Cup! - Equnews International",
       "description": "Robert Whitaker Leads All-British Podium in London World Cup! Equnews International",
@@ -281,7 +285,7 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2k0ZWV6aTFXa3loVl9UOXVoZlRIcUVTZDdRMXlUQ0R4TGNWaE9fRG5maDQzV25xYjhWdGxKV051M3AzU0Q1SmRnOC1kbUZZYklnbFJ2cHgyb1J6alowQUVsMXRhQUV3T3oxOWhpX1ZDazJ1bGRkaWc1dzJFUE1NTGZzdWJmNzhEYi0zM09FTkRSNDVqbXlCQ2FNM0FLdXZ6YWtUQWd3?oc=5",
       "source": "Equnews International",
       "category": "World",
-      "publishedAt": "2026-12-20T21:17:08Z"
+      "publishedAt": "2026-12-20T22:51:21Z"
     },
     {
       "id": "2864dd1bb7175f300396",
@@ -1772,38 +1776,8 @@
       "source": "VnExpress International",
       "category": "World",
       "publishedAt": "2026-12-14T03:18:08Z"
-    },
-    {
-      "id": "a3df749414026ca520de",
-      "title": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom - The Hindu",
-      "description": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTU8waHJCdVptb0pYUnp4OEQtR2R4Uk00WDlVWHdmcGp3TE5rcjczNDI2Y3RzQ2VpUGxVanVfVzBIM3hTeGF5elJiSjB6ZlU1X2cwVTdib2o5RmREcVluLWxWcnVqOEJaVUYtbGloNzl1U0s2b3lkaG9feVFKMXdpeU1QOVpLNm1ZcHZsbU5CUVRlbnlEclAxV2ZaZGM5QndNczJqWTJTbVEwVDBZNng0YV95LTR1clJoQV9IbWVwOC15UmlXZGfSAcwBQVVfeXFMT0pNSEg4ZmEwRUlobzRnXzBtdDVpMHVhQmJ4bTlhV05ZRmNIdV94QUIzMnBJVFRabXlxUV9zbEh1aTlndGZHSzF5Ukl6c3lkWi1NRExXLXNiM19NTVUyUmxKbjVLcmtJWHZMcW9OaW93ak91QVR5ZkRTampVNU95dW44bjVXQmNkQ3REUzJic01scFF2UXdpdGp3eU4xdmpLZUh4U3Vyd1Q3aTdkb0VHeUlFNGktamRPQVZLRlBOZTBJdE50T3hoUWFxbUFv?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTU8waHJCdVptb0pYUnp4OEQtR2R4Uk00WDlVWHdmcGp3TE5rcjczNDI2Y3RzQ2VpUGxVanVfVzBIM3hTeGF5elJiSjB6ZlU1X2cwVTdib2o5RmREcVluLWxWcnVqOEJaVUYtbGloNzl1U0s2b3lkaG9feVFKMXdpeU1QOVpLNm1ZcHZsbU5CUVRlbnlEclAxV2ZaZGM5QndNczJqWTJTbVEwVDBZNng0YV95LTR1clJoQV9IbWVwOC15UmlXZGfSAcwBQVVfeXFMT0pNSEg4ZmEwRUlobzRnXzBtdDVpMHVhQmJ4bTlhV05ZRmNIdV94QUIzMnBJVFRabXlxUV9zbEh1aTlndGZHSzF5Ukl6c3lkWi1NRExXLXNiM19NTVUyUmxKbjVLcmtJWHZMcW9OaW93ak91QVR5ZkRTampVNU95dW44bjVXQmNkQ3REUzJic01scFF2UXdpdGp3eU4xdmpLZUh4U3Vyd1Q3aTdkb0VHeUlFNGktamRPQVZLRlBOZTBJdE50T3hoUWFxbUFv?oc=5",
-      "source": "The Hindu",
-      "category": "World",
-      "publishedAt": "2026-12-13T23:45:00Z"
-    },
-    {
-      "id": "2cafe1ef90d4ff310c80",
-      "title": "Brazil identifies 27 critical minerals and seeks international investors — The National - UA.NEWS",
-      "description": "Brazil identifies 27 critical minerals and seeks international investors — The National UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWnFkUHZad2tkWkxzdGRxTnpqTGZ0SW15YVFkQ0hsXzVjNjdhVDRaN1I0SmlEXzd5VHVWZElMWWg5RHZqUFdMSU9lZlNiVkNPOVBRdVNSZXdmQkpWalBROUVLRGxadUpudm80cEFHV1g3Q1dhc3E2WmRnYmV2bjNnS3dfNjhMSUtDcGtDX0dsQmhIRDJQM1B6dTBZb181bTJMZU1RSlI0TTdHaFBZSk9IcGFyZHBBZjVQVkxfMnA5UWJpRUl3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWnFkUHZad2tkWkxzdGRxTnpqTGZ0SW15YVFkQ0hsXzVjNjdhVDRaN1I0SmlEXzd5VHVWZElMWWg5RHZqUFdMSU9lZlNiVkNPOVBRdVNSZXdmQkpWalBROUVLRGxadUpudm80cEFHV1g3Q1dhc3E2WmRnYmV2bjNnS3dfNjhMSUtDcGtDX0dsQmhIRDJQM1B6dTBZb181bTJMZU1RSlI0TTdHaFBZSk9IcGFyZHBBZjVQVkxfMnA5UWJpRUl3?oc=5",
-      "source": "UA.NEWS",
-      "category": "World",
-      "publishedAt": "2026-12-13T22:46:31Z"
-    },
-    {
-      "id": "59261ed49424a8e6849e",
-      "title": "Miami steps up security as world leaders gather for G20 summit - The Hindu",
-      "description": "Miami steps up security as world leaders gather for G20 summit The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPellmcWloSUMzWjdteDJiT3JNSW1Tc2x2MXZnVVRaY2RaT25wSWNaS1ZyeDVNbjhpUEdaSHZsNnl1VnZMMEdUZzJJd21waTkzY3pMaVJITnlRYUtPLTY0UC1GdVNNaWVwLXB4U3dQR0EyR3NYZUJhb210aEUzZ0RZVnI2aW9Ec3dEcTh4RERNWVRjcWFGQzFuNEctUUlRc0Z3LVJtcGNYZGhkZVNrYmNXb3UzSkpQX0NhbTM3cWpxUkk5b3Zv0gHLAUFVX3lxTE1DZnloUGtuT2xHS05GdkFkcS1VQmlYQWJmdnk4Q1JHaU5RSXdWRGYzaVVXWHZkNGJ6Z1pWVV9rZS04TFRtdlViV0U0MzBiTlRrNVlya3dtcFJjM3ZGbjBrQUk3cmlkeWR6Q3JoMDNBY25nb1RIZ05zRjBobFZSbUY3SHQ1TUFvM3ZaZGJMSW1LSHBxVDVvMEZ5ZjJkSnhTVjNETEp4SlFvLUpsekUtbUdhU3pHdlU4YUFOQkZWSXRMN1N1VTNrQXNXWS00?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPellmcWloSUMzWjdteDJiT3JNSW1Tc2x2MXZnVVRaY2RaT25wSWNaS1ZyeDVNbjhpUEdaSHZsNnl1VnZMMEdUZzJJd21waTkzY3pMaVJITnlRYUtPLTY0UC1GdVNNaWVwLXB4U3dQR0EyR3NYZUJhb210aEUzZ0RZVnI2aW9Ec3dEcTh4RERNWVRjcWFGQzFuNEctUUlRc0Z3LVJtcGNYZGhkZVNrYmNXb3UzSkpQX0NhbTM3cWpxUkk5b3Zv0gHLAUFVX3lxTE1DZnloUGtuT2xHS05GdkFkcS1VQmlYQWJmdnk4Q1JHaU5RSXdWRGYzaVVXWHZkNGJ6Z1pWVV9rZS04TFRtdlViV0U0MzBiTlRrNVlya3dtcFJjM3ZGbjBrQUk3cmlkeWR6Q3JoMDNBY25nb1RIZ05zRjBobFZSbUY3SHQ1TUFvM3ZaZGJMSW1LSHBxVDVvMEZ5ZjJkSnhTVjNETEp4SlFvLUpsekUtbUdhU3pHdlU4YUFOQkZWSXRMN1N1VTNrQXNXWS00?oc=5",
-      "source": "The Hindu",
-      "category": "World",
-      "publishedAt": "2026-12-13T22:45:00Z"
     }
   ],
-  "lastUpdated": "2026-12-20T22:44:24Z",
-  "updatedAt": "2026-12-20T22:44:24Z"
+  "lastUpdated": "2026-12-21T01:55:16Z",
+  "updatedAt": "2026-12-21T01:55:16Z"
 }
