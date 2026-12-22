@@ -240,47 +240,108 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-21T18:44:13Z",
-    "lastSuccessfulRun": "2026-12-21T18:44:13Z",
-    "lastUpdated": "2026-12-21T18:44:13Z",
-    "articlesAdded": 15,
+    "lastRun": "2026-12-22T01:14:26Z",
+    "lastSuccessfulRun": "2026-12-22T01:14:26Z",
+    "lastUpdated": "2026-12-22T01:14:26Z",
+    "articlesAdded": 6,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 14,
+    "duplicatesRemoved": 23,
     "failedSources": [],
     "newArticleIds": [
-      "ad42c5ba94b6638bdc78",
-      "3dccf6f40a24d2b11945",
-      "5f3e7bb1162bb2258c9d",
-      "b2393936faf3c50c3de5",
-      "93478a4b536b1ded1b2d",
-      "ed3c1ab191d70bb0d1af",
-      "d5b3b5a1bc8a17c6b32a",
-      "71cf2be70e64a78b220d",
-      "4ac21ad03b36f9a0a53a",
-      "acf12c10f9aa8dc57cd2",
-      "2457922765a78accbe0a",
-      "b198e68ec7878c18ecc9",
-      "08357c3dd271b85203a3",
-      "869bfb5cc1dba5773e51",
-      "309f71305c73ddb95f99"
+      "69109fb82184922216a3",
+      "9f6e5cf807e044903152",
+      "74fdeff44e2b7806efb0",
+      "f44a87b4e8137dc1322f",
+      "224b62b9909bcaa964f1",
+      "6b86fb1df3d8bd487ae7"
     ],
     "updatedArticleIds": [],
     "articlesRemoved": 8,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 159,
+    "totalArticles": 157,
     "categories": {
-      "World": 129,
+      "World": 130,
       "India": 2,
       "Technology": 6,
-      "Environment": 14,
+      "Environment": 11,
       "Disaster": 8
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "69109fb82184922216a3",
+      "title": "Congress to cap international students playing in college athletics - The World from PRX",
+      "description": "Congress to cap international students playing in college athletics The World from PRX",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNUJYR1NYVWZRYmNUQy1JbEpmeGFWZ1FVUUlKZDliSE9Bc0tZTXE2QW5JbVJNYlVZWjhCR0thdVZnbkRQdEtLMnAxU0lYZHRxMzBPVFZuZ1d5YVJBZU5sS04yYlU2NDZXc1ZybjdSQ3NzWjhLSGF4cDZFeUNfRzg4UnRqdVRfY2RrSHlXYTVRUVVORmJ2R3pIejh2TXJQdkV0dUZUUEQ1Y000TWE0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNUJYR1NYVWZRYmNUQy1JbEpmeGFWZ1FVUUlKZDliSE9Bc0tZTXE2QW5JbVJNYlVZWjhCR0thdVZnbkRQdEtLMnAxU0lYZHRxMzBPVFZuZ1d5YVJBZU5sS04yYlU2NDZXc1ZybjdSQ3NzWjhLSGF4cDZFeUNfRzg4UnRqdVRfY2RrSHlXYTVRUVVORmJ2R3pIejh2TXJQdkV0dUZUUEQ1Y000TWE0?oc=5",
+      "source": "The World from PRX",
+      "category": "World",
+      "publishedAt": "2026-12-21T23:32:26Z"
+    },
+    {
+      "id": "9f6e5cf807e044903152",
+      "title": "Which Asian country has the world's tallest hydropower dam? - VnExpress International",
+      "description": "Which Asian country has the world's tallest hydropower dam? VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVmF2Zmk3RTRDNTkwRW5KazVKZ2h1MWN5cENBMGl5NWJWdWxNMURIYWxQRUFPN1F3MlJtQmdzanQ2aXRsUDVmTC1DcTU1UlJud3kwQlJWWDQwN0hJZks3UWdEUEFjNl9EcVBOVjlNeDdDbDUyekk1aFpJek1TNTFYMTY1UUxQLS1mR2VNQnk1V1JBQ0w4NDg5MTFxck5wd2NWVmVoTzdoUjk0a0xZdjNQU1haRDVMRFo5?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVmF2Zmk3RTRDNTkwRW5KazVKZ2h1MWN5cENBMGl5NWJWdWxNMURIYWxQRUFPN1F3MlJtQmdzanQ2aXRsUDVmTC1DcTU1UlJud3kwQlJWWDQwN0hJZks3UWdEUEFjNl9EcVBOVjlNeDdDbDUyekk1aFpJek1TNTFYMTY1UUxQLS1mR2VNQnk1V1JBQ0w4NDg5MTFxck5wd2NWVmVoTzdoUjk0a0xZdjNQU1haRDVMRFo5?oc=5",
+      "source": "VnExpress International",
+      "category": "World",
+      "publishedAt": "2026-12-21T22:58:41Z"
+    },
+    {
+      "id": "74fdeff44e2b7806efb0",
+      "title": "International and domestic talent headlines New Zealand’s U19 World Cup squad - NZC",
+      "description": "International and domestic talent headlines New Zealand’s U19 World Cup squad NZC",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWJaS1RMSVVyM0IwaFE2OUdoNlZVSkJYdTN2ZURsbHM0dWQzTlpxN0pWV1hCcTRYNDRRNFlXRm1EODlKMG1OY0w5bGZDVXZPbWN1b1JmenJkdDZKTko0RjhyS2tCMkEzU1JWSDJzRG44TDhsZUFhUkJvRGs1d1ppcGN0dmx3MDJZM1dWcGJlSGdZWE1IV3ZueVZ0ZEFIQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWJaS1RMSVVyM0IwaFE2OUdoNlZVSkJYdTN2ZURsbHM0dWQzTlpxN0pWV1hCcTRYNDRRNFlXRm1EODlKMG1OY0w5bGZDVXZPbWN1b1JmenJkdDZKTko0RjhyS2tCMkEzU1JWSDJzRG44TDhsZUFhUkJvRGs1d1ppcGN0dmx3MDJZM1dWcGJlSGdZWE1IV3ZueVZ0ZEFIQQ?oc=5",
+      "source": "NZC",
+      "category": "World",
+      "publishedAt": "2026-12-21T21:31:55Z"
+    },
+    {
+      "id": "08357c3dd271b85203a3",
+      "title": "EU remains the world’s largest producer of rapeseed oil - Biofuels International Magazine",
+      "description": "EU remains the world’s largest producer of rapeseed oil Biofuels International Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWEk3aWdteU9OOFV2VEIwRC12Y0NkSU9hSWw1a0xhNHFpQjR3S2k3eFZ0ek1MUnlkbjdzdDZTb2Y2OVpIenRyNE5UMVNPa2YxTlQ5VlN4aW4yS1J2Z3RwVGRYQS1uTnNHcHB5TGxZR2VydFlKSjNNYURtNXJCWVFjSllUMDJiUU5zdW90N2VTRQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWEk3aWdteU9OOFV2VEIwRC12Y0NkSU9hSWw1a0xhNHFpQjR3S2k3eFZ0ek1MUnlkbjdzdDZTb2Y2OVpIenRyNE5UMVNPa2YxTlQ5VlN4aW4yS1J2Z3RwVGRYQS1uTnNHcHB5TGxZR2VydFlKSjNNYURtNXJCWVFjSllUMDJiUU5zdW90N2VTRQ?oc=5",
+      "source": "Biofuels International Magazine",
+      "category": "World",
+      "publishedAt": "2026-12-21T20:47:36Z"
+    },
+    {
+      "id": "f44a87b4e8137dc1322f",
+      "title": "The EPA is shutting down a key tool to fight climate change and pollution - Grist",
+      "description": "The EPA is shutting down a key tool to fight climate change and pollution Grist",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd3NLNE53NF91elBsNjFuLS0yTUs5Xy12T2RtWG9NMzU2M2l1cHRfRUg1U1dMY0R3TzVfRi13QlZPUi1OR09lRnc3QmRybzRNc3VUU0xNcm9GUGZtblNKaFVBdDNULUU0SHYtT2NrNkx5dkFGd1FVR2Vlazl6SzVYMjJKQjh1RE01WWFMaWxPOEc0U1pnNTgyUlZBUjktMTZXQ1l6dGRONlJoTEE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd3NLNE53NF91elBsNjFuLS0yTUs5Xy12T2RtWG9NMzU2M2l1cHRfRUg1U1dMY0R3TzVfRi13QlZPUi1OR09lRnc3QmRybzRNc3VUU0xNcm9GUGZtblNKaFVBdDNULUU0SHYtT2NrNkx5dkFGd1FVR2Vlazl6SzVYMjJKQjh1RE01WWFMaWxPOEc0U1pnNTgyUlZBUjktMTZXQ1l6dGRONlJoTEE?oc=5",
+      "source": "Grist",
+      "category": "Environment",
+      "publishedAt": "2026-12-21T20:06:52Z"
+    },
+    {
+      "id": "224b62b9909bcaa964f1",
+      "title": "UN Official Says Lebanon Needs International Support as UNIFIL Mandate Set to End - U.S. News & World Report",
+      "description": "UN Official Says Lebanon Needs International Support as UNIFIL Mandate Set to End U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdWotbDRURGRPQkkzZW5jWTdyaGxXUU1Wczl0VngxWVVaQUpSa0FBQjAwSTVMaGYtWlhQT2JYOEhHU1VJcjEzLURJYmJJc1VLd2VkMnNTOGJIS0kzU1RSQ0NQdjM1bVF2dFJYUHdfYmwxU3FWRmdJcHVST1BmVVI0VUR4UjNIWTI4RGNiTm1yWmRDV3NvOURjTzlBTk40M0hteUprNGozbncwUnZpVWxjY1BhY09ONXJ3Y3RvS1Y4aHh1T0lDcHdKTVlKQWdkMDNK?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdWotbDRURGRPQkkzZW5jWTdyaGxXUU1Wczl0VngxWVVaQUpSa0FBQjAwSTVMaGYtWlhQT2JYOEhHU1VJcjEzLURJYmJJc1VLd2VkMnNTOGJIS0kzU1RSQ0NQdjM1bVF2dFJYUHdfYmwxU3FWRmdJcHVST1BmVVI0VUR4UjNIWTI4RGNiTm1yWmRDV3NvOURjTzlBTk40M0hteUprNGozbncwUnZpVWxjY1BhY09ONXJ3Y3RvS1Y4aHh1T0lDcHdKTVlKQWdkMDNK?oc=5",
+      "source": "U.S. News & World Report",
+      "category": "World",
+      "publishedAt": "2026-12-21T20:04:37Z"
+    },
+    {
+      "id": "6b86fb1df3d8bd487ae7",
+      "title": "EAM Jaishankar flags changing global order, strategic autonomy; highlights India-EU FTA during Portugal diplomatic seminar - ANI News",
+      "description": "EAM Jaishankar flags changing global order, strategic autonomy; highlights India-EU FTA during Portugal diplomatic seminar ANI News",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdDU0QnFJNU5jRjRpdFNpRlZ1OHJjUzBIMlhTalNfbWlrNTlUdGxJNWF3WF94alJTb2V1MlJla0Z1dFY5OElDYmxYa3BxYUZFbXkwd2NkNzhsTWZFTUVybDQtemhOTy1yX3VlRkRlWFNnWGlPMzJYZlEyZm8wSVJmRFRlWUtONXUzNkxIa2dpREdnYUFCb0dSVW94WmxSeEN2X2NZdGFKTnB5cGc5MUNXa0lyMXMxZUZnOUh3MlZra1p6NHM4cTRpczYxOWxBWXhuNEFkaHAzc1ZsQWE1Zk9ZWC1PY0w0eEx1VnFXcE5Dd3hFVGpLNlk1Z2p5a1VIblo5SW0ydA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdDU0QnFJNU5jRjRpdFNpRlZ1OHJjUzBIMlhTalNfbWlrNTlUdGxJNWF3WF94alJTb2V1MlJla0Z1dFY5OElDYmxYa3BxYUZFbXkwd2NkNzhsTWZFTUVybDQtemhOTy1yX3VlRkRlWFNnWGlPMzJYZlEyZm8wSVJmRFRlWUtONXUzNkxIa2dpREdnYUFCb0dSVW94WmxSeEN2X2NZdGFKTnB5cGc5MUNXa0lyMXMxZUZnOUh3MlZra1p6NHM4cTRpczYxOWxBWXhuNEFkaHAzc1ZsQWE1Zk9ZWC1PY0w0eEx1VnFXcE5Dd3hFVGpLNlk1Z2p5a1VIblo5SW0ydA?oc=5",
+      "source": "ANI News",
+      "category": "World",
+      "publishedAt": "2026-12-21T17:18:00Z"
+    },
     {
       "id": "ad42c5ba94b6638bdc78",
       "title": "Sold-out World Juniors exhibition game brings international hockey to Cold Lake - Penticton Herald",
@@ -302,6 +363,16 @@
       "publishedAt": "2026-12-21T15:25:22Z"
     },
     {
+      "id": "93478a4b536b1ded1b2d",
+      "title": "Russia demands role in international inquiry into Serbia blast - Winnipeg Sun",
+      "description": "Russia demands role in international inquiry into Serbia blast Winnipeg Sun",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdXhXMXppMGVhWGpXcWNvS203M2VMUG40Yko2OVctLVdKdXpySWF2Tm5pMnhkQnpVMUZKYTVKa3dlNnFUVXdsVFY4WGNzaW4ydlVudjZYR3ViSnVBb1FNSWV2Tmtwc0dEcHRadHJTOE5TbDlyZzdfMjdNbWVQNDBrSk5ya01fQ1Y2Y3pfckdRVTFUaW1YWnFWblFYWWo5dFlwN0hjTjZiMmNqdlZDSmhhZ0RLUFI1TTMxX2JLT1J3M2xJTk0xa05Mamtqd1JuZWUyZjR5WjhYLXdVU1hMY0Zkc1BfV2FIQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdXhXMXppMGVhWGpXcWNvS203M2VMUG40Yko2OVctLVdKdXpySWF2Tm5pMnhkQnpVMUZKYTVKa3dlNnFUVXdsVFY4WGNzaW4ydlVudjZYR3ViSnVBb1FNSWV2Tmtwc0dEcHRadHJTOE5TbDlyZzdfMjdNbWVQNDBrSk5ya01fQ1Y2Y3pfckdRVTFUaW1YWnFWblFYWWo5dFlwN0hjTjZiMmNqdlZDSmhhZ0RLUFI1TTMxX2JLT1J3M2xJTk0xa05Mamtqd1JuZWUyZjR5WjhYLXdVU1hMY0Zkc1BfV2FIQQ?oc=5",
+      "source": "Winnipeg Sun",
+      "category": "World",
+      "publishedAt": "2026-12-21T15:20:38Z"
+    },
+    {
       "id": "5f3e7bb1162bb2258c9d",
       "title": "SIGEP World 2027, IEG Doubles International Buyers With Specialised Expertise - The Manila Times",
       "description": "SIGEP World 2027, IEG Doubles International Buyers With Specialised Expertise The Manila Times",
@@ -320,16 +391,6 @@
       "source": "www.suaralandak.co.id",
       "category": "Disaster",
       "publishedAt": "2026-12-21T14:32:28Z"
-    },
-    {
-      "id": "93478a4b536b1ded1b2d",
-      "title": "Russia demands role in international inquiry into Serbia blast - Winnipeg Sun",
-      "description": "Russia demands role in international inquiry into Serbia blast Winnipeg Sun",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdXhXMXppMGVhWGpXcWNvS203M2VMUG40Yko2OVctLVdKdXpySWF2Tm5pMnhkQnpVMUZKYTVKa3dlNnFUVXdsVFY4WGNzaW4ydlVudjZYR3ViSnVBb1FNSWV2Tmtwc0dEcHRadHJTOE5TbDlyZzdfMjdNbWVQNDBrSk5ya01fQ1Y2Y3pfckdRVTFUaW1YWnFWblFYWWo5dFlwN0hjTjZiMmNqdlZDSmhhZ0RLUFI1TTMxX2JLT1J3M2xJTk0xa05Mamtqd1JuZWUyZjR5WjhYLXdVU1hMY0Zkc1BfV2FIQQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdXhXMXppMGVhWGpXcWNvS203M2VMUG40Yko2OVctLVdKdXpySWF2Tm5pMnhkQnpVMUZKYTVKa3dlNnFUVXdsVFY4WGNzaW4ydlVudjZYR3ViSnVBb1FNSWV2Tmtwc0dEcHRadHJTOE5TbDlyZzdfMjdNbWVQNDBrSk5ya01fQ1Y2Y3pfckdRVTFUaW1YWnFWblFYWWo5dFlwN0hjTjZiMmNqdlZDSmhhZ0RLUFI1TTMxX2JLT1J3M2xJTk0xa05Mamtqd1JuZWUyZjR5WjhYLXdVU1hMY0Zkc1BfV2FIQQ?oc=5",
-      "source": "Winnipeg Sun",
-      "category": "World",
-      "publishedAt": "2026-12-21T13:48:34Z"
     },
     {
       "id": "ed3c1ab191d70bb0d1af",
@@ -400,16 +461,6 @@
       "source": "Breaking Travel News",
       "category": "World",
       "publishedAt": "2026-12-21T10:44:58Z"
-    },
-    {
-      "id": "08357c3dd271b85203a3",
-      "title": "EU remains the world’s largest producer of rapeseed oil - Biofuels International Magazine",
-      "description": "EU remains the world’s largest producer of rapeseed oil Biofuels International Magazine",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWEk3aWdteU9OOFV2VEIwRC12Y0NkSU9hSWw1a0xhNHFpQjR3S2k3eFZ0ek1MUnlkbjdzdDZTb2Y2OVpIenRyNE5UMVNPa2YxTlQ5VlN4aW4yS1J2Z3RwVGRYQS1uTnNHcHB5TGxZR2VydFlKSjNNYURtNXJCWVFjSllUMDJiUU5zdW90N2VTRQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWEk3aWdteU9OOFV2VEIwRC12Y0NkSU9hSWw1a0xhNHFpQjR3S2k3eFZ0ek1MUnlkbjdzdDZTb2Y2OVpIenRyNE5UMVNPa2YxTlQ5VlN4aW4yS1J2Z3RwVGRYQS1uTnNHcHB5TGxZR2VydFlKSjNNYURtNXJCWVFjSllUMDJiUU5zdW90N2VTRQ?oc=5",
-      "source": "Biofuels International Magazine",
-      "category": "World",
-      "publishedAt": "2026-12-21T09:22:56Z"
     },
     {
       "id": "747625c97a86e4e4f851",
@@ -1790,88 +1841,8 @@
       "source": "World Tennis Magazine",
       "category": "World",
       "publishedAt": "2026-12-15T01:15:39Z"
-    },
-    {
-      "id": "ed06f891285576e391fc",
-      "title": "'Whole world is coming to Mar-a-Lago': U.S. hosts G20 world leaders, Trump promises 'amazing scene' - The Economic Times",
-      "description": "'Whole world is coming to Mar-a-Lago': U.S. hosts G20 world leaders, Trump promises 'amazing scene' The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPalhKb3lpY1hrMjFIdDJQS1pfWHQ4WWlFQTMxR0pVWXJ0NHRvbktNeHZpcUhpbXhYOGx6MEhTbmQ1TWhqU1NKWk51Qk51TmNpcklBU3B1UFBWczJUOXppdWs1b2pNY2J3Z2NDZ2U1UWV3R01ZSEVWaFhtcXUyZWxwbFUwQ1FNbUpLdHNPNGdJb2tZTnBuVklQcmhGUFlTbzJuRy13ZHBBSVNOMXdYWEdseGxBWVVnT2JsRDdZZG0wOGxhTVA5YUN1TFRodEpUOGItXzVYNkREZ0xkVDRCem5WX1V1a0o3ZDM3eVlmck5wMkRHYTc2M3BpTUlqdlJ5cHNyOEdpYzlB0gGLAkFVX3lxTE5Gc1hJcTJGWWhleVRDWTRGbjZwSnFWbFF3c2FiQ0QzdmlLTHZpQUhFWmRXN0lFRXR0RFE4aGZ2eGd3MGZMYU9ZVW9VOElhTE9rVnhDNjhMZnI0R2RHT3dNQmQyU0JFcDBncTlidHJENERvWWtNcTFZREFJZ1FZeUVGakVPendwWnFWelhuSGZ3RWtqOE15czcwMGNNenNXaHVFaFpFRmpGSGRJMjZ3Z2xZZl9PaDNaeGo2eFBFREZpcmw3VkxfU0tfbW1fQ1NnclJzMG16U2ZERTY0T2UzcDZUblF1aWFIcnlIVWQwNGhpY3R1LUl2VkU3cV9nRlVxcGVqWVNicU5XZDdsbw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPalhKb3lpY1hrMjFIdDJQS1pfWHQ4WWlFQTMxR0pVWXJ0NHRvbktNeHZpcUhpbXhYOGx6MEhTbmQ1TWhqU1NKWk51Qk51TmNpcklBU3B1UFBWczJUOXppdWs1b2pNY2J3Z2NDZ2U1UWV3R01ZSEVWaFhtcXUyZWxwbFUwQ1FNbUpLdHNPNGdJb2tZTnBuVklQcmhGUFlTbzJuRy13ZHBBSVNOMXdYWEdseGxBWVVnT2JsRDdZZG0wOGxhTVA5YUN1TFRodEpUOGItXzVYNkREZ0xkVDRCem5WX1V1a0o3ZDM3eVlmck5wMkRHYTc2M3BpTUlqdlJ5cHNyOEdpYzlB0gGLAkFVX3lxTE5Gc1hJcTJGWWhleVRDWTRGbjZwSnFWbFF3c2FiQ0QzdmlLTHZpQUhFWmRXN0lFRXR0RFE4aGZ2eGd3MGZMYU9ZVW9VOElhTE9rVnhDNjhMZnI0R2RHT3dNQmQyU0JFcDBncTlidHJENERvWWtNcTFZREFJZ1FZeUVGakVPendwWnFWelhuSGZ3RWtqOE15czcwMGNNenNXaHVFaFpFRmpGSGRJMjZ3Z2xZZl9PaDNaeGo2eFBFREZpcmw3VkxfU0tfbW1fQ1NnclJzMG16U2ZERTY0T2UzcDZUblF1aWFIcnlIVWQwNGhpY3R1LUl2VkU3cV9nRlVxcGVqWVNicU5XZDdsbw?oc=5",
-      "source": "The Economic Times",
-      "category": "World",
-      "publishedAt": "2026-12-15T00:13:27Z"
-    },
-    {
-      "id": "bd7024e0da2fff2ffcdc",
-      "title": "Xi Jinping ‘Scolds’ Trump Sitting Right Beside Him; World Leaders’ Reactions On Cam - The Times of India",
-      "description": "Xi Jinping ‘Scolds’ Trump Sitting Right Beside Him; World Leaders’ Reactions On Cam The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdU5xV1R1c3ZaMFY0Q2huakdHYThnYVNDNFRoalN2Ui1DMWw4UnQ2WHFlY2RfeWZwLXNxRUZ3MDhxRXV6aUdyQXNzQlo0OXotbUhFR3kzdF9mZjZjaUw0d3R1UnloNXNMODFLbkloWV92LTVQWlN5dFpCVUlXNHV5VFJuWXJnZjNKdTFvZjRBMlF1cmxITExORUVuVTNmTk9DRS1TSW9iLVdWNXhodVA1LUs5NTR6S3lXb202SFcteTNsTG5yXy1qemx6V2FBaVFnSXR3dGxOU0drUmtuSEJYR3VZS1U4RTFPNjJyS2tLVVBUUdIB9wFBVV95cUxPWUdVU2VldFhOM2o2NGVETzBnYjd0aHVLZU1FdXc0dVJrMUtOcXZNUkRib29qTzIteDZoMHZtQXYyeXpuYzdhdC1ldVVMc1g4Y1R2REdsa1hhWDYtSDJPRVZlc3A3R2M3NXRsZGRUSFdfMGltbVdZcEd0LUd4NV9yVzNONlIxaTlrNXZHdGw5R05WLURCSnBkY014eVdSYUt6RzlXWXNLSHFMZ0t2YzFDXzJweDFsZS0xYkcxTER0T3BrbHQ3bWd5TXpkU2JFeDI1dVNGR1FueDJJV1ZZQzJqQWYwampISGl0QV9jbUoydmRfeTJoVXVv?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdU5xV1R1c3ZaMFY0Q2huakdHYThnYVNDNFRoalN2Ui1DMWw4UnQ2WHFlY2RfeWZwLXNxRUZ3MDhxRXV6aUdyQXNzQlo0OXotbUhFR3kzdF9mZjZjaUw0d3R1UnloNXNMODFLbkloWV92LTVQWlN5dFpCVUlXNHV5VFJuWXJnZjNKdTFvZjRBMlF1cmxITExORUVuVTNmTk9DRS1TSW9iLVdWNXhodVA1LUs5NTR6S3lXb202SFcteTNsTG5yXy1qemx6V2FBaVFnSXR3dGxOU0drUmtuSEJYR3VZS1U4RTFPNjJyS2tLVVBUUdIB9wFBVV95cUxPWUdVU2VldFhOM2o2NGVETzBnYjd0aHVLZU1FdXc0dVJrMUtOcXZNUkRib29qTzIteDZoMHZtQXYyeXpuYzdhdC1ldVVMc1g4Y1R2REdsa1hhWDYtSDJPRVZlc3A3R2M3NXRsZGRUSFdfMGltbVdZcEd0LUd4NV9yVzNONlIxaTlrNXZHdGw5R05WLURCSnBkY014eVdSYUt6RzlXWXNLSHFMZ0t2YzFDXzJweDFsZS0xYkcxTER0T3BrbHQ3bWd5TXpkU2JFeDI1dVNGR1FueDJJV1ZZQzJqQWYwampISGl0QV9jbUoydmRfeTJoVXVv?oc=5",
-      "source": "The Times of India",
-      "category": "World",
-      "publishedAt": "2026-12-14T22:33:01Z"
-    },
-    {
-      "id": "947041b15d1cbbaf7142",
-      "title": "'Great Entertainment': Trump Talks Up His Own Private Club In Front Of World Leaders At G20| WATCH - The Times of India",
-      "description": "'Great Entertainment': Trump Talks Up His Own Private Club In Front Of World Leaders At G20| WATCH The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNWW9leS11ZURVUThYN0JHNUpRV1Zsbmk4bTV1bGdVdXVTZzNRcm1OT0RrQ3pwUzRTaHZ4OU1xR2tkcENxY2dlY1k5VlJLNk54Sm9RT3FjQW04SWdIVDRJRzR1YzVOWkg3cE5odWJ5Y09Tb1dULV9JZEx6Vi1seVdqcmhHeDJjRlFseVo3QS12X0M3TENpQzdJVHhhd2E3WEdoV19JVnp0UXV6RDNoOU0yYjl5Vm5ELTNsLWZKbWZLcTF2elZzcVBsbUZJOHA4Y0RjQTRZUEtBdUZmRW5FNElHRHBlS3U3SmxWX3FfQUdhdGs0MEJOYUpCTlUxWDNOemZsNldJeVN30gGLAkFVX3lxTFAzQUJUY2FzVG0tQTk1aHhoTDZmSkRiX09nbjkzUVVBS1JYZXVCQmdwUkdBUURkbUZENktYcU04MVROU0VwR2tET0VSTHR4V2JKQnhEeTlFTkE4RVZvaHk5LTBZeGNNYzdjLTI2X2RyYWs1OTNRa1JtS1hydHVXVkxUUXNrOGw2U1JScXdNWmhScWFDRmN4cHg3dU5xVllUeDgtWUw0d3FEQWRkb0pxZFE3aE1yalp2NjlDQVhRamx6NExTSk54MHBITUgya2dRWUpGLTZlbG9CQV9aU0xuRzJoeWVBczhYQ2RQSHNtcGQ5NTRuUGFTU2J2SjBWWjloME5kdnJiMFZxZnpnaw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNWW9leS11ZURVUThYN0JHNUpRV1Zsbmk4bTV1bGdVdXVTZzNRcm1OT0RrQ3pwUzRTaHZ4OU1xR2tkcENxY2dlY1k5VlJLNk54Sm9RT3FjQW04SWdIVDRJRzR1YzVOWkg3cE5odWJ5Y09Tb1dULV9JZEx6Vi1seVdqcmhHeDJjRlFseVo3QS12X0M3TENpQzdJVHhhd2E3WEdoV19JVnp0UXV6RDNoOU0yYjl5Vm5ELTNsLWZKbWZLcTF2elZzcVBsbUZJOHA4Y0RjQTRZUEtBdUZmRW5FNElHRHBlS3U3SmxWX3FfQUdhdGs0MEJOYUpCTlUxWDNOemZsNldJeVN30gGLAkFVX3lxTFAzQUJUY2FzVG0tQTk1aHhoTDZmSkRiX09nbjkzUVVBS1JYZXVCQmdwUkdBUURkbUZENktYcU04MVROU0VwR2tET0VSTHR4V2JKQnhEeTlFTkE4RVZvaHk5LTBZeGNNYzdjLTI2X2RyYWs1OTNRa1JtS1hydHVXVkxUUXNrOGw2U1JScXdNWmhScWFDRmN4cHg3dU5xVllUeDgtWUw0d3FEQWRkb0pxZFE3aE1yalp2NjlDQVhRamx6NExTSk54MHBITUgya2dRWUpGLTZlbG9CQV9aU0xuRzJoeWVBczhYQ2RQSHNtcGQ5NTRuUGFTU2J2SjBWWjloME5kdnJiMFZxZnpnaw?oc=5",
-      "source": "The Times of India",
-      "category": "World",
-      "publishedAt": "2026-12-14T21:28:01Z"
-    },
-    {
-      "id": "dcc6b721efc1bd3451f8",
-      "title": "Ocean, seas and coasts - UNEP - UN Environment Programme",
-      "description": "Ocean, seas and coasts UNEP - UN Environment Programme",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rRlp2eHoyd3hCUlppUHBpRURZUU5ENEVzM3lzeUtUM055cmlaWXU5NFRjdDNSTkZhZHcxS2lGWWFyMUtSNUJPQ0lTdkRSeWt6U25vRV92SUk1VkZwOGx4UTJWR0NvaWc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rRlp2eHoyd3hCUlppUHBpRURZUU5ENEVzM3lzeUtUM055cmlaWXU5NFRjdDNSTkZhZHcxS2lGWWFyMUtSNUJPQ0lTdkRSeWt6U25vRV92SUk1VkZwOGx4UTJWR0NvaWc?oc=5",
-      "source": "UNEP - UN Environment Programme",
-      "category": "Environment",
-      "publishedAt": "2026-12-14T21:00:00Z"
-    },
-    {
-      "id": "6114b83337f7c2980957",
-      "title": "Cities - UNEP - UN Environment Programme",
-      "description": "Cities UNEP - UN Environment Programme",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnVE5rbl92d2tIR2JKd1E1MnAyd0xta0J0LUNDY0lMZmloTjRZb2hfVm1FVWdBTzNXbjlDUDZ0WFl3cGkycHBfZDNBQnRDMUxqaVlr?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnVE5rbl92d2tIR2JKd1E1MnAyd0xta0J0LUNDY0lMZmloTjRZb2hfVm1FVWdBTzNXbjlDUDZ0WFl3cGkycHBfZDNBQnRDMUxqaVlr?oc=5",
-      "source": "UNEP - UN Environment Programme",
-      "category": "Environment",
-      "publishedAt": "2026-12-14T21:00:00Z"
-    },
-    {
-      "id": "8fa09883833b415d70ce",
-      "title": "Air quality - UNEP - UN Environment Programme",
-      "description": "Air quality UNEP - UN Environment Programme",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kem1WbDg1YThUazFFVmhuTlhPMDB1SzhaM3ZPVDFnWEJNMGZvdXdWY0szaXBCd0l1YnNZby1GbGtueTJENV8wNnNERjZVdVdXdEJhVG9hZm5udw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kem1WbDg1YThUazFFVmhuTlhPMDB1SzhaM3ZPVDFnWEJNMGZvdXdWY0szaXBCd0l1YnNZby1GbGtueTJENV8wNnNERjZVdVdXdEJhVG9hZm5udw?oc=5",
-      "source": "UNEP - UN Environment Programme",
-      "category": "Environment",
-      "publishedAt": "2026-12-14T21:00:00Z"
-    },
-    {
-      "id": "569b6933aa18bb927107",
-      "title": "The EPA is about to pull the plug on 30 years of environmental records - The Verge",
-      "description": "The EPA is about to pull the plug on 30 years of environmental records The Verge",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeHR2ODc2RGFQS3g4MlpsYkpiX05KZEJtUEp2MDlQa2E2ODFvbWJ0Mmk5cmY5cHZCU3pSSGJIZm4xcThHNU1pR2FHRjEwUlRWYVdwNW81RkRFNVd3MkVOYUZSeHhVa1k3ZkZWMnNRRF9FOFlVX210MmtuSFlvdkZSVmx3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeHR2ODc2RGFQS3g4MlpsYkpiX05KZEJtUEp2MDlQa2E2ODFvbWJ0Mmk5cmY5cHZCU3pSSGJIZm4xcThHNU1pR2FHRjEwUlRWYVdwNW81RkRFNVd3MkVOYUZSeHhVa1k3ZkZWMnNRRF9FOFlVX210MmtuSFlvdkZSVmx3?oc=5",
-      "source": "The Verge",
-      "category": "Environment",
-      "publishedAt": "2026-12-14T20:48:44Z"
-    },
-    {
-      "id": "132da90bde96b8ae83e6",
-      "title": "Joby Brings Dubai’s Air Taxi Network to Life With First Flights Between Dubai International Airport and Marina Vertiports - Joby Aviation",
-      "description": "Joby Brings Dubai’s Air Taxi Network to Life With First Flights Between Dubai International Airport and Marina Vertiports Joby Aviation",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdjdreDV4ZW1NV0FtUWsyVHRQRHo2YlR6QWJVb2VqRzJpUldKT0Q1MXlCNTZZdkNXR0tFdUkySG56dmR4R01GQTZaTjY5WUZXcEt0emF5T1VxamR6VzVkY21KaV9LZ1FPYzJVcGlkQkp6c3I3ZTdVV2YxOUJaaERFRDBPMW00aEhZbkpFc25xOWxma0lUS0FBQnVSS0xCUWU0b3ZhbERISm1DdjlaVzZKNFp5elA0M0VaZlM4R2tFbXZXMVNOUFJlMG1saEJVRXhkTE45MkdjUUZval9SNVc3SjJWNWxBdzZES0E?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdjdreDV4ZW1NV0FtUWsyVHRQRHo2YlR6QWJVb2VqRzJpUldKT0Q1MXlCNTZZdkNXR0tFdUkySG56dmR4R01GQTZaTjY5WUZXcEt0emF5T1VxamR6VzVkY21KaV9LZ1FPYzJVcGlkQkp6c3I3ZTdVV2YxOUJaaERFRDBPMW00aEhZbkpFc25xOWxma0lUS0FBQnVSS0xCUWU0b3ZhbERISm1DdjlaVzZKNFp5elA0M0VaZlM4R2tFbXZXMVNOUFJlMG1saEJVRXhkTE45MkdjUUZval9SNVc3SjJWNWxBdzZES0E?oc=5",
-      "source": "Joby Aviation",
-      "category": "World",
-      "publishedAt": "2026-12-14T18:46:17Z"
     }
   ],
-  "lastUpdated": "2026-12-21T18:44:13Z",
-  "updatedAt": "2026-12-21T18:44:13Z"
+  "lastUpdated": "2026-12-22T01:14:26Z",
+  "updatedAt": "2026-12-22T01:14:26Z"
 }
