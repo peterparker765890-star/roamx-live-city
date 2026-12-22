@@ -240,37 +240,89 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-22T07:50:34Z",
-    "lastSuccessfulRun": "2026-12-22T07:50:34Z",
-    "lastUpdated": "2026-12-22T07:50:34Z",
-    "articlesAdded": 5,
+    "lastRun": "2026-12-22T15:39:48Z",
+    "lastSuccessfulRun": "2026-12-22T15:39:48Z",
+    "lastUpdated": "2026-12-22T15:39:48Z",
+    "articlesAdded": 7,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 24,
+    "duplicatesRemoved": 15,
     "failedSources": [],
     "newArticleIds": [
-      "8f81663917f6c6f3d450",
-      "1dd10dd56152f7381d33",
-      "b0957f0d93205f0c9249",
-      "5d404e6fbffbc74b507b",
-      "2104e97d8145e06f0f63"
+      "0d7ca3c70cfc5078b81d",
+      "6bcd127b94641548692f",
+      "70c1b571c6c050c436c8",
+      "047b565254cd06318596",
+      "55558bfa28c8719f3c0e",
+      "4a990dfb8fc29a40781d",
+      "1117a60223cee7233108"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 6,
+    "articlesRemoved": 8,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 156,
+    "totalArticles": 155,
     "categories": {
-      "World": 129,
+      "World": 127,
       "India": 2,
       "Technology": 6,
-      "Environment": 12,
+      "Environment": 13,
       "Disaster": 7
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "0d7ca3c70cfc5078b81d",
+      "title": "Attorney Christopher A. Marinello Leads Watch Recovery International, a Global Specialist in Stolen Luxury Watch Recovery - en.worldtempus.com",
+      "description": "Attorney Christopher A. Marinello Leads Watch Recovery International, a Global Specialist in Stolen Luxury Watch Recovery en.worldtempus.com",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOb3RVRU5FS0RNWE8yZ1hTOXZ5Z0lrYkxiOHJGOGtncldnMWlhZjFwMFdWUXI4X0ZfeVIxOHlKQTZ2ejFYaGNscm42cTE2ZjVRQlF4a2dCQTFFM1RtcnEzaERPcGtfNVdRYUJYZmNzRDRUNlM0NzhKVnBVVVR5eU16bk5JQV9XQU5qOWx5VGYyYXV1aUZpYnhBcjVIZjFVem1uZ3BmdXpjTmRySTBRUjRKRUltNlZoRU5qSUFqeUdIMnh6MC1rMWpMd2NtVjlyZUhOMldrdXVuM056SDZYcDBwSHhGN3VBRzMzV290eTE3YWJ4bHBVVDlVOHVpVUt2Y2tfbGxEeHdR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOb3RVRU5FS0RNWE8yZ1hTOXZ5Z0lrYkxiOHJGOGtncldnMWlhZjFwMFdWUXI4X0ZfeVIxOHlKQTZ2ejFYaGNscm42cTE2ZjVRQlF4a2dCQTFFM1RtcnEzaERPcGtfNVdRYUJYZmNzRDRUNlM0NzhKVnBVVVR5eU16bk5JQV9XQU5qOWx5VGYyYXV1aUZpYnhBcjVIZjFVem1uZ3BmdXpjTmRySTBRUjRKRUltNlZoRU5qSUFqeUdIMnh6MC1rMWpMd2NtVjlyZUhOMldrdXVuM056SDZYcDBwSHhGN3VBRzMzV290eTE3YWJ4bHBVVDlVOHVpVUt2Y2tfbGxEeHdR?oc=5",
+      "source": "en.worldtempus.com",
+      "category": "World",
+      "publishedAt": "2026-12-22T14:00:00Z"
+    },
+    {
+      "id": "6bcd127b94641548692f",
+      "title": "Morocco Secures 85 Electoral Victories in International Organizations in 2026 - Morocco World News",
+      "description": "Morocco Secures 85 Electoral Victories in International Organizations in 2026 Morocco World News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcHhmTXIwU0VvNTlPM29hVnJDS2o4ZWxhWXQ3QWxJcWlGWC16d0xzTXFTbHRTUm9rRkszbkRKTXdKdjJyNmRTa2Z4a3ZPa1JNcFIzTkU0bXpyLTlTNlJVSHpOSHlycGpzXzlVeVR2SlltRFEzdzdiTmdjUWNvZ2ZORWljU08xNEprOU1EeUwwdmU3WmstUkxuaWJOQmNwODRrVGFhcFVwUmU1YjhnNDZLZWxsQzkxNWFPWXVSMEJmdGhxY3Y4?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcHhmTXIwU0VvNTlPM29hVnJDS2o4ZWxhWXQ3QWxJcWlGWC16d0xzTXFTbHRTUm9rRkszbkRKTXdKdjJyNmRTa2Z4a3ZPa1JNcFIzTkU0bXpyLTlTNlJVSHpOSHlycGpzXzlVeVR2SlltRFEzdzdiTmdjUWNvZ2ZORWljU08xNEprOU1EeUwwdmU3WmstUkxuaWJOQmNwODRrVGFhcFVwUmU1YjhnNDZLZWxsQzkxNWFPWXVSMEJmdGhxY3Y4?oc=5",
+      "source": "Morocco World News",
+      "category": "World",
+      "publishedAt": "2026-12-22T13:53:32Z"
+    },
+    {
+      "id": "70c1b571c6c050c436c8",
+      "title": "Local zero waste programs gaining recognition in climate change policy - Yahoo",
+      "description": "Local zero waste programs gaining recognition in climate change policy Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd3ZWUWNSSVhEbkJKX1NIQlp0eDlXaG00NmtKdkRxR19SMmpZSWFyZEM1SkVzN0tNVDZ4UFpTdWx4bGl2Q2xFZDZDYy1UM2Z3ekF5RldoalRWRTVQUHMzWHlOMmFLUlF3VEREbkliM1hkb0Q5OTQ0R1JQTTlGSmhkLXV6cEpBY2wxaDZ1bmI2VndSQzQwQUtF?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd3ZWUWNSSVhEbkJKX1NIQlp0eDlXaG00NmtKdkRxR19SMmpZSWFyZEM1SkVzN0tNVDZ4UFpTdWx4bGl2Q2xFZDZDYy1UM2Z3ekF5RldoalRWRTVQUHMzWHlOMmFLUlF3VEREbkliM1hkb0Q5OTQ0R1JQTTlGSmhkLXV6cEpBY2wxaDZ1bmI2VndSQzQwQUtF?oc=5",
+      "source": "Yahoo",
+      "category": "Environment",
+      "publishedAt": "2026-12-22T13:18:00Z"
+    },
+    {
+      "id": "047b565254cd06318596",
+      "title": "School assmebly news headlines for December 23: Top Indian, International, Sports and Business updates - Education Times",
+      "description": "School assmebly news headlines for December 23: Top Indian, International, Sports and Business updates Education Times",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYURDSjgza2p4ZDltZHRiYlVZd3EwY2hXMVNNZFYzOG9iaWNldzRIbmJsQUhoVkZ1a3FRWkowM1EwbTdGMFVxbVM1Z1FZUlhaa3luSmxjWEwwSjFWb3k0WV9YNjgwMWFubElBX0hxMm04OTRsVWNxcE03R054Qk5XWVZGNEo3QW0ybHduUklpcENvYTVJZ3EtWE9jQXRmaDVLbUtyM2NGNTJZV0pTVDNQeTJOZTZiZjVPU3F2dVNBMGNELTVscV9VX0UyblJxdmsxc1lCYWRqLWc0ZDJ0QnJLZ2ZxWmZ2bFlvSld5WDhmUG02ZE3SAfgBQVVfeXFMTzAtNEFMb3VnUnVaQmVIU0R3dFh4dFhTZml3Z05TOTVWZUg5bGc4ZHZQdzV6ZzdIbm43UDZqeTVRSDdEMjNmRHRQdjQ1T2pFd0RLNmdUNVhXb04yYVZRelo3WExDbEkwaGNieVd2RWNFREpTX3R3WnY0eWxyNVhYby16d0Rsckpidk81cG5ia3ZuendYakR0bTB0XzNqd3JGbk9qdzZTdjVFWnFDOEQ4MmpxcWJrbkRxX2c5RlU5NE9vWTZjSkR2N2ROVGJzZ1BuejU5MG4tSFZGbEtxQ1VFWUhvS1Vwc3dmMmFKcEJwT2Vqc3N3UmtNQjc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYURDSjgza2p4ZDltZHRiYlVZd3EwY2hXMVNNZFYzOG9iaWNldzRIbmJsQUhoVkZ1a3FRWkowM1EwbTdGMFVxbVM1Z1FZUlhaa3luSmxjWEwwSjFWb3k0WV9YNjgwMWFubElBX0hxMm04OTRsVWNxcE03R054Qk5XWVZGNEo3QW0ybHduUklpcENvYTVJZ3EtWE9jQXRmaDVLbUtyM2NGNTJZV0pTVDNQeTJOZTZiZjVPU3F2dVNBMGNELTVscV9VX0UyblJxdmsxc1lCYWRqLWc0ZDJ0QnJLZ2ZxWmZ2bFlvSld5WDhmUG02ZE3SAfgBQVVfeXFMTzAtNEFMb3VnUnVaQmVIU0R3dFh4dFhTZml3Z05TOTVWZUg5bGc4ZHZQdzV6ZzdIbm43UDZqeTVRSDdEMjNmRHRQdjQ1T2pFd0RLNmdUNVhXb04yYVZRelo3WExDbEkwaGNieVd2RWNFREpTX3R3WnY0eWxyNVhYby16d0Rsckpidk81cG5ia3ZuendYakR0bTB0XzNqd3JGbk9qdzZTdjVFWnFDOEQ4MmpxcWJrbkRxX2c5RlU5NE9vWTZjSkR2N2ROVGJzZ1BuejU5MG4tSFZGbEtxQ1VFWUhvS1Vwc3dmMmFKcEJwT2Vqc3N3UmtNQjc?oc=5",
+      "source": "Education Times",
+      "category": "World",
+      "publishedAt": "2026-12-22T12:35:00Z"
+    },
+    {
+      "id": "55558bfa28c8719f3c0e",
+      "title": "European Commission approves state funding for two Dukovany NPP units — Radio Prague International - UA.NEWS",
+      "description": "European Commission approves state funding for two Dukovany NPP units — Radio Prague International UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdmVQM0VmREs1eHlwMW45TGpBaXVvbUJrQW5MU01aeUJYTnk4a3JJNXgxLWZiZHQ1aTI2dk1RZk1ZXzFKRm81Szd0MnhkWTZhOWROWHZFUHRENkhtajl0eUhkSTgzaWR3QTViVFhyRDVseEN0T2dXcG9JM0ZWZDNRSERBalJ3VHlnMzZ2dDdyY2NPSVVQRFBoS3VQcWNaS3JVLTZkeHk3V1lYTTVvOXYzNjhRYmptZi12dlRwM3lnY0hCZjlWM2c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdmVQM0VmREs1eHlwMW45TGpBaXVvbUJrQW5MU01aeUJYTnk4a3JJNXgxLWZiZHQ1aTI2dk1RZk1ZXzFKRm81Szd0MnhkWTZhOWROWHZFUHRENkhtajl0eUhkSTgzaWR3QTViVFhyRDVseEN0T2dXcG9JM0ZWZDNRSERBalJ3VHlnMzZ2dDdyY2NPSVVQRFBoS3VQcWNaS3JVLTZkeHk3V1lYTTVvOXYzNjhRYmptZi12dlRwM3lnY0hCZjlWM2c?oc=5",
+      "source": "UA.NEWS",
+      "category": "World",
+      "publishedAt": "2026-12-22T11:49:42Z"
+    },
     {
       "id": "8f81663917f6c6f3d450",
       "title": "BLS International Strengthens Its Global Footprint With Technology-led Services - BW Marketing World",
@@ -510,6 +562,16 @@
       "source": "Breaking Travel News",
       "category": "World",
       "publishedAt": "2026-12-21T10:44:58Z"
+    },
+    {
+      "id": "4a990dfb8fc29a40781d",
+      "title": "David Attenborough is on the cover of the BBC white paper – but climate change isn’t inside - The Conversation",
+      "description": "David Attenborough is on the cover of the BBC white paper – but climate change isn’t inside The Conversation",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX1VudGdoMHNnRjE5ZzFHZnBobU40Z3N0RVh6UUpCM1lzaWw3c3NmR0Y2R01FUk12ZFJjS1VINVR4aE13WThtWFF6S2ZvLWZ6akVkSW1GTkdOalN1XzJGY3ZCempVeDNzMzUtZ2c4UGVocTFlQ1M5bGlCcTZDZzJ4R014OGVnOUU3TkxqdFBxTWtCcjRwamNFWGdjcHhzUUZjR0o3VXdLS3FyRnNveFZZbHR0aVptTzVEbE92XzRVc1I?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX1VudGdoMHNnRjE5ZzFHZnBobU40Z3N0RVh6UUpCM1lzaWw3c3NmR0Y2R01FUk12ZFJjS1VINVR4aE13WThtWFF6S2ZvLWZ6akVkSW1GTkdOalN1XzJGY3ZCempVeDNzMzUtZ2c4UGVocTFlQ1M5bGlCcTZDZzJ4R014OGVnOUU3TkxqdFBxTWtCcjRwamNFWGdjcHhzUUZjR0o3VXdLS3FyRnNveFZZbHR0aVptTzVEbE92XzRVc1I?oc=5",
+      "source": "The Conversation",
+      "category": "Environment",
+      "publishedAt": "2026-12-21T10:38:55Z"
     },
     {
       "id": "747625c97a86e4e4f851",
@@ -938,6 +1000,16 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeFZMb1ZsQjBxOU9zbUFBbkh3TFF1T3dkb0traXhKUFpXMFI5eWRrRFptMEowUm1zdUVxeVVlTHFmdmhySm5oWlFIQVVrcmVUUE80azVveVdRcVd2enNHQW5DZmp5bzN6V1d0SFNqczBkUkZGUjVVSERGdUpmRWQxU3d1ZUNLODUwdVBjVTFYQzhtV0hULXQyQkRjYzZiNUFZYjRCY0RqSG1adkZUeFJwYTlscmZ5bDl5RFhqdkprQQ?oc=5",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeFZMb1ZsQjBxOU9zbUFBbkh3TFF1T3dkb0traXhKUFpXMFI5eWRrRFptMEowUm1zdUVxeVVlTHFmdmhySm5oWlFIQVVrcmVUUE80azVveVdRcVd2enNHQW5DZmp5bzN6V1d0SFNqczBkUkZGUjVVSERGdUpmRWQxU3d1ZUNLODUwdVBjVTFYQzhtV0hULXQyQkRjYzZiNUFZYjRCY0RqSG1adkZUeFJwYTlscmZ5bDl5RFhqdkprQQ?oc=5",
       "source": "KSAT",
+      "category": "World",
+      "publishedAt": "2026-12-19T18:44:00Z"
+    },
+    {
+      "id": "1117a60223cee7233108",
+      "title": "Serbia Seeks International Help to Investigate Blasts at an Explosives Factory - U.S. News & World Report",
+      "description": "Serbia Seeks International Help to Investigate Blasts at an Explosives Factory U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdUd6dnpLM0JqbExCYkRVVlpBTUhONU1qWWxPQkV6SXowTm94Z1Q0NWFtSE9Zd2d3TFItaTgwQ1M1SFkzbnlUZzgtdTBhdXVwalpsMlVhaTFMaUVIVUltTG9NeC1wbEJfQzA0bXh6NUYzNXFRNDhmcWstaHg1NG1vYXA0bFJmMHFEXzM4ZDl1VHRrQlI2UlpISnRva0VvWXU0TDFtdnRWcEN0OUE5Um45ZFpEb2RnSWxaWXNzME1KN2lRZDZEVkI0STRvSGNRa00?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdUd6dnpLM0JqbExCYkRVVlpBTUhONU1qWWxPQkV6SXowTm94Z1Q0NWFtSE9Zd2d3TFItaTgwQ1M1SFkzbnlUZzgtdTBhdXVwalpsMlVhaTFMaUVIVUltTG9NeC1wbEJfQzA0bXh6NUYzNXFRNDhmcWstaHg1NG1vYXA0bFJmMHFEXzM4ZDl1VHRrQlI2UlpISnRva0VvWXU0TDFtdnRWcEN0OUE5Um45ZFpEb2RnSWxaWXNzME1KN2lRZDZEVkI0STRvSGNRa00?oc=5",
+      "source": "U.S. News & World Report",
       "category": "World",
       "publishedAt": "2026-12-19T18:44:00Z"
     },
@@ -1750,88 +1822,8 @@
       "source": "The Economic Times",
       "category": "World",
       "publishedAt": "2026-12-15T17:01:56Z"
-    },
-    {
-      "id": "573d3784d5f849bd5b69",
-      "title": "Glasgow park clean-up under way after international cycling event - BBC",
-      "description": "Glasgow park clean-up under way after international cycling event BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aZHI2Q3pVTGRTXzBRcDNDczZsTmpHeVJRREFfbXotQjllZjEzSHJmcnlrX2dwNFZGSkFwMDJHVUpoVEVPWFlQUDhWd2pJVlUwN0RkWnViZWdGQms?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aZHI2Q3pVTGRTXzBRcDNDczZsTmpHeVJRREFfbXotQjllZjEzSHJmcnlrX2dwNFZGSkFwMDJHVUpoVEVPWFlQUDhWd2pJVlUwN0RkWnViZWdGQms?oc=5",
-      "source": "BBC",
-      "category": "World",
-      "publishedAt": "2026-12-15T15:03:00Z"
-    },
-    {
-      "id": "cfed7649ec105d744adc",
-      "title": "Exclusive: OpenAI pitches new federal, global AI agencies - Axios",
-      "description": "Exclusive: OpenAI pitches new federal, global AI agencies Axios",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWk8waWNmbU5SaUVDdkdnNWRqcHlSNkIwSDJ4T1EwNUhJV3ZNdEw2NVBSdUFMekE2WlNmRFlzV3BCeHdadjRhY0RJWVVCcEZEbnUtS3lFbEphNFpkOVA3WXA4b1k4S1RaQklQWEVMYzhwdjJYbEhDNThIdWM3eEJvNndveE9kR0gyenloWF9PYjN2dw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWk8waWNmbU5SaUVDdkdnNWRqcHlSNkIwSDJ4T1EwNUhJV3ZNdEw2NVBSdUFMekE2WlNmRFlzV3BCeHdadjRhY0RJWVVCcEZEbnUtS3lFbEphNFpkOVA3WXA4b1k4S1RaQklQWEVMYzhwdjJYbEhDNThIdWM3eEJvNndveE9kR0gyenloWF9PYjN2dw?oc=5",
-      "source": "Axios",
-      "category": "World",
-      "publishedAt": "2026-12-15T14:35:52Z"
-    },
-    {
-      "id": "89fd6e94e606933265e0",
-      "title": "Russian 'Indoctrination' of Ukrainian Children Violates International Law, UN Probe Says - U.S. News & World Report",
-      "description": "Russian 'Indoctrination' of Ukrainian Children Violates International Law, UN Probe Says U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSlN2Y3lzZ2lvdmdCd1hjU0lydWlDckk3elRjaHdkMTV1TzE4YjZHZy1mRDBwSGtEQ2lCaWtKenpJS1hxb1FjbzJCS3QyM29JX1FNaVNVaGxDUnd2d3dIanRNNnJDcW1EVE4yOGVIMHpxYURmN1p0eUU2bWhyQUpYWHhqcUNYTmhTSEdwUko1TktUdWk4c2szWGNJLWdTdnQ4WXlFMlpRZmdUOEVoazBySmFvN2wzcEx1dXMzOGVKcTJ3YmhpejBndU1jdHU1ZmJBdm1CVmFB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSlN2Y3lzZ2lvdmdCd1hjU0lydWlDckk3elRjaHdkMTV1TzE4YjZHZy1mRDBwSGtEQ2lCaWtKenpJS1hxb1FjbzJCS3QyM29JX1FNaVNVaGxDUnd2d3dIanRNNnJDcW1EVE4yOGVIMHpxYURmN1p0eUU2bWhyQUpYWHhqcUNYTmhTSEdwUko1TktUdWk4c2szWGNJLWdTdnQ4WXlFMlpRZmdUOEVoazBySmFvN2wzcEx1dXMzOGVKcTJ3YmhpejBndU1jdHU1ZmJBdm1CVmFB?oc=5",
-      "source": "U.S. News & World Report",
-      "category": "World",
-      "publishedAt": "2026-12-15T14:34:58Z"
-    },
-    {
-      "id": "5b72c2461dc364575c04",
-      "title": "International Offers Corrosion Protection for Vattenfall’s Offshore Wind Foundations - Coatings World",
-      "description": "International Offers Corrosion Protection for Vattenfall’s Offshore Wind Foundations Coatings World",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd0JKTWM5emZTS1otZXJ0TlFtNF9ONXZ1dm1PdnpPY2VEMmJJZlVORHItTDFtS2dnbzFfaDRVdUVKaTRJVDZ0V2pRd19HRmlUcUhxdm90VXpGOEZwclh5Q2xSbVRTUXQ4dm5kYjNXLUI5MDdPTS0wbTlxcXFvdVA3Wl9KRU5rWWZMQzg4WDkxMzI5bmljZjJfRjZPQk8tN3V0MG9GNk9HMGd3TWo2Tjd1eEtfSjduZzV4R3pHZzNnSVpzNVIwNGlB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd0JKTWM5emZTS1otZXJ0TlFtNF9ONXZ1dm1PdnpPY2VEMmJJZlVORHItTDFtS2dnbzFfaDRVdUVKaTRJVDZ0V2pRd19HRmlUcUhxdm90VXpGOEZwclh5Q2xSbVRTUXQ4dm5kYjNXLUI5MDdPTS0wbTlxcXFvdVA3Wl9KRU5rWWZMQzg4WDkxMzI5bmljZjJfRjZPQk8tN3V0MG9GNk9HMGd3TWo2Tjd1eEtfSjduZzV4R3pHZzNnSVpzNVIwNGlB?oc=5",
-      "source": "Coatings World",
-      "category": "World",
-      "publishedAt": "2026-12-15T14:27:00Z"
-    },
-    {
-      "id": "ae3b897f3c8a33614fbc",
-      "title": "ICRC President: International Law in a Divided World – Part II - ICRC",
-      "description": "ICRC President: International Law in a Divided World – Part II ICRC",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS2ZhN2dZbDl1MDNHTW9nN2tiQ1FzdGdNRW9IeUI2ZklVeF9nbDVFZkFCQUEzcjk4T051WDNJV2dJNW5Sajhwdk1SVWExXzVqQWN5ZlF3dkZQcmtOTjROTHZkYXBjeHJPcFRydVFhZE9CRlpjMXZwQWZPUFpvRHY4cG1SdXhCTk5GWXhLRVJDZHRidTVSMW5OSUktcGVtMnJDOU5QdjUxNEFvdw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS2ZhN2dZbDl1MDNHTW9nN2tiQ1FzdGdNRW9IeUI2ZklVeF9nbDVFZkFCQUEzcjk4T051WDNJV2dJNW5Sajhwdk1SVWExXzVqQWN5ZlF3dkZQcmtOTjROTHZkYXBjeHJPcFRydVFhZE9CRlpjMXZwQWZPUFpvRHY4cG1SdXhCTk5GWXhLRVJDZHRidTVSMW5OSUktcGVtMnJDOU5QdjUxNEFvdw?oc=5",
-      "source": "ICRC",
-      "category": "World",
-      "publishedAt": "2026-12-15T14:11:51Z"
-    },
-    {
-      "id": "78ddca879c4c57f133ef",
-      "title": "White House Watch: Tracking Attacks on Our Environment & Health - NRDC",
-      "description": "White House Watch: Tracking Attacks on Our Environment & Health NRDC",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeXRXT1ZGdUF0S2NRNkhWR0cyRjBreExxaWtDMDdvUEZ6RTdSUTBwaTRyQWxaTVVMTTlUaS1nREJvMlVGM2RsX1d3U19nT3h0MG8xeDZlVUR5ZWZPYlVGeWpQRjZKVU54Sm96MjZ3MGFXYk00ZC1vZUk3WmVSS3FkTVpkM2RJRE0zQ1BaYVNiVDZUUQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeXRXT1ZGdUF0S2NRNkhWR0cyRjBreExxaWtDMDdvUEZ6RTdSUTBwaTRyQWxaTVVMTTlUaS1nREJvMlVGM2RsX1d3U19nT3h0MG8xeDZlVUR5ZWZPYlVGeWpQRjZKVU54Sm96MjZ3MGFXYk00ZC1vZUk3WmVSS3FkTVpkM2RJRE0zQ1BaYVNiVDZUUQ?oc=5",
-      "source": "NRDC",
-      "category": "Environment",
-      "publishedAt": "2026-12-15T12:00:00Z"
-    },
-    {
-      "id": "e0ce89b63a38ffa10fa5",
-      "title": "Kazakhstan in G20 Summit for first time: President pitches country as Eurasian connectivity hub - The Economic Times",
-      "description": "Kazakhstan in G20 Summit for first time: President pitches country as Eurasian connectivity hub The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPSkhXazBCN3hxek9ydjNNWVR2WEk3SWVlVGExQ3pEeTBEN1o0ejNyV3FPcnl6ZUxxTUl4bVFrSmJkN1FOQjF5ZUYwend0RlM5RzVSWWRRcDVaNmRMYXM1VXFqcTdTOFRBRWhSMTA0MnRnSGExMzg0MHlwQ2xyZFBDVU15VXJ5Rzk1aUpYMjB0TVJqSm9yZHpueF9OWWk2R2J5UjJXcENBY1JmY1paQWNHXzFsTmdGaHlJYkJPRHNNQTBRM05ueEZpM1NIZ3B2OUJoWkNEN3VONVVSeDFkemdQU0VCNV9OT0I2RVVjSkt0R3FIX1VkZG5FQlZQRTJKX1JocnMyZ3JiaVk2UdIBjwJBVV95cUxPY0o0WEQ3QVdrYmZGYjZ1cFBmUzZaRjQ0bFd4UnJqQnJPRXhJbjJKeWUzUVk2RXpYdWtvV04xMk1sNm14WUNxQmcyT3VqNzFJM2VsQnlpMEJwMnNtaTdJczRVYUZJaW5ZZy12UlBnWW92RmpQX3Fld2VDbnN0a0t3WW5NVzNNMUVIR0VEbDdKZHZkUk9UT0NfQ1A3SnFxUVhzSVpCMFp2YnlLTGpna2QtWVAtMGVjRlF5LTlVQXRseWZESnBjM0RDMDJJdzlQWjdSUENlSVhMYjFFS0l0dDVPM0dPYVBxREtxVjZFYmk2aWJFSS1YbzR4bV8zWlpoNXI0aGhNaVQ2MUZQRU9lWDZv?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPSkhXazBCN3hxek9ydjNNWVR2WEk3SWVlVGExQ3pEeTBEN1o0ejNyV3FPcnl6ZUxxTUl4bVFrSmJkN1FOQjF5ZUYwend0RlM5RzVSWWRRcDVaNmRMYXM1VXFqcTdTOFRBRWhSMTA0MnRnSGExMzg0MHlwQ2xyZFBDVU15VXJ5Rzk1aUpYMjB0TVJqSm9yZHpueF9OWWk2R2J5UjJXcENBY1JmY1paQWNHXzFsTmdGaHlJYkJPRHNNQTBRM05ueEZpM1NIZ3B2OUJoWkNEN3VONVVSeDFkemdQU0VCNV9OT0I2RVVjSkt0R3FIX1VkZG5FQlZQRTJKX1JocnMyZ3JiaVk2UdIBjwJBVV95cUxPY0o0WEQ3QVdrYmZGYjZ1cFBmUzZaRjQ0bFd4UnJqQnJPRXhJbjJKeWUzUVk2RXpYdWtvV04xMk1sNm14WUNxQmcyT3VqNzFJM2VsQnlpMEJwMnNtaTdJczRVYUZJaW5ZZy12UlBnWW92RmpQX3Fld2VDbnN0a0t3WW5NVzNNMUVIR0VEbDdKZHZkUk9UT0NfQ1A3SnFxUVhzSVpCMFp2YnlLTGpna2QtWVAtMGVjRlF5LTlVQXRseWZESnBjM0RDMDJJdzlQWjdSUENlSVhMYjFFS0l0dDVPM0dPYVBxREtxVjZFYmk2aWJFSS1YbzR4bV8zWlpoNXI0aGhNaVQ2MUZQRU9lWDZv?oc=5",
-      "source": "The Economic Times",
-      "category": "World",
-      "publishedAt": "2026-12-15T11:28:36Z"
-    },
-    {
-      "id": "4f8e5d2de2a313150e3e",
-      "title": "Djokovic returns to Adelaide International 2027 - Tennis Australia",
-      "description": "Djokovic returns to Adelaide International 2027 Tennis Australia",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMmw3NXNpUWo3WUU1a1JVXy1hRlk0OWU4VVE2cDRuc3lmdm9Kd3pSNjI5ajFaTTFxeGJWYVIxeEl1Nm16REJXZkRNM1NtNWJkMWU1WHVjLWpqUXpxVlJDMkZ1SmNYdGQtUnFmSW5XSDRjbmlIUzFwRWRVWFlqY2wtMWp6M0NaNFFNSzhYRVlLV0RXYmtOMnN4MHJKTmoxcTdYQnFFLV8xOG1hQThIdTFpQWZBRUFTZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMmw3NXNpUWo3WUU1a1JVXy1hRlk0OWU4VVE2cDRuc3lmdm9Kd3pSNjI5ajFaTTFxeGJWYVIxeEl1Nm16REJXZkRNM1NtNWJkMWU1WHVjLWpqUXpxVlJDMkZ1SmNYdGQtUnFmSW5XSDRjbmlIUzFwRWRVWFlqY2wtMWp6M0NaNFFNSzhYRVlLV0RXYmtOMnN4MHJKTmoxcTdYQnFFLV8xOG1hQThIdTFpQWZBRUFTZw?oc=5",
-      "source": "Tennis Australia",
-      "category": "World",
-      "publishedAt": "2026-12-15T08:04:35Z"
     }
   ],
-  "lastUpdated": "2026-12-22T07:50:34Z",
-  "updatedAt": "2026-12-22T07:50:34Z"
+  "lastUpdated": "2026-12-22T15:39:48Z",
+  "updatedAt": "2026-12-22T15:39:48Z"
 }
