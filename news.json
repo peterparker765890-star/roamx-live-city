@@ -240,30 +240,30 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-22T15:39:48Z",
-    "lastSuccessfulRun": "2026-12-22T15:39:48Z",
-    "lastUpdated": "2026-12-22T15:39:48Z",
+    "lastRun": "2026-12-22T21:17:09Z",
+    "lastSuccessfulRun": "2026-12-22T21:17:09Z",
+    "lastUpdated": "2026-12-22T21:17:09Z",
     "articlesAdded": 7,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 15,
+    "duplicatesRemoved": 20,
     "failedSources": [],
     "newArticleIds": [
-      "0d7ca3c70cfc5078b81d",
-      "6bcd127b94641548692f",
-      "70c1b571c6c050c436c8",
-      "047b565254cd06318596",
-      "55558bfa28c8719f3c0e",
-      "4a990dfb8fc29a40781d",
-      "1117a60223cee7233108"
+      "abaed3600180d5cd7144",
+      "19b4120803f3eee4a9f9",
+      "00ad5dc3c60904d5205d",
+      "c6b0f64dbc0f3353a68e",
+      "61a70dae0305ad326570",
+      "001cfd660412263b6077",
+      "d4f01493280b12f26033"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 8,
+    "articlesRemoved": 6,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 155,
+    "totalArticles": 156,
     "categories": {
-      "World": 127,
+      "World": 128,
       "India": 2,
       "Technology": 6,
       "Environment": 13,
@@ -273,6 +273,56 @@
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "abaed3600180d5cd7144",
+      "title": "2027 Paris International Challenge: Foil World Cup canceled - Sortir à Paris",
+      "description": "2027 Paris International Challenge: Foil World Cup canceled Sortir à Paris",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTmdpU2NvdmNlVlNYOVllcFdrQVcwVHRaTXBaVGtESGFvd1drUGRCYlR4TURqeVFzbVBxUmJiRkpQcXJnVVprRHlXMTBmNXF3TkdWM0JlNFFuSzZXa3FybE5NOENyWHo2Mm1MUm41cmZYUmhKSS1NaEFOZFI5T1RkdkZYelo4cHJlY1ljanV3NEtpX1dMZnhUY1daNU5pZ2NEdExpMU5yekhUVkNFNExIRFNXYjFJcldOSFA1djBldkd6UXhkY0tzZU5ZbWZJVEJfMlpBMVZac3M?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTmdpU2NvdmNlVlNYOVllcFdrQVcwVHRaTXBaVGtESGFvd1drUGRCYlR4TURqeVFzbVBxUmJiRkpQcXJnVVprRHlXMTBmNXF3TkdWM0JlNFFuSzZXa3FybE5NOENyWHo2Mm1MUm41cmZYUmhKSS1NaEFOZFI5T1RkdkZYelo4cHJlY1ljanV3NEtpX1dMZnhUY1daNU5pZ2NEdExpMU5yekhUVkNFNExIRFNXYjFJcldOSFA1djBldkd6UXhkY0tzZU5ZbWZJVEJfMlpBMVZac3M?oc=5",
+      "source": "Sortir à Paris",
+      "category": "World",
+      "publishedAt": "2026-12-22T19:28:33Z"
+    },
+    {
+      "id": "19b4120803f3eee4a9f9",
+      "title": "WFTU calls for international working-class unity in 2027 - People's World",
+      "description": "WFTU calls for international working-class unity in 2027 People's World",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc0Q5LTFnOTNpWEJZQ3dOb2hRLVBROVJVZTROLTQ0MXNzejhxeXRfX0E5RHRXRWVZU1A3cTBmbmlRYW9MbzMtREZ2R0VmUngtSTQ0VGdSelFrYUtUQ1JXdGxkNUJ6OTVHZ0lXVTBwRWRJQjEyeVNuNGZCSUtTcjcyaEUxZGNaZW9fMEdrcXZOc2haUlRuYUs5TENn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc0Q5LTFnOTNpWEJZQ3dOb2hRLVBROVJVZTROLTQ0MXNzejhxeXRfX0E5RHRXRWVZU1A3cTBmbmlRYW9MbzMtREZ2R0VmUngtSTQ0VGdSelFrYUtUQ1JXdGxkNUJ6OTVHZ0lXVTBwRWRJQjEyeVNuNGZCSUtTcjcyaEUxZGNaZW9fMEdrcXZOc2haUlRuYUs5TENn?oc=5",
+      "source": "People's World",
+      "category": "World",
+      "publishedAt": "2026-12-22T18:15:11Z"
+    },
+    {
+      "id": "00ad5dc3c60904d5205d",
+      "title": "Bessent says Iran threatens world but cannot keep lights on at home - Iran International",
+      "description": "Bessent says Iran threatens world but cannot keep lights on at home Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYci1VYU9adnAwRXVSeFN6ZnVHQ0cwMjdpd2gtRUpiNmh2U3Q0TnFGQ3BVTU94bUFGdzA5SWEyMkVDc19iMWs0dHIyMmFwRVlxcEE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYci1VYU9adnAwRXVSeFN6ZnVHQ0cwMjdpd2gtRUpiNmh2U3Q0TnFGQ3BVTU94bUFGdzA5SWEyMkVDc19iMWs0dHIyMmFwRVlxcEE?oc=5",
+      "source": "Iran International",
+      "category": "World",
+      "publishedAt": "2026-12-22T17:35:00Z"
+    },
+    {
+      "id": "c6b0f64dbc0f3353a68e",
+      "title": "Smriti Mandhana scripts history, sets world record for most international hundreds in women's cricket - The Times of India",
+      "description": "Smriti Mandhana scripts history, sets world record for most international hundreds in women's cricket The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNMG5naUdkS2NVMnFxUWF1bDNsdzhUYlFhRkpNNTlPZ3pzN1NHRXUydkRzVzZybnhnMHZJbk43TEtHN1FBb1FzbTR1Mlo1MXR3dHZCc0I1Wm5qdzFkMVlyNVozc3VZdGh1UVdENEY2dzY3bks4RjFVQzdFdl92M2gxcjFRSVJ5STI5UlFFYTNwRFZsYUhTcjc1cVlibGdwTk93Skg0R000czlDRVEwcFlkOVBJNWNOWjFkY3pjSzFpTGFjelpYN3ZTaGJTMnV6WWduU0o1VllHMFpFUXhGNER3TTllTWREcXk4aVVHSE9xcm1PN0RBZWJoVEhLTGZKTVZCRmFUeUlwbnp5d24xZVHSAZMCQVVfeXFMTm9yT2pjNGc1U2g1U2xhXzhUYU9TTGlydW9Wb3I3N3FXS1lIdjhELWpWaXl6c1dUOUg1aXBMX0o4aGlqQ0szbjZjdzBHdzBFYndfQmhUbXBPQmNUNGtoejB5RTVzb0IwQkQ4T0QwV3F6TFowMEhadWlIMy1LZURGX21iMWpSbkt2Y1ZMaEtDWER4akYxR0NSNzl5aUY5YjRPdFItVjVTQzM0T2g2UXZWNEszamRwSzZ4STdYOE9GZy16eFYxUHozUHlIRjJjMkJMVmZFdkI1TFQ4djgtZFhBYzR6WkRBblRkbi15RDRxZ2F5QVhOUk9ZRVB6R0RGdjB1emFXU0RlZThKaWRMdkxOTDJ4ZmM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNMG5naUdkS2NVMnFxUWF1bDNsdzhUYlFhRkpNNTlPZ3pzN1NHRXUydkRzVzZybnhnMHZJbk43TEtHN1FBb1FzbTR1Mlo1MXR3dHZCc0I1Wm5qdzFkMVlyNVozc3VZdGh1UVdENEY2dzY3bks4RjFVQzdFdl92M2gxcjFRSVJ5STI5UlFFYTNwRFZsYUhTcjc1cVlibGdwTk93Skg0R000czlDRVEwcFlkOVBJNWNOWjFkY3pjSzFpTGFjelpYN3ZTaGJTMnV6WWduU0o1VllHMFpFUXhGNER3TTllTWREcXk4aVVHSE9xcm1PN0RBZWJoVEhLTGZKTVZCRmFUeUlwbnp5d24xZVHSAZMCQVVfeXFMTm9yT2pjNGc1U2g1U2xhXzhUYU9TTGlydW9Wb3I3N3FXS1lIdjhELWpWaXl6c1dUOUg1aXBMX0o4aGlqQ0szbjZjdzBHdzBFYndfQmhUbXBPQmNUNGtoejB5RTVzb0IwQkQ4T0QwV3F6TFowMEhadWlIMy1LZURGX21iMWpSbkt2Y1ZMaEtDWER4akYxR0NSNzl5aUY5YjRPdFItVjVTQzM0T2g2UXZWNEszamRwSzZ4STdYOE9GZy16eFYxUHozUHlIRjJjMkJMVmZFdkI1TFQ4djgtZFhBYzR6WkRBblRkbi15RDRxZ2F5QVhOUk9ZRVB6R0RGdjB1emFXU0RlZThKaWRMdkxOTDJ4ZmM?oc=5",
+      "source": "The Times of India",
+      "category": "World",
+      "publishedAt": "2026-12-22T15:49:00Z"
+    },
+    {
+      "id": "61a70dae0305ad326570",
+      "title": "The Best International Films of 2026 - Variety",
+      "description": "The Best International Films of 2026 Variety",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54VGlLQmZHZjVFOWNyZENBTWoyaGVCUjFWYWdjN3Q5ZTVEU2hKUXJINE93bll6amdNQUl5WEI5MFM4VWVWQ3F3ZElKem5lMUx4SDU2cEk1OGVtY3prR210c1NvMjg4Q3M?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54VGlLQmZHZjVFOWNyZENBTWoyaGVCUjFWYWdjN3Q5ZTVEU2hKUXJINE93bll6amdNQUl5WEI5MFM4VWVWQ3F3ZElKem5lMUx4SDU2cEk1OGVtY3prR210c1NvMjg4Q3M?oc=5",
+      "source": "Variety",
+      "category": "World",
+      "publishedAt": "2026-12-22T14:30:00Z"
+    },
     {
       "id": "0d7ca3c70cfc5078b81d",
       "title": "Attorney Christopher A. Marinello Leads Watch Recovery International, a Global Specialist in Stolen Luxury Watch Recovery - en.worldtempus.com",
@@ -292,6 +342,26 @@
       "source": "Morocco World News",
       "category": "World",
       "publishedAt": "2026-12-22T13:53:32Z"
+    },
+    {
+      "id": "001cfd660412263b6077",
+      "title": "Muslim World League Secretary-General calls for global unity, AI ethics code; says polarisation has no winners - ANI News",
+      "description": "Muslim World League Secretary-General calls for global unity, AI ethics code; says polarisation has no winners ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMTJwdFVLVzU4djE2Qy0wSjB6N00xMUJXU3dxd2t5Q2hXT3hITG5Rd2V1aWM0RjNyeklDVVpIX0Zydkd5UjExQndVa3JLYTNXYXN3T1VwRGVLRzljdWV2YUV5Ykdid1loUjMtNm15cmw3blJMNFByVTBoSnRITUc4dktrNU1UV0JCQnc0UGd2aTByXzlqQnlfdkctWEtjN2c3UWVOM0pQWmIwSHJodjJRWEVuaFJlNm4tanEwaHI1RVN3WmIzdk5XUWtzelhVMXBtLV9Kd1Vvbkw5dC01LWJIYzNaNDB1M1NmdGtOVXMzNXl5aGV5?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMTJwdFVLVzU4djE2Qy0wSjB6N00xMUJXU3dxd2t5Q2hXT3hITG5Rd2V1aWM0RjNyeklDVVpIX0Zydkd5UjExQndVa3JLYTNXYXN3T1VwRGVLRzljdWV2YUV5Ykdid1loUjMtNm15cmw3blJMNFByVTBoSnRITUc4dktrNU1UV0JCQnc0UGd2aTByXzlqQnlfdkctWEtjN2c3UWVOM0pQWmIwSHJodjJRWEVuaFJlNm4tanEwaHI1RVN3WmIzdk5XUWtzelhVMXBtLV9Kd1Vvbkw5dC01LWJIYzNaNDB1M1NmdGtOVXMzNXl5aGV5?oc=5",
+      "source": "ANI News",
+      "category": "World",
+      "publishedAt": "2026-12-22T13:42:00Z"
+    },
+    {
+      "id": "d4f01493280b12f26033",
+      "title": "Local zero waste programs gaining recognition in climate change policy - Waste Dive",
+      "description": "Local zero waste programs gaining recognition in climate change policy Waste Dive",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRTIyZGU5ZTdCNTR6bkxObm1IaXFncUkyR19INUdrVzVZNkJFY0luelBjMW9zSldORzVoUlo4NURkSlVfdERYd09UclFVV2J5aFJkQ2JickIzWHBHLTllV1VQeEo2RjhpeVF1YndEbTBZTGVrZTItcng2SHhiWXhlbXJiSk5ja2MycnhoTjVjZ2tPSHZQZmlwTkUxRFdzR1dWWHBCdFdwU01KaXVkb1E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRTIyZGU5ZTdCNTR6bkxObm1IaXFncUkyR19INUdrVzVZNkJFY0luelBjMW9zSldORzVoUlo4NURkSlVfdERYd09UclFVV2J5aFJkQ2JickIzWHBHLTllV1VQeEo2RjhpeVF1YndEbTBZTGVrZTItcng2SHhiWXhlbXJiSk5ja2MycnhoTjVjZ2tPSHZQZmlwTkUxRFdzR1dWWHBCdFdwU01KaXVkb1E?oc=5",
+      "source": "Waste Dive",
+      "category": "Environment",
+      "publishedAt": "2026-12-22T13:22:27Z"
     },
     {
       "id": "70c1b571c6c050c436c8",
@@ -1762,68 +1832,8 @@
       "source": "The Economic Times",
       "category": "World",
       "publishedAt": "2026-12-15T22:35:04Z"
-    },
-    {
-      "id": "431cf5f46220c1fa42f2",
-      "title": "Xi urges G20 to keep AI people-centric, back global green energy - The Economic Times",
-      "description": "Xi urges G20 to keep AI people-centric, back global green energy The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNHAyem5ieWx3cG0yWW5Vdk84TWhFVHNpUmh3NmRGUjBOakdvc3NYOVctTG84QlhiZFdUZ3B4YmRqdVRyd0YxVWxjYkJncE9qVmpSQ3pmZ3FlaWVScFVwZzB4ckdrWXpIdGJjV2J3a2xFdmg4YnZhdUlEZ3ZucEFON3d0RnpGMWNlV20yWi15X3l6YXdTekFkSG9XV2RmNHZJQXJKdnFnY0dxLWJ2MUo4NnNEa0UtSnB2RWRHcnU2SFhzZm12c1ozTFJ2VV9KOXlBLTFWRk1tMGVRZ0w5d0RGNtIB5gFBVV95cUxNN1FkTWxpNld3Wm0wbWp1eklzODBPb21oX2lPOHJOTDdZRjR6ZGpJaHo3Z0xxelZjSzQ2OUlXNENBVWFXdlk1YkRWOFk5Y0tGYXRuT2RIWEVQTEVuRWV4UTR2LVk2aklPTW8zMzQ3TzV2N1hLbWN6WG81WjY4VFVQZlJHbVRnMzhUY25Xdm1SQ3dGd3NISUFTNzBUSUdJUURlc2hpZ3hXNlEwZ0NJZzZ0WENhM0dPb1JOMnRpcGk2NERxV19yZE5XSUJVTzVncEhMRjQ1NEJXYUp1cUdMNXd6aWtkdTJWdw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNHAyem5ieWx3cG0yWW5Vdk84TWhFVHNpUmh3NmRGUjBOakdvc3NYOVctTG84QlhiZFdUZ3B4YmRqdVRyd0YxVWxjYkJncE9qVmpSQ3pmZ3FlaWVScFVwZzB4ckdrWXpIdGJjV2J3a2xFdmg4YnZhdUlEZ3ZucEFON3d0RnpGMWNlV20yWi15X3l6YXdTekFkSG9XV2RmNHZJQXJKdnFnY0dxLWJ2MUo4NnNEa0UtSnB2RWRHcnU2SFhzZm12c1ozTFJ2VV9KOXlBLTFWRk1tMGVRZ0w5d0RGNtIB5gFBVV95cUxNN1FkTWxpNld3Wm0wbWp1eklzODBPb21oX2lPOHJOTDdZRjR6ZGpJaHo3Z0xxelZjSzQ2OUlXNENBVWFXdlk1YkRWOFk5Y0tGYXRuT2RIWEVQTEVuRWV4UTR2LVk2aklPTW8zMzQ3TzV2N1hLbWN6WG81WjY4VFVQZlJHbVRnMzhUY25Xdm1SQ3dGd3NISUFTNzBUSUdJUURlc2hpZ3hXNlEwZ0NJZzZ0WENhM0dPb1JOMnRpcGk2NERxV19yZE5XSUJVTzVncEhMRjQ1NEJXYUp1cUdMNXd6aWtkdTJWdw?oc=5",
-      "source": "The Economic Times",
-      "category": "World",
-      "publishedAt": "2026-12-15T20:30:00Z"
-    },
-    {
-      "id": "9d5018696220d2def7e9",
-      "title": "International AI regulation needed to ensure benefits are shared by all – Dutch PM - Trend News Agency",
-      "description": "International AI regulation needed to ensure benefits are shared by all – Dutch PM Trend News Agency",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTcWNvem0xSTE0b1hKS2xlZ2VLSkg1NUxsOFNKNnBOdDktSDBkbzRiMUxlMVE1d3JDUFBPVTZ2STgtbkI1M2ZxX1paclJpMzAy?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTcWNvem0xSTE0b1hKS2xlZ2VLSkg1NUxsOFNKNnBOdDktSDBkbzRiMUxlMVE1d3JDUFBPVTZ2STgtbkI1M2ZxX1paclJpMzAy?oc=5",
-      "source": "Trend News Agency",
-      "category": "World",
-      "publishedAt": "2026-12-15T19:43:21Z"
-    },
-    {
-      "id": "c177e2db263f3b0d0ab1",
-      "title": "US environment agency shutting down key tool to fight climate crisis and pollution - The Guardian",
-      "description": "US environment agency shutting down key tool to fight climate crisis and pollution The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYTdaLUJkaFFSb1hMQXdQV1NtOW1LOWdqeUN2WFRMdWd3aC1rTDRfNTg4czVSTWt5OGJUMDk5WjZvMHJlMTYtYllPUE1Vc1EwTVZiaHRSSEJPOWNqV2FBaXZiWklyWlZTeHRXektDQnBUMlp4Z1ZqSXUzbTQxcmd5UzZBYmFDTEVuNS1xSUhzc0NFQUZlYWxJ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYTdaLUJkaFFSb1hMQXdQV1NtOW1LOWdqeUN2WFRMdWd3aC1rTDRfNTg4czVSTWt5OGJUMDk5WjZvMHJlMTYtYllPUE1Vc1EwTVZiaHRSSEJPOWNqV2FBaXZiWklyWlZTeHRXektDQnBUMlp4Z1ZqSXUzbTQxcmd5UzZBYmFDTEVuNS1xSUhzc0NFQUZlYWxJ?oc=5",
-      "source": "The Guardian",
-      "category": "Environment",
-      "publishedAt": "2026-12-15T19:01:00Z"
-    },
-    {
-      "id": "bab9637d7a6a51c9c951",
-      "title": "Trump 'Humiliates' Melania With Brutal Marriage Confession; 'Shocks' World Leaders At G20 Dinner - The Times of India",
-      "description": "Trump 'Humiliates' Melania With Brutal Marriage Confession; 'Shocks' World Leaders At G20 Dinner The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOeEJmNjZzTnFYYll1WlZXeDBVNzlfdF9ibTI5MEkzdThmX1lWaUFuQkNJd3EwekV4UXFVazhMM0tnbFY1ODRtckl4YV9YSENGakJaZ2tva2FGX0lQZUFwRzlVX0N2TXdzUjF0Yk10V2Jvd3U3cUU1RXJoclNTbU1GSWZWZDdPOXF1Wld4SUNwOWNqMVZTTm5nYlZ0by1ORjBDZjBsUFhQMFFHaXRoSlBUSEI1MTJ1cktNVzFXRE43SzNzczhhMHFuRktJX25VcUQ1SGhJNkZBM0hkeGU4ajY5WWRIWDZNbDZ3WUdzd0NnZWloYzAxeUY4MWl0N0wwRnFLTWfSAYcCQVVfeXFMTU1XVDJwZkZkaFpWWkdPRVBnM1pwN2xscnhxcUx1VF9UZThKUUF4Y2xNUmNDT3B5bXV0NlJBM2N5QlRKNEY1RUNyUW5xR3cyV0d6T04wRXYyZzRBV3VXV3RoTl9ickhrcDRLLXZNeWRmZmk2bWxLOVNBeno1QmFyTHN1cTc3ekE2UmxTSXNuUDVFcUV2U1NEWjNsZVdRUDFPenNUaEdwTnMwNDE1RjE3N2R1LV9OOTU1MXJhNGpyekdWQUdScmNBWWJDWlBUZjVta3lMc0lJTTZVR1VVdUEwVGZCdTZkOGpUMVZqTmt2VERQZ3E0T19XTDJzWkZCS3FhTVppOVI2dEE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOeEJmNjZzTnFYYll1WlZXeDBVNzlfdF9ibTI5MEkzdThmX1lWaUFuQkNJd3EwekV4UXFVazhMM0tnbFY1ODRtckl4YV9YSENGakJaZ2tva2FGX0lQZUFwRzlVX0N2TXdzUjF0Yk10V2Jvd3U3cUU1RXJoclNTbU1GSWZWZDdPOXF1Wld4SUNwOWNqMVZTTm5nYlZ0by1ORjBDZjBsUFhQMFFHaXRoSlBUSEI1MTJ1cktNVzFXRE43SzNzczhhMHFuRktJX25VcUQ1SGhJNkZBM0hkeGU4ajY5WWRIWDZNbDZ3WUdzd0NnZWloYzAxeUY4MWl0N0wwRnFLTWfSAYcCQVVfeXFMTU1XVDJwZkZkaFpWWkdPRVBnM1pwN2xscnhxcUx1VF9UZThKUUF4Y2xNUmNDT3B5bXV0NlJBM2N5QlRKNEY1RUNyUW5xR3cyV0d6T04wRXYyZzRBV3VXV3RoTl9ickhrcDRLLXZNeWRmZmk2bWxLOVNBeno1QmFyTHN1cTc3ekE2UmxTSXNuUDVFcUV2U1NEWjNsZVdRUDFPenNUaEdwTnMwNDE1RjE3N2R1LV9OOTU1MXJhNGpyekdWQUdScmNBWWJDWlBUZjVta3lMc0lJTTZVR1VVdUEwVGZCdTZkOGpUMVZqTmt2VERQZ3E0T19XTDJzWkZCS3FhTVppOVI2dEE?oc=5",
-      "source": "The Times of India",
-      "category": "World",
-      "publishedAt": "2026-12-15T17:55:01Z"
-    },
-    {
-      "id": "2087fb012eca8cde6f6e",
-      "title": "London International Horse Show: Watch live coverage of dressage freestyle, showjumping world cup, puissance - BBC",
-      "description": "London International Horse Show: Watch live coverage of dressage freestyle, showjumping world cup, puissance BBC",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYjFaOGRrRTZwRlhEcVAyUExJR3ZKZkE5Z2NwYW9JcDJ0SUNPb1ZzbGg3clMyT0lFTUdjSlJINjA4YkVFcDlqS2RMSzdnX0R3VjMxX19iUDJRaDgzcGFEM18tU183SVZ2dERj?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYjFaOGRrRTZwRlhEcVAyUExJR3ZKZkE5Z2NwYW9JcDJ0SUNPb1ZzbGg3clMyT0lFTUdjSlJINjA4YkVFcDlqS2RMSzdnX0R3VjMxX19iUDJRaDgzcGFEM18tU183SVZ2dERj?oc=5",
-      "source": "BBC",
-      "category": "World",
-      "publishedAt": "2026-12-15T17:33:22Z"
-    },
-    {
-      "id": "bba97b566ab6cb9610e2",
-      "title": "Trump says US could discuss AI guardrails with China, rejects global regulation at G20 Summit - The Economic Times",
-      "description": "Trump says US could discuss AI guardrails with China, rejects global regulation at G20 Summit The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWnUxa1F1cjBOX0QyN2dPdVZ1dzhMTFFuZzExYlo0MTZMNkFIMEJuOWYzS29zNm1CVkxVTVc1YVVMS3JaZzJrSnpBeFRKTVVVc19XUjJkcm56QmNodFBDV0tiaEh1SmhyNV9ULUl0NzJTY2dNY3FDVE1UbmVYeXFIOFFkbDl4Nlg0VjhURUFJeG9fc1phRkloeGxiekZfb005ZVpQak5pYmZWVTNuTDdaTHVBT3UwR3BwZGl0SkpoNXV5M1JpOVFVUUI3S2FXeVA0YmdBR3FXaTBld2ZkWjBFeUJXWlhoVzR5Z2U3RHJMS1BEMjJvV21namhUenc5TElSeDdsU3M4Y9IBjAJBVV95cUxOSngzcDlrT3VfS3VNeVN0N2VoblFmOFBPXzF3NU9mME1Xb1BoZ0hOWEsxdnJ6a3RHUFl4b0RUUC14Y2FFZl90cHA2cFNaS0F5UzExeS1tZ1ZfMU1CRFRXYk1TNlFUQ2hMeEJwRU9pWU5lT2lqVk5sNFh5aGIyWWdsSkhtUzEyZ3Jtd2x4WlNndkpJUUJNZElJY0JPTlBIWkVYdUlRRlBnVjdXUzBvRFVEY0M0QzJnclE3bkJoWXJTLTdYRXRKa0FaazNPV2xJajNqM2cydURQem9lanFsSVh4Wm1hZ0ZBNndNa3B6VENyOS1VdjJvMTBXVVpMcVd5SGRUY2pQWFV3TS1EbElB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWnUxa1F1cjBOX0QyN2dPdVZ1dzhMTFFuZzExYlo0MTZMNkFIMEJuOWYzS29zNm1CVkxVTVc1YVVMS3JaZzJrSnpBeFRKTVVVc19XUjJkcm56QmNodFBDV0tiaEh1SmhyNV9ULUl0NzJTY2dNY3FDVE1UbmVYeXFIOFFkbDl4Nlg0VjhURUFJeG9fc1phRkloeGxiekZfb005ZVpQak5pYmZWVTNuTDdaTHVBT3UwR3BwZGl0SkpoNXV5M1JpOVFVUUI3S2FXeVA0YmdBR3FXaTBld2ZkWjBFeUJXWlhoVzR5Z2U3RHJMS1BEMjJvV21namhUenc5TElSeDdsU3M4Y9IBjAJBVV95cUxOSngzcDlrT3VfS3VNeVN0N2VoblFmOFBPXzF3NU9mME1Xb1BoZ0hOWEsxdnJ6a3RHUFl4b0RUUC14Y2FFZl90cHA2cFNaS0F5UzExeS1tZ1ZfMU1CRFRXYk1TNlFUQ2hMeEJwRU9pWU5lT2lqVk5sNFh5aGIyWWdsSkhtUzEyZ3Jtd2x4WlNndkpJUUJNZElJY0JPTlBIWkVYdUlRRlBnVjdXUzBvRFVEY0M0QzJnclE3bkJoWXJTLTdYRXRKa0FaazNPV2xJajNqM2cydURQem9lanFsSVh4Wm1hZ0ZBNndNa3B6VENyOS1VdjJvMTBXVVpMcVd5SGRUY2pQWFV3TS1EbElB?oc=5",
-      "source": "The Economic Times",
-      "category": "World",
-      "publishedAt": "2026-12-15T17:01:56Z"
     }
   ],
-  "lastUpdated": "2026-12-22T15:39:48Z",
-  "updatedAt": "2026-12-22T15:39:48Z"
+  "lastUpdated": "2026-12-22T21:17:09Z",
+  "updatedAt": "2026-12-22T21:17:09Z"
 }
