@@ -240,38 +240,67 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-22T01:14:26Z",
-    "lastSuccessfulRun": "2026-12-22T01:14:26Z",
-    "lastUpdated": "2026-12-22T01:14:26Z",
-    "articlesAdded": 6,
+    "lastRun": "2026-12-22T07:50:34Z",
+    "lastSuccessfulRun": "2026-12-22T07:50:34Z",
+    "lastUpdated": "2026-12-22T07:50:34Z",
+    "articlesAdded": 5,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 23,
+    "duplicatesRemoved": 24,
     "failedSources": [],
     "newArticleIds": [
-      "69109fb82184922216a3",
-      "9f6e5cf807e044903152",
-      "74fdeff44e2b7806efb0",
-      "f44a87b4e8137dc1322f",
-      "224b62b9909bcaa964f1",
-      "6b86fb1df3d8bd487ae7"
+      "8f81663917f6c6f3d450",
+      "1dd10dd56152f7381d33",
+      "b0957f0d93205f0c9249",
+      "5d404e6fbffbc74b507b",
+      "2104e97d8145e06f0f63"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 8,
+    "articlesRemoved": 6,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 157,
+    "totalArticles": 156,
     "categories": {
-      "World": 130,
+      "World": 129,
       "India": 2,
       "Technology": 6,
-      "Environment": 11,
-      "Disaster": 8
+      "Environment": 12,
+      "Disaster": 7
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "8f81663917f6c6f3d450",
+      "title": "BLS International Strengthens Its Global Footprint With Technology-led Services - BW Marketing World",
+      "description": "BLS International Strengthens Its Global Footprint With Technology-led Services BW Marketing World",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcEkxUGpHUXhtWndZczlxZm9EQ0REQWpXUjNLZFlwRFlleHJCN1YwMEhtMUwtUkNzZ3ptbTRLR19CNHFjSDR1LW52ZlEyai1tSENpbUlHc3hyRWRNdEVRNVpCa3d3Slo2MEtXcGZhU3lESzZ4dkhRaWt1bUhNbWYteHJEbURMcXNzZm9fb1hmVUdteUJ0WjlLS25pUTUxeDg1Z1hSZjZwd1l4Tml1X3NQdFdNNDZqLU5HeE5ISno1NG5VVWNFVWc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcEkxUGpHUXhtWndZczlxZm9EQ0REQWpXUjNLZFlwRFlleHJCN1YwMEhtMUwtUkNzZ3ptbTRLR19CNHFjSDR1LW52ZlEyai1tSENpbUlHc3hyRWRNdEVRNVpCa3d3Slo2MEtXcGZhU3lESzZ4dkhRaWt1bUhNbWYteHJEbURMcXNzZm9fb1hmVUdteUJ0WjlLS25pUTUxeDg1Z1hSZjZwd1l4Tml1X3NQdFdNNDZqLU5HeE5ISno1NG5VVWNFVWc?oc=5",
+      "source": "BW Marketing World",
+      "category": "World",
+      "publishedAt": "2026-12-22T06:42:35Z"
+    },
+    {
+      "id": "1dd10dd56152f7381d33",
+      "title": "Sun World International Leans Into Category Trends; Elena Hernandez Highlights More Opportunities for Growth - AndNowUKnow",
+      "description": "Sun World International Leans Into Category Trends; Elena Hernandez Highlights More Opportunities for Growth AndNowUKnow",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZnZFTzdSazNwUFlIQnVSenFwdWF1YzNXeFBvX2lHMlpoQ192UHVhNUZsdHB4SUMxX2xWMmJwVWxZLUxSaHh4clB5UW1mR0JGV0xDTlZWSTd3T3hWdUZHR0ZwdlpyR0NaT0NTYlNESG1udnMybC1DNXFfQTV0V1dKWE1EdEY1d3Zva25WdFVDcGZiRWFYYnRCVXBkbHdnZGlZeXNYZXZBRklncHNCeDM2cmJyTTFPWHJpLXBzaTBrLWpwNm5lQjFrVzhQTVNCdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZnZFTzdSazNwUFlIQnVSenFwdWF1YzNXeFBvX2lHMlpoQ192UHVhNUZsdHB4SUMxX2xWMmJwVWxZLUxSaHh4clB5UW1mR0JGV0xDTlZWSTd3T3hWdUZHR0ZwdlpyR0NaT0NTYlNESG1udnMybC1DNXFfQTV0V1dKWE1EdEY1d3Zva25WdFVDcGZiRWFYYnRCVXBkbHdnZGlZeXNYZXZBRklncHNCeDM2cmJyTTFPWHJpLXBzaTBrLWpwNm5lQjFrVzhQTVNCdw?oc=5",
+      "source": "AndNowUKnow",
+      "category": "World",
+      "publishedAt": "2026-12-22T04:48:13Z"
+    },
+    {
+      "id": "b0957f0d93205f0c9249",
+      "title": "IUST marks World Arabic Language Day with international seminar - Greater Kashmir",
+      "description": "IUST marks World Arabic Language Day with international seminar Greater Kashmir",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOURJYjdtdVlNV3ZkRjNmUkdvU1d0bTljLVRHT0FuQXlXblFNLWdqeE5pQ2paZmplNGpLZ1o2VHRvT0FyRG9Kb2lpSmRSS1ZKZDdQUGdhTWxJOUgtcUJDa1dRb1Vjc0hQaHdwNTZtb05vVjNQTEFxYXpySkNnaTlKZ00xYldwUmJTY0tzTHI3ZGt0WXNsN1RxM094LUFrblhpZHc0b2pnR2ExdGk0NkI1dUo3RdIBuAFBVV95cUxPYzJSVlBfVV9zTlk3amJVYmdFSVJjZmZvVThkdlk4cmI2eFcybVhKUlJRWXdPR2NVU3JKLUxzdUhoZDNmejB1R3ZXcWJ1aHNYLUdfNXJjWTlTVnVxVEJpYXRwNlduUXBxX1IwRkR0ajFqMUhxOTR6WWQzQ3A1S1ZpTDIyZXNsOGpEbHJlWUJieTdfQ2l5OXlCUjlxRDk5Sll2TnlSOGRqZUlnaG5faWphU1JZSUpxS3Zq?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOURJYjdtdVlNV3ZkRjNmUkdvU1d0bTljLVRHT0FuQXlXblFNLWdqeE5pQ2paZmplNGpLZ1o2VHRvT0FyRG9Kb2lpSmRSS1ZKZDdQUGdhTWxJOUgtcUJDa1dRb1Vjc0hQaHdwNTZtb05vVjNQTEFxYXpySkNnaTlKZ00xYldwUmJTY0tzTHI3ZGt0WXNsN1RxM094LUFrblhpZHc0b2pnR2ExdGk0NkI1dUo3RdIBuAFBVV95cUxPYzJSVlBfVV9zTlk3amJVYmdFSVJjZmZvVThkdlk4cmI2eFcybVhKUlJRWXdPR2NVU3JKLUxzdUhoZDNmejB1R3ZXcWJ1aHNYLUdfNXJjWTlTVnVxVEJpYXRwNlduUXBxX1IwRkR0ajFqMUhxOTR6WWQzQ3A1S1ZpTDIyZXNsOGpEbHJlWUJieTdfQ2l5OXlCUjlxRDk5Sll2TnlSOGRqZUlnaG5faWphU1JZSUpxS3Zq?oc=5",
+      "source": "Greater Kashmir",
+      "category": "World",
+      "publishedAt": "2026-12-22T02:32:48Z"
+    },
     {
       "id": "69109fb82184922216a3",
       "title": "Congress to cap international students playing in college athletics - The World from PRX",
@@ -333,6 +362,16 @@
       "publishedAt": "2026-12-21T20:04:37Z"
     },
     {
+      "id": "5d404e6fbffbc74b507b",
+      "title": "What We Are Reading - Environmental + Energy Series | Air Pollution, PFAS, Walk-Around Rule, Offshore Wind, Electric Vehicles Sales + Environmental Innovation Funding - The National Law Review",
+      "description": "What We Are Reading - Environmental + Energy Series | Air Pollution, PFAS, Walk-Around Rule, Offshore Wind, Electric Vehicles Sales + Environmental Innovation Funding The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdE5ncW9yMTJPZ1JqdEM5alJpbXJPY2lmRTdiS3FLODFfclVGWXR3UWVvNXROWUlxSlZvNWQ4UnhqQnZxU0JkSGFlWFUxMi1qbnltS1RieHAtU0NtVHZNZWxjRnJNRGpjX0dHZkI4NWNKMzNQQm9hN2FLNmU2TTVKdHhvcm1HTzEwMDlqMXdkb0Z1R2xuYmdtelJxVlR4RG5sOU1lczQ4YTZQZUJPSmlkTWlqS2hZOE3SAbwBQVVfeXFMUGVSaVlNRGd4T3FTNld2bi0wREppY3VKZ3NGYVNRUGZOeHZKT0tNV29vTUhseG5yM2FoR0lwR2xVd0VlOHpUM2pIclM5eEdtR0NHR2V6blJ1ZldiejZxd3dKU20xWHJvMzdWbnJfaFFfMmQ2TllXaXNuX2xLRmdFc2J0eWE1TU5xVGFqV05QdEZnc1BKQXVaSHRFNzZKSV9kbW9lNzU2Mnc4Mnl1ZXFJeEFhbkE2bVR4QTJvSnM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdE5ncW9yMTJPZ1JqdEM5alJpbXJPY2lmRTdiS3FLODFfclVGWXR3UWVvNXROWUlxSlZvNWQ4UnhqQnZxU0JkSGFlWFUxMi1qbnltS1RieHAtU0NtVHZNZWxjRnJNRGpjX0dHZkI4NWNKMzNQQm9hN2FLNmU2TTVKdHhvcm1HTzEwMDlqMXdkb0Z1R2xuYmdtelJxVlR4RG5sOU1lczQ4YTZQZUJPSmlkTWlqS2hZOE3SAbwBQVVfeXFMUGVSaVlNRGd4T3FTNld2bi0wREppY3VKZ3NGYVNRUGZOeHZKT0tNV29vTUhseG5yM2FoR0lwR2xVd0VlOHpUM2pIclM5eEdtR0NHR2V6blJ1ZldiejZxd3dKU20xWHJvMzdWbnJfaFFfMmQ2TllXaXNuX2xLRmdFc2J0eWE1TU5xVGFqV05QdEZnc1BKQXVaSHRFNzZKSV9kbW9lNzU2Mnc4Mnl1ZXFJeEFhbkE2bVR4QTJvSnM?oc=5",
+      "source": "The National Law Review",
+      "category": "Environment",
+      "publishedAt": "2026-12-21T20:04:05Z"
+    },
+    {
       "id": "6b86fb1df3d8bd487ae7",
       "title": "EAM Jaishankar flags changing global order, strategic autonomy; highlights India-EU FTA during Portugal diplomatic seminar - ANI News",
       "description": "EAM Jaishankar flags changing global order, strategic autonomy; highlights India-EU FTA during Portugal diplomatic seminar ANI News",
@@ -381,6 +420,16 @@
       "source": "The Manila Times",
       "category": "World",
       "publishedAt": "2026-12-21T15:17:11Z"
+    },
+    {
+      "id": "2104e97d8145e06f0f63",
+      "title": "SIGEP World 2027, IEG Doubles International Buyers With Specialised Expertise - GlobeNewswire",
+      "description": "SIGEP World 2027, IEG Doubles International Buyers With Specialised Expertise GlobeNewswire",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNX0ctbHFFLVlKMmZ2SkZWNmdQOWwtWV9fUXRObkozaDlQTGl2YUdoZnlCZWMzbVM0VmRQMDg3WnJ3azhmRkJheVFVYk9zbHQ5MjhJTHRvVGFjM3l6RFFyR2kzQTlORlFmNVNMU2ctQm01eDhqU0hTUl8wYnpOZmh6QnRWU2QyeEtzXzlfNFdXVjNUQ0JDTG9PTlhZU0U2aExadEdmR2hXYjczbFFTZTZRMktYaE9QNmxnNlNfd1pjS0hmMk11V08tSGR0M1JtSkZyeFNSNjFsU2NkeHFnT2RwNDZ3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNX0ctbHFFLVlKMmZ2SkZWNmdQOWwtWV9fUXRObkozaDlQTGl2YUdoZnlCZWMzbVM0VmRQMDg3WnJ3azhmRkJheVFVYk9zbHQ5MjhJTHRvVGFjM3l6RFFyR2kzQTlORlFmNVNMU2ctQm01eDhqU0hTUl8wYnpOZmh6QnRWU2QyeEtzXzlfNFdXVjNUQ0JDTG9PTlhZU0U2aExadEdmR2hXYjczbFFTZTZRMktYaE9QNmxnNlNfd1pjS0hmMk11V08tSGR0M1JtSkZyeFNSNjFsU2NkeHFnT2RwNDZ3?oc=5",
+      "source": "GlobeNewswire",
+      "category": "World",
+      "publishedAt": "2026-12-21T15:01:14Z"
     },
     {
       "id": "b2393936faf3c50c3de5",
@@ -1781,68 +1830,8 @@
       "source": "Tennis Australia",
       "category": "World",
       "publishedAt": "2026-12-15T08:04:35Z"
-    },
-    {
-      "id": "aaec9dedda5b4141286d",
-      "title": "Meet the three Lahore school students who won first place at the World Robot Olympiad 2026, an international competition that brought together 482 teams from 70 countries - Education Times",
-      "description": "Meet the three Lahore school students who won first place at the World Robot Olympiad 2026, an international competition that brought together 482 teams from 70 countries Education Times",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOcWktd2ZCQlJRSW91R0w4REotTFlGUGZobjJGMU9WT09ORTVmTTZDWmFyN1ZNOUdjTnlpbHdWX0stSFYzUDEzUGhMa2g2eDZXU29sTUNHbk1xdUNUSmZpOUt1dVprZWxoX19waTJReGZaTmZ1ZE9ySVcyNmJwanNwQTJFdGt1Wk1Vc3hwcEdSbGFSaHI2cTNiLTl4SF9XYVpZME4tQ0k2dDcwMkNXbkZ4bDRKMlNLZlFDeXM2bkJvUUpvWDg0LTNVUEtxMjh3UEQtZG5aU0FoeFlkQzFtbkNLdXJvWmhNT3NtcEZKc3d5S21lMURnS0tRZVNFb3ZPckxFdGxXZlppVmNWT2VhYkluMDlzSThVTFRIcnROVjY1Q1lPa1hiQmstdUVQNWpYRVlDMDdxRG9oVTQ0UTRGOWhxd0k1WjZOWERKVzh1UFVwcmNfcGhrTUE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOcWktd2ZCQlJRSW91R0w4REotTFlGUGZobjJGMU9WT09ORTVmTTZDWmFyN1ZNOUdjTnlpbHdWX0stSFYzUDEzUGhMa2g2eDZXU29sTUNHbk1xdUNUSmZpOUt1dVprZWxoX19waTJReGZaTmZ1ZE9ySVcyNmJwanNwQTJFdGt1Wk1Vc3hwcEdSbGFSaHI2cTNiLTl4SF9XYVpZME4tQ0k2dDcwMkNXbkZ4bDRKMlNLZlFDeXM2bkJvUUpvWDg0LTNVUEtxMjh3UEQtZG5aU0FoeFlkQzFtbkNLdXJvWmhNT3NtcEZKc3d5S21lMURnS0tRZVNFb3ZPckxFdGxXZlppVmNWT2VhYkluMDlzSThVTFRIcnROVjY1Q1lPa1hiQmstdUVQNWpYRVlDMDdxRG9oVTQ0UTRGOWhxd0k1WjZOWERKVzh1UFVwcmNfcGhrTUE?oc=5",
-      "source": "Education Times",
-      "category": "World",
-      "publishedAt": "2026-12-15T05:28:00Z"
-    },
-    {
-      "id": "10aa466f02ae8d0ccc99",
-      "title": "Top 10 humanitarian crises the world can’t ignore in 2027 - International Rescue Committee",
-      "description": "Top 10 humanitarian crises the world can’t ignore in 2027 International Rescue Committee",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Hel9qMHB1U29OaHA4YmVrSUEtd2M5Tm5panQ2cHlNMGF2SkFyTUNIdnZZel9Wckg4VG5KYkN1R2QwQzZaTmVSOFpDdlZWR00?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Hel9qMHB1U29OaHA4YmVrSUEtd2M5Tm5panQ2cHlNMGF2SkFyTUNIdnZZel9Wckg4VG5KYkN1R2QwQzZaTmVSOFpDdlZWR00?oc=5",
-      "source": "International Rescue Committee",
-      "category": "World",
-      "publishedAt": "2026-12-15T05:00:59Z"
-    },
-    {
-      "id": "e11890ba228ae5e616f8",
-      "title": "G20 Gets A Mar-a-Lago Makeover As Trump, Xi And World Leaders Arrive For Dinner - The Times of India",
-      "description": "G20 Gets A Mar-a-Lago Makeover As Trump, Xi And World Leaders Arrive For Dinner The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbFdzVDZEU1pTZll5S3g0eGlmVU1VNjc4cHFMYWJ5UUs1VExxR296UFRVOWhNWEdQUEZqbk9naWlSRmVLUjhYdkNQMDJYLURacXBPODNoZm92SUZ1V0R0bFZ5LXprcnczMXhsZ3J3REUxYVFzTUYwd0Mwcll1TXIzZnc5NXNBN0VMWTAxOW9JenpUUGRKSmlISld2WWg2R1RiZGx4OWpnbmxmSnpoUVZyanhzay1kdlhrNV9LZDdEMkNLaDIxSFRDNVJDNjB3N3pkUWI1dTNlTV9mSEp4TXZTOERtNEN1NjNWbVlXZ0JETkrSAfYBQVVfeXFMTmdxQldkT3R6Rk8zM084RTBnci1CUHF5X2d5eXpfMGhybWxSUGtWLUhlMEoybW1VSm14cm5DU3NPYklWYksyRWpLZG95UE1TZzBRUjZOZWxWSEl4TFJXZ2puazljajJtSXRHY3QxQmpJcTNVSGFHWDFSSU9YVmtEYmxidThSU0tOMHpPa2kwTXpaTmlGeWNyYmJ2MlBJSDVDZEYtaUtWNU02cVFXeHhxOExDQlFmWFdOX3U4dmg1YloxS0Y2X0trWUdCYmUyRWw5NXdfaG9LVmFtNVVZSFp5dEU5dkFHdlZHUjlkZHNLdnhueXg1Q0ln?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbFdzVDZEU1pTZll5S3g0eGlmVU1VNjc4cHFMYWJ5UUs1VExxR296UFRVOWhNWEdQUEZqbk9naWlSRmVLUjhYdkNQMDJYLURacXBPODNoZm92SUZ1V0R0bFZ5LXprcnczMXhsZ3J3REUxYVFzTUYwd0Mwcll1TXIzZnc5NXNBN0VMWTAxOW9JenpUUGRKSmlISld2WWg2R1RiZGx4OWpnbmxmSnpoUVZyanhzay1kdlhrNV9LZDdEMkNLaDIxSFRDNVJDNjB3N3pkUWI1dTNlTV9mSEp4TXZTOERtNEN1NjNWbVlXZ0JETkrSAfYBQVVfeXFMTmdxQldkT3R6Rk8zM084RTBnci1CUHF5X2d5eXpfMGhybWxSUGtWLUhlMEoybW1VSm14cm5DU3NPYklWYksyRWpLZG95UE1TZzBRUjZOZWxWSEl4TFJXZ2puazljajJtSXRHY3QxQmpJcTNVSGFHWDFSSU9YVmtEYmxidThSU0tOMHpPa2kwTXpaTmlGeWNyYmJ2MlBJSDVDZEYtaUtWNU02cVFXeHhxOExDQlFmWFdOX3U4dmg1YloxS0Y2X0trWUdCYmUyRWw5NXdfaG9LVmFtNVVZSFp5dEU5dkFHdlZHUjlkZHNLdnhueXg1Q0ln?oc=5",
-      "source": "The Times of India",
-      "category": "World",
-      "publishedAt": "2026-12-15T04:10:01Z"
-    },
-    {
-      "id": "ad832d9f6aa739e3d650",
-      "title": "Dire warning as extreme weather continues - News.com.au",
-      "description": "Dire warning as extreme weather continues News.com.au",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQXRVR0ZtLWdjSi1IMDdtV2x5QnhpVnZKSGl4VElTejN3X0NENVhxNkQ0RkxIR3Zwd3hPV0dNcUJsb3VGOVQtZ0tfcHk0b1dDekpYQWhGV1N0QktlSmtRTkhlU3VPczdXQlpYMW1ZX0pVLXV3N24xSjZkVkcyeEtxekZhbVdtZjFaalR1YlNMRjBaVGk4dWNaZUtycXdrQUVKeXFtWWZ0X1lmRmdKQm5SeHhHRGJ6dXNialk2NGFvR0kzWVhCUFY0SHZmbW1kNHEzNldwY1FzaWVDWVcxY0k40gHkAUFVX3lxTE5kZW9FcDllN28tZUtNWTRYVmFSMGdMd0ZNd0NyUHlxcU81NC1CN0kzcE5TYUNka0hGUmJYYm5TMDhwekVfc0hqejZ3dWRKUE4xTXVCTktsWUxnNGRQWGd0dzhVNFNqTWtFc3NncGpoV0VMZVIyWi1yMzM0MkkzMV8zd05WNDBnLUlDczFQWlVJM0w2dEltcV9uSjVPdDVHSnd3Wko5emdCcVhUOTE5WUhPbmdlS3piODFCUHZwSlBZdjhGOGtNTU5hU3F1ekEyaklZTmJNVWo3a0Z4TTRQekxZZGtjWQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQXRVR0ZtLWdjSi1IMDdtV2x5QnhpVnZKSGl4VElTejN3X0NENVhxNkQ0RkxIR3Zwd3hPV0dNcUJsb3VGOVQtZ0tfcHk0b1dDekpYQWhGV1N0QktlSmtRTkhlU3VPczdXQlpYMW1ZX0pVLXV3N24xSjZkVkcyeEtxekZhbVdtZjFaalR1YlNMRjBaVGk4dWNaZUtycXdrQUVKeXFtWWZ0X1lmRmdKQm5SeHhHRGJ6dXNialk2NGFvR0kzWVhCUFY0SHZmbW1kNHEzNldwY1FzaWVDWVcxY0k40gHkAUFVX3lxTE5kZW9FcDllN28tZUtNWTRYVmFSMGdMd0ZNd0NyUHlxcU81NC1CN0kzcE5TYUNka0hGUmJYYm5TMDhwekVfc0hqejZ3dWRKUE4xTXVCTktsWUxnNGRQWGd0dzhVNFNqTWtFc3NncGpoV0VMZVIyWi1yMzM0MkkzMV8zd05WNDBnLUlDczFQWlVJM0w2dEltcV9uSjVPdDVHSnd3Wko5emdCcVhUOTE5WUhPbmdlS3piODFCUHZwSlBZdjhGOGtNTU5hU3F1ekEyaklZTmJNVWo3a0Z4TTRQekxZZGtjWQ?oc=5",
-      "source": "News.com.au",
-      "category": "Disaster",
-      "publishedAt": "2026-12-15T03:24:15Z"
-    },
-    {
-      "id": "b410d51ba7fb66a197b4",
-      "title": "UN chief says Ukraine, Iran attacks broke international law - Dawn",
-      "description": "UN chief says Ukraine, Iran attacks broke international law Dawn",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWHJoc1g4NU9vT1oydjlJay1jNEE2cnQyT3Y3RXB3M2FoVzhzXzVYeU9taVJwQUo1bnh5T2huN1l2QUQtZXd3VjR1ZTVSdFJ1dW0tUmxUVF9weHpSckFxTGFFWlhQbkZ2c0NvVW1uWmhMa3dsV3A5QlNmZzdHQ1dUMHJKbF9CMm9nWTM3amFXeEs3QnJBLVN3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWHJoc1g4NU9vT1oydjlJay1jNEE2cnQyT3Y3RXB3M2FoVzhzXzVYeU9taVJwQUo1bnh5T2huN1l2QUQtZXd3VjR1ZTVSdFJ1dW0tUmxUVF9weHpSckFxTGFFWlhQbkZ2c0NvVW1uWmhMa3dsV3A5QlNmZzdHQ1dUMHJKbF9CMm9nWTM3amFXeEs3QnJBLVN3?oc=5",
-      "source": "Dawn",
-      "category": "World",
-      "publishedAt": "2026-12-15T02:18:34Z"
-    },
-    {
-      "id": "0d8a2e998f4e92acc685",
-      "title": "Novak Djokovic To Play Adelaide International In Australian Open Tune-Up - World Tennis Magazine",
-      "description": "Novak Djokovic To Play Adelaide International In Australian Open Tune-Up World Tennis Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS2lsdXdUWElyeFBSOVpfUFNSazhTMDJuWE5EU09yZk9ISlRpWlVhLUhJRXJpMlhSU01FZXNBc3VYcXoyYjNMRFQxRnpFM0xCWnF5bmI1dExMSGZwaDJrZXJNNFBJa3NuelFEbGVYNE9oVDJGY1pDTjJ5Y3NMcnVjTkNiWHY0VFNaTUtvMm0wTzRDRV9GOXJBM21OVnlLajVwQ2NmcWE0R3A?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS2lsdXdUWElyeFBSOVpfUFNSazhTMDJuWE5EU09yZk9ISlRpWlVhLUhJRXJpMlhSU01FZXNBc3VYcXoyYjNMRFQxRnpFM0xCWnF5bmI1dExMSGZwaDJrZXJNNFBJa3NuelFEbGVYNE9oVDJGY1pDTjJ5Y3NMcnVjTkNiWHY0VFNaTUtvMm0wTzRDRV9GOXJBM21OVnlLajVwQ2NmcWE0R3A?oc=5",
-      "source": "World Tennis Magazine",
-      "category": "World",
-      "publishedAt": "2026-12-15T01:15:39Z"
     }
   ],
-  "lastUpdated": "2026-12-22T01:14:26Z",
-  "updatedAt": "2026-12-22T01:14:26Z"
+  "lastUpdated": "2026-12-22T07:50:34Z",
+  "updatedAt": "2026-12-22T07:50:34Z"
 }
