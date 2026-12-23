@@ -240,39 +240,77 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-22T21:17:09Z",
-    "lastSuccessfulRun": "2026-12-22T21:17:09Z",
-    "lastUpdated": "2026-12-22T21:17:09Z",
-    "articlesAdded": 7,
+    "lastRun": "2026-12-23T01:37:04Z",
+    "lastSuccessfulRun": "2026-12-23T01:37:04Z",
+    "lastUpdated": "2026-12-23T01:37:04Z",
+    "articlesAdded": 5,
     "articlesUpdated": 0,
     "duplicatesRemoved": 20,
     "failedSources": [],
     "newArticleIds": [
-      "abaed3600180d5cd7144",
-      "19b4120803f3eee4a9f9",
-      "00ad5dc3c60904d5205d",
-      "c6b0f64dbc0f3353a68e",
-      "61a70dae0305ad326570",
-      "001cfd660412263b6077",
-      "d4f01493280b12f26033"
+      "5626d5e86fb624fd5ddd",
+      "5a69028ad12691ba1d31",
+      "f89cf74af9308a59d5f6",
+      "4cf2262f162d5ade577b",
+      "4cc2dabbe086fb4edf22"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 6,
+    "articlesRemoved": 4,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 156,
+    "totalArticles": 157,
     "categories": {
-      "World": 128,
+      "World": 126,
       "India": 2,
       "Technology": 6,
-      "Environment": 13,
-      "Disaster": 7
+      "Environment": 15,
+      "Disaster": 8
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "5626d5e86fb624fd5ddd",
+      "title": "Babcock International : completes landmark Submarine Recycling Programme using world-first methodology at Rosyth - www.marketscreener.com",
+      "description": "Babcock International : completes landmark Submarine Recycling Programme using world-first methodology at Rosyth www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNWlNBSG1md0JnOGZBYlBEdTZRSm5ERHdMN2VGSndrRHktS1dCVHM1MW1vUGMtWkFxOHVIZXcwOVFRS0xDendVS3N4LUVQZkhjTk1nQ0FyTENkallCb1hFbkY0eF8zMzdTYTlXU2tJNHd4VXpBeURyeEloRHJGNHdxUFVVRHh2QlJYWTBYcUtBaExIOFBzWHc2blZmR0ROZm1sYzdZcnlORmlPR0hyMVNlQ3NMYzBHdVMtd0wwcmlrcVB2RHZmWEREQ3l1QzhKa21IU21IQ3BWLVpNNTJ6OWNmajlrTGctLXhYU3owaGo3WEJQYjMwQ0czc1BNdzhJRUNuUGNvRnNxYnBlY0hBODVKaUoteVNFR29qMFZrOE1vY0gwc3doa1V3UzFnMXhqXzh5ZmhsQ3JkbWZUUy1KMUIwRDM1eDhqT2IxaXJhZ2xuVVZQa2NFTld1YUhId05xbU15dmMzMXZlaw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNWlNBSG1md0JnOGZBYlBEdTZRSm5ERHdMN2VGSndrRHktS1dCVHM1MW1vUGMtWkFxOHVIZXcwOVFRS0xDendVS3N4LUVQZkhjTk1nQ0FyTENkallCb1hFbkY0eF8zMzdTYTlXU2tJNHd4VXpBeURyeEloRHJGNHdxUFVVRHh2QlJYWTBYcUtBaExIOFBzWHc2blZmR0ROZm1sYzdZcnlORmlPR0hyMVNlQ3NMYzBHdVMtd0wwcmlrcVB2RHZmWEREQ3l1QzhKa21IU21IQ3BWLVpNNTJ6OWNmajlrTGctLXhYU3owaGo3WEJQYjMwQ0czc1BNdzhJRUNuUGNvRnNxYnBlY0hBODVKaUoteVNFR29qMFZrOE1vY0gwc3doa1V3UzFnMXhqXzh5ZmhsQ3JkbWZUUy1KMUIwRDM1eDhqT2IxaXJhZ2xuVVZQa2NFTld1YUhId05xbU15dmMzMXZlaw?oc=5",
+      "source": "www.marketscreener.com",
+      "category": "World",
+      "publishedAt": "2026-12-23T00:15:04Z"
+    },
+    {
+      "id": "5a69028ad12691ba1d31",
+      "title": "Los Angeles weather: Southern California to see wind, cold, coastal flooding risk for Christmas week - ABC7 Los Angeles",
+      "description": "Los Angeles weather: Southern California to see wind, cold, coastal flooding risk for Christmas week ABC7 Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaHBveFJoaFppc1F5bWJYdDNscnYtM1BEb1l3UHI0UDFkUkdZdWpLcHo2UGNtLXVMbFl6cTRFYW96UjBScDJFbHJCelZLaE5oSnZJeFhUWmFfVGZtS1Znd3RHWnpEVnFWVXlQWFBtX2VJZGtSWTFYMnJuTFprdzdsWDJsY1ZqaEFJ0gGOAUFVX3lxTE53M1lpY0dkY2g2RXVsR1hYcUlVeThwUWdHS29WUVhuMDg1dXkzWlFFTVBxTFNZOXIwQXIxY2dJemRDdjQ1THFXa0EtWERDZ1VMcE5RblZuOWRqOHdJOXpEVG5yVUd5STFUYU5aNHdvbFZ6d0dSZFFQMG9SakhPY3pZZHNDQ05EdXBsdGVES1E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaHBveFJoaFppc1F5bWJYdDNscnYtM1BEb1l3UHI0UDFkUkdZdWpLcHo2UGNtLXVMbFl6cTRFYW96UjBScDJFbHJCelZLaE5oSnZJeFhUWmFfVGZtS1Znd3RHWnpEVnFWVXlQWFBtX2VJZGtSWTFYMnJuTFprdzdsWDJsY1ZqaEFJ0gGOAUFVX3lxTE53M1lpY0dkY2g2RXVsR1hYcUlVeThwUWdHS29WUVhuMDg1dXkzWlFFTVBxTFNZOXIwQXIxY2dJemRDdjQ1THFXa0EtWERDZ1VMcE5RblZuOWRqOHdJOXpEVG5yVUd5STFUYU5aNHdvbFZ6d0dSZFFQMG9SakhPY3pZZHNDQ05EdXBsdGVES1E?oc=5",
+      "source": "ABC7 Los Angeles",
+      "category": "Disaster",
+      "publishedAt": "2026-12-23T00:11:42Z"
+    },
+    {
+      "id": "f89cf74af9308a59d5f6",
+      "title": "U.S. Senate confirms Cissie Graham Lynch as international religious freedom ambassador - Catholic World Report",
+      "description": "U.S. Senate confirms Cissie Graham Lynch as international religious freedom ambassador Catholic World Report",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOS14UzFDRDRoQVR4aHhnZTBGOTlwdmFiZ3BqeXdlQzBCbW1VQjN2M2RCMUZraXpmcmpkQ2JBWWlKTUhLeWVaVmR5RmplbDV4YTBRTzlQRTk2QXQ5dmo3RTEyRzZUTFhhZGVMbE1ydUZEN3VNN0kyUFNRLWdIaTFQMjc5SDNBS0tnc2NUMElqOGg5eFNzcDFkNThWSmtKVTVmMHlfaC16dFEweVlsN3hPal80QzloeVdBSGx4LWw0cmlUUnFPZmU5ZE9kZ3hzUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOS14UzFDRDRoQVR4aHhnZTBGOTlwdmFiZ3BqeXdlQzBCbW1VQjN2M2RCMUZraXpmcmpkQ2JBWWlKTUhLeWVaVmR5RmplbDV4YTBRTzlQRTk2QXQ5dmo3RTEyRzZUTFhhZGVMbE1ydUZEN3VNN0kyUFNRLWdIaTFQMjc5SDNBS0tnc2NUMElqOGg5eFNzcDFkNThWSmtKVTVmMHlfaC16dFEweVlsN3hPal80QzloeVdBSGx4LWw0cmlUUnFPZmU5ZE9kZ3hzUQ?oc=5",
+      "source": "Catholic World Report",
+      "category": "World",
+      "publishedAt": "2026-12-22T23:16:11Z"
+    },
+    {
+      "id": "4cf2262f162d5ade577b",
+      "title": "'Contrail predictor' could help reduce global warming from flights - Phys.org",
+      "description": "'Contrail predictor' could help reduce global warming from flights Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QZ2RUY2xxaWNzVnE3LVJOWlhVWUVzSWU5ekhRVzYzZUxvazQ4QmhFcG85WmFyd2Jtb1F2eW83RjFiakNCNk9faVp2ZmJXNEk0ZHpXeG0zSllOdDljbExmOTQ5bVg1QzBrdjVCT1NrNG5WM0JxM2Jz?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QZ2RUY2xxaWNzVnE3LVJOWlhVWUVzSWU5ekhRVzYzZUxvazQ4QmhFcG85WmFyd2Jtb1F2eW83RjFiakNCNk9faVp2ZmJXNEk0ZHpXeG0zSllOdDljbExmOTQ5bVg1QzBrdjVCT1NrNG5WM0JxM2Jz?oc=5",
+      "source": "Phys.org",
+      "category": "Environment",
+      "publishedAt": "2026-12-22T22:20:08Z"
+    },
     {
       "id": "abaed3600180d5cd7144",
       "title": "2027 Paris International Challenge: Foil World Cup canceled - Sortir à Paris",
@@ -452,6 +490,16 @@
       "source": "NZC",
       "category": "World",
       "publishedAt": "2026-12-21T21:31:55Z"
+    },
+    {
+      "id": "4cc2dabbe086fb4edf22",
+      "title": "Oregon justice exits climate case after Koch questions role in environmental group's program - Reuters",
+      "description": "Oregon justice exits climate case after Koch questions role in environmental group's program Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcFpUUlo2ZUhYSVZjX1p1UFRCaTlxYUV0ODZUSGwyaEpSbERWaXBjMmxFd3VuSW5wUkVZVFdadVZRanFRS0FOeFhxZkl6YkdHbWtBcGxEZnJGbWRKUE1oMElNWGdMZlNWTWxLbWllUEpTRzhpT1RlZDhnNXVhTEVadlJ5VmUyNFFVMGhQMVkyZUtWWFVZaXNTWlI4dkV2aVJ1NUE4bVpEQ2R6d21tUmlTZ3JqSVpzRDdUS3htek9pRUpOeEoyc1k4eGExZEJZQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcFpUUlo2ZUhYSVZjX1p1UFRCaTlxYUV0ODZUSGwyaEpSbERWaXBjMmxFd3VuSW5wUkVZVFdadVZRanFRS0FOeFhxZkl6YkdHbWtBcGxEZnJGbWRKUE1oMElNWGdMZlNWTWxLbWllUEpTRzhpT1RlZDhnNXVhTEVadlJ5VmUyNFFVMGhQMVkyZUtWWFVZaXNTWlI4dkV2aVJ1NUE4bVpEQ2R6d21tUmlTZ3JqSVpzRDdUS3htek9pRUpOeEoyc1k4eGExZEJZQQ?oc=5",
+      "source": "Reuters",
+      "category": "Environment",
+      "publishedAt": "2026-12-21T21:19:14Z"
     },
     {
       "id": "08357c3dd271b85203a3",
@@ -1792,48 +1840,8 @@
       "source": "Reuters",
       "category": "World",
       "publishedAt": "2026-12-16T01:44:33Z"
-    },
-    {
-      "id": "b65d46b8c1c8377c0185",
-      "title": "Trump, Xi Jinping hold talks after G20 Summit; AI safeguards, oil deal on agenda - The Economic Times",
-      "description": "Trump, Xi Jinping hold talks after G20 Summit; AI safeguards, oil deal on agenda The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNM1laWnFKVF85Vl81QnBBOWVzQTB0ZlFES0tnLUhPYkd3NXFhREVCVmxjRWpJVlVGdjhydm5rRzlPVlhIc3hvMHdwc3RMZDNlQ3ZjeGF6U3lpbDd3VWtWajlZX1laYWJkZ2o4dlJvbXVkWW5kRnppMmFYVE91T0hTVEI2Qnk5N3Bnclh4bTQtb1FLYlJ3YUdtejJhbHp4eFMzTWlYN1VhZERzR3JBRDlIdW9HUWs3V3ZFNThPc0xXM3d6UFFrWHdIemxTQVlWM0VNWXVWUFljTjBMYXJJd2o1NmZzU3RNVnFKdTFjczB1cTlwd1XSAfgBQVVfeXFMTXduSm1aVE93OHlCdlV2N0lLSnllbHBwLWZjaHdWZFN6bHdzdmV0YVpZOFRELVJnWDFjcmVncXJyRG1LLTF0dl9QY2plNFB4cFl1M25td2JVZHlaUDdkWlZlRDFUWjVUUnVCdjhRR1VtMi1SZ0dWcGJJRmlBUWdYSExUbjdkUVhaUXdoUkU2OWViT0UyaWJ3M1FQZzBiTzdiQ0NBcnc0NzI5ZXV4RHpZUWNjNXA0V2VZa2kzZV9NTTVwd0t0R2FOQlN5cDZxNmQzNThVb2NxdVB0dGdHamd4cmZPR3ozQ3RPUDFRYUJLdTMyWXNka0RzVUM?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNM1laWnFKVF85Vl81QnBBOWVzQTB0ZlFES0tnLUhPYkd3NXFhREVCVmxjRWpJVlVGdjhydm5rRzlPVlhIc3hvMHdwc3RMZDNlQ3ZjeGF6U3lpbDd3VWtWajlZX1laYWJkZ2o4dlJvbXVkWW5kRnppMmFYVE91T0hTVEI2Qnk5N3Bnclh4bTQtb1FLYlJ3YUdtejJhbHp4eFMzTWlYN1VhZERzR3JBRDlIdW9HUWs3V3ZFNThPc0xXM3d6UFFrWHdIemxTQVlWM0VNWXVWUFljTjBMYXJJd2o1NmZzU3RNVnFKdTFjczB1cTlwd1XSAfgBQVVfeXFMTXduSm1aVE93OHlCdlV2N0lLSnllbHBwLWZjaHdWZFN6bHdzdmV0YVpZOFRELVJnWDFjcmVncXJyRG1LLTF0dl9QY2plNFB4cFl1M25td2JVZHlaUDdkWlZlRDFUWjVUUnVCdjhRR1VtMi1SZ0dWcGJJRmlBUWdYSExUbjdkUVhaUXdoUkU2OWViT0UyaWJ3M1FQZzBiTzdiQ0NBcnc0NzI5ZXV4RHpZUWNjNXA0V2VZa2kzZV9NTTVwd0t0R2FOQlN5cDZxNmQzNThVb2NxdVB0dGdHamd4cmZPR3ozQ3RPUDFRYUJLdTMyWXNka0RzVUM?oc=5",
-      "source": "The Economic Times",
-      "category": "World",
-      "publishedAt": "2026-12-16T01:34:38Z"
-    },
-    {
-      "id": "75ff2e7847b33881ae8c",
-      "title": "Which Southeast Asian city ranks among the world’s 10 smartest? - VnExpress International",
-      "description": "Which Southeast Asian city ranks among the world’s 10 smartest? VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWU2dEhKTDdkRGt0dk53LU1jUlBmRGZsVVBaMU1MR29XYnNGSWYyT0dhajZKT2Uxajg1VnhIZWs5anRVNjJLRS1HTFpTT1N0VFVNVmphaUd1N0E2UEpBX3B5RHpDSGpqSGFUd013V1JUVEw0YWNsektYSnZBYjZsLTdFWVVObVU5T0RKaUlhM0VGVDhUdTN6VFMtZVVkS1IwMHhERGoycXZQY2dJOGhmY0VMb1lITl9fZFBoWVJfUTg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWU2dEhKTDdkRGt0dk53LU1jUlBmRGZsVVBaMU1MR29XYnNGSWYyT0dhajZKT2Uxajg1VnhIZWs5anRVNjJLRS1HTFpTT1N0VFVNVmphaUd1N0E2UEpBX3B5RHpDSGpqSGFUd013V1JUVEw0YWNsektYSnZBYjZsLTdFWVVObVU5T0RKaUlhM0VGVDhUdTN6VFMtZVVkS1IwMHhERGoycXZQY2dJOGhmY0VMb1lITl9fZFBoWVJfUTg?oc=5",
-      "source": "VnExpress International",
-      "category": "World",
-      "publishedAt": "2026-12-16T00:16:23Z"
-    },
-    {
-      "id": "095b5c19ffa04f8f35d1",
-      "title": "World No. 15 Alex Eala earns 3 more international tennis awards - ABS-CBN",
-      "description": "World No. 15 Alex Eala earns 3 more international tennis awards ABS-CBN",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObWJJMnJVb2EyeThQOXUtWVJiVnBiZTE5MVlxLXY5WThGbUJtYnRaTVpQR2xGM0NjWWVxOXZ5bW9Jd2FpTzhlb1pISDFfSzBMVE1MdDVUVjQ1bWZHdlNrQkY2bVRGLTRwazZKOGVpT1l6Z3hKUWVDcnBWLWlqNnNpeW5Ia0N6R01mYV9McE1Ddi03RmxrcVJ4MDJIYWtJbG9NTTF0blU5b2lsUWFjcnc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObWJJMnJVb2EyeThQOXUtWVJiVnBiZTE5MVlxLXY5WThGbUJtYnRaTVpQR2xGM0NjWWVxOXZ5bW9Jd2FpTzhlb1pISDFfSzBMVE1MdDVUVjQ1bWZHdlNrQkY2bVRGLTRwazZKOGVpT1l6Z3hKUWVDcnBWLWlqNnNpeW5Ia0N6R01mYV9McE1Ddi03RmxrcVJ4MDJIYWtJbG9NTTF0blU5b2lsUWFjcnc?oc=5",
-      "source": "ABS-CBN",
-      "category": "World",
-      "publishedAt": "2026-12-15T22:46:45Z"
-    },
-    {
-      "id": "3dfe261934a0f899fe45",
-      "title": "Trump LIVE | POTUS hosts a press conference, speaks at the end of the G20 summit in Florida - The Economic Times",
-      "description": "Trump LIVE | POTUS hosts a press conference, speaks at the end of the G20 summit in Florida The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWjJDRGRZSGxCSWlzWmxSZzRfaDNrc0ZYT1FRRG42N1ZaN2hUWUZ0WE1JcjBaUUlqX1VramtFV3h0NGJRZGcwME41XzJWaE5tQzFSTGh0RWJBa3VMRzUtYXU2WjVncHpaUmNTV1ZxaEVDdm51cGpCcGJnclNCMzdRbU5jSC1aR0NfWWxzcVJCazFSWks5eXVjSWxOSFY4cE5NWjNpMHJlTmx3WWE4aWZnZlJ5bjRtMVpHNTQzbEl3SEszeU5ndWJFU3NWNjhHaW91ZVEtcE12V2JkMDJiNV9uTWR6R1hQeXd0Qk96Q2p6WFFzaTZzTGl2eGptdnA0WFnSAYQCQVVfeXFMT3k4ZW5YSllIcnR5cExzSUtJNlpXa21Va3piNkV3S3BlLXdVc2ZFR1RrRmxLazJEZzVyN29xZEl0RVBpQjRuS2NueHFEdTB6Rlo2NHVBRHY0dV8ySTZFMUh5bG9uSG5kRXNmajFvWWlJdU1MdDhSZFh2V3ZEdDJQRkwzU1A1MF9DN1BwcGN0Zjg0Z2txWnh3clF3WnM0ZlFMWExYQUNJNmdydUJZa05STzVBTjRyTUpjUmNjX0tWSVBiT003b0p6RFVjSjNsUEVVeUtMLTI0V2VyVWtjZ0lGR1NKLWt2bjloZWxXMlNqRzg0TUltZEVrTUZna2VhT3BZM2s4Rk4?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWjJDRGRZSGxCSWlzWmxSZzRfaDNrc0ZYT1FRRG42N1ZaN2hUWUZ0WE1JcjBaUUlqX1VramtFV3h0NGJRZGcwME41XzJWaE5tQzFSTGh0RWJBa3VMRzUtYXU2WjVncHpaUmNTV1ZxaEVDdm51cGpCcGJnclNCMzdRbU5jSC1aR0NfWWxzcVJCazFSWks5eXVjSWxOSFY4cE5NWjNpMHJlTmx3WWE4aWZnZlJ5bjRtMVpHNTQzbEl3SEszeU5ndWJFU3NWNjhHaW91ZVEtcE12V2JkMDJiNV9uTWR6R1hQeXd0Qk96Q2p6WFFzaTZzTGl2eGptdnA0WFnSAYQCQVVfeXFMT3k4ZW5YSllIcnR5cExzSUtJNlpXa21Va3piNkV3S3BlLXdVc2ZFR1RrRmxLazJEZzVyN29xZEl0RVBpQjRuS2NueHFEdTB6Rlo2NHVBRHY0dV8ySTZFMUh5bG9uSG5kRXNmajFvWWlJdU1MdDhSZFh2V3ZEdDJQRkwzU1A1MF9DN1BwcGN0Zjg0Z2txWnh3clF3WnM0ZlFMWExYQUNJNmdydUJZa05STzVBTjRyTUpjUmNjX0tWSVBiT003b0p6RFVjSjNsUEVVeUtMLTI0V2VyVWtjZ0lGR1NKLWt2bjloZWxXMlNqRzg0TUltZEVrTUZna2VhT3BZM2s4Rk4?oc=5",
-      "source": "The Economic Times",
-      "category": "World",
-      "publishedAt": "2026-12-15T22:35:04Z"
     }
   ],
-  "lastUpdated": "2026-12-22T21:17:09Z",
-  "updatedAt": "2026-12-22T21:17:09Z"
+  "lastUpdated": "2026-12-23T01:37:04Z",
+  "updatedAt": "2026-12-23T01:37:04Z"
 }
