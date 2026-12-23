@@ -240,37 +240,32 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-23T16:23:46Z",
-    "lastSuccessfulRun": "2026-12-23T16:23:46Z",
-    "lastUpdated": "2026-12-23T16:23:46Z",
-    "articlesAdded": 14,
+    "lastRun": "2026-12-23T21:27:54Z",
+    "lastSuccessfulRun": "2026-12-23T21:27:54Z",
+    "lastUpdated": "2026-12-23T21:27:54Z",
+    "articlesAdded": 9,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 11,
+    "duplicatesRemoved": 23,
     "failedSources": [],
     "newArticleIds": [
-      "1cb2c69be39fcab25285",
-      "3a02bebbe24fe1986df0",
-      "ee0043fd010a1db8bbde",
-      "b18ea0849d0b5007fd12",
-      "754c8104176855158170",
-      "d033dd9f16c65a23f157",
-      "8a05a513033331f42cf4",
-      "e88f060e0d4f1ca97bd2",
-      "92e344143da95def4e7e",
-      "3d596091904ac00d1e96",
-      "618ce4966ebbb9d00545",
-      "c2b782e2cc66837a8ff2",
-      "420f4186089d82a72955",
-      "ddb5181fabae1ad626ad"
+      "f32a56365aab26bde23c",
+      "9133a49e70a60e19132d",
+      "fcca51ee61512cb422a3",
+      "d3d130ade66ac806daad",
+      "3ddcb5a1c6917d1a66d6",
+      "8bbb71d7123f979fc6d4",
+      "931e6554e95dde82aac6",
+      "2f4a9f1f264ebb9e8d5b",
+      "842557680022614ca90d"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 8,
+    "articlesRemoved": 4,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 169,
+    "totalArticles": 174,
     "categories": {
-      "World": 133,
+      "World": 138,
       "India": 3,
       "Technology": 5,
       "Environment": 17,
@@ -280,6 +275,56 @@
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "f32a56365aab26bde23c",
+      "title": "Russia Strikes Kyiv Offices of International Committee of the Red Cross, Ukrainian Minister Says - U.S. News & World Report",
+      "description": "Russia Strikes Kyiv Offices of International Committee of the Red Cross, Ukrainian Minister Says U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRW1HdGlmaC1BRjFaVF9OejNaTldWVHZDYkNsNnh5OEFzaVV3VnRlbnRlbTg2TVREMEdlSnRjT2lDUWN1TjRmb3piV1BYSWQtVFRld2JrQmdQV3ZFLXZQa0poUmlyakVXUmtxenp2YUdyQ2ZQNWFsUldfcWk2LUdreDhHSlpablRnbFMtejBvc0Nzajc2OEFyM0dMOHRQYV9sVTg3c1pKVGdmTkI2cFZoMHVhQTVsbnpYTjdIejRWZWhTZUpoQXZqbWdFMzZFTFJWYzhjQ1liMlBCQ01Eak95d043RQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRW1HdGlmaC1BRjFaVF9OejNaTldWVHZDYkNsNnh5OEFzaVV3VnRlbnRlbTg2TVREMEdlSnRjT2lDUWN1TjRmb3piV1BYSWQtVFRld2JrQmdQV3ZFLXZQa0poUmlyakVXUmtxenp2YUdyQ2ZQNWFsUldfcWk2LUdreDhHSlpablRnbFMtejBvc0Nzajc2OEFyM0dMOHRQYV9sVTg3c1pKVGdmTkI2cFZoMHVhQTVsbnpYTjdIejRWZWhTZUpoQXZqbWdFMzZFTFJWYzhjQ1liMlBCQ01Eak95d043RQ?oc=5",
+      "source": "U.S. News & World Report",
+      "category": "World",
+      "publishedAt": "2026-12-23T19:16:40Z"
+    },
+    {
+      "id": "9133a49e70a60e19132d",
+      "title": "Morocco Arrests 87 Foreign Fugitives, Handles Over 7,200 International Security Cases in 2026 - Morocco World News",
+      "description": "Morocco Arrests 87 Foreign Fugitives, Handles Over 7,200 International Security Cases in 2026 Morocco World News",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX1dFano2eURxTW83MEpSanlRVDVvZzVLQnFzeTZmMUgya3ZTbGNTelpCa1FuZzBINnJjZkVHclNodW5JX0xDQmQ1MFlzbVBJZXZtZ2JKM2RRZTJsMURvOGUzRlBQZzQ3WGVDY255LWdvVFZsaXY0b1RablVOcjJTVjlSTHctcFZ2SlRIcFd1YTJtY0N0VllYSVJlT29zSjE3dDFaYUZnLTJkd0ZKeU9zMTZwTnJHZHNEc3hUVGRhbEFaUDh5V0xiYjJHQV9jdkVjUmtmVDZOSQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX1dFano2eURxTW83MEpSanlRVDVvZzVLQnFzeTZmMUgya3ZTbGNTelpCa1FuZzBINnJjZkVHclNodW5JX0xDQmQ1MFlzbVBJZXZtZ2JKM2RRZTJsMURvOGUzRlBQZzQ3WGVDY255LWdvVFZsaXY0b1RablVOcjJTVjlSTHctcFZ2SlRIcFd1YTJtY0N0VllYSVJlT29zSjE3dDFaYUZnLTJkd0ZKeU9zMTZwTnJHZHNEc3hUVGRhbEFaUDh5V0xiYjJHQV9jdkVjUmtmVDZOSQ?oc=5",
+      "source": "Morocco World News",
+      "category": "World",
+      "publishedAt": "2026-12-23T18:22:25Z"
+    },
+    {
+      "id": "fcca51ee61512cb422a3",
+      "title": "Arsenal will sell World Cup winner to sign England international - Just Arsenal News",
+      "description": "Arsenal will sell World Cup winner to sign England international Just Arsenal News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVGp0RldNbmVTclFCWmNQWm5fQWhBTzlUNURIaU5kYVlUNWh6MzR0dFZqc2ktem9hUEl5MXhLLXRnT3lYQjg0ZmFCSW10TmNJNGNkblBkUXplTnd6SFYwcWFUT3BsMERIOHJZaDRZcGV1b2Ruelh5N2wwcUV4QTNvLWJEN3NfOG8yNTIwcFkwOS1teks2Z0RlWE85MUZBSnQ20gGmAUFVX3lxTFBpQmlxWWFzMU1GUnBjSmJGaVVWXzBPNkNFdGJKb090aVcxMkc3NnFHNVU3d2NwU1FvSXI1aV95RWNERG50NEVNX2dQNDRaQ2Vmd1R5NV9zUWhYV3ZpUjlLYlljU3lENFBPeTY1LThYenFiYks3dTduanNQZHkwVDYwTDZzbm5FeG1nclF0YXl4SXVEdHloZXgwVWM2WnlaZmd0ejR2MWc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVGp0RldNbmVTclFCWmNQWm5fQWhBTzlUNURIaU5kYVlUNWh6MzR0dFZqc2ktem9hUEl5MXhLLXRnT3lYQjg0ZmFCSW10TmNJNGNkblBkUXplTnd6SFYwcWFUT3BsMERIOHJZaDRZcGV1b2Ruelh5N2wwcUV4QTNvLWJEN3NfOG8yNTIwcFkwOS1teks2Z0RlWE85MUZBSnQ20gGmAUFVX3lxTFBpQmlxWWFzMU1GUnBjSmJGaVVWXzBPNkNFdGJKb090aVcxMkc3NnFHNVU3d2NwU1FvSXI1aV95RWNERG50NEVNX2dQNDRaQ2Vmd1R5NV9zUWhYV3ZpUjlLYlljU3lENFBPeTY1LThYenFiYks3dTduanNQZHkwVDYwTDZzbm5FeG1nclF0YXl4SXVEdHloZXgwVWM2WnlaZmd0ejR2MWc?oc=5",
+      "source": "Just Arsenal News",
+      "category": "World",
+      "publishedAt": "2026-12-23T18:00:00Z"
+    },
+    {
+      "id": "d3d130ade66ac806daad",
+      "title": "Edmonton sports centre only Canadian project to earn international architecture award - CTV News",
+      "description": "Edmonton sports centre only Canadian project to earn international architecture award CTV News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNldDSkFwZmpaS3huUS1tdFdscUNwTDU3dUVKQnlzNTVmb0pCazNLRmFtNVR4bEpIcndUMjdUajJ0RmtOZ0E1aTRpSkJELWlVcF9SMmRJZzY3dHczbWx5NHNwazZVV3J4dVJzY21hcmZvcmdfWHJWQ0RyTEpEU1JqbVA2WnNpNlVhVk1DTHRrYXBwcWxKdFR4UHh0c2plbHFNTHNFUjVncC1RWHd3eVppWUYtZ05PZFd6djRVRWhaSFdfWGxz?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNldDSkFwZmpaS3huUS1tdFdscUNwTDU3dUVKQnlzNTVmb0pCazNLRmFtNVR4bEpIcndUMjdUajJ0RmtOZ0E1aTRpSkJELWlVcF9SMmRJZzY3dHczbWx5NHNwazZVV3J4dVJzY21hcmZvcmdfWHJWQ0RyTEpEU1JqbVA2WnNpNlVhVk1DTHRrYXBwcWxKdFR4UHh0c2plbHFNTHNFUjVncC1RWHd3eVppWUYtZ05PZFd6djRVRWhaSFdfWGxz?oc=5",
+      "source": "CTV News",
+      "category": "World",
+      "publishedAt": "2026-12-23T17:10:32Z"
+    },
+    {
+      "id": "3ddcb5a1c6917d1a66d6",
+      "title": "Ryan Murphy Makes Solid International Return at ISL All-Star Match - Swimming World",
+      "description": "Ryan Murphy Makes Solid International Return at ISL All-Star Match Swimming World",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdER2SmVDUTJsVGUwR0YwWlU1dTdQQ3pFREFvNWdZclJjODlaV2ZwWnNjZC1nMWFHbHNTM21WakVWMTEwVWUzbTBDNW1IbE5STGRSbGVRQWlsb1liTWp6dkRXWENHM3ZZclgtVlhqWkRTMGhMdFdibEZYUTYyN3RsNTVjeW1nb2gzSWJpMUZ2UkU5UEpDMzctSmxkNW94WVdqdElBNnNNcTM1RmIxcjVv?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdER2SmVDUTJsVGUwR0YwWlU1dTdQQ3pFREFvNWdZclJjODlaV2ZwWnNjZC1nMWFHbHNTM21WakVWMTEwVWUzbTBDNW1IbE5STGRSbGVRQWlsb1liTWp6dkRXWENHM3ZZclgtVlhqWkRTMGhMdFdibEZYUTYyN3RsNTVjeW1nb2gzSWJpMUZ2UkU5UEpDMzctSmxkNW94WVdqdElBNnNNcTM1RmIxcjVv?oc=5",
+      "source": "Swimming World",
+      "category": "World",
+      "publishedAt": "2026-12-23T16:45:00Z"
+    },
     {
       "id": "1cb2c69be39fcab25285",
       "title": "International softball community mourns the passing of Italian Olympian Samanta Bardini - World Baseball Softball Confederation (WBSC)",
@@ -301,6 +346,26 @@
       "publishedAt": "2026-12-23T16:01:02Z"
     },
     {
+      "id": "8bbb71d7123f979fc6d4",
+      "title": "International business travel to grow 11.2% in 2027: report - Yahoo",
+      "description": "International business travel to grow 11.2% in 2027: report Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbHU5bVdTaE50c3VQWGR3ZTNLNGpSUW02X21zYlJLN3VOeDkzRi1GYUQ4NEsxVEtMRlEtZ3dsX3BTU0lnYVJvUHVWMGs2RXZBVWx3MUsxbm5TWHJGNE8yekdORGxVTU1xMzd5ZVU3UVpaaVg0Y2QxQ21LeC1FWnU2WDZ2VExQQzNTYndaN04yd0ctdDVHb2c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbHU5bVdTaE50c3VQWGR3ZTNLNGpSUW02X21zYlJLN3VOeDkzRi1GYUQ4NEsxVEtMRlEtZ3dsX3BTU0lnYVJvUHVWMGs2RXZBVWx3MUsxbm5TWHJGNE8yekdORGxVTU1xMzd5ZVU3UVpaaVg0Y2QxQ21LeC1FWnU2WDZ2VExQQzNTYndaN04yd0ctdDVHb2c?oc=5",
+      "source": "Yahoo",
+      "category": "World",
+      "publishedAt": "2026-12-23T14:10:04Z"
+    },
+    {
+      "id": "931e6554e95dde82aac6",
+      "title": "MWL Secretary-General calls for renewed commitment to UN Charter, shared values to counter global polarisation - ANI News",
+      "description": "MWL Secretary-General calls for renewed commitment to UN Charter, shared values to counter global polarisation ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPaWdDTTFvMmRfMFN2bFlQdDZHWkt3WUJDNkpGNGw3aVo0djBRSEZsY3F1UHJrMC1ibFUzaFZvTkJJOVNVakUwclFNVm02eUoyZG50cHZTNDdFZ2pFM1pPcVFRU2NZem54Zy14TURlODRFLUtOVXJ3Ni1KcXYxNnR1a2g0T3JhOGVRcjRyNElRV19yYWxSWlF1MHVza2ZTdDJBUGFZSUx6UmpqLWY5WGJyd0RqdWZMTjVna3ZjeFZJTUgtTEJxaUwtdWFXNHZHc0FBLThLdmoxTUZ5WkpVeUl1M2lKdFc3Tm15WF9ab3dCeENvek9zNFE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPaWdDTTFvMmRfMFN2bFlQdDZHWkt3WUJDNkpGNGw3aVo0djBRSEZsY3F1UHJrMC1ibFUzaFZvTkJJOVNVakUwclFNVm02eUoyZG50cHZTNDdFZ2pFM1pPcVFRU2NZem54Zy14TURlODRFLUtOVXJ3Ni1KcXYxNnR1a2g0T3JhOGVRcjRyNElRV19yYWxSWlF1MHVza2ZTdDJBUGFZSUx6UmpqLWY5WGJyd0RqdWZMTjVna3ZjeFZJTUgtTEJxaUwtdWFXNHZHc0FBLThLdmoxTUZ5WkpVeUl1M2lKdFc3Tm15WF9ab3dCeENvek9zNFE?oc=5",
+      "source": "ANI News",
+      "category": "World",
+      "publishedAt": "2026-12-23T13:32:00Z"
+    },
+    {
       "id": "ee0043fd010a1db8bbde",
       "title": "Former Dutch international Promes loses appeal against conviction for cocaine smuggling and stabbing - WSLS",
       "description": "Former Dutch international Promes loses appeal against conviction for cocaine smuggling and stabbing WSLS",
@@ -309,6 +374,26 @@
       "source": "WSLS",
       "category": "World",
       "publishedAt": "2026-12-23T12:47:43Z"
+    },
+    {
+      "id": "2f4a9f1f264ebb9e8d5b",
+      "title": "Former Dutch international Promes loses appeal against conviction for cocaine smuggling and stabbing - News4JAX",
+      "description": "Former Dutch international Promes loses appeal against conviction for cocaine smuggling and stabbing News4JAX",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQS2ZhVlo1am5rWm50Y1NQd3d3T1NHeTEwakkxU1Y5UUhOTHhPY2FqWjVaQ3ZSNjhRR3p3OUloVi1DTjRZdDlhdWdFOUUxM0cxUE5XYnc0MTAwSkRiYjVCY2NwakhsTXo5eHpyNFN6MG5RbkR3by1KQzlaRjFPa3BxTTMwanJtXzEtdEpjSEF5QUlWVFE3aWhCdFBNSEVzSmVkMFBCU19ubWdFWXpIczBWUXlYMDlVMUpxUUx4Vy00Vk1KV0dIMFRGQmFrS3NVbVRtWER2elFlQzZtRnI1X2dLRmtR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQS2ZhVlo1am5rWm50Y1NQd3d3T1NHeTEwakkxU1Y5UUhOTHhPY2FqWjVaQ3ZSNjhRR3p3OUloVi1DTjRZdDlhdWdFOUUxM0cxUE5XYnc0MTAwSkRiYjVCY2NwakhsTXo5eHpyNFN6MG5RbkR3by1KQzlaRjFPa3BxTTMwanJtXzEtdEpjSEF5QUlWVFE3aWhCdFBNSEVzSmVkMFBCU19ubWdFWXpIczBWUXlYMDlVMUpxUUx4Vy00Vk1KV0dIMFRGQmFrS3NVbVRtWER2elFlQzZtRnI1X2dLRmtR?oc=5",
+      "source": "News4JAX",
+      "category": "World",
+      "publishedAt": "2026-12-23T12:47:43Z"
+    },
+    {
+      "id": "842557680022614ca90d",
+      "title": "\"Clash of civilisations\" theory pessimistic, political selfishness fuelling global divisions: MWL chief Al-Issa - ANI News",
+      "description": "\"Clash of civilisations\" theory pessimistic, political selfishness fuelling global divisions: MWL chief Al-Issa ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeTFGVTg4OUZwd1B1ZWxiX1VJU1FJZWlVTElSYVpWSnp1WXVsZFBlM2luVXduRXVpd0N4MTNlb1o4TktTWTIxSHA0UVRXXzdoelAwYmVnTmJ1bVRxUGZoQTdNdXhHOFJ4Mkhwcktmc0l0ZmhsOGUxRHJiWEVzaGVVQ1dKbkJlcnlCd254d2NJaFdsaWRRSHBxc29BN1RvcEtNYzJqazN5blliUm5yZFRnS1hnd0lnUjdwVVdXUTg1aTM3NkM0bTB5WjEtWlVaS3Z4c3RtS1I2WENUTFdnNE1LVnMzaUR3elBIU2ZMRnB6R1ZkUTg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeTFGVTg4OUZwd1B1ZWxiX1VJU1FJZWlVTElSYVpWSnp1WXVsZFBlM2luVXduRXVpd0N4MTNlb1o4TktTWTIxSHA0UVRXXzdoelAwYmVnTmJ1bVRxUGZoQTdNdXhHOFJ4Mkhwcktmc0l0ZmhsOGUxRHJiWEVzaGVVQ1dKbkJlcnlCd254d2NJaFdsaWRRSHBxc29BN1RvcEtNYzJqazN5blliUm5yZFRnS1hnd0lnUjdwVVdXUTg1aTM3NkM0bTB5WjEtWlVaS3Z4c3RtS1I2WENUTFdnNE1LVnMzaUR3elBIU2ZMRnB6R1ZkUTg?oc=5",
+      "source": "ANI News",
+      "category": "World",
+      "publishedAt": "2026-12-23T12:19:00Z"
     },
     {
       "id": "b18ea0849d0b5007fd12",
@@ -1929,48 +2014,8 @@
       "source": "VnExpress International",
       "category": "World",
       "publishedAt": "2026-12-17T00:47:37Z"
-    },
-    {
-      "id": "c5a6f93aa341ddd98cfa",
-      "title": "iQFOiL International Games 2026 at Lanzarote - Overall - Sail-World.com",
-      "description": "iQFOiL International Games 2026 at Lanzarote - Overall Sail-World.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObktBak1DY2xlajNyM2ZKNzlpUVdRc0duZHdaNjdTV3ZtOFVYUVE4NGg5VkYyRFdYSUNNYnNRV0ljX1M5c0pybndmSzhRVm16TWVKamp3TVpJZmZSLTdhcXBaZWdFelJCNVE2Vy1hUDNyZThhVUtzWE5zNldtWmo3d21oVGk?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObktBak1DY2xlajNyM2ZKNzlpUVdRc0duZHdaNjdTV3ZtOFVYUVE4NGg5VkYyRFdYSUNNYnNRV0ljX1M5c0pybndmSzhRVm16TWVKamp3TVpJZmZSLTdhcXBaZWdFelJCNVE2Vy1hUDNyZThhVUtzWE5zNldtWmo3d21oVGk?oc=5",
-      "source": "Sail-World.com",
-      "category": "World",
-      "publishedAt": "2026-12-16T19:50:00Z"
-    },
-    {
-      "id": "eee3d5e0b1ebc773fa4b",
-      "title": "Greenland opens new international airport to lure visitors from around the world - Houston Chronicle",
-      "description": "Greenland opens new international airport to lure visitors from around the world Houston Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZU5sMWI1LXNGcUVLa2NZVWN0OG5JVjFzV2UtVDZRT0IyeHdNWEhxWXZKa2FSZlRiTzltS3FiWmt5emlNMFEzTXc4dEgwRWl2UDVPdXlhUmw5amZhU0MxTUg2Slh0S0hTUVAxWlZNX3VUQWg0YndIMG9Bd1VQcXV2c29XMlVveFJFVEZxd3lqZUowZmpEVi1OYllYRQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZU5sMWI1LXNGcUVLa2NZVWN0OG5JVjFzV2UtVDZRT0IyeHdNWEhxWXZKa2FSZlRiTzltS3FiWmt5emlNMFEzTXc4dEgwRWl2UDVPdXlhUmw5amZhU0MxTUg2Slh0S0hTUVAxWlZNX3VUQWg0YndIMG9Bd1VQcXV2c29XMlVveFJFVEZxd3lqZUowZmpEVi1OYllYRQ?oc=5",
-      "source": "Houston Chronicle",
-      "category": "World",
-      "publishedAt": "2026-12-16T19:41:56Z"
-    },
-    {
-      "id": "4b4514682638f95363b9",
-      "title": "From Morocco Fan to Atlas Lion: Ayoub Oufkir on His International Journey - Morocco World News",
-      "description": "From Morocco Fan to Atlas Lion: Ayoub Oufkir on His International Journey Morocco World News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWi0wRkFybG1GMDNkRUthbnU0RjYwZVdheW5RWVJndlpjT2I1c2p5UXhEdkY1SFczaXJrUWlIeGhIYWlNektFRFY1VnhMdlV6aERfMWlWQ29FTkhCT254M3dJUXFUZE1sc2t3OEo2MVNQd1pESzUwamxwa3dOeVhBVmFVZW1uNXM2dzljcEdsTUZ6cmNtX21aRFdyMVBSR05kUWY1WElnV090d19reDlKdldlZzZLRk5CYWNNWUdB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWi0wRkFybG1GMDNkRUthbnU0RjYwZVdheW5RWVJndlpjT2I1c2p5UXhEdkY1SFczaXJrUWlIeGhIYWlNektFRFY1VnhMdlV6aERfMWlWQ29FTkhCT254M3dJUXFUZE1sc2t3OEo2MVNQd1pESzUwamxwa3dOeVhBVmFVZW1uNXM2dzljcEdsTUZ6cmNtX21aRFdyMVBSR05kUWY1WElnV090d19reDlKdldlZzZLRk5CYWNNWUdB?oc=5",
-      "source": "Morocco World News",
-      "category": "World",
-      "publishedAt": "2026-12-16T17:47:31Z"
-    },
-    {
-      "id": "71a8b401ee73a926961b",
-      "title": "Guterres warns of rising conflict, disregard for international law - SABC News",
-      "description": "Guterres warns of rising conflict, disregard for international law SABC News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZmpZVC1nYUhMLUd5WmtrNTN3OFNfam9qZmo1eExHNDhwZHF6UmxRVUlHY2hHakF2MGVYY0kzaTVnZThBR1Vfa2NtUXZ5cGp3U3dJOFFpaW4wM3lqVzAyblRyYm5uVVFmTk5iY1hLNDRqNV9YREhaN1BqNGpQZmQ2am9vVnVHTnVySi1oeFloSlljUllKZzJvbnRkNnNUaXlUZ1E?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZmpZVC1nYUhMLUd5WmtrNTN3OFNfam9qZmo1eExHNDhwZHF6UmxRVUlHY2hHakF2MGVYY0kzaTVnZThBR1Vfa2NtUXZ5cGp3U3dJOFFpaW4wM3lqVzAyblRyYm5uVVFmTk5iY1hLNDRqNV9YREhaN1BqNGpQZmQ2am9vVnVHTnVySi1oeFloSlljUllKZzJvbnRkNnNUaXlUZ1E?oc=5",
-      "source": "SABC News",
-      "category": "World",
-      "publishedAt": "2026-12-16T17:06:14Z"
     }
   ],
-  "lastUpdated": "2026-12-23T16:23:46Z",
-  "updatedAt": "2026-12-23T16:23:46Z"
+  "lastUpdated": "2026-12-23T21:27:54Z",
+  "updatedAt": "2026-12-23T21:27:54Z"
 }
