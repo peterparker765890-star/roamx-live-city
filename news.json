@@ -240,41 +240,136 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-23T08:31:22Z",
-    "lastSuccessfulRun": "2026-12-23T08:31:22Z",
-    "lastUpdated": "2026-12-23T08:31:22Z",
-    "articlesAdded": 9,
+    "lastRun": "2026-12-23T16:23:46Z",
+    "lastSuccessfulRun": "2026-12-23T16:23:46Z",
+    "lastUpdated": "2026-12-23T16:23:46Z",
+    "articlesAdded": 14,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 16,
+    "duplicatesRemoved": 11,
     "failedSources": [],
     "newArticleIds": [
-      "dae0bc00956859482003",
-      "1cdc1355f6981c2cb1fe",
-      "a75fdf5fb83d1340bbfb",
-      "89aab9e3861477ba19ae",
-      "f56e28497a4848500cea",
-      "5bfadd59f7a52b7e5016",
-      "80f41aa36c7a15d254ff",
-      "4c3d292e8e7f5c636644",
-      "c371673be4d363717250"
+      "1cb2c69be39fcab25285",
+      "3a02bebbe24fe1986df0",
+      "ee0043fd010a1db8bbde",
+      "b18ea0849d0b5007fd12",
+      "754c8104176855158170",
+      "d033dd9f16c65a23f157",
+      "8a05a513033331f42cf4",
+      "e88f060e0d4f1ca97bd2",
+      "92e344143da95def4e7e",
+      "3d596091904ac00d1e96",
+      "618ce4966ebbb9d00545",
+      "c2b782e2cc66837a8ff2",
+      "420f4186089d82a72955",
+      "ddb5181fabae1ad626ad"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 3,
+    "articlesRemoved": 8,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 163,
+    "totalArticles": 169,
     "categories": {
-      "World": 130,
+      "World": 133,
       "India": 3,
       "Technology": 5,
-      "Environment": 16,
-      "Disaster": 9
+      "Environment": 17,
+      "Disaster": 11
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "1cb2c69be39fcab25285",
+      "title": "International softball community mourns the passing of Italian Olympian Samanta Bardini - World Baseball Softball Confederation (WBSC)",
+      "description": "International softball community mourns the passing of Italian Olympian Samanta Bardini World Baseball Softball Confederation (WBSC)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTU1vaXBub0hoV3piOXQycFhiVWk3MFpYaGRfNUJxZng1ZV9YSnJ4NlNadEZhQnBIYlo1YWxURjd5Tjhwa2E0SWR1OEhuTzBydGJmN050UjMzekdTMnF6UzNGOU53R0k0UzlDb0Vnd2RIWkVQVXlUYjFmOGRLNHpoWWExSmhrVGo0ZVNiS3RVUktyYVFJZ1RsWlVveGl6SjBxX2VwQ0Nsd2pXTnNsQ0hQSQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTU1vaXBub0hoV3piOXQycFhiVWk3MFpYaGRfNUJxZng1ZV9YSnJ4NlNadEZhQnBIYlo1YWxURjd5Tjhwa2E0SWR1OEhuTzBydGJmN050UjMzekdTMnF6UzNGOU53R0k0UzlDb0Vnd2RIWkVQVXlUYjFmOGRLNHpoWWExSmhrVGo0ZVNiS3RVUktyYVFJZ1RsWlVveGl6SjBxX2VwQ0Nsd2pXTnNsQ0hQSQ?oc=5",
+      "source": "World Baseball Softball Confederation (WBSC)",
+      "category": "World",
+      "publishedAt": "2026-12-23T16:03:47Z"
+    },
+    {
+      "id": "3a02bebbe24fe1986df0",
+      "title": "International News: Team USA Roster Set for 2027 WBSC Women’s World Cup Finals (Dec. 23, 2026) - Line Drive Media",
+      "description": "International News: Team USA Roster Set for 2027 WBSC Women’s World Cup Finals (Dec. 23, 2026) Line Drive Media",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMmJNNnlFcXBVS0pvWlI5b0FLR3kxN3o4VDZvdWR1c0htb1lnQS1yOHdTVmg0TjJ4WTQ1NTdJS2ItaTlTQ1YtX2JWUjlvc1JaLWw5ejE0NzJtbzJHWjdJZnN5anBTZEl4c0h5Vzg4bTZ4UDVJdi1UOHROQVZ4Wnl0a2dSc0t1Ymh5N0t0T2FjVnd4Q3RmSTFCSWFmTnBZWUoxdGdoQTNqR1RqbzBNUVc5X1lOMkNzdlhtY1FqNHpn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMmJNNnlFcXBVS0pvWlI5b0FLR3kxN3o4VDZvdWR1c0htb1lnQS1yOHdTVmg0TjJ4WTQ1NTdJS2ItaTlTQ1YtX2JWUjlvc1JaLWw5ejE0NzJtbzJHWjdJZnN5anBTZEl4c0h5Vzg4bTZ4UDVJdi1UOHROQVZ4Wnl0a2dSc0t1Ymh5N0t0T2FjVnd4Q3RmSTFCSWFmTnBZWUoxdGdoQTNqR1RqbzBNUVc5X1lOMkNzdlhtY1FqNHpn?oc=5",
+      "source": "Line Drive Media",
+      "category": "World",
+      "publishedAt": "2026-12-23T16:01:02Z"
+    },
+    {
+      "id": "ee0043fd010a1db8bbde",
+      "title": "Former Dutch international Promes loses appeal against conviction for cocaine smuggling and stabbing - WSLS",
+      "description": "Former Dutch international Promes loses appeal against conviction for cocaine smuggling and stabbing WSLS",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSlFmMHhwTWhuMGJrNmhLcjZmRFpPLWNEVEo3aUJuT0hyLVdVTGZoY09jT1Z0dUZrbTY0SjZTelhfczZKS2VoVnlWaVg5NEQtZmM1RkRFVjBOWEh2b2xnWERJV3pqV0hSRndhd2tkckloV1FIMW9XblEwSkVTd25Ebk5TMk52cndVSWVXVTZiTjJ4aTAzMDBmM2ZKeGJOeWN0RGhMYWZING5NNHI0ZFg4Uy1yOG1DU1lPSkhlcmlxbVBnQnd1eXNIaU1WRmNDSERYUmFRVWJTUDhvelNF?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSlFmMHhwTWhuMGJrNmhLcjZmRFpPLWNEVEo3aUJuT0hyLVdVTGZoY09jT1Z0dUZrbTY0SjZTelhfczZKS2VoVnlWaVg5NEQtZmM1RkRFVjBOWEh2b2xnWERJV3pqV0hSRndhd2tkckloV1FIMW9XblEwSkVTd25Ebk5TMk52cndVSWVXVTZiTjJ4aTAzMDBmM2ZKeGJOeWN0RGhMYWZING5NNHI0ZFg4Uy1yOG1DU1lPSkhlcmlxbVBnQnd1eXNIaU1WRmNDSERYUmFRVWJTUDhvelNF?oc=5",
+      "source": "WSLS",
+      "category": "World",
+      "publishedAt": "2026-12-23T12:47:43Z"
+    },
+    {
+      "id": "b18ea0849d0b5007fd12",
+      "title": "Cold front eastern Australia tracker: severe thunderstorm warning for Sydney after heatwave - www.mltzm.com",
+      "description": "Cold front eastern Australia tracker: severe thunderstorm warning for Sydney after heatwave www.mltzm.com",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBrLXNIZmdMX2VWcU50bWZDQkYxOG92WUpnSzYybmh6YmtQYkgwY1lUakFBYjRSTlA3WklXQU1CajBubl9a?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBrLXNIZmdMX2VWcU50bWZDQkYxOG92WUpnSzYybmh6YmtQYkgwY1lUakFBYjRSTlA3WklXQU1CajBubl9a?oc=5",
+      "source": "www.mltzm.com",
+      "category": "Disaster",
+      "publishedAt": "2026-12-23T11:52:02Z"
+    },
+    {
+      "id": "754c8104176855158170",
+      "title": "Muslim World League Secretary-General calls meeting with PM Modi \"very positive\", discusses Alliance of Civilizations and world peace - ANI News",
+      "description": "Muslim World League Secretary-General calls meeting with PM Modi \"very positive\", discusses Alliance of Civilizations and world peace ANI News",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNYjR2YVRsUFhOR25OeURXZnh3Ym9oX1JoeXRBNDZiakwyZ3c2TVhnSUdjVGtoS1BhVWUwUkgxYWpKRHJvaGphRjJnekthOUVwcE1DMk5XenVRTk13LXVicHFyOTBTbUhPdlNobkxRZUZfTmNEelRNa1ZCdlF6QUk2QmhYeVEzWmJFcFhCOUFDckYzLUlRd0c1RnZUWGhNSW53Mks3MlpSNnZSUjVmekFUTGp6RDVCRlloQndtWUV0aDE4X181VExuckt6SDNNbG5ucVJhR2dYbXRjODJDOEwxSy1iTHhaQklsTmNEaExGTVJkc2gtTko3TUZUU0xBeEtxc2pUMlVSZ0JESUdTQUcxNk9R?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNYjR2YVRsUFhOR25OeURXZnh3Ym9oX1JoeXRBNDZiakwyZ3c2TVhnSUdjVGtoS1BhVWUwUkgxYWpKRHJvaGphRjJnekthOUVwcE1DMk5XenVRTk13LXVicHFyOTBTbUhPdlNobkxRZUZfTmNEelRNa1ZCdlF6QUk2QmhYeVEzWmJFcFhCOUFDckYzLUlRd0c1RnZUWGhNSW53Mks3MlpSNnZSUjVmekFUTGp6RDVCRlloQndtWUV0aDE4X181VExuckt6SDNNbG5ucVJhR2dYbXRjODJDOEwxSy1iTHhaQklsTmNEaExGTVJkc2gtTko3TUZUU0xBeEtxc2pUMlVSZ0JESUdTQUcxNk9R?oc=5",
+      "source": "ANI News",
+      "category": "World",
+      "publishedAt": "2026-12-23T11:22:00Z"
+    },
+    {
+      "id": "d033dd9f16c65a23f157",
+      "title": "Olympic champion Beatrice Chebet named International Event Ambassador for Mumbai Marathon - Hindustan Times",
+      "description": "Olympic champion Beatrice Chebet named International Event Ambassador for Mumbai Marathon Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMTQyVTBDcnhuRkZsdWZseTFwdXJFM2RacjNiSFRvb0lUU1k0MTFLN25EanplNTZYcUFMUERNR2hwUkJqenZCeGsyb1ZIZFhmZnZQdm1wYWNPTkRBSWdGWlFPWEVuZDljTnVlMmtpQnJBejZ1bG1ZajdTaHpGeG8zc2RiWFpxMFJ3bWFLa2RwQ0RXNjlsdTdTdzd5MTZONk45b1hROWNfUmE5YjJSeFE0V1YwSXpmcnFRNGU4cWtZaWx1djdlbEFlRTVRU1NMcC01dE1Cd1RmYmlOVU5QNjM1TU9EMF9YZHYtelNj?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMTQyVTBDcnhuRkZsdWZseTFwdXJFM2RacjNiSFRvb0lUU1k0MTFLN25EanplNTZYcUFMUERNR2hwUkJqenZCeGsyb1ZIZFhmZnZQdm1wYWNPTkRBSWdGWlFPWEVuZDljTnVlMmtpQnJBejZ1bG1ZajdTaHpGeG8zc2RiWFpxMFJ3bWFLa2RwQ0RXNjlsdTdTdzd5MTZONk45b1hROWNfUmE5YjJSeFE0V1YwSXpmcnFRNGU4cWtZaWx1djdlbEFlRTVRU1NMcC01dE1Cd1RmYmlOVU5QNjM1TU9EMF9YZHYtelNj?oc=5",
+      "source": "Hindustan Times",
+      "category": "World",
+      "publishedAt": "2026-12-23T09:25:48Z"
+    },
+    {
+      "id": "8a05a513033331f42cf4",
+      "title": "International Fencing Federation moves six World Cup events over EU sanctions against Russia and Belarus - Бабель",
+      "description": "International Fencing Federation moves six World Cup events over EU sanctions against Russia and Belarus Бабель",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNREt1TW8wVUlENGJnWmhONW1RdHFjV3B5b1FWNUI3b0JOME9LcllLekpfMEkwbHZfaWtfYk1uZFcxWkhhTGh4ZEgtY3FEUGVpQ05lbjZiWHRFV3RGMnRmNnc3THE3UEtGeTdiUjB3ZEZSVTBfWGZ6U2c3R2hKMnZrMjI2ZVA5R3pIREx4R0JfTEYtUzI0c1RmNUswZktRZ2xTWHkyNXdsYlpVb0JFeHB3bEo5VmJFTDVxVnhmNnR4UktkM04weGJEV3BEbzA2b1VvREHSAdcBQVVfeXFMTWd2NGs1LTk1bV9GdXY3TGZKWUxwTFhTNU1NZzJWY2hYTW1lZDJLZ1FfMHJpNmpjMWltajJJczVRYWFVNHRTZ3E5bmpyNUpvMG4zOTBnTVljOWRvc2x1X1RZOTFpQlg2N2cxRV8tSFp5SUd6Z1Eza0o2TV9IUUJnVjllYjctV3otYUl0aVJlNml5eHZ1dUhqVk01N2xTaGNMLUktZTRVZlJrcjg4eFRwbzhqd0g5RDZ1bG9YLWJRSmszWjlTMGtxUjFCQnZybVh4X2VJaFEzWFE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNREt1TW8wVUlENGJnWmhONW1RdHFjV3B5b1FWNUI3b0JOME9LcllLekpfMEkwbHZfaWtfYk1uZFcxWkhhTGh4ZEgtY3FEUGVpQ05lbjZiWHRFV3RGMnRmNnc3THE3UEtGeTdiUjB3ZEZSVTBfWGZ6U2c3R2hKMnZrMjI2ZVA5R3pIREx4R0JfTEYtUzI0c1RmNUswZktRZ2xTWHkyNXdsYlpVb0JFeHB3bEo5VmJFTDVxVnhmNnR4UktkM04weGJEV3BEbzA2b1VvREHSAdcBQVVfeXFMTWd2NGs1LTk1bV9GdXY3TGZKWUxwTFhTNU1NZzJWY2hYTW1lZDJLZ1FfMHJpNmpjMWltajJJczVRYWFVNHRTZ3E5bmpyNUpvMG4zOTBnTVljOWRvc2x1X1RZOTFpQlg2N2cxRV8tSFp5SUd6Z1Eza0o2TV9IUUJnVjllYjctV3otYUl0aVJlNml5eHZ1dUhqVk01N2xTaGNMLUktZTRVZlJrcjg4eFRwbzhqd0g5RDZ1bG9YLWJRSmszWjlTMGtxUjFCQnZybVh4X2VJaFEzWFE?oc=5",
+      "source": "Бабель",
+      "category": "World",
+      "publishedAt": "2026-12-23T09:13:38Z"
+    },
+    {
+      "id": "e88f060e0d4f1ca97bd2",
+      "title": "How climate change is helping trees fight climate change - Yahoo",
+      "description": "How climate change is helping trees fight climate change Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkJEMm1rekUxeFg5WVFhcVBGUFZzRTlIV1d5Snh3bzgzTjVsLVlGTHUtaDR1SG1jYVF3ZUJhRW93dzh1TlVhRWk1aEIyQ2I1MmQ1Qy1GbXM5V09OUHZGMFJwUW9nNVlIVHQyaVFOS3FiNEFfcmFNeEhvcl9WZ1VUQ0RqWnBaNzZGUnFoakNQVklZVm9Cd0RNNQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkJEMm1rekUxeFg5WVFhcVBGUFZzRTlIV1d5Snh3bzgzTjVsLVlGTHUtaDR1SG1jYVF3ZUJhRW93dzh1TlVhRWk1aEIyQ2I1MmQ1Qy1GbXM5V09OUHZGMFJwUW9nNVlIVHQyaVFOS3FiNEFfcmFNeEhvcl9WZ1VUQ0RqWnBaNzZGUnFoakNQVklZVm9Cd0RNNQ?oc=5",
+      "source": "Yahoo",
+      "category": "Environment",
+      "publishedAt": "2026-12-23T09:00:00Z"
+    },
+    {
+      "id": "92e344143da95def4e7e",
+      "title": "Two-time Olympic champion Beatrice Chebet named International Event Ambassador for Tata Mumbai Marathon 2027 - ANI News",
+      "description": "Two-time Olympic champion Beatrice Chebet named International Event Ambassador for Tata Mumbai Marathon 2027 ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOV0pKQjNxXzV2cmZsZ1pNLXY1S3ZjQjNRc3NGNUZpd0VwX2NubERTdWtJSXUtTTdnRS11cXpGejhZYVl0VWhJZ3FOdTdLTUlla25JbDFLNkJvM01Md1FmY1F4cGJUZENqNDBqVXRyVmV4bktkYlVLOTRZZTloZF8tcmNTbTlKLWRMd3V5RTdPMURUWHpORmZ6b0NGZG5UT1BVUDRHeW96UklNSWVENzd4bVVmTzYyTmwzMTlKTGg1dmFRYnlnTWZTZ0xCYW9pRV9jMUZiVmw1NTFyWGhCUzhka2ZiU0pFaHJvZUJkdkdUWmRORmx5V3hMMA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOV0pKQjNxXzV2cmZsZ1pNLXY1S3ZjQjNRc3NGNUZpd0VwX2NubERTdWtJSXUtTTdnRS11cXpGejhZYVl0VWhJZ3FOdTdLTUlla25JbDFLNkJvM01Md1FmY1F4cGJUZENqNDBqVXRyVmV4bktkYlVLOTRZZTloZF8tcmNTbTlKLWRMd3V5RTdPMURUWHpORmZ6b0NGZG5UT1BVUDRHeW96UklNSWVENzd4bVVmTzYyTmwzMTlKTGg1dmFRYnlnTWZTZ0xCYW9pRV9jMUZiVmw1NTFyWGhCUzhka2ZiU0pFaHJvZUJkdkdUWmRORmx5V3hMMA?oc=5",
+      "source": "ANI News",
+      "category": "World",
+      "publishedAt": "2026-12-23T08:27:00Z"
+    },
     {
       "id": "dae0bc00956859482003",
       "title": "World badminton champion Shi Yuqi narrowly defeats AI-powered robot - VnExpress International",
@@ -296,6 +391,26 @@
       "publishedAt": "2026-12-23T07:40:45Z"
     },
     {
+      "id": "3d596091904ac00d1e96",
+      "title": "Hema Malini Receives Prestigious Lakshminarayana International Award 2026 In Chennai - Republic World",
+      "description": "Hema Malini Receives Prestigious Lakshminarayana International Award 2026 In Chennai Republic World",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZDNFVUhtWTNaRTU4YTFac0txZEJJc1RGQndEWmFOSEVkX2U2NW9xdFdpM194TG1CRzI5djhZdUdGSW5LRVhfN0xKZm0tSElnQ3R0bnFTQVdTeWd4X2F4OFc0d3ZaVjBNQll6UGhyZnRJbDJCZnpqVmpUbEFPUmxjMFBnbGp2R3lrQkVMYjdxaGE5RkpLUzVhbE5scVRQQ3h4QmZkYnBCU3FMUmVuY1ZzWXdyQWxnejlsSXhzbkt5T3ZKb0VaWkt0SEF1NThORkpiYTlHb3ZSdl81M2JZamZXRENqZDc3Qk84WU1scG14c081UdIB9wFBVV95cUxPUXRjeDJCZkY0d1VxOTBaUjUwcXctM3gzZllGT3FaVFdxQXlySzlJUkxKZ3Jtc29YYmhITnV1Umd5SjQ2MjJhRlZOY2RFM011SjdfMXJQMFlSYjJ5eEdTRlM3NWlLbC05WjhPYXM1cUM0X0tSZnV1WFctX2FEaFp5SGd5eWQyQ0gwZUNVR2JZM0o3bHRHQ0I3eHpOVlFUR2NWSTMwRzRzRlZ1MnlaazBqZTJ4dHc3M29ja01BYkVQbGdmSU5DeFJVdHp5R1NXVVBLYlo1SkF0ODhLTzBjT0RxR3AxdHgwcExRcFpXRGRrRGxzaTFLRzdr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZDNFVUhtWTNaRTU4YTFac0txZEJJc1RGQndEWmFOSEVkX2U2NW9xdFdpM194TG1CRzI5djhZdUdGSW5LRVhfN0xKZm0tSElnQ3R0bnFTQVdTeWd4X2F4OFc0d3ZaVjBNQll6UGhyZnRJbDJCZnpqVmpUbEFPUmxjMFBnbGp2R3lrQkVMYjdxaGE5RkpLUzVhbE5scVRQQ3h4QmZkYnBCU3FMUmVuY1ZzWXdyQWxnejlsSXhzbkt5T3ZKb0VaWkt0SEF1NThORkpiYTlHb3ZSdl81M2JZamZXRENqZDc3Qk84WU1scG14c081UdIB9wFBVV95cUxPUXRjeDJCZkY0d1VxOTBaUjUwcXctM3gzZllGT3FaVFdxQXlySzlJUkxKZ3Jtc29YYmhITnV1Umd5SjQ2MjJhRlZOY2RFM011SjdfMXJQMFlSYjJ5eEdTRlM3NWlLbC05WjhPYXM1cUM0X0tSZnV1WFctX2FEaFp5SGd5eWQyQ0gwZUNVR2JZM0o3bHRHQ0I3eHpOVlFUR2NWSTMwRzRzRlZ1MnlaazBqZTJ4dHc3M29ja01BYkVQbGdmSU5DeFJVdHp5R1NXVVBLYlo1SkF0ODhLTzBjT0RxR3AxdHgwcExRcFpXRGRrRGxzaTFLRzdr?oc=5",
+      "source": "Republic World",
+      "category": "World",
+      "publishedAt": "2026-12-23T07:22:22Z"
+    },
+    {
+      "id": "618ce4966ebbb9d00545",
+      "title": "Two-time Olympic champion Beatrice Chebet named International Event Ambassador for Tata Mumbai Marathon 2027 - Sportstar",
+      "description": "Two-time Olympic champion Beatrice Chebet named International Event Ambassador for Tata Mumbai Marathon 2027 Sportstar",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQXplUlJuS0Jod2V1ak91MWxKYzI4TUV0ODdteE80QXpFWUZ4V3czVDN5YkVmWFU1aFQ5T29LUXNtOVRFdm9BT1pTWlkza29SVk9SRUU3Y1RTdmlNcm1UaTFFblRNZGZTMWxxMTA2LTA0WXdRTm9WMkw0dm5LU1VrY08tX01Cd1pjUF9oOEtXQlozaER6b0tNTnJDOWJXcUppc1FPRmllb3FWVmlQaGEySFVaQVpnWi1KdldwU2lrd29uSEhIMW5panVacnJvUWhFZDZLZWEzONIB3gFBVV95cUxPRmRTSjZ3ZzZnOVZSRzJrNXZNODFyYl9iOGtlbi1HOEdPQ1dKVkNjTnhlVTJ1bGU2dnpVclhMeDZNWFB6QTNhNjZUaDlsR29ZcG5SQkpJU29CZzNES08tOVRHVEpEZFFacXV0MXFtR3pBYkwzX2dVNGJrSWlIZ0Iza0lSalRGSlZBMFJxeTF0Tk9NaHVkRmhGakpRcDd5dFpPaTRpN3dmV2J6UVlSUXNzVF9nVWQ1VDM1eTlVMjBtNjB4OEtnX3BKd19NRkxicm1UMHNXT0F0Z0d0Z2kzOWc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQXplUlJuS0Jod2V1ak91MWxKYzI4TUV0ODdteE80QXpFWUZ4V3czVDN5YkVmWFU1aFQ5T29LUXNtOVRFdm9BT1pTWlkza29SVk9SRUU3Y1RTdmlNcm1UaTFFblRNZGZTMWxxMTA2LTA0WXdRTm9WMkw0dm5LU1VrY08tX01Cd1pjUF9oOEtXQlozaER6b0tNTnJDOWJXcUppc1FPRmllb3FWVmlQaGEySFVaQVpnWi1KdldwU2lrd29uSEhIMW5panVacnJvUWhFZDZLZWEzONIB3gFBVV95cUxPRmRTSjZ3ZzZnOVZSRzJrNXZNODFyYl9iOGtlbi1HOEdPQ1dKVkNjTnhlVTJ1bGU2dnpVclhMeDZNWFB6QTNhNjZUaDlsR29ZcG5SQkpJU29CZzNES08tOVRHVEpEZFFacXV0MXFtR3pBYkwzX2dVNGJrSWlIZ0Iza0lSalRGSlZBMFJxeTF0Tk9NaHVkRmhGakpRcDd5dFpPaTRpN3dmV2J6UVlSUXNzVF9nVWQ1VDM1eTlVMjBtNjB4OEtnX3BKd19NRkxicm1UMHNXT0F0Z0d0Z2kzOWc?oc=5",
+      "source": "Sportstar",
+      "category": "World",
+      "publishedAt": "2026-12-23T06:51:54Z"
+    },
+    {
       "id": "a75fdf5fb83d1340bbfb",
       "title": "World Bank Group Secures $321.5 Million International Financing For India’s Solar Energy Infrastructure - SolarQuarter",
       "description": "World Bank Group Secures $321.5 Million International Financing For India’s Solar Energy Infrastructure SolarQuarter",
@@ -314,6 +429,16 @@
       "source": "VnExpress International",
       "category": "World",
       "publishedAt": "2026-12-23T04:25:11Z"
+    },
+    {
+      "id": "c2b782e2cc66837a8ff2",
+      "title": "Captured, convicted, and assassinated: 2026 — a year of turmoil for world leaders - The Hindu",
+      "description": "Captured, convicted, and assassinated: 2026 — a year of turmoil for world leaders The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLWpwcDhTMHNWQlpYblZ0UTE4eDh0Z3hIRmZhN0stQ3hwbWxud1JVYnJ2cU95UTFmRnBNbWF6V0luSVBmVFNoamNZbHZZR3JZdDFvNE5BQTRiMy1rUTlKTktmWW9VMUpPM3I4V00xc3lGc3JmaDBYLXZUMWM1b0FFLUxCYVVNdVd1Z3NIRjVINE5wNGNzdTZkNHdXeDhYZmxUUzZBUEpBaTdqVUtaOVhEN0VXVWlNX1JoblpYb1Nibi1sZV82RUtQSWtsNXlzVl91WTVDUnBMTdIB3gFBVV95cUxQMW1iSDVac3ZOdS1Xa3BoRkpaN3RmOHE5Wmd4MVM0ZnZJSU1XMWZERzJVeWgwMy1WVHd2d3QxVnlCQlZzRkt3eERpVXNKcnVTd29CaU9ZMmFiYlhkSldpRURDQklUU1pYRG50QnZ4cGNaNUtXODE0M2d4dU1JNDhzSFZpQmN3NGw0MlpwTDY4SzBKYzVQS3ljLTNnREh1STAwRnlMUGNIaktMMTRWVWJDaUE0d3ZtckZmRjJTQWRzSUVsbndQNXZKRTdJQTVNaWp5OFlrRU9pTXRBTjBldkE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLWpwcDhTMHNWQlpYblZ0UTE4eDh0Z3hIRmZhN0stQ3hwbWxud1JVYnJ2cU95UTFmRnBNbWF6V0luSVBmVFNoamNZbHZZR3JZdDFvNE5BQTRiMy1rUTlKTktmWW9VMUpPM3I4V00xc3lGc3JmaDBYLXZUMWM1b0FFLUxCYVVNdVd1Z3NIRjVINE5wNGNzdTZkNHdXeDhYZmxUUzZBUEpBaTdqVUtaOVhEN0VXVWlNX1JoblpYb1Nibi1sZV82RUtQSWtsNXlzVl91WTVDUnBMTdIB3gFBVV95cUxQMW1iSDVac3ZOdS1Xa3BoRkpaN3RmOHE5Wmd4MVM0ZnZJSU1XMWZERzJVeWgwMy1WVHd2d3QxVnlCQlZzRkt3eERpVXNKcnVTd29CaU9ZMmFiYlhkSldpRURDQklUU1pYRG50QnZ4cGNaNUtXODE0M2d4dU1JNDhzSFZpQmN3NGw0MlpwTDY4SzBKYzVQS3ljLTNnREh1STAwRnlMUGNIaktMMTRWVWJDaUE0d3ZtckZmRjJTQWRzSUVsbndQNXZKRTdJQTVNaWp5OFlrRU9pTXRBTjBldkE?oc=5",
+      "source": "The Hindu",
+      "category": "World",
+      "publishedAt": "2026-12-23T03:30:00Z"
     },
     {
       "id": "f56e28497a4848500cea",
@@ -384,6 +509,16 @@
       "source": "Phys.org",
       "category": "Environment",
       "publishedAt": "2026-12-22T22:20:08Z"
+    },
+    {
+      "id": "420f4186089d82a72955",
+      "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain - The Guardian",
+      "description": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWUlHUExweVhFYlEySEhhZzBTNFI4S0VfdFZyOWEtU0dxTXZvcVRCajNBTFF6VUlpZ3plbWltRkxjVmRWcnZ6c3ZUOWxZSDJkdFBiZ1FxV1F2Q1VVRTNTdWl5WDZEelphNTZHOTJPNkZjelh6WWwta2kxUmswcmFHU1V6eF9odlpkUzBiajdGTXRsY1RyUlZUdDIybkM3ZlVxU0gtUTRrSjhEa0E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWUlHUExweVhFYlEySEhhZzBTNFI4S0VfdFZyOWEtU0dxTXZvcVRCajNBTFF6VUlpZ3plbWltRkxjVmRWcnZ6c3ZUOWxZSDJkdFBiZ1FxV1F2Q1VVRTNTdWl5WDZEelphNTZHOTJPNkZjelh6WWwta2kxUmswcmFHU1V6eF9odlpkUzBiajdGTXRsY1RyUlZUdDIybkM3ZlVxU0gtUTRrSjhEa0E?oc=5",
+      "source": "The Guardian",
+      "category": "Disaster",
+      "publishedAt": "2026-12-22T19:59:00Z"
     },
     {
       "id": "abaed3600180d5cd7144",
@@ -514,6 +649,16 @@
       "source": "UA.NEWS",
       "category": "World",
       "publishedAt": "2026-12-22T11:49:42Z"
+    },
+    {
+      "id": "ddb5181fabae1ad626ad",
+      "title": "Macron calls for new international force for southern Lebanon - Hürriyet Daily News",
+      "description": "Macron calls for new international force for southern Lebanon Hürriyet Daily News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWtWUVByMHhUa3BsYi1DeVlRekpZSVh6Zm1kMGZRQzZjQ0FJbVQxcmF0MlFlWkhURVRySzNFMHlPQlQtdjlsMmpBVmhIa1RvaUd6SURYRmFzRDluUzBNYzAxTGVFcEd2YmFBM1hmVmh3UnFrVWk0LUw0UDNlM1NadVlwYWlWMDlEak82cnppaXN2S0djUWxiOFQxcXNXLXBzMkYwXw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWtWUVByMHhUa3BsYi1DeVlRekpZSVh6Zm1kMGZRQzZjQ0FJbVQxcmF0MlFlWkhURVRySzNFMHlPQlQtdjlsMmpBVmhIa1RvaUd6SURYRmFzRDluUzBNYzAxTGVFcEd2YmFBM1hmVmh3UnFrVWk0LUw0UDNlM1NadVlwYWlWMDlEak82cnppaXN2S0djUWxiOFQxcXNXLXBzMkYwXw?oc=5",
+      "source": "Hürriyet Daily News",
+      "category": "World",
+      "publishedAt": "2026-12-22T09:36:05Z"
     },
     {
       "id": "c371673be4d363717250",
@@ -1824,88 +1969,8 @@
       "source": "SABC News",
       "category": "World",
       "publishedAt": "2026-12-16T17:06:14Z"
-    },
-    {
-      "id": "d049505638258a2f1b34",
-      "title": "Astronauts pose for holiday photo aboard International Space Station - fox21online.com",
-      "description": "Astronauts pose for holiday photo aboard International Space Station fox21online.com",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOU2VSdWoxc0Y2cG50UE1tWWtaV0VDZndTRDJWdWV4bldHckkzM0pQbDhwdlNCZ29McDVHdGY3ZjRPazA3aDEwT2E3TVRXbFFGMjZXNnBZWUJVUXc5bGZqajdxRElCOXVjUFR6Mk1pbncyb2tCMTRMaVhkOXFCbFVEYlgzUHlIVGppYlhkNGpOOGFlbFBmbldtUXR1RnJMM21zWHNCV1VRVkFDM0dlVmpHNFZKbFFSZWpjOUlQd0Q2c2tISzZtWXl2NE85MGJ6LWhMSWpQb3V2VzdNbExCVUh1RG02c3JaOVlxZUlwUTUzTjAwUQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOU2VSdWoxc0Y2cG50UE1tWWtaV0VDZndTRDJWdWV4bldHckkzM0pQbDhwdlNCZ29McDVHdGY3ZjRPazA3aDEwT2E3TVRXbFFGMjZXNnBZWUJVUXc5bGZqajdxRElCOXVjUFR6Mk1pbncyb2tCMTRMaVhkOXFCbFVEYlgzUHlIVGppYlhkNGpOOGFlbFBmbldtUXR1RnJMM21zWHNCV1VRVkFDM0dlVmpHNFZKbFFSZWpjOUlQd0Q2c2tISzZtWXl2NE85MGJ6LWhMSWpQb3V2VzdNbExCVUh1RG02c3JaOVlxZUlwUTUzTjAwUQ?oc=5",
-      "source": "fox21online.com",
-      "category": "World",
-      "publishedAt": "2026-12-16T15:20:12Z"
-    },
-    {
-      "id": "5aca102d084e587c9654",
-      "title": "Italy World Cup star jailed for 12 years after going on the run and triggering international arrest warrant - The Sun",
-      "description": "Italy World Cup star jailed for 12 years after going on the run and triggering international arrest warrant The Sun",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUTFGXzRQTnhnX0lDY1JIMlV1Yjh3ZUw2VlZncHI5NDAweEcwQlRfbHpmMVJnWWRRV3Bpby1qOFBWUllpN2hVaUlKdnRTVjNIMzVlNkgwclp6ZWpXY3BCX0FBdGNDVnRhQTF1Ni0xN1Z2WnNzSExUQTlvSzdNRU05U29UOUoyOTg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUTFGXzRQTnhnX0lDY1JIMlV1Yjh3ZUw2VlZncHI5NDAweEcwQlRfbHpmMVJnWWRRV3Bpby1qOFBWUllpN2hVaUlKdnRTVjNIMzVlNkgwclp6ZWpXY3BCX0FBdGNDVnRhQTF1Ni0xN1Z2WnNzSExUQTlvSzdNRU05U29UOUoyOTg?oc=5",
-      "source": "The Sun",
-      "category": "World",
-      "publishedAt": "2026-12-16T14:13:00Z"
-    },
-    {
-      "id": "1c5b685fdc27b2b5cede",
-      "title": "Nuneaton family firm's Kodak deal sparks global interest in microfilm - BBC",
-      "description": "Nuneaton family firm's Kodak deal sparks global interest in microfilm BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zX0V0MWl5MTNIMDV4MlZ6dlA5X25QTWo4MlJ0N3VvNjRLMVZaY0RmQk4zM0ZucmZ4TlJlZWhFMktnX2dqd1I4dlVmWHBsRFB0cXhmZzNvOGlBQlk?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zX0V0MWl5MTNIMDV4MlZ6dlA5X25QTWo4MlJ0N3VvNjRLMVZaY0RmQk4zM0ZucmZ4TlJlZWhFMktnX2dqd1I4dlVmWHBsRFB0cXhmZzNvOGlBQlk?oc=5",
-      "source": "BBC",
-      "category": "World",
-      "publishedAt": "2026-12-16T12:39:36Z"
-    },
-    {
-      "id": "3e831a4bee289fca0e56",
-      "title": "Calvin Doyle’s Outer Heavens to world premiere at International Film Festival Rotterdam 2027 - Scannain",
-      "description": "Calvin Doyle’s Outer Heavens to world premiere at International Film Festival Rotterdam 2027 Scannain",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YVVhrbmcwZllSM3d4eTZrcU54VVVxVDVTY3FTSURHbUJrOXN4ZXNjY1lzb2Njb3ExRGlUNFhkeDFMSnVLdGwySC1femxvRzFuei1kZkphV2xKQXhsV2loWExiM2xhNzZCcWdOLXZDYzhZN1FXTHJFTA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YVVhrbmcwZllSM3d4eTZrcU54VVVxVDVTY3FTSURHbUJrOXN4ZXNjY1lzb2Njb3ExRGlUNFhkeDFMSnVLdGwySC1femxvRzFuei1kZkphV2xKQXhsV2loWExiM2xhNzZCcWdOLXZDYzhZN1FXTHJFTA?oc=5",
-      "source": "Scannain",
-      "category": "World",
-      "publishedAt": "2026-12-16T12:36:08Z"
-    },
-    {
-      "id": "fe9b8c80963c0fdf01d1",
-      "title": "Bosnian Serb Leader's Son Takes Office, Challenges International Supervision - U.S. News & World Report",
-      "description": "Bosnian Serb Leader's Son Takes Office, Challenges International Supervision U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdF9ia1RxbXdqS1U1TXlyN3ExZ3pjSXpqNUlaenBwS3A2RG1QcUlPdVRCalFyNUpSTkdZR1YwdXVPdjNPZEFtOGJqalBfa1NpbF9zeGppWnBhUXhWQW9xMkI4S2hBY05NQzhrSkI0dEprekZuZkljQTEwSWNobEZ6MUF2c1BEUDBxbWtEcTNoVmhxdnJPUUhoVVlOVk82aGFBSzBhS2ZVVUdzZ3ZlVXBXZjI1Ti1faFJEWnVyR0hrZFpOd01wUGdv?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdF9ia1RxbXdqS1U1TXlyN3ExZ3pjSXpqNUlaenBwS3A2RG1QcUlPdVRCalFyNUpSTkdZR1YwdXVPdjNPZEFtOGJqalBfa1NpbF9zeGppWnBhUXhWQW9xMkI4S2hBY05NQzhrSkI0dEprekZuZkljQTEwSWNobEZ6MUF2c1BEUDBxbWtEcTNoVmhxdnJPUUhoVVlOVk82aGFBSzBhS2ZVVUdzZ3ZlVXBXZjI1Ti1faFJEWnVyR0hrZFpOd01wUGdv?oc=5",
-      "source": "U.S. News & World Report",
-      "category": "World",
-      "publishedAt": "2026-12-16T11:40:45Z"
-    },
-    {
-      "id": "09c9760ef5587f78a394",
-      "title": "Woodside hires Chevron executive to lead international operations - Trend News Agency",
-      "description": "Woodside hires Chevron executive to lead international operations Trend News Agency",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oeUx0VFdXTTd3cFZYcTRJTUd5aUpjdV9BcXZaTVJGT2ZuMm53c2F3QlZkSGZrNFR2cmpPOXdOTzdPTFBTR3FUVGtLa3FXX01q?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oeUx0VFdXTTd3cFZYcTRJTUd5aUpjdV9BcXZaTVJGT2ZuMm53c2F3QlZkSGZrNFR2cmpPOXdOTzdPTFBTR3FUVGtLa3FXX01q?oc=5",
-      "source": "Trend News Agency",
-      "category": "World",
-      "publishedAt": "2026-12-16T10:42:38Z"
-    },
-    {
-      "id": "5bc928b5c0bc2edb79ff",
-      "title": "Russian 'indoctrination' of Ukrainian children violates international law, UN probe says - Reuters",
-      "description": "Russian 'indoctrination' of Ukrainian children violates international law, UN probe says Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3VlNUtIaTBveEVBcVlqVW1qVnRiVEI2a0pNQ3NEa3RZVWpsNzQyYWVaTVROVWxscV9hLXlrcGVGRFdMaVJLTVhROE1xRmxRWHdmNWVGaEhtdHE2SnRYbDd6T0t4OGwyOGxwN0kwWmlsMDBtUm9PRElWTUtVV3VpQm5yREgwWXRsWjZlTmwzMThBd1F5czRnX0dnWkZTemVxYnlJLVczVXRiY0FzdUpKZWY4Ym9LMy1GRzNF?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3VlNUtIaTBveEVBcVlqVW1qVnRiVEI2a0pNQ3NEa3RZVWpsNzQyYWVaTVROVWxscV9hLXlrcGVGRFdMaVJLTVhROE1xRmxRWHdmNWVGaEhtdHE2SnRYbDd6T0t4OGwyOGxwN0kwWmlsMDBtUm9PRElWTUtVV3VpQm5yREgwWXRsWjZlTmwzMThBd1F5czRnX0dnWkZTemVxYnlJLVczVXRiY0FzdUpKZWY4Ym9LMy1GRzNF?oc=5",
-      "source": "Reuters",
-      "category": "World",
-      "publishedAt": "2026-12-16T10:39:53Z"
-    },
-    {
-      "id": "64fb20e699e3e9928559",
-      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact - The Guardian",
-      "description": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT3RndzdqNGl0TC05X2ktbWsyZUlqdUhMMW1kd3pPVDREbXg2VnlrY1B5Uzh6NWlwN3NYYjhTcXVWNjFERVk1ZHVHc1dza3VqUEY5MC1kc2R2NG12NXNXZS1URlBoWGN1MXg1d0RHRjl5dndoNldUVnVlLTZFcXJqN2ZBYTNhQkhSTXl3MnBoYkhUM2gxNnN6V19PUzJPYWJEWTJLN3JR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT3RndzdqNGl0TC05X2ktbWsyZUlqdUhMMW1kd3pPVDREbXg2VnlrY1B5Uzh6NWlwN3NYYjhTcXVWNjFERVk1ZHVHc1dza3VqUEY5MC1kc2R2NG12NXNXZS1URlBoWGN1MXg1d0RHRjl5dndoNldUVnVlLTZFcXJqN2ZBYTNhQkhSTXl3MnBoYkhUM2gxNnN6V19PUzJPYWJEWTJLN3JR?oc=5",
-      "source": "The Guardian",
-      "category": "World",
-      "publishedAt": "2026-12-16T09:27:00Z"
     }
   ],
-  "lastUpdated": "2026-12-23T08:31:22Z",
-  "updatedAt": "2026-12-23T08:31:22Z"
+  "lastUpdated": "2026-12-23T16:23:46Z",
+  "updatedAt": "2026-12-23T16:23:46Z"
 }
