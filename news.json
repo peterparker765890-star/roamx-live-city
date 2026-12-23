@@ -240,37 +240,111 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-23T01:37:04Z",
-    "lastSuccessfulRun": "2026-12-23T01:37:04Z",
-    "lastUpdated": "2026-12-23T01:37:04Z",
-    "articlesAdded": 5,
+    "lastRun": "2026-12-23T08:31:22Z",
+    "lastSuccessfulRun": "2026-12-23T08:31:22Z",
+    "lastUpdated": "2026-12-23T08:31:22Z",
+    "articlesAdded": 9,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 20,
+    "duplicatesRemoved": 16,
     "failedSources": [],
     "newArticleIds": [
-      "5626d5e86fb624fd5ddd",
-      "5a69028ad12691ba1d31",
-      "f89cf74af9308a59d5f6",
-      "4cf2262f162d5ade577b",
-      "4cc2dabbe086fb4edf22"
+      "dae0bc00956859482003",
+      "1cdc1355f6981c2cb1fe",
+      "a75fdf5fb83d1340bbfb",
+      "89aab9e3861477ba19ae",
+      "f56e28497a4848500cea",
+      "5bfadd59f7a52b7e5016",
+      "80f41aa36c7a15d254ff",
+      "4c3d292e8e7f5c636644",
+      "c371673be4d363717250"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 4,
+    "articlesRemoved": 3,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 157,
+    "totalArticles": 163,
     "categories": {
-      "World": 126,
-      "India": 2,
-      "Technology": 6,
-      "Environment": 15,
-      "Disaster": 8
+      "World": 130,
+      "India": 3,
+      "Technology": 5,
+      "Environment": 16,
+      "Disaster": 9
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "dae0bc00956859482003",
+      "title": "World badminton champion Shi Yuqi narrowly defeats AI-powered robot - VnExpress International",
+      "description": "World badminton champion Shi Yuqi narrowly defeats AI-powered robot VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSWxzd2U2Rmh5aFpPZUY3VkJ2dUlId3N4M1FLUU84YXhoSW4yWWROVmNSdUs5cHJEOXpLMFROTFF5bDJsUURsbXY1MURVYWFUNXJfRVVxdnNGU0pJTHpiR0c2SEZaOUduUlR4Vmd6U3RyMWJVb19IN3dyOXk5ODZmc1ZpTFJ4Vm40SGM1eGRLMTRNcXBZNFE1LWxySVZDczJPME9IOG9oT3RsTzB4bzhPcVphZlR6MTZVb2lzVkpfTVg4N2I5UzRn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSWxzd2U2Rmh5aFpPZUY3VkJ2dUlId3N4M1FLUU84YXhoSW4yWWROVmNSdUs5cHJEOXpLMFROTFF5bDJsUURsbXY1MURVYWFUNXJfRVVxdnNGU0pJTHpiR0c2SEZaOUduUlR4Vmd6U3RyMWJVb19IN3dyOXk5ODZmc1ZpTFJ4Vm40SGM1eGRLMTRNcXBZNFE1LWxySVZDczJPME9IOG9oT3RsTzB4bzhPcVphZlR6MTZVb2lzVkpfTVg4N2I5UzRn?oc=5",
+      "source": "VnExpress International",
+      "category": "World",
+      "publishedAt": "2026-12-23T08:16:11Z"
+    },
+    {
+      "id": "1cdc1355f6981c2cb1fe",
+      "title": "Vitol International Shipping Appoints Global Head of Bunkers Procurement - Ship & Bunker",
+      "description": "Vitol International Shipping Appoints Global Head of Bunkers Procurement Ship & Bunker",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb1lyMXZUMDFWeTRKb1BaWTFFU3N3WHY0MElkb2RLX3BqUHc3NVhMVkVLb3NlWlM3SkNrMWlna1pXNGk4M1BsMGZycWQ4dncySFR0dVlSWW1YNTZhcmYwdlJfWERTSGxCWWhHZXNRSEl0b1VqYk5jaVVVbkx4akFiLXdQT1FleGFZVlU2bFYtY0RWNmVLTVNldkw1dXBDczhDdURPQkZVajRzel9BZ3VEc1FFcDRYVE0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb1lyMXZUMDFWeTRKb1BaWTFFU3N3WHY0MElkb2RLX3BqUHc3NVhMVkVLb3NlWlM3SkNrMWlna1pXNGk4M1BsMGZycWQ4dncySFR0dVlSWW1YNTZhcmYwdlJfWERTSGxCWWhHZXNRSEl0b1VqYk5jaVVVbkx4akFiLXdQT1FleGFZVlU2bFYtY0RWNmVLTVNldkw1dXBDczhDdURPQkZVajRzel9BZ3VEc1FFcDRYVE0?oc=5",
+      "source": "Ship & Bunker",
+      "category": "World",
+      "publishedAt": "2026-12-23T07:40:45Z"
+    },
+    {
+      "id": "a75fdf5fb83d1340bbfb",
+      "title": "World Bank Group Secures $321.5 Million International Financing For India’s Solar Energy Infrastructure - SolarQuarter",
+      "description": "World Bank Group Secures $321.5 Million International Financing For India’s Solar Energy Infrastructure SolarQuarter",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON0hTTEFjWFZsZWNfVENfMUI5Q2dlQ0V4a3VtdEE5ZXdCbGRnN2Y5ZThGTDFnaDZFb1I5TkJ0TS11V0o1dGVCdHdubVZIc21IY21wOHY0YVI4Zl8wRVpnMy02RnlacVR3RTFLY0NfNmozVWFNY3luTy02cFVHWnA2Ri1RcUh1eHBoWDhTSEM0czBscDJCRkNFRzFnSUI3cEFsejl2NnQ3RUVQYWpfWE9IWXVGWjIxQ0VObTVCckJTc0duTTk3R3BBVUpZcGh2ZDNBcVRiaw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON0hTTEFjWFZsZWNfVENfMUI5Q2dlQ0V4a3VtdEE5ZXdCbGRnN2Y5ZThGTDFnaDZFb1I5TkJ0TS11V0o1dGVCdHdubVZIc21IY21wOHY0YVI4Zl8wRVpnMy02RnlacVR3RTFLY0NfNmozVWFNY3luTy02cFVHWnA2Ri1RcUh1eHBoWDhTSEM0czBscDJCRkNFRzFnSUI3cEFsejl2NnQ3RUVQYWpfWE9IWXVGWjIxQ0VObTVCckJTc0duTTk3R3BBVUpZcGh2ZDNBcVRiaw?oc=5",
+      "source": "SolarQuarter",
+      "category": "World",
+      "publishedAt": "2026-12-23T05:19:50Z"
+    },
+    {
+      "id": "89aab9e3861477ba19ae",
+      "title": "Philippines named world's leading dive destination - VnExpress International",
+      "description": "Philippines named world's leading dive destination VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ0I1Tm95aGszNndRWURvZUxaV1lrbllFdU1jYXl5blV4UjVUaEtaSk1rakJqVzZKcTlxM09wQTloQ1BDaXpaNHhmTDZiQUpOclRKT3RSVzVxNm1FUTgyako0OFd0Qy1lQVhrNXozVU5vSFI1S1JwM2ZvY2hTekY2b3ZSVUhLTTJjUmhIQ2FhU3hLSVBOaVFjTW1WNHg4VkJJTW16dkxwSExTZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ0I1Tm95aGszNndRWURvZUxaV1lrbllFdU1jYXl5blV4UjVUaEtaSk1rakJqVzZKcTlxM09wQTloQ1BDaXpaNHhmTDZiQUpOclRKT3RSVzVxNm1FUTgyako0OFd0Qy1lQVhrNXozVU5vSFI1S1JwM2ZvY2hTekY2b3ZSVUhLTTJjUmhIQ2FhU3hLSVBOaVFjTW1WNHg4VkJJTW16dkxwSExTZw?oc=5",
+      "source": "VnExpress International",
+      "category": "World",
+      "publishedAt": "2026-12-23T04:25:11Z"
+    },
+    {
+      "id": "f56e28497a4848500cea",
+      "title": "CNN Rings in 2027 from Across the Asia Pacific, Delivers a Global New Year’s Eve Celebration with Live Coverage - CNN",
+      "description": "CNN Rings in 2027 from Across the Asia Pacific, Delivers a Global New Year’s Eve Celebration with Live Coverage CNN",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNLUhHZlJZWXAzXzJmeDd0V2hHdEhKQXVTemsza0pSSlgwNElVRjhCVmdRNEdYUGFNaGNqb2pUNXB1SC1aZ1g3NDJaYTd0RzhVdlFCelU4dWtMcm51OFNiTGVvODA1RFJ3a3gwa2tiLWY3WXVYMkN5R0prck9zM3RFLVBEaGRPbDBTM2JQRzY4cEpoUTRIVjRjcWkwQ0RPS29RZThjTjE2bWwxMnE4M3NoVWctRkY0ZEROU29OeFQ5cFZrcThDSC1zaGk4emVLUzVJdWJYSy1DaXBfbE85ZUFhSlhnVVFLcXg3SUY1RUgzY0pqTUJZZ2hfcV83ZnQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNLUhHZlJZWXAzXzJmeDd0V2hHdEhKQXVTemsza0pSSlgwNElVRjhCVmdRNEdYUGFNaGNqb2pUNXB1SC1aZ1g3NDJaYTd0RzhVdlFCelU4dWtMcm51OFNiTGVvODA1RFJ3a3gwa2tiLWY3WXVYMkN5R0prck9zM3RFLVBEaGRPbDBTM2JQRzY4cEpoUTRIVjRjcWkwQ0RPS29RZThjTjE2bWwxMnE4M3NoVWctRkY0ZEROU29OeFQ5cFZrcThDSC1zaGk4emVLUzVJdWJYSy1DaXBfbE85ZUFhSlhnVVFLcXg3SUY1RUgzY0pqTUJZZ2hfcV83ZnQ?oc=5",
+      "source": "CNN",
+      "category": "World",
+      "publishedAt": "2026-12-23T03:00:46Z"
+    },
+    {
+      "id": "5bfadd59f7a52b7e5016",
+      "title": "From Metro Lines To Expressways: 20 Infrastructure Projects India Got In 2026 - NDTV Profit",
+      "description": "From Metro Lines To Expressways: 20 Infrastructure Projects India Got In 2026 NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWDBrNkZ2aElRR2kxSVhWNEU2aGVWT1VLc2pRR3dHRUwzVGlsV1dtWmFMVE0wX1BtSlFmcU80SHk4OEhQX0UyZUJCUnlrQi04WEg0Nll4MkViYkRZR01jU1dLcEdzZ3JYMFlpNnZrSXlJZEgwX3NvTnBBbzEtWnNBYjQ0S294Z0hnNWRYd21oakRLeUctUXVHdFpnMnZXV0ZFMmJJSTViWTEwXzZuSk1KQXlEWG8yblFaOHNWM3VpeGVfRFpJWW11dW9EUmhWRndUN21ESnRpWDBVbk5FT2lKYg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWDBrNkZ2aElRR2kxSVhWNEU2aGVWT1VLc2pRR3dHRUwzVGlsV1dtWmFMVE0wX1BtSlFmcU80SHk4OEhQX0UyZUJCUnlrQi04WEg0Nll4MkViYkRZR01jU1dLcEdzZ3JYMFlpNnZrSXlJZEgwX3NvTnBBbzEtWnNBYjQ0S294Z0hnNWRYd21oakRLeUctUXVHdFpnMnZXV0ZFMmJJSTViWTEwXzZuSk1KQXlEWG8yblFaOHNWM3VpeGVfRFpJWW11dW9EUmhWRndUN21ESnRpWDBVbk5FT2lKYg?oc=5",
+      "source": "NDTV Profit",
+      "category": "India",
+      "publishedAt": "2026-12-23T01:42:51Z"
+    },
+    {
+      "id": "80f41aa36c7a15d254ff",
+      "title": "Scorching heat gives way to dangerous storms for millions as pre-Christmas heatwave eases - Nine.com.au",
+      "description": "Scorching heat gives way to dangerous storms for millions as pre-Christmas heatwave eases Nine.com.au",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQmhhcC15MnBDbkdNZ2hpNjFGNVdxLWcyeE9kZnZuU0xpaW45c0liUkJQQ21nMElsdTQ4UHJoSDgwMExxb084U0tXU05mYmhTUmJjVEJuNVB1Z1VNOXBrT2sxaDlXRDVoTktoU3Q5a3JlRGtGbnJTUFduNHpjY3VrakIyMjh1MXB6ZFBZTzJJenlfUXpNVThyc2JXekdvUVAzTF9fNFJtSERTRVhqYUk3ZFN3UmtTTTdEM3hRc2UwUDFaOVZhZmMyd1E2RU9TQm9W?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQmhhcC15MnBDbkdNZ2hpNjFGNVdxLWcyeE9kZnZuU0xpaW45c0liUkJQQ21nMElsdTQ4UHJoSDgwMExxb084U0tXU05mYmhTUmJjVEJuNVB1Z1VNOXBrT2sxaDlXRDVoTktoU3Q5a3JlRGtGbnJTUFduNHpjY3VrakIyMjh1MXB6ZFBZTzJJenlfUXpNVThyc2JXekdvUVAzTF9fNFJtSERTRVhqYUk3ZFN3UmtTTTdEM3hRc2UwUDFaOVZhZmMyd1E2RU9TQm9W?oc=5",
+      "source": "Nine.com.au",
+      "category": "Disaster",
+      "publishedAt": "2026-12-23T01:31:23Z"
+    },
     {
       "id": "5626d5e86fb624fd5ddd",
       "title": "Babcock International : completes landmark Submarine Recycling Programme using world-first methodology at Rosyth - www.marketscreener.com",
@@ -320,6 +394,16 @@
       "source": "Sortir à Paris",
       "category": "World",
       "publishedAt": "2026-12-22T19:28:33Z"
+    },
+    {
+      "id": "4c3d292e8e7f5c636644",
+      "title": "Vivekananda International Foundation, Muslim World League unveil Delhi Declaration on ‘Religious Harmony and Peaceful Coexistence’ - The Hindu",
+      "description": "Vivekananda International Foundation, Muslim World League unveil Delhi Declaration on ‘Religious Harmony and Peaceful Coexistence’ The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQlhVNnRhLUtOdkZzQ0pfMWRmeDk2a2JlSXNrS3BVeGxfSWdBX1dDd1NEUTdQcURQQnRVUzFzOXBLWFE1X1NTektOQWhWOHNVb0dmSHItVUJDUERtQnFPS2NXUUpHSXZvNlpFRXE3djFHaXFPUm41eFMtWG1hMTgwYW9BdTd3VzNzeWJMb25MWm1GbG1OSzgwX1JMYXFZTDBiM2dLUDFFMDNjUmhFeTBJYnc4TF9TWGxHSEdZdzBYRU5GLTJuV1h5Y0x3M3NGUEhGNFphQk5xbUlaa0IwcmhHc3Y2c2x5S2tEa3hCLUdB0gH0AUFVX3lxTE96ejhtR0xVaDdobWVuWkQ4OHlYRXJhaHZ0aTJ5czVMYVJRM2N4emRmS3d5LXlKcXZGdUNseXUzR1BvUUZZZ3VLV0VuR19PNkU3aWJxWjlnNVlpcjJnaTAxUXI5SHU4bmFwY0w3dHhDcVZnT3FDNVZpQzZoNXNkY2U3TERBRVVvenRQNTBnTV9SX1NoSTA4cnFzQUh2RE55aDNVMENyUFRHLS1ZNXcwYkUyNzhRVVVicXFGelI2SHY2WE82dTBmTDhGdkdPSDZaUE9UellVeFJtR0ZkOVN0UjhTTkNaSXRXZFl2ZU5LSTB5empYb1M?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQlhVNnRhLUtOdkZzQ0pfMWRmeDk2a2JlSXNrS3BVeGxfSWdBX1dDd1NEUTdQcURQQnRVUzFzOXBLWFE1X1NTektOQWhWOHNVb0dmSHItVUJDUERtQnFPS2NXUUpHSXZvNlpFRXE3djFHaXFPUm41eFMtWG1hMTgwYW9BdTd3VzNzeWJMb25MWm1GbG1OSzgwX1JMYXFZTDBiM2dLUDFFMDNjUmhFeTBJYnc4TF9TWGxHSEdZdzBYRU5GLTJuV1h5Y0x3M3NGUEhGNFphQk5xbUlaa0IwcmhHc3Y2c2x5S2tEa3hCLUdB0gH0AUFVX3lxTE96ejhtR0xVaDdobWVuWkQ4OHlYRXJhaHZ0aTJ5czVMYVJRM2N4emRmS3d5LXlKcXZGdUNseXUzR1BvUUZZZ3VLV0VuR19PNkU3aWJxWjlnNVlpcjJnaTAxUXI5SHU4bmFwY0w3dHhDcVZnT3FDNVZpQzZoNXNkY2U3TERBRVVvenRQNTBnTV9SX1NoSTA4cnFzQUh2RE55aDNVMENyUFRHLS1ZNXcwYkUyNzhRVVVicXFGelI2SHY2WE82dTBmTDhGdkdPSDZaUE9UellVeFJtR0ZkOVN0UjhTTkNaSXRXZFl2ZU5LSTB5empYb1M?oc=5",
+      "source": "The Hindu",
+      "category": "World",
+      "publishedAt": "2026-12-22T19:23:04Z"
     },
     {
       "id": "19b4120803f3eee4a9f9",
@@ -430,6 +514,16 @@
       "source": "UA.NEWS",
       "category": "World",
       "publishedAt": "2026-12-22T11:49:42Z"
+    },
+    {
+      "id": "c371673be4d363717250",
+      "title": "Tech Review 2026: Climate challenges and environmental responses - CGTN",
+      "description": "Tech Review 2026: Climate challenges and environmental responses CGTN",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSl9RWEZiSUFyTWxRcTJBaWxVWF9tOUs4QjZscTlLYzhDZ3Q2VVZSQmpKYlQ0SlA0MDRKaVV6bUxIOXppSGQxdWRCa1l1NnI4Z0EwT0x3cWJaaTZKMDVJX19BQWFCLUNxeUIxWVpKU0paLXZIVE5pUm5zekYzTEZWbWtUZjd5ZWlfMDctWGd0ZXhrWlVuSTJWOHRDN1g0eEs2b0hZaEx5REktbnk2Y1dfVnI0dlFXaTFfbDRmTQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSl9RWEZiSUFyTWxRcTJBaWxVWF9tOUs4QjZscTlLYzhDZ3Q2VVZSQmpKYlQ0SlA0MDRKaVV6bUxIOXppSGQxdWRCa1l1NnI4Z0EwT0x3cWJaaTZKMDVJX19BQWFCLUNxeUIxWVpKU0paLXZIVE5pUm5zekYzTEZWbWtUZjd5ZWlfMDctWGd0ZXhrWlVuSTJWOHRDN1g0eEs2b0hZaEx5REktbnk2Y1dfVnI0dlFXaTFfbDRmTQ?oc=5",
+      "source": "CGTN",
+      "category": "Environment",
+      "publishedAt": "2026-12-22T07:01:51Z"
     },
     {
       "id": "8f81663917f6c6f3d450",
@@ -1810,38 +1904,8 @@
       "source": "The Guardian",
       "category": "World",
       "publishedAt": "2026-12-16T09:27:00Z"
-    },
-    {
-      "id": "e88551d01a9c93ad77f9",
-      "title": "Ho Chi Minh City aims to become international-scale innovation, technology hub - SGGP English Edition",
-      "description": "Ho Chi Minh City aims to become international-scale innovation, technology hub SGGP English Edition",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPczlMb0lvNWlMZFJiNEdJYktXby1UbllNM0lpTnBNOUplei1wcUtyblQzZVBFaWl3OE9Pb05jdi1kRjh1bUZyaFQ1aksyZmxxN1A1bHRLSzRmOUh5M0lTbmVaT3BfUDNsS1hFQVRPMXgzTEJsQWthenFUaF9HVHFRc1hWZzU0Zm5nUHZGcEkyTDZVeERYNUY4cElGdjB6RmlXdFMyWTZ5UDk3eHdPenNtbW1Jc1hoT0U?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPczlMb0lvNWlMZFJiNEdJYktXby1UbllNM0lpTnBNOUplei1wcUtyblQzZVBFaWl3OE9Pb05jdi1kRjh1bUZyaFQ1aksyZmxxN1A1bHRLSzRmOUh5M0lTbmVaT3BfUDNsS1hFQVRPMXgzTEJsQWthenFUaF9HVHFRc1hWZzU0Zm5nUHZGcEkyTDZVeERYNUY4cElGdjB6RmlXdFMyWTZ5UDk3eHdPenNtbW1Jc1hoT0U?oc=5",
-      "source": "SGGP English Edition",
-      "category": "Technology",
-      "publishedAt": "2026-12-16T03:13:21Z"
-    },
-    {
-      "id": "047fe75b992aecda884b",
-      "title": "Trump, Xi and Europeans differ over global AI rules - Reuters",
-      "description": "Trump, Xi and Europeans differ over global AI rules Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
-      "source": "Reuters",
-      "category": "World",
-      "publishedAt": "2026-12-16T03:05:47Z"
-    },
-    {
-      "id": "d6407c00a9c7f1d76b76",
-      "title": "IMF approves release of $900 million for Argentina, urges global debt market return - Reuters",
-      "description": "IMF approves release of $900 million for Argentina, urges global debt market return Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR21KN0lDS2lKTmFwXzRQWjFIUmluVTJFbUs2NE1JOFpRR2pPTEZJcUxtWEV0VzMxa0kwVVVLMEs5SGd2ZEdobjI3RGFTTDhXRm9yOFQyaGRhZmVEQnFBY3lNVlFyTUFHU29hcEs0X3FVb05Va1NxeVlaaTZoWGxHZ2stM3pHU3pJcGpF?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR21KN0lDS2lKTmFwXzRQWjFIUmluVTJFbUs2NE1JOFpRR2pPTEZJcUxtWEV0VzMxa0kwVVVLMEs5SGd2ZEdobjI3RGFTTDhXRm9yOFQyaGRhZmVEQnFBY3lNVlFyTUFHU29hcEs0X3FVb05Va1NxeVlaaTZoWGxHZ2stM3pHU3pJcGpF?oc=5",
-      "source": "Reuters",
-      "category": "World",
-      "publishedAt": "2026-12-16T01:44:33Z"
     }
   ],
-  "lastUpdated": "2026-12-23T01:37:04Z",
-  "updatedAt": "2026-12-23T01:37:04Z"
+  "lastUpdated": "2026-12-23T08:31:22Z",
+  "updatedAt": "2026-12-23T08:31:22Z"
 }
