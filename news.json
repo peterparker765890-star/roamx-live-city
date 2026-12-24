@@ -240,68 +240,76 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-24T01:46:22Z",
-    "lastSuccessfulRun": "2026-12-23T21:27:54Z",
-    "lastUpdated": "2026-12-24T01:46:22Z",
-    "articlesAdded": 0,
+    "lastRun": "2026-12-24T08:29:51Z",
+    "lastSuccessfulRun": "2026-12-24T08:29:51Z",
+    "lastUpdated": "2026-12-24T08:29:51Z",
+    "articlesAdded": 4,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 0,
-    "failedSources": [
-      {
-        "source": "world_global",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "sdg_cities",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "india_news",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "technology_news",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "environment_news",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "india_environment",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "disaster_global",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "disaster_india",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "weather_global",
-        "error": "HTTP Error 503: Service Unavailable"
-      }
+    "duplicatesRemoved": 23,
+    "failedSources": [],
+    "newArticleIds": [
+      "ed29154f5a8bfe403f09",
+      "583503d679a3477ef0ee",
+      "4e9fe84813182f11329a",
+      "ac7f41177d3aa5daf7be"
     ],
-    "newArticleIds": [],
     "updatedArticleIds": [],
-    "articlesRemoved": 2,
-    "successfulSources": 0
+    "articlesRemoved": 3,
+    "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 172,
+    "totalArticles": 173,
     "categories": {
       "World": 136,
       "India": 3,
       "Technology": 5,
       "Environment": 17,
-      "Disaster": 11
+      "Disaster": 12
     },
-    "successfulSources": 0,
-    "failedSources": 9
+    "successfulSources": 9,
+    "failedSources": 0
   },
   "articles": [
+    {
+      "id": "ed29154f5a8bfe403f09",
+      "title": "Air India expands Mumbai international operations to offset Pakistan airspace closure - Dawn",
+      "description": "Air India expands Mumbai international operations to offset Pakistan airspace closure Dawn",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ3pOa2d0LVBlUFF1WW5sc2lCZVNpZjlnV2pZNjRGV0RMLTFpb191S1FxaFBjMEptb3VxUjU0ZlJqS2FuQ3FicWk0X1kxUkFLRDJLM3M0eTljTkFuQ1pjd2hXeUNmZ2JvX3NGRkhzNWpWU2JYcVNtMGRoUEw1Y0lJeFotR0NQMGIwSjA3MGpEV1JJMVNKWEtXeGVCXzQ2bU01REtmQXp0M3RvSVp3RlFiWTlMazhXa0o0bFJJ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ3pOa2d0LVBlUFF1WW5sc2lCZVNpZjlnV2pZNjRGV0RMLTFpb191S1FxaFBjMEptb3VxUjU0ZlJqS2FuQ3FicWk0X1kxUkFLRDJLM3M0eTljTkFuQ1pjd2hXeUNmZ2JvX3NGRkhzNWpWU2JYcVNtMGRoUEw1Y0lJeFotR0NQMGIwSjA3MGpEV1JJMVNKWEtXeGVCXzQ2bU01REtmQXp0M3RvSVp3RlFiWTlMazhXa0o0bFJJ?oc=5",
+      "source": "Dawn",
+      "category": "World",
+      "publishedAt": "2026-12-24T08:16:04Z"
+    },
+    {
+      "id": "583503d679a3477ef0ee",
+      "title": "Megaspeed International to be charged in Singapore court on Monday over handling of criminal proceeds | World News - Hindustan Times",
+      "description": "Megaspeed International to be charged in Singapore court on Monday over handling of criminal proceeds | World News Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNajNBdm1obEJXQktCMDZrVXV0VVBxeFY4bWpDU0tPalBjVGpRSTlwNTF0YVFPWnd6QjBsU0xGcWR5S3kyc2NHcWhGaVVrUGtfcU5RbTFVeG1xalktX3VRU1B4dUNjdWtXbmVlQ0lZd2YtV2YzRTZsSWtzUWNDRllLSlJrRm1SQ0w0M01jSXJQWklBalZOb2U0TnFGYkdnRWluOHFZbFBLX1ZlcW5ybWkzNkdBYWVQZ3hpSGpka0RWY1A4dkxrc1dBR3E1YmM1cENVbWhtcElQajNVT0tEd0UzRUNIb0Z4RWl5Q2VtOXE1YkhJNVBpdlQ40gH8AUFVX3lxTFBwWFNfd0dmdjk3OVVWempUUU1uOE93LVFqZ0tsMVp4VVNhOVNzV3ZZMFg3YjBzUEtMTGRVZXVzaXU2ZmZBUTRoYzh1ZFlZQVpjclNRZUZFeDEyQjdPWlUweDB0VFNRalh3WnZKdGktazFyb3RXSjV0MHI2WUF5dW1kLTFaWUpEV2Z2Vm9taW5UR2pFalNYQ3FEMEYzdnhvTC1NSEdVRDJRMkdUYnNnWWNSeVJZal8zSDRfQnJicEZwZTBfWUI1emZTN1lyb0lFRjBnOEEybEZ6dkg5MUJPN08yamhldHpQR1NfbHZhOTJBaWc1ejNPcXdtblZzTw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNajNBdm1obEJXQktCMDZrVXV0VVBxeFY4bWpDU0tPalBjVGpRSTlwNTF0YVFPWnd6QjBsU0xGcWR5S3kyc2NHcWhGaVVrUGtfcU5RbTFVeG1xalktX3VRU1B4dUNjdWtXbmVlQ0lZd2YtV2YzRTZsSWtzUWNDRllLSlJrRm1SQ0w0M01jSXJQWklBalZOb2U0TnFGYkdnRWluOHFZbFBLX1ZlcW5ybWkzNkdBYWVQZ3hpSGpka0RWY1A4dkxrc1dBR3E1YmM1cENVbWhtcElQajNVT0tEd0UzRUNIb0Z4RWl5Q2VtOXE1YkhJNVBpdlQ40gH8AUFVX3lxTFBwWFNfd0dmdjk3OVVWempUUU1uOE93LVFqZ0tsMVp4VVNhOVNzV3ZZMFg3YjBzUEtMTGRVZXVzaXU2ZmZBUTRoYzh1ZFlZQVpjclNRZUZFeDEyQjdPWlUweDB0VFNRalh3WnZKdGktazFyb3RXSjV0MHI2WUF5dW1kLTFaWUpEV2Z2Vm9taW5UR2pFalNYQ3FEMEYzdnhvTC1NSEdVRDJRMkdUYnNnWWNSeVJZal8zSDRfQnJicEZwZTBfWUI1emZTN1lyb0lFRjBnOEEybEZ6dkg5MUJPN08yamhldHpQR1NfbHZhOTJBaWc1ejNPcXdtblZzTw?oc=5",
+      "source": "Hindustan Times",
+      "category": "World",
+      "publishedAt": "2026-12-24T05:59:27Z"
+    },
+    {
+      "id": "4e9fe84813182f11329a",
+      "title": "Captured, convicted, and assassinated: 2026 — a year of turmoil for world leaders | Part 2 - The Hindu",
+      "description": "Captured, convicted, and assassinated: 2026 — a year of turmoil for world leaders | Part 2 The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWEh1T29hdkRtT3VHUERWTk9xa2hORHUyLTd6cmtNMlhYYl9qeFpRbzk3dkkxTHJSTWVLLWFmcG9YMEFCNUpaS3p4VHdCUTNGTWRiallzaU55VkZOWU4xUWhjZGdSNENER29xTHZWR2hCS2s1V2x0a1h5R3hMb0RsNUNHZk5SczFhbDNMclk3YjIxQ01sRHRlaEkzTlI4RzYyU0FQQnA5NXM4UFJyNUpzeTdEdVVUQnp5ZUotM1VkbTlKQWpPWlY4RHYyb1Y0RUMxWE15ZzFXS0N1VFFLWDVxadIB5wFBVV95cUxNclhzdXVxY2duU0x0SHowblJsTVA0eW9qVEl5U2JfRHNuN0tieXhkQ2RYcmZWZ21vN2ZGOGZFU21MVEttUmlhTHd5emcwM1BuWlo5SlEtV21ob1Q4SVVMYm0xem4wTWxzQUtiYzQ0RzF1OEhSZGROVW1jTV9DUy1uVnNIVGlXTS04MU5MejRRZnBJaGdadlhVWWZNeWlEQzAyVGVGb2p0TkFNRzVzcVAyS1g4d19jZEg1N3REWkxzVFZWRVZTbFBlZDFQUExheVl0ai1TSi1rLVU4WWVQWnl0ZmJaSXJYeUE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWEh1T29hdkRtT3VHUERWTk9xa2hORHUyLTd6cmtNMlhYYl9qeFpRbzk3dkkxTHJSTWVLLWFmcG9YMEFCNUpaS3p4VHdCUTNGTWRiallzaU55VkZOWU4xUWhjZGdSNENER29xTHZWR2hCS2s1V2x0a1h5R3hMb0RsNUNHZk5SczFhbDNMclk3YjIxQ01sRHRlaEkzTlI4RzYyU0FQQnA5NXM4UFJyNUpzeTdEdVVUQnp5ZUotM1VkbTlKQWpPWlY4RHYyb1Y0RUMxWE15ZzFXS0N1VFFLWDVxadIB5wFBVV95cUxNclhzdXVxY2duU0x0SHowblJsTVA0eW9qVEl5U2JfRHNuN0tieXhkQ2RYcmZWZ21vN2ZGOGZFU21MVEttUmlhTHd5emcwM1BuWlo5SlEtV21ob1Q4SVVMYm0xem4wTWxzQUtiYzQ0RzF1OEhSZGROVW1jTV9DUy1uVnNIVGlXTS04MU5MejRRZnBJaGdadlhVWWZNeWlEQzAyVGVGb2p0TkFNRzVzcVAyS1g4d19jZEg1N3REWkxzVFZWRVZTbFBlZDFQUExheVl0ai1TSi1rLVU4WWVQWnl0ZmJaSXJYeUE?oc=5",
+      "source": "The Hindu",
+      "category": "World",
+      "publishedAt": "2026-12-24T03:30:00Z"
+    },
+    {
+      "id": "ac7f41177d3aa5daf7be",
+      "title": "Natural disasters, political failures - civicus lens",
+      "description": "Natural disasters, political failures civicus lens",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TRzlPNkhBWEdMMmZrczVONDVVVXB0aEw4WDhNbnlaR3Z1dG1hZXFMMDh6U1JUQVhuOE8tY3BmYzctbmJZWHRsNV9rcG9yZGpkclhpbkJzRlQxaWpLZ1BBMGUxS3NSanItbi1JX3RzYw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TRzlPNkhBWEdMMmZrczVONDVVVXB0aEw4WDhNbnlaR3Z1dG1hZXFMMDh6U1JUQVhuOE8tY3BmYzctbmJZWHRsNV9rcG9yZGpkclhpbkJzRlQxaWpLZ1BBMGUxS3NSanItbi1JX3RzYw?oc=5",
+      "source": "civicus lens",
+      "category": "Disaster",
+      "publishedAt": "2026-12-24T01:39:52Z"
+    },
     {
       "id": "f32a56365aab26bde23c",
       "title": "Russia Strikes Kyiv Offices of International Committee of the Red Cross, Ukrainian Minister Says - U.S. News & World Report",
@@ -1991,38 +1999,8 @@
       "source": "thecanadianpressnews.ca",
       "category": "World",
       "publishedAt": "2026-12-17T08:48:45Z"
-    },
-    {
-      "id": "cc58f4cce251a63fe82a",
-      "title": "News : Building Global Learners at John Stanford and McDonald International Schools - Seattle Public Schools",
-      "description": "News : Building Global Learners at John Stanford and McDonald International Schools Seattle Public Schools",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOREtXNE9hc0FHcjJFMXlzbTVrZlhVendqa2NQNEJKNlFoeElYNFpDX3pyQWFfQTZfX0FwTnozMm5adzVaazgxZ2pjNE1ydWRTVVU5X0cxbVpCaVRqR3dOdmdONWNIYTdSX21CZGktdktVampud1pHcHpZWmFRejBIdWdSNEJaTmd2Zlh4dzEyY2l4djUwMVZRalJwWFVWaEdMN3VxWVpDd2swbVZLTmV1SU5iUQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOREtXNE9hc0FHcjJFMXlzbTVrZlhVendqa2NQNEJKNlFoeElYNFpDX3pyQWFfQTZfX0FwTnozMm5adzVaazgxZ2pjNE1ydWRTVVU5X0cxbVpCaVRqR3dOdmdONWNIYTdSX21CZGktdktVampud1pHcHpZWmFRejBIdWdSNEJaTmd2Zlh4dzEyY2l4djUwMVZRalJwWFVWaEdMN3VxWVpDd2swbVZLTmV1SU5iUQ?oc=5",
-      "source": "Seattle Public Schools",
-      "category": "World",
-      "publishedAt": "2026-12-17T08:27:46Z"
-    },
-    {
-      "id": "3c9d635d68b1f05ae1d8",
-      "title": "Cambodia's Techo named world's most beautiful airport - VnExpress International",
-      "description": "Cambodia's Techo named world's most beautiful airport VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaE11MjRGdGx3NUhuSUsxUk1XZ256U3I3M2Z5S2tSOW5FMXlxNnI2SEV2WDJFSTRiYnRDdkJFNHBmampmamtJUDNEX19ETlZoSENHaGN5RFRXb3dMVUhRX1ZHXzRUVXIzbGJRaVVPSWJyODlvdFptbDNDbWN3MmhTd1hfOXNqdEl4am5Sa0U1VTZ4dnFpYUFrVWJEaFRvaUt4N2VwcnQ2TW9VVXhGcGc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaE11MjRGdGx3NUhuSUsxUk1XZ256U3I3M2Z5S2tSOW5FMXlxNnI2SEV2WDJFSTRiYnRDdkJFNHBmampmamtJUDNEX19ETlZoSENHaGN5RFRXb3dMVUhRX1ZHXzRUVXIzbGJRaVVPSWJyODlvdFptbDNDbWN3MmhTd1hfOXNqdEl4am5Sa0U1VTZ4dnFpYUFrVWJEaFRvaUt4N2VwcnQ2TW9VVXhGcGc?oc=5",
-      "source": "VnExpress International",
-      "category": "World",
-      "publishedAt": "2026-12-17T08:03:26Z"
-    },
-    {
-      "id": "2439e971817b750ef9f0",
-      "title": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices - IEA - International Energy Agency",
-      "description": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices IEA - International Energy Agency",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0ZEMjhzS053UFlVU1V0U2dSUHhyNlZ1T0lLa1NTNDdnU0FIT0JnRGVucUpHRGl1ZDhla3pHcHc4MFVLN29mQUFiWGtNMllWLWV3djlaT0FuUk83eGxKanVHYVQtWTZiM1EtcTJtZkZNendubTYtbldVVmttcFdzc3ZPay1ubFY5aDUwY3FiSGNUUUt3OTUxMGV1TDdRRVJpS3pQRUdB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0ZEMjhzS053UFlVU1V0U2dSUHhyNlZ1T0lLa1NTNDdnU0FIT0JnRGVucUpHRGl1ZDhla3pHcHc4MFVLN29mQUFiWGtNMllWLWV3djlaT0FuUk83eGxKanVHYVQtWTZiM1EtcTJtZkZNendubTYtbldVVmttcFdzc3ZPay1ubFY5aDUwY3FiSGNUUUt3OTUxMGV1TDdRRVJpS3pQRUdB?oc=5",
-      "source": "IEA - International Energy Agency",
-      "category": "World",
-      "publishedAt": "2026-12-17T06:00:00Z"
     }
   ],
-  "lastUpdated": "2026-12-24T01:46:22Z",
-  "updatedAt": "2026-12-24T01:46:22Z"
+  "lastUpdated": "2026-12-24T08:29:51Z",
+  "updatedAt": "2026-12-24T08:29:51Z"
 }
