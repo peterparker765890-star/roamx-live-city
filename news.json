@@ -240,37 +240,66 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-24T15:54:07Z",
-    "lastSuccessfulRun": "2026-12-24T15:54:07Z",
-    "lastUpdated": "2026-12-24T15:54:07Z",
-    "articlesAdded": 5,
+    "lastRun": "2026-12-24T21:09:28Z",
+    "lastSuccessfulRun": "2026-12-24T21:09:28Z",
+    "lastUpdated": "2026-12-24T21:09:28Z",
+    "articlesAdded": 4,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 19,
+    "duplicatesRemoved": 20,
     "failedSources": [],
     "newArticleIds": [
-      "80277f7bd503908286ac",
-      "fe572869373bd72b6d42",
-      "f73371c586d00f08a719",
-      "3430110d0dfd8b104b84",
-      "5ee22d0d4ec94a1dcd72"
+      "331e38470ea9b5e669ac",
+      "d0351fe785478de271a6",
+      "3e3900c271511fc5183a",
+      "1b9f62c0c5f727fb4834"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 16,
+    "articlesRemoved": 6,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 162,
+    "totalArticles": 160,
     "categories": {
-      "World": 129,
+      "World": 127,
       "India": 3,
       "Technology": 4,
-      "Environment": 15,
-      "Disaster": 11
+      "Environment": 14,
+      "Disaster": 12
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "331e38470ea9b5e669ac",
+      "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure | World News - Hindustan Times",
+      "description": "Libyan authorities reopen Tripoli International Airport after 12 years of closure | World News Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZG90Z0xTWnlKVzMxNGk5ZmNueFBISVZWWnV1N2xrZjNOV3ZfbThhRng3SkFsaUpUMk9tbkY2VmNvLWpzOGRfZkJaWktUeHplOUdUU2FhOVp1Q2duRXpaTWRXaE14R2xOek11ZnViYUVUQ0N1T2tWYk9jRHJUb1Brb2Rra1dPNURBdXQ0NmJpLTZfaWx1cHUya0ZnY1JjSWdBTFFIWmZUOUx0R3pEMExGY0drdWttM2h1OUE4eWQtQldOaXVjVzZHTENOenUyVnptaGdmaENqVzN3Nk0y0gHiAUFVX3lxTE41cG1xa05pSkNfVzlRU0hLLUttRVlaZmlMa1RiOHRSWEIxSHNPRVNvb1VVQTZIeEp4c2RSeTk1V3hZZFRqbTBUZngyc3g3alAxNXhpaWpKVE5iaF92QVg5S3NTcm1UaTBTaC0zWVhUSXhBREt4UThObFJ5YXBGWjFRWmVWMWl4UTBsa2RiRDk0ZGNlQlVnZmJDQ0Z0cDdkTWtmcEZUcmEyZ1ZYUHNwX2xiRnQtYkN6dDctWUZ0b1NyeWhqSVZvaGNvRFMybHdKWktRak1SQVV3TUNCbjl1ZGFEa0E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZG90Z0xTWnlKVzMxNGk5ZmNueFBISVZWWnV1N2xrZjNOV3ZfbThhRng3SkFsaUpUMk9tbkY2VmNvLWpzOGRfZkJaWktUeHplOUdUU2FhOVp1Q2duRXpaTWRXaE14R2xOek11ZnViYUVUQ0N1T2tWYk9jRHJUb1Brb2Rra1dPNURBdXQ0NmJpLTZfaWx1cHUya0ZnY1JjSWdBTFFIWmZUOUx0R3pEMExGY0drdWttM2h1OUE4eWQtQldOaXVjVzZHTENOenUyVnptaGdmaENqVzN3Nk0y0gHiAUFVX3lxTE41cG1xa05pSkNfVzlRU0hLLUttRVlaZmlMa1RiOHRSWEIxSHNPRVNvb1VVQTZIeEp4c2RSeTk1V3hZZFRqbTBUZngyc3g3alAxNXhpaWpKVE5iaF92QVg5S3NTcm1UaTBTaC0zWVhUSXhBREt4UThObFJ5YXBGWjFRWmVWMWl4UTBsa2RiRDk0ZGNlQlVnZmJDQ0Z0cDdkTWtmcEZUcmEyZ1ZYUHNwX2xiRnQtYkN6dDctWUZ0b1NyeWhqSVZvaGNvRFMybHdKWktRak1SQVV3TUNCbjl1ZGFEa0E?oc=5",
+      "source": "Hindustan Times",
+      "category": "World",
+      "publishedAt": "2026-12-24T19:43:34Z"
+    },
+    {
+      "id": "d0351fe785478de271a6",
+      "title": "Christmas Storm Brings Heavy Rain, Flooding And Travel Disruptions Across U.S.: 12 outlets compared - NewsCord",
+      "description": "Christmas Storm Brings Heavy Rain, Flooding And Travel Disruptions Across U.S.: 12 outlets compared NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNlVxUHczOU92SG1GcEhuV0RaU1F6WmNLYVo5OGpfcU16d0ZXaFNYRW5QTEtMY2dzdHBPMFVFek1YYUpiME9Hdk8tcS1tdnZtSFowS2ZWVzAtMVJfN3RhLVhQT1N1cTJtaE11Wm9mS3NOMmd0MHdTM3NoQVN1Sjl4dkZmLXpGTVVyZldzNk5iZXFQNUlfd0R0TWQ1SE5SZlVLNVV3TEV0R1lnTC10TUJGSGIxWmcyaGdHNVRLb3czZnpIOWxKcGhGdXJkeEM1R3NB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNlVxUHczOU92SG1GcEhuV0RaU1F6WmNLYVo5OGpfcU16d0ZXaFNYRW5QTEtMY2dzdHBPMFVFek1YYUpiME9Hdk8tcS1tdnZtSFowS2ZWVzAtMVJfN3RhLVhQT1N1cTJtaE11Wm9mS3NOMmd0MHdTM3NoQVN1Sjl4dkZmLXpGTVVyZldzNk5iZXFQNUlfd0R0TWQ1SE5SZlVLNVV3TEV0R1lnTC10TUJGSGIxWmcyaGdHNVRLb3czZnpIOWxKcGhGdXJkeEM1R3NB?oc=5",
+      "source": "NewsCord",
+      "category": "Disaster",
+      "publishedAt": "2026-12-24T17:37:23Z"
+    },
+    {
+      "id": "3e3900c271511fc5183a",
+      "title": "The Changing World Order: International Law, Diplomacy and the Role of Youth - UNU | United Nations University",
+      "description": "The Changing World Order: International Law, Diplomacy and the Role of Youth UNU | United Nations University",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMldpeTRjZVF6cVNLNi0wbDVZRHZ6SG8zQnJOSUdoY3JfcXdhcUtic2w0Vm9LaWRObU90VXNwQ1E4dTRoT3NqZ1R1NW1VQzZZQWRRc3dDSVI0SjF1dFJFNnVVLVdXRVNYSzJuNmVDZnV1ZmpoUGFyQ2xQWGtOVGpTTlZYYS1JRjFKY2RGWnJ1Mlk5RnhfT1JPRnBWRjFsbHA1?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMldpeTRjZVF6cVNLNi0wbDVZRHZ6SG8zQnJOSUdoY3JfcXdhcUtic2w0Vm9LaWRObU90VXNwQ1E4dTRoT3NqZ1R1NW1VQzZZQWRRc3dDSVI0SjF1dFJFNnVVLVdXRVNYSzJuNmVDZnV1ZmpoUGFyQ2xQWGtOVGpTTlZYYS1JRjFKY2RGWnJ1Mlk5RnhfT1JPRnBWRjFsbHA1?oc=5",
+      "source": "UNU | United Nations University",
+      "category": "World",
+      "publishedAt": "2026-12-24T17:03:45Z"
+    },
     {
       "id": "80277f7bd503908286ac",
       "title": "Bisleri International Partners with Procam International for Tata Steel World 25K Kolkata 2026 - Business Standard",
@@ -310,6 +339,16 @@
       "source": "Vietnam.vn",
       "category": "Technology",
       "publishedAt": "2026-12-24T10:20:30Z"
+    },
+    {
+      "id": "1b9f62c0c5f727fb4834",
+      "title": "Climate change legislation will never look the same after BAAJA - Washington Examiner",
+      "description": "Climate change legislation will never look the same after BAAJA Washington Examiner",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS1RwWTFFc29Fbnl0V3Z6a1dMNUtBNzlMd0tmUFN2YUY0dzN6ZGp2SG9LNnFzVjlzR0pvNFdwY0QyWXVhNkhVMjZvRUdZbllYQWtkaGUyUm5zMmxqUXNoY0RvNWxkOWQ3U28tYVN2MkJzcXNMTXdOcDFnenY3Rk5nZ1lMbDhfaUc3a01uUHFqV3N4UlRmMGt6OEQ4YXBINDhJb1ZnVm9uYVpKODJ6dVhDZ3NrclNMZDhHUnlVek5B?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS1RwWTFFc29Fbnl0V3Z6a1dMNUtBNzlMd0tmUFN2YUY0dzN6ZGp2SG9LNnFzVjlzR0pvNFdwY0QyWXVhNkhVMjZvRUdZbllYQWtkaGUyUm5zMmxqUXNoY0RvNWxkOWQ3U28tYVN2MkJzcXNMTXdOcDFnenY3Rk5nZ1lMbDhfaUc3a01uUHFqV3N4UlRmMGt6OEQ4YXBINDhJb1ZnVm9uYVpKODJ6dVhDZ3NrclNMZDhHUnlVek5B?oc=5",
+      "source": "Washington Examiner",
+      "category": "Environment",
+      "publishedAt": "2026-12-24T10:00:00Z"
     },
     {
       "id": "ed29154f5a8bfe403f09",
@@ -1830,68 +1869,8 @@
       "source": "Lawrence Journal-World",
       "category": "World",
       "publishedAt": "2026-12-18T00:22:00Z"
-    },
-    {
-      "id": "2f68c5002a67c1749ddc",
-      "title": "Nation ranked 101 in the world to host international tournament next summer - talkSPORT",
-      "description": "Nation ranked 101 in the world to host international tournament next summer talkSPORT",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQVAza0RkTUlDRHpwdG5RTGdPQTdJOWJoTFM2UDJxYWxUei1PODloWVhYV2RUVVhmQVp2andMeUFOM2t3NEVLY1kxNzU0VmpiNFpyUUpIU0I1MTBiUGhqRk5tUUFtWnFuSkk2VFpnb1ZUcmNpYjdPbEpicmNvTTlnalNnbzBjVVlzTFpPOQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQVAza0RkTUlDRHpwdG5RTGdPQTdJOWJoTFM2UDJxYWxUei1PODloWVhYV2RUVVhmQVp2andMeUFOM2t3NEVLY1kxNzU0VmpiNFpyUUpIU0I1MTBiUGhqRk5tUUFtWnFuSkk2VFpnb1ZUcmNpYjdPbEpicmNvTTlnalNnbzBjVVlzTFpPOQ?oc=5",
-      "source": "talkSPORT",
-      "category": "World",
-      "publishedAt": "2026-12-17T20:19:56Z"
-    },
-    {
-      "id": "1eea4473052c40a1f1c2",
-      "title": "Is Climate Change Accelerating? - National Geographic",
-      "description": "Is Climate Change Accelerating? National Geographic",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT1pJdFFYYjNyRTZzdkhiSS0tcWhzTTdPckFDOHYyZUZFazRCSzJJSVZLcHFKYTZyT3psVFZ6b2xrS0JzWUFuSmRsMXJnUU5HZjk4czdHZm9PcmhsNlVBUG13dE0wNXRfVnZWQXR2VTFWZ3dJRVpTcDlHczBzdks2VUpMNlE2bnlkLUpkZkhB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT1pJdFFYYjNyRTZzdkhiSS0tcWhzTTdPckFDOHYyZUZFazRCSzJJSVZLcHFKYTZyT3psVFZ6b2xrS0JzWUFuSmRsMXJnUU5HZjk4czdHZm9PcmhsNlVBUG13dE0wNXRfVnZWQXR2VTFWZ3dJRVpTcDlHczBzdks2VUpMNlE2bnlkLUpkZkhB?oc=5",
-      "source": "National Geographic",
-      "category": "Environment",
-      "publishedAt": "2026-12-17T19:57:12Z"
-    },
-    {
-      "id": "66fe0fc68f0402c0cdb3",
-      "title": "Sun World International's Elena Hernandez Shares How AUTUMNCRISP® Brand Drives Category Growth - AndNowUKnow",
-      "description": "Sun World International's Elena Hernandez Shares How AUTUMNCRISP® Brand Drives Category Growth AndNowUKnow",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdklaZ2N5UFFqMDJzaURXeUxIblRQcHhwVndHMGUtLURrMFhUbnFrSndlekZCMHAwUmxJOEZEQXktSm9KdkFDbk45RVRDenNnZGhnTjBXYThmdWdiTUhMR09STVl0U1IwMGhfd2ZNNXQ4b3F3S3piaFVkMWFheWNmY21mQ1hFRU5aZmhHUDk0QzBKdG9HUGxPdHNzaHpSTlJTbFd1MTFObDRvWDRtWlVCNWpOc3ZfX2Q2UDhzU19VWDg2cnhIX3M0?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdklaZ2N5UFFqMDJzaURXeUxIblRQcHhwVndHMGUtLURrMFhUbnFrSndlekZCMHAwUmxJOEZEQXktSm9KdkFDbk45RVRDenNnZGhnTjBXYThmdWdiTUhMR09STVl0U1IwMGhfd2ZNNXQ4b3F3S3piaFVkMWFheWNmY21mQ1hFRU5aZmhHUDk0QzBKdG9HUGxPdHNzaHpSTlJTbFd1MTFObDRvWDRtWlVCNWpOc3ZfX2Q2UDhzU19VWDg2cnhIX3M0?oc=5",
-      "source": "AndNowUKnow",
-      "category": "World",
-      "publishedAt": "2026-12-17T19:01:16Z"
-    },
-    {
-      "id": "03b70baa24e105061bb9",
-      "title": "How Hartsfield–Jackson Atlanta International Airport Has Held The Title Of World's Busiest For Over 25 Years - Simple Flying",
-      "description": "How Hartsfield–Jackson Atlanta International Airport Has Held The Title Of World's Busiest For Over 25 Years Simple Flying",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnR5allHQnNuOVRzOEN0YlZIMXlkRXM4MF9VU3hHTm91bnJkZmkxaTZlWWh3TXduZC1ETFRMWWtGQzVNSk16ZmhnMVNPZTYyVTRMZmdOTklHa3o1aXQ5NTdxcF9BWmlPZTZENXdtT1JDbjhTakpjZVFHTWZaOEZoTDEyR3NiN09ud3NKNGU4X1FPUFVYSXlpd2FnVnlRUXU1cFFzTVVEOFA0ZkYtbGc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnR5allHQnNuOVRzOEN0YlZIMXlkRXM4MF9VU3hHTm91bnJkZmkxaTZlWWh3TXduZC1ETFRMWWtGQzVNSk16ZmhnMVNPZTYyVTRMZmdOTklHa3o1aXQ5NTdxcF9BWmlPZTZENXdtT1JDbjhTakpjZVFHTWZaOEZoTDEyR3NiN09ud3NKNGU4X1FPUFVYSXlpd2FnVnlRUXU1cFFzTVVEOFA0ZkYtbGc?oc=5",
-      "source": "Simple Flying",
-      "category": "World",
-      "publishedAt": "2026-12-17T19:00:19Z"
-    },
-    {
-      "id": "b7f23d1c97b3f8ad0afc",
-      "title": "Morocco Calls for Greater African Role in Global Trade Governance - Morocco World News",
-      "description": "Morocco Calls for Greater African Role in Global Trade Governance Morocco World News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV3lyVTkxLVE2Y05veFZkS0QwYXVlMmNnSDVyb1FvREJ3U0gzRXk1Zkx3aVRKQnQ3TnlIS01FOUNjNk0zUEhwWUJQS2FwTXRCdHlXcEhQUl9XZmJSYi04VDVQcC1ub1cteGh4WTc2REVIY1dzOHBQNGg2ZmE3czZINkFKcGs1algtUkFnc2RfVnl3XzdWR1lkamNhbDU3WmJ2UTZITk5oSk02czc1aWk0WENYSnM?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV3lyVTkxLVE2Y05veFZkS0QwYXVlMmNnSDVyb1FvREJ3U0gzRXk1Zkx3aVRKQnQ3TnlIS01FOUNjNk0zUEhwWUJQS2FwTXRCdHlXcEhQUl9XZmJSYi04VDVQcC1ub1cteGh4WTc2REVIY1dzOHBQNGg2ZmE3czZINkFKcGs1algtUkFnc2RfVnl3XzdWR1lkamNhbDU3WmJ2UTZITk5oSk02czc1aWk0WENYSnM?oc=5",
-      "source": "Morocco World News",
-      "category": "World",
-      "publishedAt": "2026-12-17T18:41:42Z"
-    },
-    {
-      "id": "0c43a8712c24aa725ee3",
-      "title": "What to do in face of growing ecological crises? 'Father of environmental justice' says more - National Catholic Reporter",
-      "description": "What to do in face of growing ecological crises? 'Father of environmental justice' says more National Catholic Reporter",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdk54Q0FwNXdDV2JPek9KX3JMYVAwc3lXWnkwcUlhOWdOTVBDYXJBQUR5VVUtUWNKVGt2UGo2U3dMc0N0Y1Ria3VtVlFrQnJkS2RJU2JzZXcwTmpjOEl2Sk9vVFlvUkI2TDR3ZDdmQXpYNkhMMlRHVGhSb2o0V0ctNi05eWsySnR4WVNwUk0zb0JEOFZrYTFqSXRXbXV3TGo4LWtiTTMzQWF1OWRK?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdk54Q0FwNXdDV2JPek9KX3JMYVAwc3lXWnkwcUlhOWdOTVBDYXJBQUR5VVUtUWNKVGt2UGo2U3dMc0N0Y1Ria3VtVlFrQnJkS2RJU2JzZXcwTmpjOEl2Sk9vVFlvUkI2TDR3ZDdmQXpYNkhMMlRHVGhSb2o0V0ctNi05eWsySnR4WVNwUk0zb0JEOFZrYTFqSXRXbXV3TGo4LWtiTTMzQWF1OWRK?oc=5",
-      "source": "National Catholic Reporter",
-      "category": "Environment",
-      "publishedAt": "2026-12-17T16:52:36Z"
     }
   ],
-  "lastUpdated": "2026-12-24T15:54:07Z",
-  "updatedAt": "2026-12-24T15:54:07Z"
+  "lastUpdated": "2026-12-24T21:09:28Z",
+  "updatedAt": "2026-12-24T21:09:28Z"
 }
