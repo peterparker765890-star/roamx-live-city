@@ -240,39 +240,66 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-23T21:27:54Z",
+    "lastRun": "2026-12-24T01:46:22Z",
     "lastSuccessfulRun": "2026-12-23T21:27:54Z",
-    "lastUpdated": "2026-12-23T21:27:54Z",
-    "articlesAdded": 9,
+    "lastUpdated": "2026-12-24T01:46:22Z",
+    "articlesAdded": 0,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 23,
-    "failedSources": [],
-    "newArticleIds": [
-      "f32a56365aab26bde23c",
-      "9133a49e70a60e19132d",
-      "fcca51ee61512cb422a3",
-      "d3d130ade66ac806daad",
-      "3ddcb5a1c6917d1a66d6",
-      "8bbb71d7123f979fc6d4",
-      "931e6554e95dde82aac6",
-      "2f4a9f1f264ebb9e8d5b",
-      "842557680022614ca90d"
+    "duplicatesRemoved": 0,
+    "failedSources": [
+      {
+        "source": "world_global",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "sdg_cities",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "india_news",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "technology_news",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "environment_news",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "india_environment",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "disaster_global",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "disaster_india",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "weather_global",
+        "error": "HTTP Error 503: Service Unavailable"
+      }
     ],
+    "newArticleIds": [],
     "updatedArticleIds": [],
-    "articlesRemoved": 4,
-    "successfulSources": 9
+    "articlesRemoved": 2,
+    "successfulSources": 0
   },
   "statistics": {
-    "totalArticles": 174,
+    "totalArticles": 172,
     "categories": {
-      "World": 138,
+      "World": 136,
       "India": 3,
       "Technology": 5,
       "Environment": 17,
       "Disaster": 11
     },
-    "successfulSources": 9,
-    "failedSources": 0
+    "successfulSources": 0,
+    "failedSources": 9
   },
   "articles": [
     {
@@ -1994,28 +2021,8 @@
       "source": "IEA - International Energy Agency",
       "category": "World",
       "publishedAt": "2026-12-17T06:00:00Z"
-    },
-    {
-      "id": "af760e5ca6d5174308cb",
-      "title": "Full Field revealed for Hobart International 2027, led by former world No.2 Paula Badosa - The First Serve",
-      "description": "Full Field revealed for Hobart International 2027, led by former world No.2 Paula Badosa The First Serve",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUm0wSHJ0Q2dxZjBicThYNEJyT1pKeXVjUlVNN0pkU2NWNTZVZkFTd1hiRzEwZFl6bGRkeXR6RjFTTTBvck4ydWlIbzlzX0RFWnBNRFh6bVcyMVNBMm9RbW9tVmMyZGZUQWZoNzNvVmlzZ1hEM3A1Z1hEQTV5bms3WWIzaUI5Z1BJT2pJT3NadnFreXBmbnZNZHdxVmZGaHZneGd3TGczUm0yQkVLMURYNGw4NjNMTVltc1ozVERnc3ptNm8?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUm0wSHJ0Q2dxZjBicThYNEJyT1pKeXVjUlVNN0pkU2NWNTZVZkFTd1hiRzEwZFl6bGRkeXR6RjFTTTBvck4ydWlIbzlzX0RFWnBNRFh6bVcyMVNBMm9RbW9tVmMyZGZUQWZoNzNvVmlzZ1hEM3A1Z1hEQTV5bms3WWIzaUI5Z1BJT2pJT3NadnFreXBmbnZNZHdxVmZGaHZneGd3TGczUm0yQkVLMURYNGw4NjNMTVltc1ozVERnc3ptNm8?oc=5",
-      "source": "The First Serve",
-      "category": "World",
-      "publishedAt": "2026-12-17T01:42:51Z"
-    },
-    {
-      "id": "4436aaa2fda8ced85c1a",
-      "title": "Hanoi's pho shop named among world's 100 great legendary restaurants - VnExpress International",
-      "description": "Hanoi's pho shop named among world's 100 great legendary restaurants VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPS2gzZ3plVmtmQmtpRGl2ZkRiemJQQWs4QmFYZXpQMGFhamxkUnp4aEJVZm4tY1RIcC1SSzM5WGRCRG5vTWVhUXhVeF9PVzQ2aVZYYWtHd1dtVmU3NDI2d1NNN0dadEpiMGZSVVZhUFIzS2h3WUpNTDVTOGpuNEM4ZF9lcHp0OGNvTENnM2dxOGhndnZvUFllMTR0TmJWaTQ0VHRQUHdpTFdjclh3dDVXUnRNbFdGYi1VdC1iT21UWDNialFxX1FVdmNR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPS2gzZ3plVmtmQmtpRGl2ZkRiemJQQWs4QmFYZXpQMGFhamxkUnp4aEJVZm4tY1RIcC1SSzM5WGRCRG5vTWVhUXhVeF9PVzQ2aVZYYWtHd1dtVmU3NDI2d1NNN0dadEpiMGZSVVZhUFIzS2h3WUpNTDVTOGpuNEM4ZF9lcHp0OGNvTENnM2dxOGhndnZvUFllMTR0TmJWaTQ0VHRQUHdpTFdjclh3dDVXUnRNbFdGYi1VdC1iT21UWDNialFxX1FVdmNR?oc=5",
-      "source": "VnExpress International",
-      "category": "World",
-      "publishedAt": "2026-12-17T00:47:37Z"
     }
   ],
-  "lastUpdated": "2026-12-23T21:27:54Z",
-  "updatedAt": "2026-12-23T21:27:54Z"
+  "lastUpdated": "2026-12-24T01:46:22Z",
+  "updatedAt": "2026-12-24T01:46:22Z"
 }
