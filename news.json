@@ -240,40 +240,57 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-25T16:21:26Z",
-    "lastSuccessfulRun": "2026-12-25T16:21:26Z",
-    "lastUpdated": "2026-12-25T16:21:26Z",
-    "articlesAdded": 8,
+    "lastRun": "2026-12-25T21:28:26Z",
+    "lastSuccessfulRun": "2026-12-25T21:28:26Z",
+    "lastUpdated": "2026-12-25T21:28:26Z",
+    "articlesAdded": 5,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 21,
+    "duplicatesRemoved": 20,
     "failedSources": [],
     "newArticleIds": [
-      "d1465b4b4d45cee60d52",
-      "8648539f130a6a4907ba",
-      "4e241ec14f8df316f67e",
-      "3e7e73c209ee8de67097",
-      "fdc65c7b23f6b9ee72ef",
-      "b92e0f056a96952e42ff",
-      "762d59b4267fef952e48",
-      "0f561c2f88d2c795aa09"
+      "76b88d5e131bfd2cd937",
+      "71a5f7444ffe20393831",
+      "968c354510117e50afc3",
+      "00126fdae90a6ec27b65",
+      "d73c7f41c3fb5c9b5f2f"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 10,
+    "articlesRemoved": 2,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 162,
+    "totalArticles": 165,
     "categories": {
-      "World": 131,
+      "World": 133,
       "India": 3,
       "Technology": 2,
-      "Environment": 14,
+      "Environment": 15,
       "Disaster": 12
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "76b88d5e131bfd2cd937",
+      "title": "The biggest international news of 2026 - wng.org",
+      "description": "The biggest international news of 2026 wng.org",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXbjc4NF9UeVI1MUxBS01PWlBROUdST2ZrN1RSRWVCd2lMUGVjNThlZTQxd2NCOWVDVlVENU1acWRxWGxOYzFwb044eDlSVVZoUDVsaV8zM1oyMGNnSkpEYTkwV0JXeEpkTHJlcm1RTDg2X0pidG11RC1rX3FaRDQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXbjc4NF9UeVI1MUxBS01PWlBROUdST2ZrN1RSRWVCd2lMUGVjNThlZTQxd2NCOWVDVlVENU1acWRxWGxOYzFwb044eDlSVVZoUDVsaV8zM1oyMGNnSkpEYTkwV0JXeEpkTHJlcm1RTDg2X0pidG11RC1rX3FaRDQ?oc=5",
+      "source": "wng.org",
+      "category": "World",
+      "publishedAt": "2026-12-25T18:51:00Z"
+    },
+    {
+      "id": "71a5f7444ffe20393831",
+      "title": "Libya reopens Tripoli International Airport after twelve years - Antigua News",
+      "description": "Libya reopens Tripoli International Airport after twelve years Antigua News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcVJNT1pKTURyU3VrQmgybVVwOWdoMW12Unp6aFdOc2NydUJGWmNPb0RCaHpKcGJNb3R5MXExYXY3Z1FGNUpUaGczQVNPcEQ3Rll0Y3dNbWllZHBjaV9fckNPVWUyVTJwYkNXWTIwQ05yWV9ZWXZXNGd4R0FTMW8yTmpmcWhoVmwwWFE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcVJNT1pKTURyU3VrQmgybVVwOWdoMW12Unp6aFdOc2NydUJGWmNPb0RCaHpKcGJNb3R5MXExYXY3Z1FGNUpUaGczQVNPcEQ3Rll0Y3dNbWllZHBjaV9fckNPVWUyVTJwYkNXWTIwQ05yWV9ZWXZXNGd4R0FTMW8yTmpmcWhoVmwwWFE?oc=5",
+      "source": "Antigua News",
+      "category": "World",
+      "publishedAt": "2026-12-25T17:13:17Z"
+    },
     {
       "id": "d1465b4b4d45cee60d52",
       "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message - International - World - Ahram Online",
@@ -283,6 +300,26 @@
       "source": "Ahram Online",
       "category": "World",
       "publishedAt": "2026-12-25T15:51:49Z"
+    },
+    {
+      "id": "968c354510117e50afc3",
+      "title": "Urbi et Orbi: Pope Leo XIV condemns ‘grave violations of international humanitarian law’ - Catholic World Report",
+      "description": "Urbi et Orbi: Pope Leo XIV condemns ‘grave violations of international humanitarian law’ Catholic World Report",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMVg3T1Itbjg4THFqZFRpT2ZPUkFfZ0NsUlRzdklIWFZnMDBFUkpZTk5PUjJWNXRRS2Y4anBmMFdDMENhUl9DOTdsd09RZzRSazlRUi01dEN0WWtmNXdDRUhWYmFBakFPcmJiU1VyUnhrSU9wNW1DX2EyTU45N1VOUXdSZmplZGozYTdYYXpfTEk5VTRqRmxYMmpDNE41UkVUaVBOT0RSd1UyN1lOc1hHWGluckRjMUl6R0h0eWs2NHMtLWIydkFsUkFLOVgwQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMVg3T1Itbjg4THFqZFRpT2ZPUkFfZ0NsUlRzdklIWFZnMDBFUkpZTk5PUjJWNXRRS2Y4anBmMFdDMENhUl9DOTdsd09RZzRSazlRUi01dEN0WWtmNXdDRUhWYmFBakFPcmJiU1VyUnhrSU9wNW1DX2EyTU45N1VOUXdSZmplZGozYTdYYXpfTEk5VTRqRmxYMmpDNE41UkVUaVBOT0RSd1UyN1lOc1hHWGluckRjMUl6R0h0eWs2NHMtLWIydkFsUkFLOVgwQQ?oc=5",
+      "source": "Catholic World Report",
+      "category": "World",
+      "publishedAt": "2026-12-25T15:51:19Z"
+    },
+    {
+      "id": "00126fdae90a6ec27b65",
+      "title": "China vows to retaliate against US chip export controls - International - World - Ahram Online",
+      "description": "China vows to retaliate against US chip export controls - International - World Ahram Online",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWRHbjBHcGdlM1hlc2xtOWM3QjRyeXdFSzcwWVd5WHltckltc2RDNks4NVNRVWlZNmZ0TzFXM01JZklYeGZhMkF3MEtDdkZCb2pvVmNHVTVoWldXVk50TExxN01GTkd2V2N0ZEwwWXlHRlBWdHRhVWtIVDhtcm1DcFczZDNNenAtLUVHYU1OMFVJM0stVzJyQ2NmWGtTSVQtQzE4bnlCT0ZWWTlfMlE3UlVn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWRHbjBHcGdlM1hlc2xtOWM3QjRyeXdFSzcwWVd5WHltckltc2RDNks4NVNRVWlZNmZ0TzFXM01JZklYeGZhMkF3MEtDdkZCb2pvVmNHVTVoWldXVk50TExxN01GTkd2V2N0ZEwwWXlHRlBWdHRhVWtIVDhtcm1DcFczZDNNenAtLUVHYU1OMFVJM0stVzJyQ2NmWGtTSVQtQzE4bnlCT0ZWWTlfMlE3UlVn?oc=5",
+      "source": "Ahram Online",
+      "category": "World",
+      "publishedAt": "2026-12-25T14:52:43Z"
     },
     {
       "id": "8648539f130a6a4907ba",
@@ -743,6 +780,16 @@
       "source": "Бабель",
       "category": "World",
       "publishedAt": "2026-12-23T09:13:38Z"
+    },
+    {
+      "id": "d73c7f41c3fb5c9b5f2f",
+      "title": "How climate change is helping trees fight climate change - Grist",
+      "description": "How climate change is helping trees fight climate change Grist",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDhCWEx0X0MyWTRhYm9yU0w5ajJIOEVHdzNYT1JLa2w4N21XcU91U1BXYmxudXRKM1NJNGpMQ1RNRjI0ejhSaHlERWxWcW1yR1JQbkcxbkRVSEtjbXNmLXdFc1RuSGJ3b0c2a2FBTjYxTHZKNElUcWpDNGc3cGtaTFlocGczQWhEMHBwVGtR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDhCWEx0X0MyWTRhYm9yU0w5ajJIOEVHdzNYT1JLa2w4N21XcU91U1BXYmxudXRKM1NJNGpMQ1RNRjI0ejhSaHlERWxWcW1yR1JQbkcxbkRVSEtjbXNmLXdFc1RuSGJ3b0c2a2FBTjYxTHZKNElUcWpDNGc3cGtaTFlocGczQWhEMHBwVGtR?oc=5",
+      "source": "Grist",
+      "category": "Environment",
+      "publishedAt": "2026-12-23T09:00:19Z"
     },
     {
       "id": "e88f060e0d4f1ca97bd2",
@@ -1873,28 +1920,8 @@
       "source": "ShiaWaves",
       "category": "World",
       "publishedAt": "2026-12-18T21:43:12Z"
-    },
-    {
-      "id": "e7637763df7c1331da78",
-      "title": "What in the World? - Foreign Policy",
-      "description": "What in the World? Foreign Policy",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS0hrYnUtRkx4TGFlbEVmdnN5azlGY3Q5NUxrcnVzeW10NW1TdFZ6YWxSb012NVByR05ZQjJCcWJsbDg1WGdWRGZBV1JhNTQ5anYyTHUya1Y2bi0yRXlLSWJuRGFPZkZJVjBuTWlWRDVBMEFadGxHanlQY1R2UFh4alB4ZUJ2QjRUWk9Qd0hqMDdHdDN1N2drS2trYk1RZFZ5dnc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS0hrYnUtRkx4TGFlbEVmdnN5azlGY3Q5NUxrcnVzeW10NW1TdFZ6YWxSb012NVByR05ZQjJCcWJsbDg1WGdWRGZBV1JhNTQ5anYyTHUya1Y2bi0yRXlLSWJuRGFPZkZJVjBuTWlWRDVBMEFadGxHanlQY1R2UFh4alB4ZUJ2QjRUWk9Qd0hqMDdHdDN1N2drS2trYk1RZFZ5dnc?oc=5",
-      "source": "Foreign Policy",
-      "category": "World",
-      "publishedAt": "2026-12-18T19:20:57Z"
-    },
-    {
-      "id": "0a4e29a9b57c9655607e",
-      "title": "‘International legitimacy’: Eisenkot and the rebranding of a genocidal war - People's World",
-      "description": "‘International legitimacy’: Eisenkot and the rebranding of a genocidal war People's World",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc0MwTENCVGVJZUtWRXZDV05YcFJwYWk0YlU1Y3ZCd0V6NzFxTGRJSDJuN0Nibm1majNLek9MY1lmN09VVHVtNzFuLThaN1NGSVdtbkZpVEpRUkphYm9YdWl0Y0M1bm9fd1VGN1I3YWJfS2NkWUZQRUM2V1NDLVdDWFFWTGRiV0JJZ0R1Z09ydlZsTWpiTTdvM2VlSllZVWMybUZUWUlJU1FEdmhCTWc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc0MwTENCVGVJZUtWRXZDV05YcFJwYWk0YlU1Y3ZCd0V6NzFxTGRJSDJuN0Nibm1majNLek9MY1lmN09VVHVtNzFuLThaN1NGSVdtbkZpVEpRUkphYm9YdWl0Y0M1bm9fd1VGN1I3YWJfS2NkWUZQRUM2V1NDLVdDWFFWTGRiV0JJZ0R1Z09ydlZsTWpiTTdvM2VlSllZVWMybUZUWUlJU1FEdmhCTWc?oc=5",
-      "source": "People's World",
-      "category": "World",
-      "publishedAt": "2026-12-18T16:50:15Z"
     }
   ],
-  "lastUpdated": "2026-12-25T16:21:26Z",
-  "updatedAt": "2026-12-25T16:21:26Z"
+  "lastUpdated": "2026-12-25T21:28:26Z",
+  "updatedAt": "2026-12-25T21:28:26Z"
 }
