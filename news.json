@@ -240,27 +240,27 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-24T21:09:28Z",
-    "lastSuccessfulRun": "2026-12-24T21:09:28Z",
-    "lastUpdated": "2026-12-24T21:09:28Z",
+    "lastRun": "2026-12-25T01:37:08Z",
+    "lastSuccessfulRun": "2026-12-25T01:37:08Z",
+    "lastUpdated": "2026-12-25T01:37:08Z",
     "articlesAdded": 4,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 20,
+    "duplicatesRemoved": 21,
     "failedSources": [],
     "newArticleIds": [
-      "331e38470ea9b5e669ac",
-      "d0351fe785478de271a6",
-      "3e3900c271511fc5183a",
-      "1b9f62c0c5f727fb4834"
+      "8e06cf1b08f78cc1b6ca",
+      "2472daafed4002ae5304",
+      "b6c286477256be0fd11f",
+      "dd055c2b431889ff15e5"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 6,
+    "articlesRemoved": 3,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 160,
+    "totalArticles": 161,
     "categories": {
-      "World": 127,
+      "World": 128,
       "India": 3,
       "Technology": 4,
       "Environment": 14,
@@ -271,6 +271,36 @@
   },
   "articles": [
     {
+      "id": "8e06cf1b08f78cc1b6ca",
+      "title": "Key international events shaping the world in 2026 - Vietnam.vn",
+      "description": "Key international events shaping the world in 2026 Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX1FXSGM4SFNBbGlXUWxxYjZMcXhzZUkxTk5ESHVlOW8tM3lTam1iX3ZwcExoUUl5ZHlUZ21aX2tUbE5qSEFLVVVVQXBSb3ZRMXg0TDVIZVMxZGRsV1hJN0FocDUyLXVuMUM5ekJzQndRQlhxMGw0UkFnXzg0YUdxU0JicndjYTRpd05J?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX1FXSGM4SFNBbGlXUWxxYjZMcXhzZUkxTk5ESHVlOW8tM3lTam1iX3ZwcExoUUl5ZHlUZ21aX2tUbE5qSEFLVVVVQXBSb3ZRMXg0TDVIZVMxZGRsV1hJN0FocDUyLXVuMUM5ekJzQndRQlhxMGw0UkFnXzg0YUdxU0JicndjYTRpd05J?oc=5",
+      "source": "Vietnam.vn",
+      "category": "World",
+      "publishedAt": "2026-12-25T00:46:01Z"
+    },
+    {
+      "id": "2472daafed4002ae5304",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station - BBC",
+      "description": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIdWQwbFdaSzgtZkZJYjd0THpfbF9BZFN6bXRPV2R2VnU5YktoVTZ5d29LeDh6MHl2anh0TjZTWXFBQ1BCZ1hLNGV5Nk91TXE0a1FYUDlSX0pucms?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIdWQwbFdaSzgtZkZJYjd0THpfbF9BZFN6bXRPV2R2VnU5YktoVTZ5d29LeDh6MHl2anh0TjZTWXFBQ1BCZ1hLNGV5Nk91TXE0a1FYUDlSX0pucms?oc=5",
+      "source": "BBC",
+      "category": "World",
+      "publishedAt": "2026-12-24T20:54:43Z"
+    },
+    {
+      "id": "b6c286477256be0fd11f",
+      "title": "Libyan Authorities Reopen Tripoli International Airport After 12 Years of Closure - U.S. News & World Report",
+      "description": "Libyan Authorities Reopen Tripoli International Airport After 12 Years of Closure U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX1k5Zkp2eTdyMkkwYlBjMVBGRlRsdmRjTFdZdjZ0VFFVVS1yYVdOT25YcjY2LXU5QS1JWHF3SGxJVUlZQndhZ25taVE4OWFHMlpObnVYWmZQQ0NTMXpmSGg0TVNpbF9jdnBBaVBhSWVBZ3c0Qnkzb2NLemVnbmc1OHhEekw5bUpDb1hpeVBJbVU1LW1aV1dyZmJzMjVDUHJkT0s4Uk5oak9XMlZ2NG1SMmMyR21obFpTR1lHUy1vVWVHMktZVjVBRWQzbHRwdklm?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX1k5Zkp2eTdyMkkwYlBjMVBGRlRsdmRjTFdZdjZ0VFFVVS1yYVdOT25YcjY2LXU5QS1JWHF3SGxJVUlZQndhZ25taVE4OWFHMlpObnVYWmZQQ0NTMXpmSGg0TVNpbF9jdnBBaVBhSWVBZ3c0Qnkzb2NLemVnbmc1OHhEekw5bUpDb1hpeVBJbVU1LW1aV1dyZmJzMjVDUHJkT0s4Uk5oak9XMlZ2NG1SMmMyR21obFpTR1lHUy1vVWVHMktZVjVBRWQzbHRwdklm?oc=5",
+      "source": "U.S. News & World Report",
+      "category": "World",
+      "publishedAt": "2026-12-24T19:44:00Z"
+    },
+    {
       "id": "331e38470ea9b5e669ac",
       "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure | World News - Hindustan Times",
       "description": "Libyan authorities reopen Tripoli International Airport after 12 years of closure | World News Hindustan Times",
@@ -279,6 +309,16 @@
       "source": "Hindustan Times",
       "category": "World",
       "publishedAt": "2026-12-24T19:43:34Z"
+    },
+    {
+      "id": "dd055c2b431889ff15e5",
+      "title": "Peter Lakai earns international praise as All Blacks look towards 2027 World Cup - Kaniva Tonga News",
+      "description": "Peter Lakai earns international praise as All Blacks look towards 2027 World Cup Kaniva Tonga News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUXNrTTZnTjRqMVFrQU9KRkx6YW5fNjhGZFozcm9mWEVQVDBJSDlZcXVsTmM1UXFYWEtTZ3MzT1haeFZxalB3YTd6WnNMV1g3ZXJzZ3BKMWNWRVVITEVnRUxwQ3p3dzFILVhCMFAxMjZENUhjQXVHRXpyYlFXQzN4RTZFNUROYXY0amc1Q3JsMVhMOFEwZnNkbWJsVkhESWxCV2RGMHJRYzY3YXFuRVVlWEJyOGI5QQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUXNrTTZnTjRqMVFrQU9KRkx6YW5fNjhGZFozcm9mWEVQVDBJSDlZcXVsTmM1UXFYWEtTZ3MzT1haeFZxalB3YTd6WnNMV1g3ZXJzZ3BKMWNWRVVITEVnRUxwQ3p3dzFILVhCMFAxMjZENUhjQXVHRXpyYlFXQzN4RTZFNUROYXY0amc1Q3JsMVhMOFEwZnNkbWJsVkhESWxCV2RGMHJRYzY3YXFuRVVlWEJyOGI5QQ?oc=5",
+      "source": "Kaniva Tonga News",
+      "category": "World",
+      "publishedAt": "2026-12-24T18:58:19Z"
     },
     {
       "id": "d0351fe785478de271a6",
@@ -298,7 +338,7 @@
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMldpeTRjZVF6cVNLNi0wbDVZRHZ6SG8zQnJOSUdoY3JfcXdhcUtic2w0Vm9LaWRObU90VXNwQ1E4dTRoT3NqZ1R1NW1VQzZZQWRRc3dDSVI0SjF1dFJFNnVVLVdXRVNYSzJuNmVDZnV1ZmpoUGFyQ2xQWGtOVGpTTlZYYS1JRjFKY2RGWnJ1Mlk5RnhfT1JPRnBWRjFsbHA1?oc=5",
       "source": "UNU | United Nations University",
       "category": "World",
-      "publishedAt": "2026-12-24T17:03:45Z"
+      "publishedAt": "2026-12-24T17:05:45Z"
     },
     {
       "id": "80277f7bd503908286ac",
@@ -1839,38 +1879,8 @@
       "source": "VnExpress International",
       "category": "World",
       "publishedAt": "2026-12-18T02:17:28Z"
-    },
-    {
-      "id": "b9bb1f241f350c63bbde",
-      "title": "International Criminal Court Unseals Arrest Warrants for Two Venezuelan Officials - WSJ",
-      "description": "International Criminal Court Unseals Arrest Warrants for Two Venezuelan Officials WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWEVQVnVQNDdyRXhIUmM3cm56UDFhNlo2U3pmSVVsSUJqR3U4b253dUtCY1RtUzBrakdfNURCMGpjNjNlNS1WWFJzZ2Nnd0tLQWNHandYdXNVbUh2V2xUYjVfUW1kSlhzNm5XanFxT3pkRXJPRUV6SGo0bEpTeFVkRF82N0hEM3FldTJNRUlXZGhncU8ybE9hVzdHZTQ4NV85YzJxZDFSMV91WFphUVRpLWFrSndqTW9fcXdKa1dmVExtZnM?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWEVQVnVQNDdyRXhIUmM3cm56UDFhNlo2U3pmSVVsSUJqR3U4b253dUtCY1RtUzBrakdfNURCMGpjNjNlNS1WWFJzZ2Nnd0tLQWNHandYdXNVbUh2V2xUYjVfUW1kSlhzNm5XanFxT3pkRXJPRUV6SGo0bEpTeFVkRF82N0hEM3FldTJNRUlXZGhncU8ybE9hVzdHZTQ4NV85YzJxZDFSMV91WFphUVRpLWFrSndqTW9fcXdKa1dmVExtZnM?oc=5",
-      "source": "WSJ",
-      "category": "World",
-      "publishedAt": "2026-12-18T01:05:01Z"
-    },
-    {
-      "id": "f99af61c89d4318fe233",
-      "title": "US senators introduce bill to permanently protect OPT program for international students | Hindustan Times - Hindustan Times",
-      "description": "US senators introduce bill to permanently protect OPT program for international students | Hindustan Times Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQelVoNEkyWG9QYmpDanl6bU9ZX1J4WXJkTDBJSGRaaGJxZVJiV0tNRHpwSWthY2JDaEhJTHI5dnpjYlpSM0NPY1RyRURSNktVemtBVkNZclBzR0lsT0NZTXJvY3djQVRJa1FhenlET1FtUE9rYkVmMW9QenlJMEJBUFBQLWRpTVVuX3VSbHhwaXZyVFFndlBiZjBwMVdhbG9uNlpLN05ZaDF5aFFrLW1JWVNZZnJ4clk5d3RYeDlFaUEyU25IRVdfMkJoTUswdkIteUdZaGdHWC1odU5PczBRUk13VkQxemdMSFp5MzBWcnPSAfYBQVVfeXFMT1VUcGE2WWp2VnFTQ0lkc0tGLWQxSFFtUXotUl9ORXpPeHpVc1ZLSnFlbFI4OXQ0ZGJrRUNoS0pfQW1qaElhemNkRXp6dmZKVHJNVlpBbDg1MHhiQ2lqYTBORHI1ZmtpOXhIRXd0RzFZTl9PUm1aZlpnVnl6bTRFV1RuSWx4YnFHNXFya2R4MjRMZFMzRGc4M2toSDBDb1l5Y0poRlk3TXRFMFIxWFlGODJseW81R2RmaExDR1haWEhCMVg5Z2ZhTGVUaThWZ0dkT1dEYW5mektYTWZKUExJYmxmMlFlOWtyZktodUM2ZXR4WjZCSHJn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQelVoNEkyWG9QYmpDanl6bU9ZX1J4WXJkTDBJSGRaaGJxZVJiV0tNRHpwSWthY2JDaEhJTHI5dnpjYlpSM0NPY1RyRURSNktVemtBVkNZclBzR0lsT0NZTXJvY3djQVRJa1FhenlET1FtUE9rYkVmMW9QenlJMEJBUFBQLWRpTVVuX3VSbHhwaXZyVFFndlBiZjBwMVdhbG9uNlpLN05ZaDF5aFFrLW1JWVNZZnJ4clk5d3RYeDlFaUEyU25IRVdfMkJoTUswdkIteUdZaGdHWC1odU5PczBRUk13VkQxemdMSFp5MzBWcnPSAfYBQVVfeXFMT1VUcGE2WWp2VnFTQ0lkc0tGLWQxSFFtUXotUl9ORXpPeHpVc1ZLSnFlbFI4OXQ0ZGJrRUNoS0pfQW1qaElhemNkRXp6dmZKVHJNVlpBbDg1MHhiQ2lqYTBORHI1ZmtpOXhIRXd0RzFZTl9PUm1aZlpnVnl6bTRFV1RuSWx4YnFHNXFya2R4MjRMZFMzRGc4M2toSDBDb1l5Y0poRlk3TXRFMFIxWFlGODJseW81R2RmaExDR1haWEhCMVg5Z2ZhTGVUaThWZ0dkT1dEYW5mektYTWZKUExJYmxmMlFlOWtyZktodUM2ZXR4WjZCSHJn?oc=5",
-      "source": "Hindustan Times",
-      "category": "World",
-      "publishedAt": "2026-12-18T00:53:39Z"
-    },
-    {
-      "id": "7b60254b4bd5c09b4f1f",
-      "title": "Federal policies may have caused irreversible damage to KU’s international enrollment, Girod says - Lawrence Journal-World",
-      "description": "Federal policies may have caused irreversible damage to KU’s international enrollment, Girod says Lawrence Journal-World",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUGF4Q1ByaVNqN2czRUJMeHJPaUhKaF90TWFwRjRlOG5TNWRTOHpoMkhwTjE0aWVaZ09DWkxmSWtzRV9FS0lsQ1lyQ2VFMURldGNweXBZckRnTnZUNndOb3VTZW42RjZ1SVNNTXBCMy1xeHM5NWZWNjEtWnVDV21RTWx4TnRCNnJpb1RFTi05bFQxa0JsdkI4QWYzcWxDb1NZc3hWeDJoaDIyeHVGZzZaZGNaeUdhbUxnSWs4am5GSURlSnNVbUFxUTM2X1JhR3RBVVQwcjRzckU?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUGF4Q1ByaVNqN2czRUJMeHJPaUhKaF90TWFwRjRlOG5TNWRTOHpoMkhwTjE0aWVaZ09DWkxmSWtzRV9FS0lsQ1lyQ2VFMURldGNweXBZckRnTnZUNndOb3VTZW42RjZ1SVNNTXBCMy1xeHM5NWZWNjEtWnVDV21RTWx4TnRCNnJpb1RFTi05bFQxa0JsdkI4QWYzcWxDb1NZc3hWeDJoaDIyeHVGZzZaZGNaeUdhbUxnSWs4am5GSURlSnNVbUFxUTM2X1JhR3RBVVQwcjRzckU?oc=5",
-      "source": "Lawrence Journal-World",
-      "category": "World",
-      "publishedAt": "2026-12-18T00:22:00Z"
     }
   ],
-  "lastUpdated": "2026-12-24T21:09:28Z",
-  "updatedAt": "2026-12-24T21:09:28Z"
+  "lastUpdated": "2026-12-25T01:37:08Z",
+  "updatedAt": "2026-12-25T01:37:08Z"
 }
