@@ -240,27 +240,30 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-25T01:37:08Z",
-    "lastSuccessfulRun": "2026-12-25T01:37:08Z",
-    "lastUpdated": "2026-12-25T01:37:08Z",
-    "articlesAdded": 4,
+    "lastRun": "2026-12-25T08:45:24Z",
+    "lastSuccessfulRun": "2026-12-25T08:45:24Z",
+    "lastUpdated": "2026-12-25T08:45:24Z",
+    "articlesAdded": 7,
     "articlesUpdated": 0,
     "duplicatesRemoved": 21,
     "failedSources": [],
     "newArticleIds": [
-      "8e06cf1b08f78cc1b6ca",
-      "2472daafed4002ae5304",
-      "b6c286477256be0fd11f",
-      "dd055c2b431889ff15e5"
+      "4db7778acfcc50bd3c84",
+      "89eed3c4fa3e06082828",
+      "613875910f1fd9eb15fb",
+      "dc2e017ef7f51f36c1c9",
+      "289247768b75bed5e302",
+      "e438245b970b408839b2",
+      "2518926afad413258c54"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 3,
+    "articlesRemoved": 4,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 161,
+    "totalArticles": 164,
     "categories": {
-      "World": 128,
+      "World": 131,
       "India": 3,
       "Technology": 4,
       "Environment": 14,
@@ -271,6 +274,46 @@
   },
   "articles": [
     {
+      "id": "4db7778acfcc50bd3c84",
+      "title": "Pope hopes 'peace of Christmas' will spread around the world - RFI",
+      "description": "Pope hopes 'peace of Christmas' will spread around the world RFI",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSktKWkZMNlVYMUtUTHVGTTBRc3N3UGIyTi1fWDNGZngycHpvUF9vSGxGYWN6aE5Yd0tVV1lEa3lMUkNDUU5aVEpJT0xja0JZa194eWpQcVM3a05xWFFhc0x0TUN6My0xNkNmbnZPaUJKOURoWmNaZ3FmVmd0ZmlRb2VqallqMzEzZlRiTG5IbWJLTzFvSlJJQl9tU2Z0N0JTMUJPVEZR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSktKWkZMNlVYMUtUTHVGTTBRc3N3UGIyTi1fWDNGZngycHpvUF9vSGxGYWN6aE5Yd0tVV1lEa3lMUkNDUU5aVEpJT0xja0JZa194eWpQcVM3a05xWFFhc0x0TUN6My0xNkNmbnZPaUJKOURoWmNaZ3FmVmd0ZmlRb2VqallqMzEzZlRiTG5IbWJLTzFvSlJJQl9tU2Z0N0JTMUJPVEZR?oc=5",
+      "source": "RFI",
+      "category": "World",
+      "publishedAt": "2026-12-25T06:12:11Z"
+    },
+    {
+      "id": "89eed3c4fa3e06082828",
+      "title": "From classroom to world stage: Sarawak lecturer Sunny Pui bags triple honours at Mister Celebrity International 2026 - DayakDaily",
+      "description": "From classroom to world stage: Sarawak lecturer Sunny Pui bags triple honours at Mister Celebrity International 2026 DayakDaily",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZm1EMDJXSi03eVlNTGlOVm9Jd3ZMajM5YTRKdDVsTk04ZGcxNHdlVjJoeXhLU2t3WEVsRlVSVmVJU3FEOXhoQ0lrN3BiT2N0enVJU0NqN3ppa0o0ek1OQjIza2VwazdXVDlWYW9OVFRIaFczdEJDVTNyV0t0SzBKYVJ3RGtxcFNRZ1RmWk1zOThnN1FZcVc5WWYtMEV3VFNIZmNvcHlFMFlJcjJJazFuQXdqNW5uUWZXeHlEYWREZVIxdHlueEpKRFppcWNtN1Z6MzZ0WHdn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZm1EMDJXSi03eVlNTGlOVm9Jd3ZMajM5YTRKdDVsTk04ZGcxNHdlVjJoeXhLU2t3WEVsRlVSVmVJU3FEOXhoQ0lrN3BiT2N0enVJU0NqN3ppa0o0ek1OQjIza2VwazdXVDlWYW9OVFRIaFczdEJDVTNyV0t0SzBKYVJ3RGtxcFNRZ1RmWk1zOThnN1FZcVc5WWYtMEV3VFNIZmNvcHlFMFlJcjJJazFuQXdqNW5uUWZXeHlEYWREZVIxdHlueEpKRFppcWNtN1Z6MzZ0WHdn?oc=5",
+      "source": "DayakDaily",
+      "category": "World",
+      "publishedAt": "2026-12-25T04:13:46Z"
+    },
+    {
+      "id": "613875910f1fd9eb15fb",
+      "title": "Pope hopes 'peace of Christmas' will spread around the world - Bangladesh Sangbad Sangstha (BSS)",
+      "description": "Pope hopes 'peace of Christmas' will spread around the world Bangladesh Sangbad Sangstha (BSS)",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBCd1R1QmpZTkRlYnhlRTJ5NzhUTzMtWk81dXYtNGNUcWpoaW01QnJ2Q2ZNMXRDX1pTMFBiaHFLdm1JN1lhU0VFRGlIYk9BNHNMZk9SNXJCZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBCd1R1QmpZTkRlYnhlRTJ5NzhUTzMtWk81dXYtNGNUcWpoaW01QnJ2Q2ZNMXRDX1pTMFBiaHFLdm1JN1lhU0VFRGlIYk9BNHNMZk9SNXJCZw?oc=5",
+      "source": "Bangladesh Sangbad Sangstha (BSS)",
+      "category": "World",
+      "publishedAt": "2026-12-25T03:44:10Z"
+    },
+    {
+      "id": "dc2e017ef7f51f36c1c9",
+      "title": "BUV graduates turn academic excellence into real-world achievements - VnExpress International",
+      "description": "BUV graduates turn academic excellence into real-world achievements VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWZUdjZOV0tOM19rVWdJS2lUckx6eHBNbnBkVE9sZjVQdnQyMmtEbFE1SURKS0EzMjV3WDZZbTd3YjYyVTJpOUZJU1VnVHU0S2c1ODVEZjJkWjhXZ2Uzc0tLUk9zTXUtTWRJcWFWSVFSM2ZzaGIxanlFdXFtVjBwLXQzYkUzNjAyZlpyVFh0Vm9Vd2p2UGxUM3BwS19SbVJuNVd6SEF6a0VTa2oxOVJsS1YwNlFCOEhOMmtrMFUwNEU4Zw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWZUdjZOV0tOM19rVWdJS2lUckx6eHBNbnBkVE9sZjVQdnQyMmtEbFE1SURKS0EzMjV3WDZZbTd3YjYyVTJpOUZJU1VnVHU0S2c1ODVEZjJkWjhXZ2Uzc0tLUk9zTXUtTWRJcWFWSVFSM2ZzaGIxanlFdXFtVjBwLXQzYkUzNjAyZlpyVFh0Vm9Vd2p2UGxUM3BwS19SbVJuNVd6SEF6a0VTa2oxOVJsS1YwNlFCOEhOMmtrMFUwNEU4Zw?oc=5",
+      "source": "VnExpress International",
+      "category": "World",
+      "publishedAt": "2026-12-25T03:00:00Z"
+    },
+    {
       "id": "8e06cf1b08f78cc1b6ca",
       "title": "Key international events shaping the world in 2026 - Vietnam.vn",
       "description": "Key international events shaping the world in 2026 Vietnam.vn",
@@ -279,6 +322,16 @@
       "source": "Vietnam.vn",
       "category": "World",
       "publishedAt": "2026-12-25T00:46:01Z"
+    },
+    {
+      "id": "289247768b75bed5e302",
+      "title": "Pope Leo appeals for unity in 'Complicated' world amid Christmas celebrations - The News International",
+      "description": "Pope Leo appeals for unity in 'Complicated' world amid Christmas celebrations The News International",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMXYzRDAyalU3bE1iUTRFNUZDNl9mZ3I0TnBQMFV2dTRWWnhoZy1kNmNEWUlhaEJMMWZVWGNTaUdYcXJiamtKSVNWUTNVZGtadzJQSFRpNm91R1Q4RHJ1Xzg3SzE2NUhLYm1yckxlNFl3MGUtQWdQUGJJMmJlYUZKWWM4UDRKQVN4V2p5RzI4RE1femZmUEEwenBSOGlSRTNsMmFSQjgxeFdoTldJZ2hBMkF4NXpsOGZL0gG0AUFVX3lxTE9GVXFZeXJKVDlHcnJHZXBmLUwxMUpKR0U4M21ydHNuX19raTV3c3VFZ19RNDVxaDlfRTZXNTVhR01XWWFlLUNNSHBrNnFYTThqcmE0ZDVOMENIZEcwQ29YT0F5MHRIbUY5LWx5VjJZbWIweG12Nl9YMXlCdFpZTzd0aEt6VXlESFpZOG1MUEsycmMxTjJoUDdjeFRKM291VDZiNV93VlBQbVBEa1AwQXl4UHhvNA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMXYzRDAyalU3bE1iUTRFNUZDNl9mZ3I0TnBQMFV2dTRWWnhoZy1kNmNEWUlhaEJMMWZVWGNTaUdYcXJiamtKSVNWUTNVZGtadzJQSFRpNm91R1Q4RHJ1Xzg3SzE2NUhLYm1yckxlNFl3MGUtQWdQUGJJMmJlYUZKWWM4UDRKQVN4V2p5RzI4RE1femZmUEEwenBSOGlSRTNsMmFSQjgxeFdoTldJZ2hBMkF4NXpsOGZL0gG0AUFVX3lxTE9GVXFZeXJKVDlHcnJHZXBmLUwxMUpKR0U4M21ydHNuX19raTV3c3VFZ19RNDVxaDlfRTZXNTVhR01XWWFlLUNNSHBrNnFYTThqcmE0ZDVOMENIZEcwQ29YT0F5MHRIbUY5LWx5VjJZbWIweG12Nl9YMXlCdFpZTzd0aEt6VXlESFpZOG1MUEsycmMxTjJoUDdjeFRKM291VDZiNV93VlBQbVBEa1AwQXl4UHhvNA?oc=5",
+      "source": "The News International",
+      "category": "World",
+      "publishedAt": "2026-12-24T22:55:00Z"
     },
     {
       "id": "2472daafed4002ae5304",
@@ -389,6 +442,16 @@
       "source": "Washington Examiner",
       "category": "Environment",
       "publishedAt": "2026-12-24T10:00:00Z"
+    },
+    {
+      "id": "e438245b970b408839b2",
+      "title": "Rene Mouawad Airport: Lebanon Opens Second International Airport - MiGFlug",
+      "description": "Rene Mouawad Airport: Lebanon Opens Second International Airport MiGFlug",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWENhTGFFYnpIYkRWZkZhblE1SWFlem5ySnNkWm1xaU5LcFlpTnJYT3ZObUdIcHlyaFlPZUQ1V3ZpWC1GblYwVi1mRGVOYi1Zc01SRG16UUlyc3o0WFF0dFpQYUJpZExyb05EbzM4cGlNWmRRZXJENUQ5VTVfSDR2SU4zSEdXenlYWDRCYmU5VjNla1BxWkJfVnZKYTFuWW1HUkhSSnIzc3ZtM1lMRGRKN2pZVFR4eG1TaW51REhSTQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWENhTGFFYnpIYkRWZkZhblE1SWFlem5ySnNkWm1xaU5LcFlpTnJYT3ZObUdIcHlyaFlPZUQ1V3ZpWC1GblYwVi1mRGVOYi1Zc01SRG16UUlyc3o0WFF0dFpQYUJpZExyb05EbzM4cGlNWmRRZXJENUQ5VTVfSDR2SU4zSEdXenlYWDRCYmU5VjNla1BxWkJfVnZKYTFuWW1HUkhSSnIzc3ZtM1lMRGRKN2pZVFR4eG1TaW51REhSTQ?oc=5",
+      "source": "MiGFlug",
+      "category": "World",
+      "publishedAt": "2026-12-24T09:36:13Z"
     },
     {
       "id": "ed29154f5a8bfe403f09",
@@ -631,6 +694,16 @@
       "publishedAt": "2026-12-23T08:16:11Z"
     },
     {
+      "id": "80f41aa36c7a15d254ff",
+      "title": "Scorching heat gives way to dangerous storms for millions as pre-Christmas heatwave eases - Nine.com.au",
+      "description": "Scorching heat gives way to dangerous storms for millions as pre-Christmas heatwave eases Nine.com.au",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQmhhcC15MnBDbkdNZ2hpNjFGNVdxLWcyeE9kZnZuU0xpaW45c0liUkJQQ21nMElsdTQ4UHJoSDgwMExxb084U0tXU05mYmhTUmJjVEJuNVB1Z1VNOXBrT2sxaDlXRDVoTktoU3Q5a3JlRGtGbnJTUFduNHpjY3VrakIyMjh1MXB6ZFBZTzJJenlfUXpNVThyc2JXekdvUVAzTF9fNFJtSERTRVhqYUk3ZFN3UmtTTTdEM3hRc2UwUDFaOVZhZmMyd1E2RU9TQm9W?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQmhhcC15MnBDbkdNZ2hpNjFGNVdxLWcyeE9kZnZuU0xpaW45c0liUkJQQ21nMElsdTQ4UHJoSDgwMExxb084U0tXU05mYmhTUmJjVEJuNVB1Z1VNOXBrT2sxaDlXRDVoTktoU3Q5a3JlRGtGbnJTUFduNHpjY3VrakIyMjh1MXB6ZFBZTzJJenlfUXpNVThyc2JXekdvUVAzTF9fNFJtSERTRVhqYUk3ZFN3UmtTTTdEM3hRc2UwUDFaOVZhZmMyd1E2RU9TQm9W?oc=5",
+      "source": "Nine.com.au",
+      "category": "Disaster",
+      "publishedAt": "2026-12-23T07:48:52Z"
+    },
+    {
       "id": "1cdc1355f6981c2cb1fe",
       "title": "Vitol International Shipping Appoints Global Head of Bunkers Procurement - Ship & Bunker",
       "description": "Vitol International Shipping Appoints Global Head of Bunkers Procurement Ship & Bunker",
@@ -709,16 +782,6 @@
       "source": "NDTV Profit",
       "category": "India",
       "publishedAt": "2026-12-23T01:42:51Z"
-    },
-    {
-      "id": "80f41aa36c7a15d254ff",
-      "title": "Scorching heat gives way to dangerous storms for millions as pre-Christmas heatwave eases - Nine.com.au",
-      "description": "Scorching heat gives way to dangerous storms for millions as pre-Christmas heatwave eases Nine.com.au",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQmhhcC15MnBDbkdNZ2hpNjFGNVdxLWcyeE9kZnZuU0xpaW45c0liUkJQQ21nMElsdTQ4UHJoSDgwMExxb084U0tXU05mYmhTUmJjVEJuNVB1Z1VNOXBrT2sxaDlXRDVoTktoU3Q5a3JlRGtGbnJTUFduNHpjY3VrakIyMjh1MXB6ZFBZTzJJenlfUXpNVThyc2JXekdvUVAzTF9fNFJtSERTRVhqYUk3ZFN3UmtTTTdEM3hRc2UwUDFaOVZhZmMyd1E2RU9TQm9W?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQmhhcC15MnBDbkdNZ2hpNjFGNVdxLWcyeE9kZnZuU0xpaW45c0liUkJQQ21nMElsdTQ4UHJoSDgwMExxb084U0tXU05mYmhTUmJjVEJuNVB1Z1VNOXBrT2sxaDlXRDVoTktoU3Q5a3JlRGtGbnJTUFduNHpjY3VrakIyMjh1MXB6ZFBZTzJJenlfUXpNVThyc2JXekdvUVAzTF9fNFJtSERTRVhqYUk3ZFN3UmtTTTdEM3hRc2UwUDFaOVZhZmMyd1E2RU9TQm9W?oc=5",
-      "source": "Nine.com.au",
-      "category": "Disaster",
-      "publishedAt": "2026-12-23T01:31:23Z"
     },
     {
       "id": "5626d5e86fb624fd5ddd",
@@ -1231,14 +1294,14 @@
       "publishedAt": "2026-12-21T04:51:21Z"
     },
     {
-      "id": "5ba6dd8eea7a0beb0308",
+      "id": "2518926afad413258c54",
       "title": "Natural disasters of 2026: A year of earthquakes, floods and cyclones - Business Standard",
       "description": "Natural disasters of 2026: A year of earthquakes, floods and cyclones Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa24yZk10SmpUUTRzOHFia1pvSVhUT1F5RFllcDNjak5nUUZhLTdBU3A5N1RiQkkzSElxSHZ0ZkQ2QXEwTFF3a01kSGplY3lnbkJHUnNCejBSS3JDM3dPWWk5c1Z4VGJ5N3JUY2FkVDRrMERna09qcHp1NkVOR1g1WFE3TUFaT3o4bHQtNWNOc3o3LXpmUnRacXh3S1J0aTNQejBudmFBT3lKdmFjaEU4eXBCRTl0dlU4eWVpNnpOTVFoN2Z3M0JzNHBFdmI?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa24yZk10SmpUUTRzOHFia1pvSVhUT1F5RFllcDNjak5nUUZhLTdBU3A5N1RiQkkzSElxSHZ0ZkQ2QXEwTFF3a01kSGplY3lnbkJHUnNCejBSS3JDM3dPWWk5c1Z4VGJ5N3JUY2FkVDRrMERna09qcHp1NkVOR1g1WFE3TUFaT3o4bHQtNWNOc3o3LXpmUnRacXh3S1J0aTNQejBudmFBT3lKdmFjaEU4eXBCRTl0dlU4eWVpNnpOTVFoN2Z3M0JzNHBFdmI?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa24yZk10SmpUUTRzOHFia1pvSVhUT1F5RFllcDNjak5nUUZhLTdBU3A5N1RiQkkzSElxSHZ0ZkQ2QXEwTFF3a01kSGplY3lnbkJHUnNCejBSS3JDM3dPWWk5c1Z4VGJ5N3JUY2FkVDRrMERna09qcHp1NkVOR1g1WFE3TUFaT3o4bHQtNWNOc3o3LXpmUnRacXh3S1J0aTNQejBudmFBT3lKdmFjaEU4eXBCRTl0dlU4eWVpNnpOTVFoN2Z3M0JzNHBFdmLSAdIBQVVfeXFMUDBmMXVjOXlIcjlOclMzVHc4anRHYk1xVjZGN1RzWmp5aFlnR2wzZ3RGcFhWZWF1M29DTmFOMnQ0V3JtR0JqVkoxckh1VWNRZmc4WjZhZlNmNEpOUk10eXoyTG9aU3RPVDdzeDRRRVppU3AxQW4weGdna0IxTkN2ZUdyTHJSanpGTWtGWVUwdDRnMzZCdHVXU2N6aVUzMWRsOTZUYW1rNWF2ckZiWGplVG1EUmlJYzdPbmlUbWFkQUdYclJOYWJ2ZVVlUDNjRVZETWx3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa24yZk10SmpUUTRzOHFia1pvSVhUT1F5RFllcDNjak5nUUZhLTdBU3A5N1RiQkkzSElxSHZ0ZkQ2QXEwTFF3a01kSGplY3lnbkJHUnNCejBSS3JDM3dPWWk5c1Z4VGJ5N3JUY2FkVDRrMERna09qcHp1NkVOR1g1WFE3TUFaT3o4bHQtNWNOc3o3LXpmUnRacXh3S1J0aTNQejBudmFBT3lKdmFjaEU4eXBCRTl0dlU4eWVpNnpOTVFoN2Z3M0JzNHBFdmLSAdIBQVVfeXFMUDBmMXVjOXlIcjlOclMzVHc4anRHYk1xVjZGN1RzWmp5aFlnR2wzZ3RGcFhWZWF1M29DTmFOMnQ0V3JtR0JqVkoxckh1VWNRZmc4WjZhZlNmNEpOUk10eXoyTG9aU3RPVDdzeDRRRVppU3AxQW4weGdna0IxTkN2ZUdyTHJSanpGTWtGWVUwdDRnMzZCdHVXU2N6aVUzMWRsOTZUYW1rNWF2ckZiWGplVG1EUmlJYzdPbmlUbWFkQUdYclJOYWJ2ZVVlUDNjRVZETWx3?oc=5",
       "source": "Business Standard",
       "category": "Disaster",
-      "publishedAt": "2026-12-21T04:30:00Z"
+      "publishedAt": "2026-12-21T04:44:00Z"
     },
     {
       "id": "e6d42e43b47f472dffbc",
@@ -1849,38 +1912,8 @@
       "source": "North East Lincolnshire Council",
       "category": "World",
       "publishedAt": "2026-12-18T09:00:00Z"
-    },
-    {
-      "id": "d9cc125965f7a08cff99",
-      "title": "International Organised Crime Cooperation Gains Importance in a Fragmented World - kalkine.co.uk",
-      "description": "International Organised Crime Cooperation Gains Importance in a Fragmented World kalkine.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaVlaeXRSd0E0YnpjZk1ibllMVkwzNVQyb2dsR3ZhQU9BT1ZKRW94WEc0NWR6MzJGbTNrR3IxcVBvR2k3R3Y3WVNlbWFKTEZ1cEI3YW5pVVd1cjRTd1NzVGFBbVNLeUQtSGtqZWM3ZFhmX1gxVHUzbGYyX0JjMzhrbDNVNjB4Ykd1RmtSaExZWU5JQ3RfZ2UtMVRFUWlWZ0hnZzk0Z3lTaGNHazhFcDV3NHotWHlyN2d3Zk02QUl3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaVlaeXRSd0E0YnpjZk1ibllMVkwzNVQyb2dsR3ZhQU9BT1ZKRW94WEc0NWR6MzJGbTNrR3IxcVBvR2k3R3Y3WVNlbWFKTEZ1cEI3YW5pVVd1cjRTd1NzVGFBbVNLeUQtSGtqZWM3ZFhmX1gxVHUzbGYyX0JjMzhrbDNVNjB4Ykd1RmtSaExZWU5JQ3RfZ2UtMVRFUWlWZ0hnZzk0Z3lTaGNHazhFcDV3NHotWHlyN2d3Zk02QUl3?oc=5",
-      "source": "kalkine.co.uk",
-      "category": "World",
-      "publishedAt": "2026-12-18T08:39:00Z"
-    },
-    {
-      "id": "02ab3537bae4d8fd8594",
-      "title": "Saudi Arabia's Desert Rock named world's most beautiful hotel - VnExpress International",
-      "description": "Saudi Arabia's Desert Rock named world's most beautiful hotel VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVGxTV2JmTFZiUlA0Ny1sMnM5OWNfeTR2YVFZbjNiUlJuTUlkN2lLQmVHd0FsZV9SSEFjbE1ueUkzeFBIUjRDZzVLR3hrYTlnWGpkRnUwU1RYbHRXOFRGVWhPOEp1QUgwODZNakFzMFIzVUN1YWlGOXVsLVA2MXNUcEtubkZ6LVE0eHpWMnYxSVQ3LWpfOWJkbGE0MHRJZFRTVFlod1VvZ1NkcHRXZERBZ1AzdjlCbUZQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVGxTV2JmTFZiUlA0Ny1sMnM5OWNfeTR2YVFZbjNiUlJuTUlkN2lLQmVHd0FsZV9SSEFjbE1ueUkzeFBIUjRDZzVLR3hrYTlnWGpkRnUwU1RYbHRXOFRGVWhPOEp1QUgwODZNakFzMFIzVUN1YWlGOXVsLVA2MXNUcEtubkZ6LVE0eHpWMnYxSVQ3LWpfOWJkbGE0MHRJZFRTVFlod1VvZ1NkcHRXZERBZ1AzdjlCbUZQ?oc=5",
-      "source": "VnExpress International",
-      "category": "World",
-      "publishedAt": "2026-12-18T03:52:31Z"
-    },
-    {
-      "id": "c250a13ad3146cbe3cbb",
-      "title": "Netflix confirms deal for World Cup US broadcasting rights - VnExpress International",
-      "description": "Netflix confirms deal for World Cup US broadcasting rights VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTZBVWFaZF9mQWJOT3Aza3FHa0RqWUlqeHVVNVpLSmhjVkZkWXF6d1Y5VjBqNE4zVDBHQ0dzRkdKeUtqdzViOXdkZzdVdFpwMTJaR3d5cGVYem5hR2RQSFQwMldNUk1fNVpDUFFYdFN5MzBxeTNIYWpJYUhDeXBpOGVua3M3Y2M3c0VIMnp1dS1PMGhSc01CcUJPcHBhd1ZRUEtjVTdacVhydjg4RjAtQnNkM01BQnc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTZBVWFaZF9mQWJOT3Aza3FHa0RqWUlqeHVVNVpLSmhjVkZkWXF6d1Y5VjBqNE4zVDBHQ0dzRkdKeUtqdzViOXdkZzdVdFpwMTJaR3d5cGVYem5hR2RQSFQwMldNUk1fNVpDUFFYdFN5MzBxeTNIYWpJYUhDeXBpOGVua3M3Y2M3c0VIMnp1dS1PMGhSc01CcUJPcHBhd1ZRUEtjVTdacVhydjg4RjAtQnNkM01BQnc?oc=5",
-      "source": "VnExpress International",
-      "category": "World",
-      "publishedAt": "2026-12-18T02:17:28Z"
     }
   ],
-  "lastUpdated": "2026-12-25T01:37:08Z",
-  "updatedAt": "2026-12-25T01:37:08Z"
+  "lastUpdated": "2026-12-25T08:45:24Z",
+  "updatedAt": "2026-12-25T08:45:24Z"
 }
