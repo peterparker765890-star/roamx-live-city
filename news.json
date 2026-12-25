@@ -240,32 +240,33 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-25T08:45:24Z",
-    "lastSuccessfulRun": "2026-12-25T08:45:24Z",
-    "lastUpdated": "2026-12-25T08:45:24Z",
-    "articlesAdded": 7,
+    "lastRun": "2026-12-25T16:21:26Z",
+    "lastSuccessfulRun": "2026-12-25T16:21:26Z",
+    "lastUpdated": "2026-12-25T16:21:26Z",
+    "articlesAdded": 8,
     "articlesUpdated": 0,
     "duplicatesRemoved": 21,
     "failedSources": [],
     "newArticleIds": [
-      "4db7778acfcc50bd3c84",
-      "89eed3c4fa3e06082828",
-      "613875910f1fd9eb15fb",
-      "dc2e017ef7f51f36c1c9",
-      "289247768b75bed5e302",
-      "e438245b970b408839b2",
-      "2518926afad413258c54"
+      "d1465b4b4d45cee60d52",
+      "8648539f130a6a4907ba",
+      "4e241ec14f8df316f67e",
+      "3e7e73c209ee8de67097",
+      "fdc65c7b23f6b9ee72ef",
+      "b92e0f056a96952e42ff",
+      "762d59b4267fef952e48",
+      "0f561c2f88d2c795aa09"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 4,
+    "articlesRemoved": 10,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 164,
+    "totalArticles": 162,
     "categories": {
       "World": 131,
       "India": 3,
-      "Technology": 4,
+      "Technology": 2,
       "Environment": 14,
       "Disaster": 12
     },
@@ -273,6 +274,76 @@
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "d1465b4b4d45cee60d52",
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message - International - World - Ahram Online",
+      "description": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message - International - World Ahram Online",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSTZDWVdlNlItOUNKczJJaG0wUHgtQkhIZmg3SGRlVkEwa0RxT1AtckJ5OUxNeHZEX2VLR3gtVzBMX180MHQ5b29lSW43WEFvMDJRZlNKdWs5THRqX2pCVjZqOUlEOVZCdnNfUlhCeDgwakQwemZROWZfcFdDaEJnZU5lY20tdEdvbnlteVEtLUJndlg1UVg0eU9SaUtFamM3YjUwNXZoRnBzRXhZcXpISWlR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSTZDWVdlNlItOUNKczJJaG0wUHgtQkhIZmg3SGRlVkEwa0RxT1AtckJ5OUxNeHZEX2VLR3gtVzBMX180MHQ5b29lSW43WEFvMDJRZlNKdWs5THRqX2pCVjZqOUlEOVZCdnNfUlhCeDgwakQwemZROWZfcFdDaEJnZU5lY20tdEdvbnlteVEtLUJndlg1UVg0eU9SaUtFamM3YjUwNXZoRnBzRXhZcXpISWlR?oc=5",
+      "source": "Ahram Online",
+      "category": "World",
+      "publishedAt": "2026-12-25T15:51:49Z"
+    },
+    {
+      "id": "8648539f130a6a4907ba",
+      "title": "'Baby Jesus is born in the gloom…': Pope Leo issues Christmas 'wake-up' call over AI, global wars - The Economic Times",
+      "description": "'Baby Jesus is born in the gloom…': Pope Leo issues Christmas 'wake-up' call over AI, global wars The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbUtfS2w1UUswUW9mQ1FkSU5SZmVtOFpzdGJ5dld5S0hwTHJ3T0xpbS1aSjZwZmNsR1hpUHA1UDdWWFZMR0dWN0o3LWhrSm9yMHJJV0VZOWlhcXBocDRYcTV5QmRVeDdOR2NnYXl6Ty1YMmxvaDFKSFFMVlFSSTl3OXN4Y1J4YUh2MFNtOUJmb2ZJNWJGdjc0Vy15YmRkUG5CQ0ZiY1NjbEJBQ3FJN1cxSF85NDkwU1BXMHg5MW5GaFFGOXZMVFo1YXBVc3RuVlhDMkliYzVWUVdRVXI5dTlVMHlGbXlEUHY0NzV5NVFCYnUzTUpXbFhLdFU1UDc1UzNKS1HSAYcCQVVfeXFMTzNLVHRoN1pDQTBRdTdyVk8yaGx3aGNoYjZGb3R0cGVyeURUUXdPSDdfYTYtaGltTFN3cC1rbUt6aDVIRDJsdHlJcm9yZ2NuVC1fSnRicUNyeW9PUnI1UWpId2w1SmVzR1I2LUlPaUZzMjZTYlRDYW51MlkxOHRtblRxTUhYazNTMmFYU1BUZF92c1dNQ2xDVVZFYTN1dFZ5bWJnU3VHcGdfbEVmT3dfZTQ5SmhmYmpnWTBUY1FvRjFuY2xGU1M4T3FTRFFCRW1Vb2IxcGk1N2NHSjFyUjhJVkM5a2RSeUZjWGNSOVlsM3BaWllBdnZPTjQtN2hrdWtLdnBTcTJ4eU0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbUtfS2w1UUswUW9mQ1FkSU5SZmVtOFpzdGJ5dld5S0hwTHJ3T0xpbS1aSjZwZmNsR1hpUHA1UDdWWFZMR0dWN0o3LWhrSm9yMHJJV0VZOWlhcXBocDRYcTV5QmRVeDdOR2NnYXl6Ty1YMmxvaDFKSFFMVlFSSTl3OXN4Y1J4YUh2MFNtOUJmb2ZJNWJGdjc0Vy15YmRkUG5CQ0ZiY1NjbEJBQ3FJN1cxSF85NDkwU1BXMHg5MW5GaFFGOXZMVFo1YXBVc3RuVlhDMkliYzVWUVdRVXI5dTlVMHlGbXlEUHY0NzV5NVFCYnUzTUpXbFhLdFU1UDc1UzNKS1HSAYcCQVVfeXFMTzNLVHRoN1pDQTBRdTdyVk8yaGx3aGNoYjZGb3R0cGVyeURUUXdPSDdfYTYtaGltTFN3cC1rbUt6aDVIRDJsdHlJcm9yZ2NuVC1fSnRicUNyeW9PUnI1UWpId2w1SmVzR1I2LUlPaUZzMjZTYlRDYW51MlkxOHRtblRxTUhYazNTMmFYU1BUZF92c1dNQ2xDVVZFYTN1dFZ5bWJnU3VHcGdfbEVmT3dfZTQ5SmhmYmpnWTBUY1FvRjFuY2xGU1M4T3FTRFFCRW1Vb2IxcGk1N2NHSjFyUjhJVkM5a2RSeUZjWGNSOVlsM3BaWllBdnZPTjQtN2hrdWtLdnBTcTJ4eU0?oc=5",
+      "source": "The Economic Times",
+      "category": "World",
+      "publishedAt": "2026-12-25T14:51:48Z"
+    },
+    {
+      "id": "4e241ec14f8df316f67e",
+      "title": "Pope urges international community to renew its sense of humanity - MaltaToday",
+      "description": "Pope urges international community to renew its sense of humanity MaltaToday",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTEJBWkVpX0pNWHEzMnRBX0VmZVJPRHJWTjFFd3FfTjNDYTFMTlJGZ1hORXZ0WDhEaW96UmNCX2VGdTdwNjNzZXdPU09hNlU3Si1OU0VWT3dDLWp0VzZuNGloLW9GSXBxQzZNZ08yNmFfVUZXc05GZ3NWX245blRXeU9BdXd3MVFIa21rSU9SNHdCbktXbzA1ZU4yS2NEOExjdUtGazl5VS1VX0dxM2x3NG1Kbw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTEJBWkVpX0pNWHEzMnRBX0VmZVJPRHJWTjFFd3FfTjNDYTFMTlJGZ1hORXZ0WDhEaW96UmNCX2VGdTdwNjNzZXdPU09hNlU3Si1OU0VWT3dDLWp0VzZuNGloLW9GSXBxQzZNZ08yNmFfVUZXc05GZ3NWX245blRXeU9BdXd3MVFIa21rSU9SNHdCbktXbzA1ZU4yS2NEOExjdUtGazl5VS1VX0dxM2x3NG1Kbw?oc=5",
+      "source": "MaltaToday",
+      "category": "World",
+      "publishedAt": "2026-12-25T12:28:00Z"
+    },
+    {
+      "id": "3e7e73c209ee8de67097",
+      "title": "Viet Nam among world's fastest-growing destinations for international tourism - Nhan Dan Online",
+      "description": "Viet Nam among world's fastest-growing destinations for international tourism Nhan Dan Online",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSy1TMG96cDhWaFFPRXowaXN3SEpFWUVaeTh3Ti1WU3BwS0RUaTRjM2JBOHRsSGltV213UjYtei11aGUzZ1d6cDJTQzczRVhvMEpkZmVTY2xteVZ3R0FONUhQRG9zX3Q2aExfM0ZnNmhBd29TX3N3d1Utck92eWZsTVh6czVyaHZVdFgyTkk3ZVF0aFJWZnNtN1dtX2lYQTVJcGdtUnQzb2dpZDROSzF0MnZYVVc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSy1TMG96cDhWaFFPRXowaXN3SEpFWUVaeTh3Ti1WU3BwS0RUaTRjM2JBOHRsSGltV213UjYtei11aGUzZ1d6cDJTQzczRVhvMEpkZmVTY2xteVZ3R0FONUhQRG9zX3Q2aExfM0ZnNmhBd29TX3N3d1Utck92eWZsTVh6czVyaHZVdFgyTkk3ZVF0aFJWZnNtN1dtX2lYQTVJcGdtUnQzb2dpZDROSzF0MnZYVVc?oc=5",
+      "source": "Nhan Dan Online",
+      "category": "World",
+      "publishedAt": "2026-12-25T11:49:05Z"
+    },
+    {
+      "id": "fdc65c7b23f6b9ee72ef",
+      "title": "Urbi et Orbi: Pope Leo XIV condemns ‘grave violations of international humanitarian law’ - EWTN News",
+      "description": "Urbi et Orbi: Pope Leo XIV condemns ‘grave violations of international humanitarian law’ EWTN News",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbUdHLWRHNzVCNGt1ZkczUzl0SnkxWE5qZkpUQjVIZnZtdk51RWVrSU9qelZ3ZVA1OG1RbmhXVGNLX3g5WXN1c0hVeGdScGVLMnNwcmFzMmhIQ1pEaXN1b05iUWdJRlJLbWh6TEMzeFowNWxnWVhuWFpOZ1lZZks5VlZBakVVSkYySXphRlYzb3dSYmd5ZjNIbm9ESm11d24tVkhPZU51M0ctWVNXaGJDYmhrV3lZa256Znc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbUdHLWRHNzVCNGt1ZkczUzl0SnkxWE5qZkpUQjVIZnZtdk51RWVrSU9qelZ3ZVA1OG1RbmhXVGNLX3g5WXN1c0hVeGdScGVLMnNwcmFzMmhIQ1pEaXN1b05iUWdJRlJLbWh6TEMzeFowNWxnWVhuWFpOZ1lZZks5VlZBakVVSkYySXphRlYzb3dSYmd5ZjNIbm9ESm11d24tVkhPZU51M0ctWVNXaGJDYmhrV3lZa256Znc?oc=5",
+      "source": "EWTN News",
+      "category": "World",
+      "publishedAt": "2026-12-25T11:25:00Z"
+    },
+    {
+      "id": "b92e0f056a96952e42ff",
+      "title": "Gaza international force to begin operations within 3 months, Israeli FM says - Johannesburg Sunday World",
+      "description": "Gaza international force to begin operations within 3 months, Israeli FM says Johannesburg Sunday World",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVXNObVBKM1QyRjl1aDlmZXY5b1g5VmNVeU5rbU5JSTR5Mk45NUh0bWF2RXFHWFpfZzBZRXpCdHhWaGZYcUF6T3VPWmJ1MDh0TEthTHBDakxKVVlSejl2YkJuTm9IejlXaFZGTGlYU1dOYjJ1VnhqVDVnclp6Z1pFZlR3bzBwSzR5SDBrQml0eHNvR2xoOEpCQUQwMVF1c3FwODVPUWFOTFdqSm9T?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVXNObVBKM1QyRjl1aDlmZXY5b1g5VmNVeU5rbU5JSTR5Mk45NUh0bWF2RXFHWFpfZzBZRXpCdHhWaGZYcUF6T3VPWmJ1MDh0TEthTHBDakxKVVlSejl2YkJuTm9IejlXaFZGTGlYU1dOYjJ1VnhqVDVnclp6Z1pFZlR3bzBwSzR5SDBrQml0eHNvR2xoOEpCQUQwMVF1c3FwODVPUWFOTFdqSm9T?oc=5",
+      "source": "Johannesburg Sunday World",
+      "category": "World",
+      "publishedAt": "2026-12-25T09:29:03Z"
+    },
+    {
+      "id": "762d59b4267fef952e48",
+      "title": "Off the Chart: the Year in Climate Change - CounterPunch.org",
+      "description": "Off the Chart: the Year in Climate Change CounterPunch.org",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNFhVMUdlUDdOOWF0OU5oZUQzX0VDV0ZaQU1UUE93XzRXdlFPR3I4TWdjYmZfU3praEVmZmIzdFNnSjBPMUFQc3NCY1VsdmlxdGNjdS1JOUJfcDN0cEJfbklJN3FtZkJEUTRSYWJ6UlBIZ09rdzF0bDhaOVZ6NGNXZGJubUVTNHlv?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNFhVMUdlUDdOOWF0OU5oZUQzX0VDV0ZaQU1UUE93XzRXdlFPR3I4TWdjYmZfU3praEVmZmIzdFNnSjBPMUFQc3NCY1VsdmlxdGNjdS1JOUJfcDN0cEJfbklJN3FtZkJEUTRSYWJ6UlBIZ09rdzF0bDhaOVZ6NGNXZGJubUVTNHlv?oc=5",
+      "source": "CounterPunch.org",
+      "category": "Environment",
+      "publishedAt": "2026-12-25T07:07:12Z"
+    },
     {
       "id": "4db7778acfcc50bd3c84",
       "title": "Pope hopes 'peace of Christmas' will spread around the world - RFI",
@@ -392,6 +463,16 @@
       "source": "UNU | United Nations University",
       "category": "World",
       "publishedAt": "2026-12-24T17:05:45Z"
+    },
+    {
+      "id": "0f561c2f88d2c795aa09",
+      "title": "Five extreme weather events in 2026 where climate change played a central role - Mongabay",
+      "description": "Five extreme weather events in 2026 where climate change played a central role Mongabay",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPclB6UFBQZmZoU1RDOG5ySUQ1UWo5c2pTSHhaT3N6NDdTeDZWbTNyTVpfS2gtMHpmNEFoU0V3TkJfeGRhMjFHT2x1NmZTS3FTNjMwQWRicDVzYkxZTVI2d3RBdkNBZlNIazhnNkxmR3dqdTI0cjFXWlVzOGpIcmp1QWJ2SmdaRFhzYXBTbldQS0FzSTNaTG56QjhKVGIyOFJSeW92V1BVcXVrUERnaHJQOFhfeHcySG9CNjdR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPclB6UFBQZmZoU1RDOG5ySUQ1UWo5c2pTSHhaT3N6NDdTeDZWbTNyTVpfS2gtMHpmNEFoU0V3TkJfeGRhMjFHT2x1NmZTS3FTNjMwQWRicDVzYkxZTVI2d3RBdkNBZlNIazhnNkxmR3dqdTI0cjFXWlVzOGpIcmp1QWJ2SmdaRFhzYXBTbldQS0FzSTNaTG56QjhKVGIyOFJSeW92V1BVcXVrUERnaHJQOFhfeHcySG9CNjdR?oc=5",
+      "source": "Mongabay",
+      "category": "Environment",
+      "publishedAt": "2026-12-24T15:38:09Z"
     },
     {
       "id": "80277f7bd503908286ac",
@@ -1812,108 +1893,8 @@
       "source": "People's World",
       "category": "World",
       "publishedAt": "2026-12-18T16:50:15Z"
-    },
-    {
-      "id": "d8b846a3b023ea8ea634",
-      "title": "Mexico joins the International Coalition to End Violence Against Women and Girls - GOV.UK",
-      "description": "Mexico joins the International Coalition to End Violence Against Women and Girls GOV.UK",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT3JSRjFIcGs5bVdFTVBhcjZ4Uzhod2duMlY3SGhxaTFubXpUS3kzS2pZWmNyVkEyWG9fOGNjMFA2UVpVRFZLS1o0VGk3azhnR2U1SndhZG9vaFhmMTdBM0dCWTFjQ1FYUkFrUmY3VldlLUZWYlNZOTFzTmhPaGxhaDkzc0szLWVUMVN2Tm5neFMyX1VNQjYzRGMtNGJNU3hPdXRJMDJOU3NWR2V5ZHU0NmdLOEJkUQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT3JSRjFIcGs5bVdFTVBhcjZ4Uzhod2duMlY3SGhxaTFubXpUS3kzS2pZWmNyVkEyWG9fOGNjMFA2UVpVRFZLS1o0VGk3azhnR2U1SndhZG9vaFhmMTdBM0dCWTFjQ1FYUkFrUmY3VldlLUZWYlNZOTFzTmhPaGxhaDkzc0szLWVUMVN2Tm5neFMyX1VNQjYzRGMtNGJNU3hPdXRJMDJOU3NWR2V5ZHU0NmdLOEJkUQ?oc=5",
-      "source": "GOV.UK",
-      "category": "World",
-      "publishedAt": "2026-12-18T16:14:57Z"
-    },
-    {
-      "id": "cb2e3e8c223c2ee60f74",
-      "title": "Everything About Climate Change is at Record Levels - CounterPunch.org",
-      "description": "Everything About Climate Change is at Record Levels CounterPunch.org",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnBGNW42azkxMEdOMFBMbWhLQi1sT2xKMDBxTTRaZ0ptS0UzQnJjaUdfQXRuWURwalV5LVRxcDMxT08zcEV6QjJXMVVtTk5OMTNCSlhseXhYRXZ0SVdaRlQ2bXJLZDB2dG5weTFWY0J5MTAxWXlqN2hOQ3NESVhaOFBEanlHckxPSklnZG1HVXpwcGFjdHZB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnBGNW42azkxMEdOMFBMbWhLQi1sT2xKMDBxTTRaZ0ptS0UzQnJjaUdfQXRuWURwalV5LVRxcDMxT08zcEV6QjJXMVVtTk5OMTNCSlhseXhYRXZ0SVdaRlQ2bXJLZDB2dG5weTFWY0J5MTAxWXlqN2hOQ3NESVhaOFBEanlHckxPSklnZG1HVXpwcGFjdHZB?oc=5",
-      "source": "CounterPunch.org",
-      "category": "Environment",
-      "publishedAt": "2026-12-18T15:34:35Z"
-    },
-    {
-      "id": "ef4a1da435bac6def9b4",
-      "title": "PM Wong likens today’s world to Game of Thrones, warns international system risks coming apart - 联合早报",
-      "description": "PM Wong likens today’s world to Game of Thrones, warns international system risks coming apart 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ0hkbzduZW5CalgxSFU4RUduZGdLMkdOOXJLaXlJUWwzNTFJbVB0cUNiUXF4VXRuV2NhVjEzT0k0Ym5UbTNuN0FNRUtObW1SSFNsRjN0ZkVfTk5EcXhyTWd1aW12eDUyZ2NKU0Y4anpHUnlQZGtrV1JXS0N0eTJvS0J6eXFkQUxmeGxuRlZFM3lTVFdBVGp4N01BeHdSaHlYRnJzSUV1N1pzUUVkMFREMEpRcEFZc0F1dW9FMWdrSlBVN3FEQzFLSlZR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ0hkbzduZW5CalgxSFU4RUduZGdLMkdOOXJLaXlJUWwzNTFJbVB0cUNiUXF4VXRuV2NhVjEzT0k0Ym5UbTNuN0FNRUtObW1SSFNsRjN0ZkVfTk5EcXhyTWd1aW12eDUyZ2NKU0Y4anpHUnlQZGtrV1JXS0N0eTJvS0J6eXFkQUxmeGxuRlZFM3lTVFdBVGp4N01BeHdSaHlYRnJzSUV1N1pzUUVkMFREMEpRcEFZc0F1dW9FMWdrSlBVN3FEQzFLSlZR?oc=5",
-      "source": "联合早报",
-      "category": "World",
-      "publishedAt": "2026-12-18T15:09:37Z"
-    },
-    {
-      "id": "d429b72c32ece153b481",
-      "title": "Data mining for smart city governance. - Vietnam.vn",
-      "description": "Data mining for smart city governance. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN2s4bTVQSS15X19peWhZT2ZNR19XaXhZY0d0U191QUVPRzZhUzNaS3l6NUc1M2hfZld3bFpZX0x1UnprbDA0alBRTXBnWGV2SDBzV3NUcTN6SERBWVhCa1lGM0xuNk5vT0pfWXNxQ1h2cXVENVY4VDBLUFl3SWVpcXBySm0?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN2s4bTVQSS15X19peWhZT2ZNR19XaXhZY0d0U191QUVPRzZhUzNaS3l6NUc1M2hfZld3bFpZX0x1UnprbDA0alBRTXBnWGV2SDBzV3NUcTN6SERBWVhCa1lGM0xuNk5vT0pfWXNxQ1h2cXVENVY4VDBLUFl3SWVpcXBySm0?oc=5",
-      "source": "Vietnam.vn",
-      "category": "Technology",
-      "publishedAt": "2026-12-18T14:26:55Z"
-    },
-    {
-      "id": "0c57b121208e1a06c2f6",
-      "title": "School assembly news headlines for December 19, 2026: Top National, International, Sports and Business news - Education Times",
-      "description": "School assembly news headlines for December 19, 2026: Top National, International, Sports and Business news Education Times",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbmdLTy1rU0VSOFZzeU9xNEZaeHZEaGN6M2E3aVJpdlZORHJfQWhzdnRZR0E0Rl9MS043VlBwRllxUVdBY3dxTWtBQnJ6UlFDdWpOZlJtMno0UnZQaEIyU2EzZlU4NjNoLWpZT3YxWVJ5OXZrc0hZc0ZXOHZjcjdieFRXQ3A2TjlIWWE3VW16djZMNzJRbHo4N0tNVm1QUlRnYTdzejZxblY2R293Zm1DUTRvMWhhNDhucXJkTGswUldGdTE1akI1Zk5pdkJpd2tpRjNGdVRoekhicmVhTi14emU3VTlDMVQ0Sk5NS2YxUU9wYTVjUmZFZdIB_gFBVV95cUxQTXduRU9DcmRVVU41MGpoNTJOc2laZHNVWG9ycW1Dei1DcHhjUnVvMFZWbUlqUER4NUFjd3B3UTBTLWR2QXFiUkszTlZxWWJYUXZYM2hZVnU4dEhfd2pJM3lTdVhvTGZncEFuMEwtTmE1ZFQwMmE2aEIxQmYtbm90SjBtVnBKdi05TFM5M25Pc21hNlJwMGxadm41aXpsQ01PTGlpUmlHRW1aRUVzcDlqMjBWR1dwMGV6VnBLd1hSSUFxeXZvcE52R1JqWGFfOTRrU0EyMG5wVGZSbmhFTUw5dHcyLVdHS1RmcHZ1ZkdtR3J5WVRFU0EwQkszTElldw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbmdLTy1rU0VSOFZzeU9xNEZaeHZEaGN6M2E3aVJpdlZORHJfQWhzdnRZR0E0Rl9MS043VlBwRllxUVdBY3dxTWtBQnJ6UlFDdWpOZlJtMno0UnZQaEIyU2EzZlU4NjNoLWpZT3YxWVJ5OXZrc0hZc0ZXOHZjcjdieFRXQ3A2TjlIWWE3VW16djZMNzJRbHo4N0tNVm1QUlRnYTdzejZxblY2R293Zm1DUTRvMWhhNDhucXJkTGswUldGdTE1akI1Zk5pdkJpd2tpRjNGdVRoekhicmVhTi14emU3VTlDMVQ0Sk5NS2YxUU9wYTVjUmZFZdIB_gFBVV95cUxQTXduRU9DcmRVVU41MGpoNTJOc2laZHNVWG9ycW1Dei1DcHhjUnVvMFZWbUlqUER4NUFjd3B3UTBTLWR2QXFiUkszTlZxWWJYUXZYM2hZVnU4dEhfd2pJM3lTdVhvTGZncEFuMEwtTmE1ZFQwMmE2aEIxQmYtbm90SjBtVnBKdi05TFM5M25Pc21hNlJwMGxadm41aXpsQ01PTGlpUmlHRW1aRUVzcDlqMjBWR1dwMGV6VnBLd1hSSUFxeXZvcE52R1JqWGFfOTRrU0EyMG5wVGZSbmhFTUw5dHcyLVdHS1RmcHZ1ZkdtR3J5WVRFU0EwQkszTElldw?oc=5",
-      "source": "Education Times",
-      "category": "World",
-      "publishedAt": "2026-12-18T12:08:00Z"
-    },
-    {
-      "id": "c4041b4d6c3e7539b86f",
-      "title": "RBS Holds Alumni Homecoming in Paris to Celebrate International Development - Morocco World News",
-      "description": "RBS Holds Alumni Homecoming in Paris to Celebrate International Development Morocco World News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMXFHT1g5a1ItZjVYZkNkWlRnMnBPUjZub3NhaVlXMDVGaEJUVWZ2dUZJTExaYWJMdjRpZ1pqeG51amN5amRldm92WEd6UmN5SjFsQmFTdGtSX0pmVUJVR0s3TDF1UEVUbXRob1V5MWlHdmtMTWpYNlpQZVp3LUFCbVhYbEx0MGZ0bVcxalQ0Z0QtSUNKVU9hemtLMGZhR0NqVUM0cFFza3NPZlE4dnRTb2xPdlRIMUFENkF0dkFGYTV6UQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMXFHT1g5a1ItZjVYZkNkWlRnMnBPUjZub3NhaVlXMDVGaEJUVWZ2dUZJTExaYWJMdjRpZ1pqeG51amN5amRldm92WEd6UmN5SjFsQmFTdGtSX0pmVUJVR0s3TDF1UEVUbXRob1V5MWlHdmtMTWpYNlpQZVp3LUFCbVhYbEx0MGZ0bVcxalQ0Z0QtSUNKVU9hemtLMGZhR0NqVUM0cFFza3NPZlE4dnRTb2xPdlRIMUFENkF0dkFGYTV6UQ?oc=5",
-      "source": "Morocco World News",
-      "category": "World",
-      "publishedAt": "2026-12-18T11:52:09Z"
-    },
-    {
-      "id": "f0ad8576c7fb845ee9b3",
-      "title": "Institutional launching pad for smart city development. - Vietnam.vn",
-      "description": "Institutional launching pad for smart city development. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwR3VwTWlDMHBsTUlOZE8yWVVmak5kVzhVN2huVFJPUFRpTU13ZHNFbEdMMzlLN2JKVEhCNHF1WVk5TExRWU92STFTVnM4X2F4RllRWVR4U2Z5eF95WjlHMzJJRGFiTFY2bVpvMHNhYzVZU0FLalhhN0dNZ0NHVjg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwR3VwTWlDMHBsTUlOZE8yWVVmak5kVzhVN2huVFJPUFRpTU13ZHNFbEdMMzlLN2JKVEhCNHF1WVk5TExRWU92STFTVnM4X2F4RllRWVR4U2Z5eF95WjlHMzJJRGFiTFY2bVpvMHNhYzVZU0FLalhhN0dNZ0NHVjg?oc=5",
-      "source": "Vietnam.vn",
-      "category": "Technology",
-      "publishedAt": "2026-12-18T11:18:50Z"
-    },
-    {
-      "id": "b8d585ba36a9cb3a7d36",
-      "title": "Japan announces biggest military buildup since World War Two amid a 'world of wars' - The Economic Times",
-      "description": "Japan announces biggest military buildup since World War Two amid a 'world of wars' The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdHZsMnU1bmhBWVdPNVJVM1hzZDVKclVUTzRHWmNoX0ZFN0VZQ2tKTXNnOXlsSXlReG9sWFFYTV9tZzQ4VF85R1ZpSGZDVVJoN1BSQmoyVDM4Z29Mb2d5Y1VYQWVDZlVhMGpjSVlJb3E2Y3VWTWhFM1FhQjBqV1NTV0U1M2pLUVdQUUw3aEQ4elRZTl80S3ZYdUhGMWpSaXkwbHpma2NncmwzVVdBcUFzYTFtb2RpaHRQeEV0bG5oZVB2anpoeXNlcFgyNkhpQW85R3RVWDdvMF9tMGp2TnZ6NHl1UThiSXRQNjM4VjlfeUZxR2QxWkJsedIB_gFBVV95cUxNNlpNLXV1Q0p5YnYwNW0yVXhNR3JjVmRFc09WMzM2cFhaeS1KRVFWTlRMX1BfWkNfOThkcUVDRk9qY2xXajliTnNSa1pDN2dpcjJDaWZFYkJzaE52dUMwSm9tR0NhamxEbThYNzA4VnAyeGRhZGF1RE5PcXlTUG1KV2F5QnVUUzBSTkMyY0hCZHVwdkZIQXZXS2tGOUdVcE4yREQxS2xpdjFSTmpFV2MwVzFYdndYVzdIcXB6ZVI1bUgwVDVxRzhuSGVGbjZ0ZFN3WnAyMVdqNnAyN05WY2hFMmlXTzV6LUdxMHRqRGVZOHBmY2pCYVl6ekJiX1Jwdw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdHZsMnU1bmhBWVdPNVJVM1hzZDVKclVUTzRHWmNoX0ZFN0VZQ2tKTXNnOXlsSXlReG9sWFFYTV9tZzQ4VF85R1ZpSGZDVVJoN1BSQmoyVDM4Z29Mb2d5Y1VYQWVDZlVhMGpjSVlJb3E2Y3VWTWhFM1FhQjBqV1NTV0U1M2pLUVdQUUw3aEQ4elRZTl80S3ZYdUhGMWpSaXkwbHpma2NncmwzVVdBcUFzYTFtb2RpaHRQeEV0bG5oZVB2anpoeXNlcFgyNkhpQW85R3RVWDdvMF9tMGp2TnZ6NHl1UThiSXRQNjM4VjlfeUZxR2QxWkJsedIB_gFBVV95cUxNNlpNLXV1Q0p5YnYwNW0yVXhNR3JjVmRFc09WMzM2cFhaeS1KRVFWTlRMX1BfWkNfOThkcUVDRk9qY2xXajliTnNSa1pDN2dpcjJDaWZFYkJzaE52dUMwSm9tR0NhamxEbThYNzA4VnAyeGRhZGF1RE5PcXlTUG1KV2F5QnVUUzBSTkMyY0hCZHVwdkZIQXZXS2tGOUdVcE4yREQxS2xpdjFSTmpFV2MwVzFYdndYVzdIcXB6ZVI1bUgwVDVxRzhuSGVGbjZ0ZFN3WnAyMVdqNnAyN05WY2hFMmlXTzV6LUdxMHRqRGVZOHBmY2pCYVl6ekJiX1Jwdw?oc=5",
-      "source": "The Economic Times",
-      "category": "World",
-      "publishedAt": "2026-12-18T10:38:04Z"
-    },
-    {
-      "id": "53b3ab50350efdf8c8ee",
-      "title": "US environmental agency EPA to shut down searchable archive of decades of pollution records - Down To Earth",
-      "description": "US environmental agency EPA to shut down searchable archive of decades of pollution records Down To Earth",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLXpkaWJBdm5QcVg1SWstVXMxakVQOG1pZkw1a3ZFNWJOYTZtaHB2dnVQTTlza1V1ak5NYXZTcjNYTEZJbzNNZzR3Mm9tZ3ZqX3k2YXdXOVljODlYdTFMV3ROWHplR2NSMHQ4MGtWaERKQlNvZ2RTSTdUck55NVJhZktkZGJrb0l2dHNTbFFsMWItYnRtUExQUjVhZkw2bDZVd0hQVGxJdUVaWGlDeDIxYWc2NVhQOFQ5RFVzT3ItbkwtaHBkVjJoMW930gHXAUFVX3lxTE94azZjMVRkZlVHeWRLWjFPYWxTbXJqZDJONTJFS3pTX3lvYWxaSlB0MmwxNWxmVnFZRmtjMWFwdnZicXFPdzJqN1UtYzBYc21WZ2hrRjhhbGEzNlhxMWw3TzkwanhvMEZ6OGhEY0Z6RjFLbG5KNTM3NXlEZUtzSjdzMUd0UmlqQjRGNEotSVFPQ1ZsQWp6ajZxYUFQUTNucjg2b09BMTNvVXcxUGFKaGR4aDVFNVhhdDFlekQzZzYzYXB2ZWdvM0gzN0t3eFF0WlBGQlFTTGFz?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLXpkaWJBdm5QcVg1SWstVXMxakVQOG1pZkw1a3ZFNWJOYTZtaHB2dnVQTTlza1V1ak5NYXZTcjNYTEZJbzNNZzR3Mm9tZ3ZqX3k2YXdXOVljODlYdTFMV3ROWHplR2NSMHQ4MGtWaERKQlNvZ2RTSTdUck55NVJhZktkZGJrb0l2dHNTbFFsMWItYnRtUExQUjVhZkw2bDZVd0hQVGxJdUVaWGlDeDIxYWc2NVhQOFQ5RFVzT3ItbkwtaHBkVjJoMW930gHXAUFVX3lxTE94azZjMVRkZlVHeWRLWjFPYWxTbXJqZDJONTJFS3pTX3lvYWxaSlB0MmwxNWxmVnFZRmtjMWFwdnZicXFPdzJqN1UtYzBYc21WZ2hrRjhhbGEzNlhxMWw3TzkwanhvMEZ6OGhEY0Z6RjFLbG5KNTM3NXlEZUtzSjdzMUd0UmlqQjRGNEotSVFPQ1ZsQWp6ajZxYUFQUTNucjg2b09BMTNvVXcxUGFKaGR4aDVFNVhhdDFlekQzZzYzYXB2ZWdvM0gzN0t3eFF0WlBGQlFTTGFz?oc=5",
-      "source": "Down To Earth",
-      "category": "Environment",
-      "publishedAt": "2026-12-18T09:32:00Z"
-    },
-    {
-      "id": "14e0de161ed637a5d08c",
-      "title": "Grimsby-born international singer comes home to back GY28 - North East Lincolnshire Council",
-      "description": "Grimsby-born international singer comes home to back GY28 North East Lincolnshire Council",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa1llcVFvaUp5ZTE3U0R6RXRPbkF2YUR0LXdSeUhpVW9FLWJOcHNJYmJ0QjhmaUpfbGtKdzdYZHBiblB2MmFPY3FPejJLdUtmc2F4SnBNQXpPQUJWZTJUbVFpcTcyWGxVMW5QQnBTWHQzQlZsNTBYWmJwZnJtRWRKYm9GeUZNUi12cTFnRDBR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa1llcVFvaUp5ZTE3U0R6RXRPbkF2YUR0LXdSeUhpVW9FLWJOcHNJYmJ0QjhmaUpfbGtKdzdYZHBiblB2MmFPY3FPejJLdUtmc2F4SnBNQXpPQUJWZTJUbVFpcTcyWGxVMW5QQnBTWHQzQlZsNTBYWmJwZnJtRWRKYm9GeUZNUi12cTFnRDBR?oc=5",
-      "source": "North East Lincolnshire Council",
-      "category": "World",
-      "publishedAt": "2026-12-18T09:00:00Z"
     }
   ],
-  "lastUpdated": "2026-12-25T08:45:24Z",
-  "updatedAt": "2026-12-25T08:45:24Z"
+  "lastUpdated": "2026-12-25T16:21:26Z",
+  "updatedAt": "2026-12-25T16:21:26Z"
 }
