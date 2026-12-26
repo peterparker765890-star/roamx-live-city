@@ -240,34 +240,45 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-26T01:37:27Z",
-    "lastSuccessfulRun": "2026-12-26T01:37:27Z",
-    "lastUpdated": "2026-12-26T01:37:27Z",
-    "articlesAdded": 2,
+    "lastRun": "2026-12-26T08:22:25Z",
+    "lastSuccessfulRun": "2026-12-26T08:22:25Z",
+    "lastUpdated": "2026-12-26T08:22:25Z",
+    "articlesAdded": 3,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 25,
+    "duplicatesRemoved": 19,
     "failedSources": [],
     "newArticleIds": [
-      "4cebdbb3ce285d5af385",
-      "8fa09883833b415d70ce"
+      "7b7f3333859e796c1c63",
+      "6114b83337f7c2980957",
+      "617efd69f487278f185e"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 2,
+    "articlesRemoved": 4,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 165,
+    "totalArticles": 164,
     "categories": {
-      "World": 132,
+      "World": 131,
       "India": 3,
       "Technology": 2,
-      "Environment": 16,
-      "Disaster": 12
+      "Environment": 17,
+      "Disaster": 11
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "7b7f3333859e796c1c63",
+      "title": "'After enticing international visitors': US calls out Maldives over Christmas ban, issues warning to its citizens - WION",
+      "description": "'After enticing international visitors': US calls out Maldives over Christmas ban, issues warning to its citizens WION",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdk95akZZMlNOcExBRmwxWldCZWdINHgzQUpfWHRnYlUzOVNoOUthcFJVakQ3MVEza2otWF85blFMeW9QZXpYMzNhVzF4ZXpvZmJQdUQ4VGo3QzZ5a29QejY5TnN1cE9Qa2FHSktENzM1SE1nWnhVZ3NZLUZiYWNlMnhZY3daMVhvMDdFd0ZwRlVXak9HWkJZV0FJYVB1dEc3cDI1TmhvaUdBN2FGRTBDNjFiR1dMN0I4TTZ0anRhVzdLYWJqMlRNRXZnRUUwYmVFNG1qd0RfMUdxWEkxNUZ1V3M1ODgybmNL0gHuAUFVX3lxTE1NYnJEMkVUV2VnZjI4X2tRT2xUWVpjR3lFSFRhTUY1WkZuanN2ekNZWlZxSjBLa1paODNVNE1ZMFpCTGpfcnVkOTZ0bHlhMkhJeVdGc19fN3c4WGZGdHlKcUE5eEhXOHBRelBUUHdpVXBONnZQV3RVbkF1Rm03RDJFZU1KUTV2NlBDaW54WnVaRk9yRi1uMkNKM0d6NHl0ZndWOVN1ZndONDVwS0xpVmlwNFc4RzFHQm41UWxRUGI3NVNLbmZleHRMYTRjekRkSm5BODdseHNQdjcxcnQ5bjMzc0hwZ1RPWU9mZHVONFE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdk95akZZMlNOcExBRmwxWldCZWdINHgzQUpfWHRnYlUzOVNoOUthcFJVakQ3MVEza2otWF85blFMeW9QZXpYMzNhVzF4ZXpvZmJQdUQ4VGo3QzZ5a29QejY5TnN1cE9Qa2FHSktENzM1SE1nWnhVZ3NZLUZiYWNlMnhZY3daMVhvMDdFd0ZwRlVXak9HWkJZV0FJYVB1dEc3cDI1TmhvaUdBN2FGRTBDNjFiR1dMN0I4TTZ0anRhVzdLYWJqMlRNRXZnRUUwYmVFNG1qd0RfMUdxWEkxNUZ1V3M1ODgybmNL0gHuAUFVX3lxTE1NYnJEMkVUV2VnZjI4X2tRT2xUWVpjR3lFSFRhTUY1WkZuanN2ekNZWlZxSjBLa1paODNVNE1ZMFpCTGpfcnVkOTZ0bHlhMkhJeVdGc19fN3c4WGZGdHlKcUE5eEhXOHBRelBUUHdpVXBONnZQV3RVbkF1Rm03RDJFZU1KUTV2NlBDaW54WnVaRk9yRi1uMkNKM0d6NHl0ZndWOVN1ZndONDVwS0xpVmlwNFc4RzFHQm41UWxRUGI3NVNLbmZleHRMYTRjekRkSm5BODdseHNQdjcxcnQ5bjMzc0hwZ1RPWU9mZHVONFE?oc=5",
+      "source": "WION",
+      "category": "World",
+      "publishedAt": "2026-12-26T05:43:00Z"
+    },
     {
       "id": "4cebdbb3ce285d5af385",
       "title": "International Wildlife Film Festival marks 50th year by taking Missoula audiences into the wild world - KPAX News",
@@ -277,6 +288,16 @@
       "source": "KPAX News",
       "category": "World",
       "publishedAt": "2026-12-25T20:51:25Z"
+    },
+    {
+      "id": "8648539f130a6a4907ba",
+      "title": "'Baby Jesus is born in the gloom…': Pope Leo issues Christmas 'wake-up' call over AI, global wars - The Economic Times",
+      "description": "'Baby Jesus is born in the gloom…': Pope Leo issues Christmas 'wake-up' call over AI, global wars The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbUtfS2w1UUswUW9mQ1FkSU5SZmVtOFpzdGJ5dld5S0hwTHJ3T0xpbS1aSjZwZmNsR1hpUHA1UDdWWFZMR0dWN0o3LWhrSm9yMHJJV0VZOWlhcXBocDRYcTV5QmRVeDdOR2NnYXl6Ty1YMmxvaDFKSFFMVlFSSTl3OXN4Y1J4YUh2MFNtOUJmb2ZJNWJGdjc0Vy15YmRkUG5CQ0ZiY1NjbEJBQ3FJN1cxSF85NDkwU1BXMHg5MW5GaFFGOXZMVFo1YXBVc3RuVlhDMkliYzVWUVdRVXI5dTlVMHlGbXlEUHY0NzV5NVFCYnUzTUpXbFhLdFU1UDc1UzNKS1HSAYcCQVVfeXFMTzNLVHRoN1pDQTBRdTdyVk8yaGx3aGNoYjZGb3R0cGVyeURUUXdPSDdfYTYtaGltTFN3cC1rbUt6aDVIRDJsdHlJcm9yZ2NuVC1fSnRicUNyeW9PUnI1UWpId2w1SmVzR1I2LUlPaUZzMjZTYlRDYW51MlkxOHRtblRxTUhYazNTMmFYU1BUZF92c1dNQ2xDVVZFYTN1dFZ5bWJnU3VHcGdfbEVmT3dfZTQ5SmhmYmpnWTBUY1FvRjFuY2xGU1M4T3FTRFFCRW1Vb2IxcGk1N2NHSjFyUjhJVkM5a2RSeUZjWGNSOVlsM3BaWllBdnZPTjQtN2hrdWtLdnBTcTJ4eU0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbUtfS2w1UUswUW9mQ1FkSU5SZmVtOFpzdGJ5dld5S0hwTHJ3T0xpbS1aSjZwZmNsR1hpUHA1UDdWWFZMR0dWN0o3LWhrSm9yMHJJV0VZOWlhcXBocDRYcTV5QmRVeDdOR2NnYXl6Ty1YMmxvaDFKSFFMVlFSSTl3OXN4Y1J4YUh2MFNtOUJmb2ZJNWJGdjc0Vy15YmRkUG5CQ0ZiY1NjbEJBQ3FJN1cxSF85NDkwU1BXMHg5MW5GaFFGOXZMVFo1YXBVc3RuVlhDMkliYzVWUVdRVXI5dTlVMHlGbXlEUHY0NzV5NVFCYnUzTUpXbFhLdFU1UDc1UzNKS1HSAYcCQVVfeXFMTzNLVHRoN1pDQTBRdTdyVk8yaGx3aGNoYjZGb3R0cGVyeURUUXdPSDdfYTYtaGltTFN3cC1rbUt6aDVIRDJsdHlJcm9yZ2NuVC1fSnRicUNyeW9PUnI1UWpId2w1SmVzR1I2LUlPaUZzMjZTYlRDYW51MlkxOHRtblRxTUhYazNTMmFYU1BUZF92c1dNQ2xDVVZFYTN1dFZ5bWJnU3VHcGdfbEVmT3dfZTQ5SmhmYmpnWTBUY1FvRjFuY2xGU1M4T3FTRFFCRW1Vb2IxcGk1N2NHSjFyUjhJVkM5a2RSeUZjWGNSOVlsM3BaWllBdnZPTjQtN2hrdWtLdnBTcTJ4eU0?oc=5",
+      "source": "The Economic Times",
+      "category": "World",
+      "publishedAt": "2026-12-25T20:37:30Z"
     },
     {
       "id": "76b88d5e131bfd2cd937",
@@ -327,16 +348,6 @@
       "source": "Ahram Online",
       "category": "World",
       "publishedAt": "2026-12-25T14:52:43Z"
-    },
-    {
-      "id": "8648539f130a6a4907ba",
-      "title": "'Baby Jesus is born in the gloom…': Pope Leo issues Christmas 'wake-up' call over AI, global wars - The Economic Times",
-      "description": "'Baby Jesus is born in the gloom…': Pope Leo issues Christmas 'wake-up' call over AI, global wars The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbUtfS2w1UUswUW9mQ1FkSU5SZmVtOFpzdGJ5dld5S0hwTHJ3T0xpbS1aSjZwZmNsR1hpUHA1UDdWWFZMR0dWN0o3LWhrSm9yMHJJV0VZOWlhcXBocDRYcTV5QmRVeDdOR2NnYXl6Ty1YMmxvaDFKSFFMVlFSSTl3OXN4Y1J4YUh2MFNtOUJmb2ZJNWJGdjc0Vy15YmRkUG5CQ0ZiY1NjbEJBQ3FJN1cxSF85NDkwU1BXMHg5MW5GaFFGOXZMVFo1YXBVc3RuVlhDMkliYzVWUVdRVXI5dTlVMHlGbXlEUHY0NzV5NVFCYnUzTUpXbFhLdFU1UDc1UzNKS1HSAYcCQVVfeXFMTzNLVHRoN1pDQTBRdTdyVk8yaGx3aGNoYjZGb3R0cGVyeURUUXdPSDdfYTYtaGltTFN3cC1rbUt6aDVIRDJsdHlJcm9yZ2NuVC1fSnRicUNyeW9PUnI1UWpId2w1SmVzR1I2LUlPaUZzMjZTYlRDYW51MlkxOHRtblRxTUhYazNTMmFYU1BUZF92c1dNQ2xDVVZFYTN1dFZ5bWJnU3VHcGdfbEVmT3dfZTQ5SmhmYmpnWTBUY1FvRjFuY2xGU1M4T3FTRFFCRW1Vb2IxcGk1N2NHSjFyUjhJVkM5a2RSeUZjWGNSOVlsM3BaWllBdnZPTjQtN2hrdWtLdnBTcTJ4eU0?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbUtfS2w1UUswUW9mQ1FkSU5SZmVtOFpzdGJ5dld5S0hwTHJ3T0xpbS1aSjZwZmNsR1hpUHA1UDdWWFZMR0dWN0o3LWhrSm9yMHJJV0VZOWlhcXBocDRYcTV5QmRVeDdOR2NnYXl6Ty1YMmxvaDFKSFFMVlFSSTl3OXN4Y1J4YUh2MFNtOUJmb2ZJNWJGdjc0Vy15YmRkUG5CQ0ZiY1NjbEJBQ3FJN1cxSF85NDkwU1BXMHg5MW5GaFFGOXZMVFo1YXBVc3RuVlhDMkliYzVWUVdRVXI5dTlVMHlGbXlEUHY0NzV5NVFCYnUzTUpXbFhLdFU1UDc1UzNKS1HSAYcCQVVfeXFMTzNLVHRoN1pDQTBRdTdyVk8yaGx3aGNoYjZGb3R0cGVyeURUUXdPSDdfYTYtaGltTFN3cC1rbUt6aDVIRDJsdHlJcm9yZ2NuVC1fSnRicUNyeW9PUnI1UWpId2w1SmVzR1I2LUlPaUZzMjZTYlRDYW51MlkxOHRtblRxTUhYazNTMmFYU1BUZF92c1dNQ2xDVVZFYTN1dFZ5bWJnU3VHcGdfbEVmT3dfZTQ5SmhmYmpnWTBUY1FvRjFuY2xGU1M4T3FTRFFCRW1Vb2IxcGk1N2NHSjFyUjhJVkM5a2RSeUZjWGNSOVlsM3BaWllBdnZPTjQtN2hrdWtLdnBTcTJ4eU0?oc=5",
-      "source": "The Economic Times",
-      "category": "World",
-      "publishedAt": "2026-12-25T14:51:48Z"
     },
     {
       "id": "4e241ec14f8df316f67e",
@@ -719,6 +730,16 @@
       "publishedAt": "2026-12-23T14:05:49Z"
     },
     {
+      "id": "6114b83337f7c2980957",
+      "title": "Cities - UNEP - UN Environment Programme",
+      "description": "Cities UNEP - UN Environment Programme",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnVE5rbl92d2tIR2JKd1E1MnAyd0xta0J0LUNDY0lMZmloTjRZb2hfVm1FVWdBTzNXbjlDUDZ0WFl3cGkycHBfZDNBQnRDMUxqaVlr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnVE5rbl92d2tIR2JKd1E1MnAyd0xta0J0LUNDY0lMZmloTjRZb2hfVm1FVWdBTzNXbjlDUDZ0WFl3cGkycHBfZDNBQnRDMUxqaVlr?oc=5",
+      "source": "UNEP - UN Environment Programme",
+      "category": "Environment",
+      "publishedAt": "2026-12-23T14:05:49Z"
+    },
+    {
       "id": "931e6554e95dde82aac6",
       "title": "MWL Secretary-General calls for renewed commitment to UN Charter, shared values to counter global polarisation - ANI News",
       "description": "MWL Secretary-General calls for renewed commitment to UN Charter, shared values to counter global polarisation ANI News",
@@ -747,6 +768,16 @@
       "source": "News4JAX",
       "category": "World",
       "publishedAt": "2026-12-23T12:47:43Z"
+    },
+    {
+      "id": "617efd69f487278f185e",
+      "title": "Former Dutch International Promes Loses Appeal Against Conviction for Cocaine Smuggling and Stabbing - U.S. News & World Report",
+      "description": "Former Dutch International Promes Loses Appeal Against Conviction for Cocaine Smuggling and Stabbing U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeWNEY1pCY2Fsd2NuR3ZDa2RuVVZLTlpRWER6ZU9iNVJxNkJDRnpkV1ZKNmtULVhPcm43UENFMjNVeDJtS0llV0xXVHhOUVM2R0MwUzJUTVZUaWNiRl9HQVdSMWxlS1owRVZaSW80MVJ2STdNVG1zVG4wNzZSRFQxa0ZIb0d0N21ybzIzTnVVY1RiWElCeDBZekZMb3VpeG9ocG9aUnJLOU9rbUZMU3k5a1JaV19qRnMxdHVqOUlpczFGVWRReGt3YVY2cE1laWdyT0wtY1pYdFlFcWpUUFFwZi1IV0VUWXZhQ3c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeWNEY1pCY2Fsd2NuR3ZDa2RuVVZLTlpRWER6ZU9iNVJxNkJDRnpkV1ZKNmtULVhPcm43UENFMjNVeDJtS0llV0xXVHhOUVM2R0MwUzJUTVZUaWNiRl9HQVdSMWxlS1owRVZaSW80MVJ2STdNVG1zVG4wNzZSRFQxa0ZIb0d0N21ybzIzTnVVY1RiWElCeDBZekZMb3VpeG9ocG9aUnJLOU9rbUZMU3k5a1JaV19qRnMxdHVqOUlpczFGVWRReGt3YVY2cE1laWdyT0wtY1pYdFlFcWpUUFFwZi1IV0VUWXZhQ3c?oc=5",
+      "source": "U.S. News & World Report",
+      "category": "World",
+      "publishedAt": "2026-12-23T12:47:00Z"
     },
     {
       "id": "842557680022614ca90d",
@@ -1877,48 +1908,8 @@
       "source": "VnExpress International",
       "category": "World",
       "publishedAt": "2026-12-19T09:43:36Z"
-    },
-    {
-      "id": "b90c3825a3214835282c",
-      "title": "Indian Ocean tsunami of 2004 | Facts, Death Toll, Post-Disaster Policy Changes, & Commemorative Monuments - Britannica",
-      "description": "Indian Ocean tsunami of 2004 | Facts, Death Toll, Post-Disaster Policy Changes, & Commemorative Monuments Britannica",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HTTczcnRXSERtc04tb1VFTk44TXVqZk9fYTNsd0ZteWxJMjdqMUNxVTFuXzFuVnBRZFdnN1JTdmpxeUpLdkVjRVNXZzZKdDl2bVVjNFlRY05yR2kyQk9DeDBKcjJMUUVwZzAtZ2Vn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HTTczcnRXSERtc04tb1VFTk44TXVqZk9fYTNsd0ZteWxJMjdqMUNxVTFuXzFuVnBRZFdnN1JTdmpxeUpLdkVjRVNXZzZKdDl2bVVjNFlRY05yR2kyQk9DeDBKcjJMUUVwZzAtZ2Vn?oc=5",
-      "source": "Britannica",
-      "category": "Disaster",
-      "publishedAt": "2026-12-19T08:00:00Z"
-    },
-    {
-      "id": "f11a6fb59251f1524c44",
-      "title": "Energy and heating prices to rise in Czechia in 2027 — Radio Prague International - UA.NEWS",
-      "description": "Energy and heating prices to rise in Czechia in 2027 — Radio Prague International UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGNUSXZoQTFCSXVRT1UxQS1qQ1lpWEdtUTZVemw0VU1vYU1wUDZva0NWUFBfMWFCVUFwdXd6T0U4MEV3YVE0VE93QkltZXBpbHNYaTFEM01YODZuQjNRU2Z1VkdRdER3Vm5XRnVfckdYaGFQMGdyeGc3b0wyWVlGMlVOaDJXNmZ4dHN3cFBJNk5COE13ekxQNldtWXhpX2xwcGlCblF4ejg2a0wwbHJSajlDV3JwR0YxeGlN?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGNUSXZoQTFCSXVRT1UxQS1qQ1lpWEdtUTZVemw0VU1vYU1wUDZva0NWUFBfMWFCVUFwdXd6T0U4MEV3YVE0VE93QkltZXBpbHNYaTFEM01YODZuQjNRU2Z1VkdRdER3Vm5XRnVfckdYaGFQMGdyeGc3b0wyWVlGMlVOaDJXNmZ4dHN3cFBJNk5COE13ekxQNldtWXhpX2xwcGlCblF4ejg2a0wwbHJSajlDV3JwR0YxeGlN?oc=5",
-      "source": "UA.NEWS",
-      "category": "World",
-      "publishedAt": "2026-12-19T07:03:17Z"
-    },
-    {
-      "id": "97af2e0b7bbab2bed2a3",
-      "title": "Amnesty International raises alarm over Kazakh writer’s secret imprisonment in China, demands immediate release - ANI News",
-      "description": "Amnesty International raises alarm over Kazakh writer’s secret imprisonment in China, demands immediate release ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNel9zNW9CdEY5cGROZlh0Y3pfRDJzWFZTUHR4SnRFNHN2Nmc5d1dISk1oY2NaalluYkl6RklETnJuMWZJM3RkcHpIQ2xWNnVuWHR1NDNIMm5xaFB1cjBiN05zSC1MZmZ1YUg0T2ZzLWVfUEJ5MVZUS1RCXzBMcDFxR05wcGR6VFphZlk0Ykw3dEVCYXJuQ1ZTc3MxSzZueUo5Mjd6MTNSZUNFQS1VMk9XVGJpVEthSEVNdEJBdlV3bTFUWjVSdm9xVG8tWm5UV19YTFZVM2tJREU0YTk2aUNrcy1XelNFWFZrc3lKd0lrUGN1RWo1V2RncTBWOA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNel9zNW9CdEY5cGROZlh0Y3pfRDJzWFZTUHR4SnRFNHN2Nmc5d1dISk1oY2NaalluYkl6RklETnJuMWZJM3RkcHpIQ2xWNnVuWHR1NDNIMm5xaFB1cjBiN05zSC1MZmZ1YUg0T2ZzLWVfUEJ5MVZUS1RCXzBMcDFxR05wcGR6VFphZlk0Ykw3dEVCYXJuQ1ZTc3MxSzZueUo5Mjd6MTNSZUNFQS1VMk9XVGJpVEthSEVNdEJBdlV3bTFUWjVSdm9xVG8tWm5UV19YTFZVM2tJREU0YTk2aUNrcy1XelNFWFZrc3lKd0lrUGN1RWo1V2RncTBWOA?oc=5",
-      "source": "ANI News",
-      "category": "World",
-      "publishedAt": "2026-12-19T06:53:00Z"
-    },
-    {
-      "id": "b101faf70651101510cb",
-      "title": "Algiers International Half Marathon 2026 Results: Maywa and Cherop Defend Titles - World-Track",
-      "description": "Algiers International Half Marathon 2026 Results: Maywa and Cherop Defend Titles World-Track",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeUp0emlwVVB2YTlwQlJfVWFQRWN1b0pSMGNxUjVtMC14M2tFclhNYjRDWVZ5Z09XWHUzeExEcFdyLWN0cjQzbUF2REVDTFZxWkpyNjhNWmpaeGhRNGFrZ2ZXY1JrS2ZVTFZxQnYzbHdTaE9uZHpHOXluQ0FWOHROWEhjTXcxYjBFcVZlQzlRQXpvMEpFOENIOW9B?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeUp0emlwVVB2YTlwQlJfVWFQRWN1b0pSMGNxUjVtMC14M2tFclhNYjRDWVZ5Z09XWHUzeExEcFdyLWN0cjQzbUF2REVDTFZxWkpyNjhNWmpaeGhRNGFrZ2ZXY1JrS2ZVTFZxQnYzbHdTaE9uZHpHOXluQ0FWOHROWEhjTXcxYjBFcVZlQzlRQXpvMEpFOENIOW9B?oc=5",
-      "source": "World-Track",
-      "category": "World",
-      "publishedAt": "2026-12-19T03:04:47Z"
     }
   ],
-  "lastUpdated": "2026-12-26T01:37:27Z",
-  "updatedAt": "2026-12-26T01:37:27Z"
+  "lastUpdated": "2026-12-26T08:22:25Z",
+  "updatedAt": "2026-12-26T08:22:25Z"
 }
