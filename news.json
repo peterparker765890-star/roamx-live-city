@@ -240,19 +240,16 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-25T21:28:26Z",
-    "lastSuccessfulRun": "2026-12-25T21:28:26Z",
-    "lastUpdated": "2026-12-25T21:28:26Z",
-    "articlesAdded": 5,
+    "lastRun": "2026-12-26T01:37:27Z",
+    "lastSuccessfulRun": "2026-12-26T01:37:27Z",
+    "lastUpdated": "2026-12-26T01:37:27Z",
+    "articlesAdded": 2,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 20,
+    "duplicatesRemoved": 25,
     "failedSources": [],
     "newArticleIds": [
-      "76b88d5e131bfd2cd937",
-      "71a5f7444ffe20393831",
-      "968c354510117e50afc3",
-      "00126fdae90a6ec27b65",
-      "d73c7f41c3fb5c9b5f2f"
+      "4cebdbb3ce285d5af385",
+      "8fa09883833b415d70ce"
     ],
     "updatedArticleIds": [],
     "articlesRemoved": 2,
@@ -261,16 +258,26 @@
   "statistics": {
     "totalArticles": 165,
     "categories": {
-      "World": 133,
+      "World": 132,
       "India": 3,
       "Technology": 2,
-      "Environment": 15,
+      "Environment": 16,
       "Disaster": 12
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "4cebdbb3ce285d5af385",
+      "title": "International Wildlife Film Festival marks 50th year by taking Missoula audiences into the wild world - KPAX News",
+      "description": "International Wildlife Film Festival marks 50th year by taking Missoula audiences into the wild world KPAX News",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOXc4WEc3TXBzQUpZVldqRHlaWU05cklLU2NkZ2hjYmNxYWhLUDBMWjh4NFRxRHRIX2poUG14UlpkbXg3RlhVYVJuTnFZMzhqX3FCSWZPQlV2bjZ2VzA0MEY2TXBISUNlaFhNYkw1TlRQNmd5TVVhVTQxSlhUV1lldko0NWkyWHdVOEQyLTV2bjNSWDQ0LVdaZ1dPTGhhOVJabi1GZlJlUV83enhhVEZiR3I5X1JRQVNLeXZobDlaR2VSWmhHbHF2QnZuUTZ1ZXRaQkgzVw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOXc4WEc3TXBzQUpZVldqRHlaWU05cklLU2NkZ2hjYmNxYWhLUDBMWjh4NFRxRHRIX2poUG14UlpkbXg3RlhVYVJuTnFZMzhqX3FCSWZPQlV2bjZ2VzA0MEY2TXBISUNlaFhNYkw1TlRQNmd5TVVhVTQxSlhUV1lldko0NWkyWHdVOEQyLTV2bjNSWDQ0LVdaZ1dPTGhhOVJabi1GZlJlUV83enhhVEZiR3I5X1JRQVNLeXZobDlaR2VSWmhHbHF2QnZuUTZ1ZXRaQkgzVw?oc=5",
+      "source": "KPAX News",
+      "category": "World",
+      "publishedAt": "2026-12-25T20:51:25Z"
+    },
     {
       "id": "76b88d5e131bfd2cd937",
       "title": "The biggest international news of 2026 - wng.org",
@@ -700,6 +707,16 @@
       "source": "Yahoo",
       "category": "World",
       "publishedAt": "2026-12-23T14:10:04Z"
+    },
+    {
+      "id": "8fa09883833b415d70ce",
+      "title": "Air quality - UNEP - UN Environment Programme",
+      "description": "Air quality UNEP - UN Environment Programme",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kem1WbDg1YThUazFFVmhuTlhPMDB1SzhaM3ZPVDFnWEJNMGZvdXdWY0szaXBCd0l1YnNZby1GbGtueTJENV8wNnNERjZVdVdXdEJhVG9hZm5udw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kem1WbDg1YThUazFFVmhuTlhPMDB1SzhaM3ZPVDFnWEJNMGZvdXdWY0szaXBCd0l1YnNZby1GbGtueTJENV8wNnNERjZVdVdXdEJhVG9hZm5udw?oc=5",
+      "source": "UNEP - UN Environment Programme",
+      "category": "Environment",
+      "publishedAt": "2026-12-23T14:05:49Z"
     },
     {
       "id": "931e6554e95dde82aac6",
@@ -1900,28 +1917,8 @@
       "source": "World-Track",
       "category": "World",
       "publishedAt": "2026-12-19T03:04:47Z"
-    },
-    {
-      "id": "16001c407f0d98883d92",
-      "title": "US lawmakers propose new immigration plan for foreign workers, international students | Hindustan Times - Hindustan Times",
-      "description": "US lawmakers propose new immigration plan for foreign workers, international students | Hindustan Times Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNc19maXJZN3pSS3JIUFVKQXVxTU5EQVU2VXdtSWhqTnJ3bm81eG56eXRtMnpHQ01VXzhUMy1xdWRqTGhycVdFNW1ORlh1bDZPS2hCT2ZiU0pSeGg0RVRiSGdJN2NsRDNORlNPMWNPNGhMVjQ1NUk4bTRWeW9Kb1FST0Fad0YxQ0R2aUpwOW54Q0Fzb1JQWVlyTEdBa0I0YXprejZzanlNQXA0Q3JPaHhCTVIzbFdHSkUxcnlicVJ2SGlFUU5uUnlKT05BS0YyZlhBX09vcmNwYzBpckZsRy1fMUxDeTBHR2p4OGNj0gHwAUFVX3lxTFBSZ0xwdEg0ck9oV0VwR1ZiQXVpOFk0aDZFazhPMVlDN0ZaZVp2TWg2TFl3UXUxN2ZhSEhaakQ5Uk80Ry0tNFBhV29YX1YzZ01qSzJFVEktZWpCSWl0eEhMb3BvNi1haU8xYlk3NmhDRmlZdC04SGdjUmlsakJCSDhVaWtDSDBEam5oRFhCdVA5YU5SZFFQYm1wNWxKeVFVSkdNTlBlNEJWVEN3TS1FTkJ6dnQ4THJfbi1CcEM0RVVfa3p3TTlvYnVPZjVXVjBsQnZUSUtQb1EzS3FYdGdEdFg4Z19pTmF3eHN2SXFtelBMNQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNc19maXJZN3pSS3JIUFVKQXVxTU5EQVU2VXdtSWhqTnJ3bm81eG56eXRtMnpHQ01VXzhUMy1xdWRqTGhycVdFNW1ORlh1bDZPS2hCT2ZiU0pSeGg0RVRiSGdJN2NsRDNORlNPMWNPNGhMVjQ1NUk4bTRWeW9Kb1FST0Fad0YxQ0R2aUpwOW54Q0Fzb1JQWVlyTEdBa0I0YXprejZzanlNQXA0Q3JPaHhCTVIzbFdHSkUxcnlicVJ2SGlFUU5uUnlKT05BS0YyZlhBX09vcmNwYzBpckZsRy1fMUxDeTBHR2p4OGNj0gHwAUFVX3lxTFBSZ0xwdEg0ck9oV0VwR1ZiQXVpOFk0aDZFazhPMVlDN0ZaZVp2TWg2TFl3UXUxN2ZhSEhaakQ5Uk80Ry0tNFBhV29YX1YzZ01qSzJFVEktZWpCSWl0eEhMb3BvNi1haU8xYlk3NmhDRmlZdC04SGdjUmlsakJCSDhVaWtDSDBEam5oRFhCdVA5YU5SZFFQYm1wNWxKeVFVSkdNTlBlNEJWVEN3TS1FTkJ6dnQ4THJfbi1CcEM0RVVfa3p3TTlvYnVPZjVXVjBsQnZUSUtQb1EzS3FYdGdEdFg4Z19pTmF3eHN2SXFtelBMNQ?oc=5",
-      "source": "Hindustan Times",
-      "category": "World",
-      "publishedAt": "2026-12-19T01:26:20Z"
-    },
-    {
-      "id": "1862f362cbf41cd6322a",
-      "title": "International Migrants Day Highlights Millions’ Search for Safety and Better Lives - ShiaWaves",
-      "description": "International Migrants Day Highlights Millions’ Search for Safety and Better Lives ShiaWaves",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPamVwd3JLRlhQbmlmUEZpdFN2TURQZ0d4WHNfLWw0MW8zNTN2ZlJCS0ZvQm9rWDVFa2VCX3lQNG5VSGFETXE2UHpzVlJ2V3B6SU4zVWhuNWhyZjVJTHZzSGJWMDczcWxFQ1pLSzVBMjNlMkx5dzhfSlNYSFNad1JxeGFaemRjbHpvX29ORkQybHFrY3Q2NGtPd0tqczZmUVk0S1htOE5UbWVzRzBTajBpU2dOSGJBVnJCSXA4TUhKSkttUDBzRURUYnZjbWJjTzN0TlU3NFg1bUpDLXVpZEE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPamVwd3JLRlhQbmlmUEZpdFN2TURQZ0d4WHNfLWw0MW8zNTN2ZlJCS0ZvQm9rWDVFa2VCX3lQNG5VSGFETXE2UHpzVlJ2V3B6SU4zVWhuNWhyZjVJTHZzSGJWMDczcWxFQ1pLSzVBMjNlMkx5dzhfSlNYSFNad1JxeGFaemRjbHpvX29ORkQybHFrY3Q2NGtPd0tqczZmUVk0S1htOE5UbWVzRzBTajBpU2dOSGJBVnJCSXA4TUhKSkttUDBzRURUYnZjbWJjTzN0TlU3NFg1bUpDLXVpZEE?oc=5",
-      "source": "ShiaWaves",
-      "category": "World",
-      "publishedAt": "2026-12-18T21:43:12Z"
     }
   ],
-  "lastUpdated": "2026-12-25T21:28:26Z",
-  "updatedAt": "2026-12-25T21:28:26Z"
+  "lastUpdated": "2026-12-26T01:37:27Z",
+  "updatedAt": "2026-12-26T01:37:27Z"
 }
