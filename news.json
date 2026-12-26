@@ -240,24 +240,30 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-26T15:08:23Z",
-    "lastSuccessfulRun": "2026-12-26T15:08:23Z",
-    "lastUpdated": "2026-12-26T15:08:23Z",
-    "articlesAdded": 0,
+    "lastRun": "2026-12-26T19:35:51Z",
+    "lastSuccessfulRun": "2026-12-26T19:35:51Z",
+    "lastUpdated": "2026-12-26T19:35:51Z",
+    "articlesAdded": 5,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 20,
+    "duplicatesRemoved": 17,
     "failedSources": [],
-    "newArticleIds": [],
+    "newArticleIds": [
+      "98d5a10f75595906b411",
+      "9b59fc4610cf6ae279ec",
+      "c34146e95d1a4c347811",
+      "6ee1499c498c1a5d14b6",
+      "4c6808df88e3f81a87a6"
+    ],
     "updatedArticleIds": [],
-    "articlesRemoved": 4,
+    "articlesRemoved": 9,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 160,
+    "totalArticles": 156,
     "categories": {
-      "World": 128,
+      "World": 123,
       "India": 3,
-      "Technology": 2,
+      "Technology": 3,
       "Environment": 16,
       "Disaster": 11
     },
@@ -265,6 +271,46 @@
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "98d5a10f75595906b411",
+      "title": "Busy international airport set to permanently close within years with flights transferred - Manchester Evening News",
+      "description": "Busy international airport set to permanently close within years with flights transferred Manchester Evening News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONFVsR0U2bnpUSkt5dTZKRjVfdS12X243Sks1S1pNNDBfbUVTd0FwaS0wWGp4aU1HMXZEWVNMZ0wwNEJPbHB4b0hkdGlFNVVqajNZNHhWcVlwTTExVHZoVzhnVEhfZ2N2M1RhcE9DTmJWRGV6aGZOUGZTNXhMWXUyXzdJRFVxdHlQeUZXWVpzQ1ZrYVdXN0VQZzJLUmhvYndqamJDdndPR0pfUzDSAbABQVVfeXFMTmtLU2dSYnFnU1lmRzdIZVBIZ3NQZ0NKNkdpQ1QzYjJ3algzZngyT1JBcDE0NWtYXzUwejE1OS1QT08zX0llVUtpa2t2YnZUQmstT3FkRnF2aDFJTmlFb29kLTNlcTdNVC1UY1Bxc1I3TlllNVE2YWs4Nmlnb2hRMW94UG1VdkR3eGZoMkQ1ZXJHZUZrLVNncFB0UDZnUUZTbS1FMzBrZFhSOGNXdXJUelA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONFVsR0U2bnpUSkt5dTZKRjVfdS12X243Sks1S1pNNDBfbUVTd0FwaS0wWGp4aU1HMXZEWVNMZ0wwNEJPbHB4b0hkdGlFNVVqajNZNHhWcVlwTTExVHZoVzhnVEhfZ2N2M1RhcE9DTmJWRGV6aGZOUGZTNXhMWXUyXzdJRFVxdHlQeUZXWVpzQ1ZrYVdXN0VQZzJLUmhvYndqamJDdndPR0pfUzDSAbABQVVfeXFMTmtLU2dSYnFnU1lmRzdIZVBIZ3NQZ0NKNkdpQ1QzYjJ3algzZngyT1JBcDE0NWtYXzUwejE1OS1QT08zX0llVUtpa2t2YnZUQmstT3FkRnF2aDFJTmlFb29kLTNlcTdNVC1UY1Bxc1I3TlllNVE2YWs4Nmlnb2hRMW94UG1VdkR3eGZoMkQ1ZXJHZUZrLVNncFB0UDZnUUZTbS1FMzBrZFhSOGNXdXJUelA?oc=5",
+      "source": "Manchester Evening News",
+      "category": "World",
+      "publishedAt": "2026-12-26T17:11:00Z"
+    },
+    {
+      "id": "9b59fc4610cf6ae279ec",
+      "title": "The WHO launches an international appeal after detecting three cases of MERS-CoV in China - MARCA",
+      "description": "The WHO launches an international appeal after detecting three cases of MERS-CoV in China MARCA",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOUppUDRVZmItSlo0dzI1ajBhNlA3VV80M3pLdWEtNjRaZEZudm9nYzhiVnNfSld0Mi1xbjNJeFUzeExqNTRsNVJSSngwNFVGVDFlRFdJeEpvRm9ZNW9Mcl80eW9PbEk0UUZCb0xKVVJESHpmQWF0LUpiOWpvQkd0dXNHZC11U2MxQV9JS2g1NHMtM09Xd3BucWpSX2Y2cmN4c1JyN1BIQmJhRjBLSEZlN2xSb3FjZmNRcEplUHFyTkx6bFlja25ISGVwZV9CN0plclAzLWtuU0x2RzlzTW1tSjRLMUtZQdIB5gFBVV95cUxNQzFLcmFBZUF2c1BtZFRRQUZSM3BpSmpBUWI2Vm5qQkhnVklQMXpmbG1ESF9WX3F4TS1zbHJBZGoxVDBBMGdzVmNnTTJUbjlyN29aYUhvNmVtajVvV0pXRDgtbUZabXVCanJISlBVQWVBVVVJeHZyc3R4VWg3ZTcxenBtUVF2T092YV9uc055T0g5Q2djYzFQbUc2U3NWekNyMC1OMTRKOEJnN2ZfNGt0azdYUUNjZjYyLW9pc1Z4WWpYUlAweWI0VE1SbEZ2YlBaOENLeG9vcmdKTzNVS2YxTkp6dVFrdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOUppUDRVZmItSlo0dzI1ajBhNlA3VV80M3pLdWEtNjRaZEZudm9nYzhiVnNfSld0Mi1xbjNJeFUzeExqNTRsNVJSSngwNFVGVDFlRFdJeEpvRm9ZNW9Mcl80eW9PbEk0UUZCb0xKVVJESHpmQWF0LUpiOWpvQkd0dXNHZC11U2MxQV9JS2g1NHMtM09Xd3BucWpSX2Y2cmN4c1JyN1BIQmJhRjBLSEZlN2xSb3FjZmNRcEplUHFyTkx6bFlja25ISGVwZV9CN0plclAzLWtuU0x2RzlzTW1tSjRLMUtZQdIB5gFBVV95cUxNQzFLcmFBZUF2c1BtZFRRQUZSM3BpSmpBUWI2Vm5qQkhnVklQMXpmbG1ESF9WX3F4TS1zbHJBZGoxVDBBMGdzVmNnTTJUbjlyN29aYUhvNmVtajVvV0pXRDgtbUZabXVCanJISlBVQWVBVVVJeHZyc3R4VWg3ZTcxenBtUVF2T092YV9uc055T0g5Q2djYzFQbUc2U3NWekNyMC1OMTRKOEJnN2ZfNGt0azdYUUNjZjYyLW9pc1Z4WWpYUlAweWI0VE1SbEZ2YlBaOENLeG9vcmdKTzNVS2YxTkp6dVFrdw?oc=5",
+      "source": "MARCA",
+      "category": "World",
+      "publishedAt": "2026-12-26T15:52:19Z"
+    },
+    {
+      "id": "c34146e95d1a4c347811",
+      "title": "College Hockey Players Take International Stage at World Juniors - College Hockey, Inc.",
+      "description": "College Hockey Players Take International Stage at World Juniors College Hockey, Inc.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcC10dEQxbi1Za1hmZTJUOE1nUHhtWGlweDBHY1VJbHcyOEhPX09ULVRlaWRiVTNpWHNtRGtPY0xBVFZibEQ3Ry1OaEhuQWZITWxaelhHY1F6RVJhb3BlOWxRTFJtTzVkTDRPcVkwbDJkUnlVRHUzRzZkV2xZSTZPZThaSHRWQnJscGhCRzQtRTQzRnk5MWxYNjJicnRJSVNFbmtBbnNXMXJaQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcC10dEQxbi1Za1hmZTJUOE1nUHhtWGlweDBHY1VJbHcyOEhPX09ULVRlaWRiVTNpWHNtRGtPY0xBVFZibEQ3Ry1OaEhuQWZITWxaelhHY1F6RVJhb3BlOWxRTFJtTzVkTDRPcVkwbDJkUnlVRHUzRzZkV2xZSTZPZThaSHRWQnJscGhCRzQtRTQzRnk5MWxYNjJicnRJSVNFbmtBbnNXMXJaQQ?oc=5",
+      "source": "College Hockey, Inc.",
+      "category": "World",
+      "publishedAt": "2026-12-26T15:52:10Z"
+    },
+    {
+      "id": "6ee1499c498c1a5d14b6",
+      "title": "Elections 2027: votes in over 40 countries to reshape world politics - Euronews.com",
+      "description": "Elections 2027: votes in over 40 countries to reshape world politics Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbXhPaFFPMlN4Z01nY0d6djVWeUdhMm5pWmxEWmI0UHdUVThxdEsyOGtjRGEzQUgtVlFGSlI0bV9ZcEhRRUhNRVRwZ2p1Rk5LQnB6RXo0Z0VFRGkzQXhCZzFDMXpVdDh0SFhzQmpYWDg1bEppaF9uMkVFbGNJNURubVJfTHpYUGx4SWFBZU5JMUFQREs5eENQZzhna2hhYWhwLU9uWlAzMzFfQ0F6RXpCWA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbXhPaFFPMlN4Z01nY0d6djVWeUdhMm5pWmxEWmI0UHdUVThxdEsyOGtjRGEzQUgtVlFGSlI0bV9ZcEhRRUhNRVRwZ2p1Rk5LQnB6RXo0Z0VFRGkzQXhCZzFDMXpVdDh0SFhzQmpYWDg1bEppaF9uMkVFbGNJNURubVJfTHpYUGx4SWFBZU5JMUFQREs5eENQZzhna2hhYWhwLU9uWlAzMzFfQ0F6RXpCWA?oc=5",
+      "source": "Euronews.com",
+      "category": "World",
+      "publishedAt": "2026-12-26T14:59:27Z"
+    },
     {
       "id": "7b7f3333859e796c1c63",
       "title": "'After enticing international visitors': US calls out Maldives over Christmas ban, issues warning to its citizens - WION",
@@ -434,6 +480,16 @@
       "source": "VnExpress International",
       "category": "World",
       "publishedAt": "2026-12-25T03:00:00Z"
+    },
+    {
+      "id": "4c6808df88e3f81a87a6",
+      "title": "Hue uses data as the foundation for smart city development. - Vietnam.vn",
+      "description": "Hue uses data as the foundation for smart city development. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNanJObTMtbF9nVklsbXhTdHY5YTFPSEF5djk3VzJOWTdKQU1vOEhNNmJLYnZESEpycDJzSXl2dTJsQmJhU2VlTTAzZHJaOUNxcExCX29QMHpCdXBpUVVfa2l0RzdGS3BYa0R5OHROWUxaR3NwN2tTOVhDQlZDQUlVNkRmQXoyeHRYUVFR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNanJObTMtbF9nVklsbXhTdHY5YTFPSEF5djk3VzJOWTdKQU1vOEhNNmJLYnZESEpycDJzSXl2dTJsQmJhU2VlTTAzZHJaOUNxcExCX29QMHpCdXBpUVVfa2l0RzdGS3BYa0R5OHROWUxaR3NwN2tTOVhDQlZDQUlVNkRmQXoyeHRYUVFR?oc=5",
+      "source": "Vietnam.vn",
+      "category": "Technology",
+      "publishedAt": "2026-12-25T02:58:33Z"
     },
     {
       "id": "8e06cf1b08f78cc1b6ca",
@@ -1774,98 +1830,8 @@
       "source": "Yahoo News UK",
       "category": "World",
       "publishedAt": "2026-12-19T20:00:00Z"
-    },
-    {
-      "id": "7c349052d11d924da4eb",
-      "title": "World endurance title source of pride for UAE: International Equestrian Federation - www.wam.ae",
-      "description": "World endurance title source of pride for UAE: International Equestrian Federation www.wam.ae",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS3owQzNCZ05GOW1GYUdBX2ZjM21DUDBKN3ZPWHlJV1Y5VkdUQXJ4SENVNG1ad2J5dW5rcWRJUHVLQVQxakpIX3hHdUpqakVBaEU5TTVBOUpBeE9aMXhhcmNYbUJ2Q2tfSGY1ODVKcGRlQ0Y4WjRoV24xcmVXTjNwMmFaWDBtdW8?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS3owQzNCZ05GOW1GYUdBX2ZjM21DUDBKN3ZPWHlJV1Y5VkdUQXJ4SENVNG1ad2J5dW5rcWRJUHVLQVQxakpIX3hHdUpqakVBaEU5TTVBOUpBeE9aMXhhcmNYbUJ2Q2tfSGY1ODVKcGRlQ0Y4WjRoV24xcmVXTjNwMmFaWDBtdW8?oc=5",
-      "source": "www.wam.ae",
-      "category": "World",
-      "publishedAt": "2026-12-19T19:10:34Z"
-    },
-    {
-      "id": "2fb214169438f2ae94a1",
-      "title": "16-year-old wildlife photographer captures \"Tree of Life\" and wins major international nature award - Digital Camera World",
-      "description": "16-year-old wildlife photographer captures \"Tree of Life\" and wins major international nature award Digital Camera World",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQeXVtbV9ZQS1NWXpqV3k0ZWxqbERaSXd5VE9mVGNTMjNDUFVjMURhbkxfVDJHX0UxenJHNHp4WkFCTlFKLWV4cUVCMkdxT0xlZGxRVTZyNmswSGIwZW1QNm1GUkVlNzJUbTBuQndkZkxacGJrZWp1ZmZsb29FVTk1SWtJUlU2NVpYSzAtdGNxd09lNEdWOUI0dDIwZ09qZXJKSHpVbWNGUklQQ2pwQU1RRXc2TzZCbVRWdjg1dWR3VGJoSmdUR01TVTVyT3E1dHFGN0NfbE1zdE1GN2lON1c4N0NjbEpvY1JnMUtMMll4dTRiMkV1VzEta0dvNVg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQeXVtbV9ZQS1NWXpqV3k0ZWxqbERaSXd5VE9mVGNTMjNDUFVjMURhbkxfVDJHX0UxenJHNHp4WkFCTlFKLWV4cUVCMkdxT0xlZGxRVTZyNmswSGIwZW1QNm1GUkVlNzJUbTBuQndkZkxacGJrZWp1ZmZsb29FVTk1SWtJUlU2NVpYSzAtdGNxd09lNEdWOUI0dDIwZ09qZXJKSHpVbWNGUklQQ2pwQU1RRXc2TzZCbVRWdjg1dWR3VGJoSmdUR01TVTVyT3E1dHFGN0NfbE1zdE1GN2lON1c4N0NjbEpvY1JnMUtMMll4dTRiMkV1VzEta0dvNVg?oc=5",
-      "source": "Digital Camera World",
-      "category": "World",
-      "publishedAt": "2026-12-19T19:10:00Z"
-    },
-    {
-      "id": "0627f5b18338c6facf44",
-      "title": "Serbia seeks international help to investigate blasts at an explosives factory - WV News",
-      "description": "Serbia seeks international help to investigate blasts at an explosives factory WV News",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQmxHYzlsQVAwUU1Ma3BwVkFBMEpDWndHdnZGZDlzckw4RC1aNmk1Rm8ybEdkcUNNazBjRlMyOHNmNWNwblNhai1Rd3lsRFAxbDhXSEk4aVVqWnpUaGdhcjZKUnEtQXdBTkdpQWdWQkQzM3dWZEtzcFY3QVdySEpkdlFFcE5ib2F2M1FoZnQ2alNjREdfMklxaUNrOUVMR0tYWDNDS3dpU3JoNDVuenRIaUlJRjM4aTRvRVZrNjdlRGxvZ0dtdENiODJEZEdEODZlMkZ0bDBLdnpSM3RTZVJEVVdKVzRlRFB0dW1PdW1JNGl4M0lSUDJZSVBR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQmxHYzlsQVAwUU1Ma3BwVkFBMEpDWndHdnZGZDlzckw4RC1aNmk1Rm8ybEdkcUNNazBjRlMyOHNmNWNwblNhai1Rd3lsRFAxbDhXSEk4aVVqWnpUaGdhcjZKUnEtQXdBTkdpQWdWQkQzM3dWZEtzcFY3QVdySEpkdlFFcE5ib2F2M1FoZnQ2alNjREdfMklxaUNrOUVMR0tYWDNDS3dpU3JoNDVuenRIaUlJRjM4aTRvRVZrNjdlRGxvZ0dtdENiODJEZEdEODZlMkZ0bDBLdnpSM3RTZVJEVVdKVzRlRFB0dW1PdW1JNGl4M0lSUDJZSVBR?oc=5",
-      "source": "WV News",
-      "category": "World",
-      "publishedAt": "2026-12-19T19:04:41Z"
-    },
-    {
-      "id": "8f84ad1d14b8fd3a2a47",
-      "title": "Serbia seeks international help to investigate blasts at an explosives factory - Henry Herald",
-      "description": "Serbia seeks international help to investigate blasts at an explosives factory Henry Herald",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNM05DR0RwT3dJTmNNUS1qakZNNmwtTldEYmFhYjNCN24zRmtoa25OTGExZmRoaW8wMkdKeklPdExlbDFfcXlZaWhmSnZld2tyeWpZcmlNcWhaY0Z6VjJsZlBBcUxJYWFLUVhPbjRtZFpWa1UtMHc3bi12WThPUENFNU5OSE44OU9qeEtPcGJiVFktdXRhbTJOTTFKU25Na1FJaGJ1Vl9JTklaS1UzbHk2MFcwWFFucDFoMk1kandqd0RJdGViUVk3OERRc2FDY0V6YVozOERQX1ROU2MzRlEwUlBOTkVpa1pTTDc4Y3BYWHM0YjNWZE5uNHo4NkZOM09Edmtzcw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNM05DR0RwT3dJTmNNUS1qakZNNmwtTldEYmFhYjNCN24zRmtoa25OTGExZmRoaW8wMkdKeklPdExlbDFfcXlZaWhmSnZld2tyeWpZcmlNcWhaY0Z6VjJsZlBBcUxJYWFLUVhPbjRtZFpWa1UtMHc3bi12WThPUENFNU5OSE44OU9qeEtPcGJiVFktdXRhbTJOTTFKU25Na1FJaGJ1Vl9JTklaS1UzbHk2MFcwWFFucDFoMk1kandqd0RJdGViUVk3OERRc2FDY0V6YVozOERQX1ROU2MzRlEwUlBOTkVpa1pTTDc4Y3BYWHM0YjNWZE5uNHo4NkZOM09Edmtzcw?oc=5",
-      "source": "Henry Herald",
-      "category": "World",
-      "publishedAt": "2026-12-19T19:04:41Z"
-    },
-    {
-      "id": "5a80e6b88bbc5b8025d6",
-      "title": "Serbia to seek international help for probe into blasts at an explosives factory | World News - Hindustan Times",
-      "description": "Serbia to seek international help for probe into blasts at an explosives factory | World News Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNzhud2pOazNVcjJUcDczTHpIV21mcURPdDQ5ZmQ1cjZVbWMwb0VkbVdJZjB2bGhLdU1vTF94UkJOYm1xZXoxM3dQVm5pNmFDbmFjVWY0UGJJUG04d0xRTDl3dEFQZjU5Q2tLcVJ4bEFBLUVpYVdBVC1waVAzbE5sdjRtZG5URUgtTDZvcnVnck9iZGRJVXVJU1ZFa2g0bXRvNnFFN0plWWpTaXdBU0NoWEx3VXJhakJPa2RFSHA5YURlSTY1OG8tT0VEMWNTdGwzdHB2bWZvZGlTaFXSAeABQVVfeXFMUFdRMk13RmlsaEtFZ0JfMFRkbkVZVFNVcUI4bXVoSFZWV19FNGsybE5fNXFiaUJ6RzBZN2VDbUNfY2ljczNJQ0JwNkg2QVFhbDROcEJ0MmlHZDBYQWFYRk96ZjhmNFFLcExlOXR6Ti1SZklVa3BBcWVKRDZnRFp2MWJaajR3QmQ2Z0NYTFdZNmdqMEpKU0NVVGJHbHplZl96Mk1wM3Z1LUpNYTRELWxCYm1pc2d3QjAzY3kwZHdJY0JTMWJyNjRIVnhaV1VOS3NNMHEwYzV1dzg1Rzlndjk0QVY?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNzhud2pOazNVcjJUcDczTHpIV21mcURPdDQ5ZmQ1cjZVbWMwb0VkbVdJZjB2bGhLdU1vTF94UkJOYm1xZXoxM3dQVm5pNmFDbmFjVWY0UGJJUG04d0xRTDl3dEFQZjU5Q2tLcVJ4bEFBLUVpYVdBVC1waVAzbE5sdjRtZG5URUgtTDZvcnVnck9iZGRJVXVJU1ZFa2g0bXRvNnFFN0plWWpTaXdBU0NoWEx3VXJhakJPa2RFSHA5YURlSTY1OG8tT0VEMWNTdGwzdHB2bWZvZGlTaFXSAeABQVVfeXFMUFdRMk13RmlsaEtFZ0JfMFRkbkVZVFNVcUI4bXVoSFZWV19FNGsybE5fNXFiaUJ6RzBZN2VDbUNfY2ljczNJQ0JwNkg2QVFhbDROcEJ0MmlHZDBYQWFYRk96ZjhmNFFLcExlOXR6Ti1SZklVa3BBcWVKRDZnRFp2MWJaajR3QmQ2Z0NYTFdZNmdqMEpKU0NVVGJHbHplZl96Mk1wM3Z1LUpNYTRELWxCYm1pc2d3QjAzY3kwZHdJY0JTMWJyNjRIVnhaV1VOS3NNMHEwYzV1dzg1Rzlndjk0QVY?oc=5",
-      "source": "Hindustan Times",
-      "category": "World",
-      "publishedAt": "2026-12-19T18:45:13Z"
-    },
-    {
-      "id": "9dde4911b3bfdfe67d7d",
-      "title": "Serbia seeks international help to investigate blasts at an explosives factory - News4JAX",
-      "description": "Serbia seeks international help to investigate blasts at an explosives factory News4JAX",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMU1PUFMxbXRKQ0pSZkNSbkJIYTRHZWgzOTA1dHdJM1NHaUNrcE81cjB3UEVrLVZGOWpQejY2YTVyYWdGZnBKMl9fOE9LNlkzZVBGdkRZbFpfZ0c2bkRha0l0WlVFOEs4WHNqYXd4S0VnQjN2NTRnUTZQVzQwbkZVS1d2TFNIYWk0QlZWQkRaOTRUMzBtWWd2QVFkVGZ1aHpXbzF2SkxPeC1IZWlwbm5TSGtpMGdvMVJwNjlmODcwX3RDMWxOMlpn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMU1PUFMxbXRKQ0pSZkNSbkJIYTRHZWgzOTA1dHdJM1NHaUNrcE81cjB3UEVrLVZGOWpQejY2YTVyYWdGZnBKMl9fOE9LNlkzZVBGdkRZbFpfZ0c2bkRha0l0WlVFOEs4WHNqYXd4S0VnQjN2NTRnUTZQVzQwbkZVS1d2TFNIYWk0QlZWQkRaOTRUMzBtWWd2QVFkVGZ1aHpXbzF2SkxPeC1IZWlwbm5TSGtpMGdvMVJwNjlmODcwX3RDMWxOMlpn?oc=5",
-      "source": "News4JAX",
-      "category": "World",
-      "publishedAt": "2026-12-19T18:44:00Z"
-    },
-    {
-      "id": "309f71305c73ddb95f99",
-      "title": "Serbia seeks international help to investigate blasts at an explosives factory - KSAT",
-      "description": "Serbia seeks international help to investigate blasts at an explosives factory KSAT",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeFZMb1ZsQjBxOU9zbUFBbkh3TFF1T3dkb0traXhKUFpXMFI5eWRrRFptMEowUm1zdUVxeVVlTHFmdmhySm5oWlFIQVVrcmVUUE80azVveVdRcVd2enNHQW5DZmp5bzN6V1d0SFNqczBkUkZGUjVVSERGdUpmRWQxU3d1ZUNLODUwdVBjVTFYQzhtV0hULXQyQkRjYzZiNUFZYjRCY0RqSG1adkZUeFJwYTlscmZ5bDl5RFhqdkprQQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeFZMb1ZsQjBxOU9zbUFBbkh3TFF1T3dkb0traXhKUFpXMFI5eWRrRFptMEowUm1zdUVxeVVlTHFmdmhySm5oWlFIQVVrcmVUUE80azVveVdRcVd2enNHQW5DZmp5bzN6V1d0SFNqczBkUkZGUjVVSERGdUpmRWQxU3d1ZUNLODUwdVBjVTFYQzhtV0hULXQyQkRjYzZiNUFZYjRCY0RqSG1adkZUeFJwYTlscmZ5bDl5RFhqdkprQQ?oc=5",
-      "source": "KSAT",
-      "category": "World",
-      "publishedAt": "2026-12-19T18:44:00Z"
-    },
-    {
-      "id": "1117a60223cee7233108",
-      "title": "Serbia Seeks International Help to Investigate Blasts at an Explosives Factory - U.S. News & World Report",
-      "description": "Serbia Seeks International Help to Investigate Blasts at an Explosives Factory U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdUd6dnpLM0JqbExCYkRVVlpBTUhONU1qWWxPQkV6SXowTm94Z1Q0NWFtSE9Zd2d3TFItaTgwQ1M1SFkzbnlUZzgtdTBhdXVwalpsMlVhaTFMaUVIVUltTG9NeC1wbEJfQzA0bXh6NUYzNXFRNDhmcWstaHg1NG1vYXA0bFJmMHFEXzM4ZDl1VHRrQlI2UlpISnRva0VvWXU0TDFtdnRWcEN0OUE5Um45ZFpEb2RnSWxaWXNzME1KN2lRZDZEVkI0STRvSGNRa00?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdUd6dnpLM0JqbExCYkRVVlpBTUhONU1qWWxPQkV6SXowTm94Z1Q0NWFtSE9Zd2d3TFItaTgwQ1M1SFkzbnlUZzgtdTBhdXVwalpsMlVhaTFMaUVIVUltTG9NeC1wbEJfQzA0bXh6NUYzNXFRNDhmcWstaHg1NG1vYXA0bFJmMHFEXzM4ZDl1VHRrQlI2UlpISnRva0VvWXU0TDFtdnRWcEN0OUE5Um45ZFpEb2RnSWxaWXNzME1KN2lRZDZEVkI0STRvSGNRa00?oc=5",
-      "source": "U.S. News & World Report",
-      "category": "World",
-      "publishedAt": "2026-12-19T18:44:00Z"
-    },
-    {
-      "id": "a5c36e80991a60eda992",
-      "title": "International Swimming League 2026: American Men Set World Record in 200 Free Relay - Swimming World",
-      "description": "International Swimming League 2026: American Men Set World Record in 200 Free Relay Swimming World",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM0N1U25HeTg1Mko0c1Q5bEZpY0hEbmhvSmtlRzd3dUNTTUM1cHk1OW1xS3l4MFRIallBU0hLMlY0OUQtVDNfNDc4VHBrUTJxdGNEQ1VlNHdTaG5ZcjhTLVhEVUNoTmhRNW5EaGh4S3lLNm5adWp6R1VWWHpySU1MZ2FZdXJieTJkQUhlNUxmMUJkVUpGNUdPYV80eG5aUW1DOXY1NUUtU3RVM3BNdi1YeGNQeU5sYWtvNDZHcy1hVVB3TTdi?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM0N1U25HeTg1Mko0c1Q5bEZpY0hEbmhvSmtlRzd3dUNTTUM1cHk1OW1xS3l4MFRIallBU0hLMlY0OUQtVDNfNDc4VHBrUTJxdGNEQ1VlNHdTaG5ZcjhTLVhEVUNoTmhRNW5EaGh4S3lLNm5adWp6R1VWWHpySU1MZ2FZdXJieTJkQUhlNUxmMUJkVUpGNUdPYV80eG5aUW1DOXY1NUUtU3RVM3BNdi1YeGNQeU5sYWtvNDZHcy1hVVB3TTdi?oc=5",
-      "source": "Swimming World",
-      "category": "World",
-      "publishedAt": "2026-12-19T16:19:00Z"
     }
   ],
-  "lastUpdated": "2026-12-26T15:08:23Z",
-  "updatedAt": "2026-12-26T15:08:23Z"
+  "lastUpdated": "2026-12-26T19:35:51Z",
+  "updatedAt": "2026-12-26T19:35:51Z"
 }
