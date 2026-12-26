@@ -240,29 +240,25 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-26T08:22:25Z",
-    "lastSuccessfulRun": "2026-12-26T08:22:25Z",
-    "lastUpdated": "2026-12-26T08:22:25Z",
-    "articlesAdded": 3,
+    "lastRun": "2026-12-26T15:08:23Z",
+    "lastSuccessfulRun": "2026-12-26T15:08:23Z",
+    "lastUpdated": "2026-12-26T15:08:23Z",
+    "articlesAdded": 0,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 19,
+    "duplicatesRemoved": 20,
     "failedSources": [],
-    "newArticleIds": [
-      "7b7f3333859e796c1c63",
-      "6114b83337f7c2980957",
-      "617efd69f487278f185e"
-    ],
+    "newArticleIds": [],
     "updatedArticleIds": [],
     "articlesRemoved": 4,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 164,
+    "totalArticles": 160,
     "categories": {
-      "World": 131,
+      "World": 128,
       "India": 3,
       "Technology": 2,
-      "Environment": 17,
+      "Environment": 16,
       "Disaster": 11
     },
     "successfulSources": 9,
@@ -1868,48 +1864,8 @@
       "source": "Swimming World",
       "category": "World",
       "publishedAt": "2026-12-19T16:19:00Z"
-    },
-    {
-      "id": "1d4607d7817cf891beed",
-      "title": "Sold-out World Juniors exhibition game brings international hockey to Cold Lake - LakelandToday.ca",
-      "description": "Sold-out World Juniors exhibition game brings international hockey to Cold Lake LakelandToday.ca",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN1UwUFpKaDRwN0hldGkzbEFJNzRfUU9scUc2RmpIb0Eyd3VkeXFzeThtTFN4YUtvS2ZzUHNNSHk1cDRteHIzT3dwaDRValFMckNfSTNTMmZlaTA3d0dkQUtxQ2RpbV9ZQl9NWlk4VFc2eE1tX1VvNl9EdUtUNl9CaEd1TzhtQmhQQWxicVNRckpOU0cyT2dZRFE1a0tsOEp3NHpvaGx3WV9VYmxGV2hzZmxNLTNxZlZKbnA0ZlhLSXFYWE9vVWpObmRB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN1UwUFpKaDRwN0hldGkzbEFJNzRfUU9scUc2RmpIb0Eyd3VkeXFzeThtTFN4YUtvS2ZzUHNNSHk1cDRteHIzT3dwaDRValFMckNfSTNTMmZlaTA3d0dkQUtxQ2RpbV9ZQl9NWlk4VFc2eE1tX1VvNl9EdUtUNl9CaEd1TzhtQmhQQWxicVNRckpOU0cyT2dZRFE1a0tsOEp3NHpvaGx3WV9VYmxGV2hzZmxNLTNxZlZKbnA0ZlhLSXFYWE9vVWpObmRB?oc=5",
-      "source": "LakelandToday.ca",
-      "category": "World",
-      "publishedAt": "2026-12-19T15:02:00Z"
-    },
-    {
-      "id": "5714f2d91a3eef928ce2",
-      "title": "Environmentalists are warming up to geoengineering - Grist",
-      "description": "Environmentalists are warming up to geoengineering Grist",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR19nZzdhbXNvVFE3aVdIanRFTVhqR2I0MTlDS09DLUhCY2FFaUpMSGFiRFZHb3IyY0tvMkdqSF9WYUtQY0ZGNlRuVHhkTjV4VEVoN010azZaZmY4UkFxWXBvRUdvUXdSZkZpTFpxaWpueWpKOVpvbXB5Um9Iam4tclRvOA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR19nZzdhbXNvVFE3aVdIanRFTVhqR2I0MTlDS09DLUhCY2FFaUpMSGFiRFZHb3IyY0tvMkdqSF9WYUtQY0ZGNlRuVHhkTjV4VEVoN010azZaZmY4UkFxWXBvRUdvUXdSZkZpTFpxaWpueWpKOVpvbXB5Um9Iam4tclRvOA?oc=5",
-      "source": "Grist",
-      "category": "Environment",
-      "publishedAt": "2026-12-19T14:02:04Z"
-    },
-    {
-      "id": "2763e1e1395b5717f7a1",
-      "title": "Japan pledges $3.5 billion to Ukraine’s budget via World Bank: Zelensky - The News International",
-      "description": "Japan pledges $3.5 billion to Ukraine’s budget via World Bank: Zelensky The News International",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR2V6eG5lT3VtV1FGZFdTQ1JNd2FlWDdfaTFQUHVNRFRLRWo4dm04N0h0M0p6TWRKYjJtcWpZSHozM3ZCS1lpRE1jdlpGZk4xdE9qZFg5NzUxUzlLd1hjVVYtSDNJRk8xbWdYa3RYbGFwcDctV3JfZUtPTW8wdUV1NWFtT3pqSEt2UnBoUVpWcFJPOWtoNFZQQUEza0hYb004aXgxTUlydzZFRGxfZnfSAaoBQVVfeXFMTTN4ZmNQNk9CWHlLYUpvX21JUFRuME1DamJuaWNaR3ZsNEdwa2ZRQ1BlM1NzakpMd1p1dlYxWkxScUZ1d0hHZWxtODhJRHp3M0JYNE9MZVNWT3VESWpuOGdOdktoeWdZajB3dUxvcF9vNVVuNkEwT3ZERjFLLURZOWQ5UFBLbzZHS0k5aHkzUnBPU244YWxHWlhuMk1YSnIycnR1VFA0ZHJDcUE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR2V6eG5lT3VtV1FGZFdTQ1JNd2FlWDdfaTFQUHVNRFRLRWo4dm04N0h0M0p6TWRKYjJtcWpZSHozM3ZCS1lpRE1jdlpGZk4xdE9qZFg5NzUxUzlLd1hjVVYtSDNJRk8xbWdYa3RYbGFwcDctV3JfZUtPTW8wdUV1NWFtT3pqSEt2UnBoUVpWcFJPOWtoNFZQQUEza0hYb004aXgxTUlydzZFRGxfZnfSAaoBQVVfeXFMTTN4ZmNQNk9CWHlLYUpvX21JUFRuME1DamJuaWNaR3ZsNEdwa2ZRQ1BlM1NzakpMd1p1dlYxWkxScUZ1d0hHZWxtODhJRHp3M0JYNE9MZVNWT3VESWpuOGdOdktoeWdZajB3dUxvcF9vNVVuNkEwT3ZERjFLLURZOWQ5UFBLbzZHS0k5aHkzUnBPU244YWxHWlhuMk1YSnIycnR1VFA0ZHJDcUE?oc=5",
-      "source": "The News International",
-      "category": "World",
-      "publishedAt": "2026-12-19T13:29:00Z"
-    },
-    {
-      "id": "51d4468019a7159f8d2a",
-      "title": "2 beef pho varieties among world's 5 best meat soups - VnExpress International",
-      "description": "2 beef pho varieties among world's 5 best meat soups VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazg4dDhhYVBWMW1ReGVHWGtlY0F1enFIcHhITWdJMEc3X0tNcTNEWnRFcmNqU0EwUDRaYnVnU25yN01FX0hIUnNyaG0wMDg2UDJxU0R3SXBIYTJHYzViRVNOMGVKRDNkMnVNSlNNYlVwaEs1SjBZbFdlek8tYk5TM3ZhczJDQ2gtTXNBeGRIMTEyV0Zab2lPX19McGo1UXllZjl3QkF2aTZjbkNyMjYwOHBjSUs?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazg4dDhhYVBWMW1ReGVHWGtlY0F1enFIcHhITWdJMEc3X0tNcTNEWnRFcmNqU0EwUDRaYnVnU25yN01FX0hIUnNyaG0wMDg2UDJxU0R3SXBIYTJHYzViRVNOMGVKRDNkMnVNSlNNYlVwaEs1SjBZbFdlek8tYk5TM3ZhczJDQ2gtTXNBeGRIMTEyV0Zab2lPX19McGo1UXllZjl3QkF2aTZjbkNyMjYwOHBjSUs?oc=5",
-      "source": "VnExpress International",
-      "category": "World",
-      "publishedAt": "2026-12-19T09:43:36Z"
     }
   ],
-  "lastUpdated": "2026-12-26T08:22:25Z",
-  "updatedAt": "2026-12-26T08:22:25Z"
+  "lastUpdated": "2026-12-26T15:08:23Z",
+  "updatedAt": "2026-12-26T15:08:23Z"
 }
