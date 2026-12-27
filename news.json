@@ -240,25 +240,24 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-26T23:27:51Z",
-    "lastSuccessfulRun": "2026-12-26T23:27:51Z",
-    "lastUpdated": "2026-12-26T23:27:51Z",
-    "articlesAdded": 2,
+    "lastRun": "2026-12-27T02:46:33Z",
+    "lastSuccessfulRun": "2026-12-27T02:46:33Z",
+    "lastUpdated": "2026-12-27T02:46:33Z",
+    "articlesAdded": 1,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 22,
+    "duplicatesRemoved": 23,
     "failedSources": [],
     "newArticleIds": [
-      "06de2aa91cd52ab7849b",
-      "801d8b6a53b60f4b4be5"
+      "24ff8533a91f710953a0"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 4,
+    "articlesRemoved": 5,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 154,
+    "totalArticles": 150,
     "categories": {
-      "World": 121,
+      "World": 117,
       "India": 3,
       "Technology": 3,
       "Environment": 16,
@@ -277,6 +276,16 @@
       "source": "VnExpress International",
       "category": "World",
       "publishedAt": "2026-12-26T23:00:00Z"
+    },
+    {
+      "id": "24ff8533a91f710953a0",
+      "title": "Bangladesh has responsibility to facilitate Hasina's return under international conventions: Senior Journalist Lahiri - ANI News",
+      "description": "Bangladesh has responsibility to facilitate Hasina's return under international conventions: Senior Journalist Lahiri ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWXNveF9HQXhrLTFCY3BBUC1qTTEyTmx6aURMWExKY2Z0ME5HQktYNnhiemdEM3l6RVBQcXpDTHZ0dzlKQldpN2tfckRremRtR3RFNVpnZ2lrMWZsWlk0Y3N0dDF3SWY4TkZsTW5CUXEtQmU0SXJ4RVhmU0tqZkNESVI4QTJkVk1vRUNfeDgyYWsyTExzVExiMmN0TVV3U2tmeUNQd3NybUNaM3E4ZkpmcFZjWnlfbXptd1lCNGpMNHk1dmx0QlY2Q2RTRC01Vms2ZVY3T1ctQUFNSExhVmZlRkJ2dUg2RVY4UDVXS3RqSy1uWnpGZXRZY0w5YkozZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWXNveF9HQXhrLTFCY3BBUC1qTTEyTmx6aURMWExKY2Z0ME5HQktYNnhiemdEM3l6RVBQcXpDTHZ0dzlKQldpN2tfckRremRtR3RFNVpnZ2lrMWZsWlk0Y3N0dDF3SWY4TkZsTW5CUXEtQmU0SXJ4RVhmU0tqZkNESVI4QTJkVk1vRUNfeDgyYWsyTExzVExiMmN0TVV3U2tmeUNQd3NybUNaM3E4ZkpmcFZjWnlfbXptd1lCNGpMNHk1dmx0QlY2Q2RTRC01Vms2ZVY3T1ctQUFNSExhVmZlRkJ2dUg2RVY4UDVXS3RqSy1uWnpGZXRZY0w5YkozZw?oc=5",
+      "source": "ANI News",
+      "category": "World",
+      "publishedAt": "2026-12-26T21:23:00Z"
     },
     {
       "id": "98d5a10f75595906b411",
@@ -1757,58 +1766,8 @@
       "source": "Hindustan Times",
       "category": "World",
       "publishedAt": "2026-12-20T04:27:05Z"
-    },
-    {
-      "id": "8a18995f0c32b80722f8",
-      "title": "Serbia seeks international help to investigate factory explosion - BBC",
-      "description": "Serbia seeks international help to investigate factory explosion BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lNGlfdjJwYzRMeFFxM1R4c1BoRjdvdEgwcnFyRW5vclBJakJ4a1pMM3lrMVBBTHdMb2xYQmVoNlJXRWlvR1BGWjBIQkJQTXI4QV9xNmZma1BXV1U?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lNGlfdjJwYzRMeFFxM1R4c1BoRjdvdEgwcnFyRW5vclBJakJ4a1pMM3lrMVBBTHdMb2xYQmVoNlJXRWlvR1BGWjBIQkJQTXI4QV9xNmZma1BXV1U?oc=5",
-      "source": "BBC",
-      "category": "World",
-      "publishedAt": "2026-12-20T02:00:53Z"
-    },
-    {
-      "id": "08650d02adf90dcc956b",
-      "title": "Cyber safety needs squeeze world’s strained public purse - Awani International",
-      "description": "Cyber safety needs squeeze world’s strained public purse Awani International",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNem82LXlpS3MyTHVpVE5uc2p0S1dLNklUbUxtLVQ0QVhVQ01hbnBNYkFrQ1d6SjE0T1UyckNzTWNnaC0xSmJMRzB4cGN0eFZBYWVVSm5ZVEhHXzQyRTUtc1YxWW5TQUxuc253ZnVvMVFOV2NBdXZZdnRGY05paEhRazhSUUpFZGFXOFEwQlNIWl93d2ctNmNOcEZIblBuQWRIUEFLZGsweHBydw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNem82LXlpS3MyTHVpVE5uc2p0S1dLNklUbUxtLVQ0QVhVQ01hbnBNYkFrQ1d6SjE0T1UyckNzTWNnaC0xSmJMRzB4cGN0eFZBYWVVSm5ZVEhHXzQyRTUtc1YxWW5TQUxuc253ZnVvMVFOV2NBdXZZdnRGY05paEhRazhSUUpFZGFXOFEwQlNIWl93d2ctNmNOcEZIblBuQWRIUEFLZGsweHBydw?oc=5",
-      "source": "Awani International",
-      "category": "World",
-      "publishedAt": "2026-12-20T01:49:01Z"
-    },
-    {
-      "id": "6cd51a7f2498fd69184a",
-      "title": "Sold-out World Juniors exhibition game brings international hockey to Cold Lake - Airdrie City View",
-      "description": "Sold-out World Juniors exhibition game brings international hockey to Cold Lake Airdrie City View",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMUVhdXlpcjAyeXdKRmVfZTdRako1SjhfbGt2QUNRS0Z4enNmeXBkXzRXYmhGTHhqalBJVFVGSE9uNWtzLXlmTUhsR1RjUHV1b0k4N0Y5amFxaVdZMkxYRFR1Nk42bkxaTU11ekItUWtUUDl5VG5IcXNqWVBla1pra2gtSFo3MnJyNHBWXy1rNE9WOWdDVzdVNkNXT1VuRmdMUFN0dUpJNjBLN09USnMzWEJ4d21yU2NwaEJrY3VNeEt0R0lHRkM4ejFKSlV2RWRGaHJqXw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMUVhdXlpcjAyeXdKRmVfZTdRako1SjhfbGt2QUNRS0Z4enNmeXBkXzRXYmhGTHhqalBJVFVGSE9uNWtzLXlmTUhsR1RjUHV1b0k4N0Y5amFxaVdZMkxYRFR1Nk42bkxaTU11ekItUWtUUDl5VG5IcXNqWVBla1pra2gtSFo3MnJyNHBWXy1rNE9WOWdDVzdVNkNXT1VuRmdMUFN0dUpJNjBLN09USnMzWEJ4d21yU2NwaEJrY3VNeEt0R0lHRkM4ejFKSlV2RWRGaHJqXw?oc=5",
-      "source": "Airdrie City View",
-      "category": "World",
-      "publishedAt": "2026-12-20T00:01:46Z"
-    },
-    {
-      "id": "62bb9badbd606d1f0281",
-      "title": "Sold-out World Juniors exhibition game brings international hockey to Cold Lake - Cochrane Eagle",
-      "description": "Sold-out World Juniors exhibition game brings international hockey to Cold Lake Cochrane Eagle",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQXBfcTRxRy1BMzZfdUlaYmNXVGtvUEVWSFhsZ1o5Z0pXZm4zZF8yRklsWDVYNllOQllyemk1T2N3NXVySG92ZzZ6S0tlV21JWi1iOHdEUTdEbDVady1KYlV5TEQ4R0s3ZDVZZVNJYUt0MFVSYUtzbjBFek1iVm1UMVo2eWlNbXg0Z3lub2k4dXVYLXVLYnprYk9BaGxJSnRpZ1dld1JTbmttb3NvNVBla0E4MmRtc0hZWGhDU2RZUm5BUWp5aHRBajZsRXFiM0pw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQXBfcTRxRy1BMzZfdUlaYmNXVGtvUEVWSFhsZ1o5Z0pXZm4zZF8yRklsWDVYNllOQllyemk1T2N3NXVySG92ZzZ6S0tlV21JWi1iOHdEUTdEbDVady1KYlV5TEQ4R0s3ZDVZZVNJYUt0MFVSYUtzbjBFek1iVm1UMVo2eWlNbXg0Z3lub2k4dXVYLXVLYnprYk9BaGxJSnRpZ1dld1JTbmttb3NvNVBla0E4MmRtc0hZWGhDU2RZUm5BUWp5aHRBajZsRXFiM0pw?oc=5",
-      "source": "Cochrane Eagle",
-      "category": "World",
-      "publishedAt": "2026-12-20T00:01:46Z"
-    },
-    {
-      "id": "a89763f3c0fbb9c6e35a",
-      "title": "Sold-out World Juniors exhibition game brings international hockey to Cold Lake - TownAndCountryToday.com",
-      "description": "Sold-out World Juniors exhibition game brings international hockey to Cold Lake TownAndCountryToday.com",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUWZ2NlUzSlVpbm04Nm1iYTZNRkJaWlZQcXBQNnN6N055WlRUM1pFOHpPSG45Z1pvaU9iNXVKUzhzTmlqcW9NbGdHV2k2a1RoSVh1aEpTZWxpdTRpd0RKX2lLc3hBc2dLaVpIQlBnRlFMRkw3SVh5UTI5ZmtqYllrYjdwYTRkSXFKekNjRmxWLWlRNXJfcjF6NjRyd0NuaHpRNE9ZYUhaV0UtcENNcWU1Umx6ck14cm4zTlpJOF9FTXh2dV92MVNZZ0Q2Q2tGNWdIUjVNcjVMRzRkdw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUWZ2NlUzSlVpbm04Nm1iYTZNRkJaWlZQcXBQNnN6N055WlRUM1pFOHpPSG45Z1pvaU9iNXVKUzhzTmlqcW9NbGdHV2k2a1RoSVh1aEpTZWxpdTRpd0RKX2lLc3hBc2dLaVpIQlBnRlFMRkw3SVh5UTI5ZmtqYllrYjdwYTRkSXFKekNjRmxWLWlRNXJfcjF6NjRyd0NuaHpRNE9ZYUhaV0UtcENNcWU1Umx6ck14cm4zTlpJOF9FTXh2dV92MVNZZ0Q2Q2tGNWdIUjVNcjVMRzRkdw?oc=5",
-      "source": "TownAndCountryToday.com",
-      "category": "World",
-      "publishedAt": "2026-12-20T00:01:46Z"
     }
   ],
-  "lastUpdated": "2026-12-26T23:27:51Z",
-  "updatedAt": "2026-12-26T23:27:51Z"
+  "lastUpdated": "2026-12-27T02:46:33Z",
+  "updatedAt": "2026-12-27T02:46:33Z"
 }
