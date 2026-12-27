@@ -240,18 +240,24 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-27T02:46:33Z",
-    "lastSuccessfulRun": "2026-12-27T02:46:33Z",
-    "lastUpdated": "2026-12-27T02:46:33Z",
-    "articlesAdded": 1,
+    "lastRun": "2026-12-27T09:56:40Z",
+    "lastSuccessfulRun": "2026-12-27T09:56:40Z",
+    "lastUpdated": "2026-12-27T09:56:40Z",
+    "articlesAdded": 7,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 23,
+    "duplicatesRemoved": 20,
     "failedSources": [],
     "newArticleIds": [
-      "24ff8533a91f710953a0"
+      "39c1bd5860b85018728d",
+      "29e20b214fb87115d29a",
+      "8a0e18a01ee1d63f57bc",
+      "7a82ad8e0bb3d3c41771",
+      "4a9aa95a43b6f2b97077",
+      "7828cdced99b88ce69ca",
+      "3de15174fb791e43583b"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 5,
+    "articlesRemoved": 7,
     "successfulSources": 9
   },
   "statistics": {
@@ -267,6 +273,66 @@
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "39c1bd5860b85018728d",
+      "title": "Photos: Secretariat members of International Omana al-Rosol Congress meet with Secretary-General of AhlulBayt (a.s.) World Assembly - ABNA English",
+      "description": "Photos: Secretariat members of International Omana al-Rosol Congress meet with Secretary-General of AhlulBayt (a.s.) World Assembly ABNA English",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbzJVcXJiVTVmZV9BVmd2MzUwQXVFNXBpRFBVQkNpNkRfazY5NjQyeXk4M05BeUFaWHA5RGhCbUhleEMtM2VPeDRtRTRMeVJ6QVZ1V3R3d2FndEp4N19ZZ2dKMElWTUFjNGZlei1xdW5VT18zR3dCeVBqV0ZyenhfQ2tMZmxKMlUwNGZSVnhDQldfdi1EeDlZUDZjanV4dVFoS0NybEl3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbzJVcXJiVTVmZV9BVmd2MzUwQXVFNXBpRFBVQkNpNkRfazY5NjQyeXk4M05BeUFaWHA5RGhCbUhleEMtM2VPeDRtRTRMeVJ6QVZ1V3R3d2FndEp4N19ZZ2dKMElWTUFjNGZlei1xdW5VT18zR3dCeVBqV0ZyenhfQ2tMZmxKMlUwNGZSVnhDQldfdi1EeDlZUDZjanV4dVFoS0NybEl3?oc=5",
+      "source": "ABNA English",
+      "category": "World",
+      "publishedAt": "2026-12-27T09:16:00Z"
+    },
+    {
+      "id": "29e20b214fb87115d29a",
+      "title": "Yemen urges international action to halt Houthi attacks in Taiz - Yeni Safak English",
+      "description": "Yemen urges international action to halt Houthi attacks in Taiz Yeni Safak English",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMTZYOTdkY2hmblR0WElfeFhOcmJOREsybklsQXI4UTFUbUtXSllsRi1DdkxkajdYRTA0eGktemFweFlDOXdrRmVLNUtHNWpDX2ZjUWctMW1seXJqRTFrRlREQ3dpeVhGNTJiOFRkZmNubHRCRVRzeEJtV1ZEaDJIODljYkplTFdUSm5BNFAzd3B2ODBTVzIxdTZ3VlNMSHM1M2lFcQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMTZYOTdkY2hmblR0WElfeFhOcmJOREsybklsQXI4UTFUbUtXSllsRi1DdkxkajdYRTA0eGktemFweFlDOXdrRmVLNUtHNWpDX2ZjUWctMW1seXJqRTFrRlREQ3dpeVhGNTJiOFRkZmNubHRCRVRzeEJtV1ZEaDJIODljYkplTFdUSm5BNFAzd3B2ODBTVzIxdTZ3VlNMSHM1M2lFcQ?oc=5",
+      "source": "Yeni Safak English",
+      "category": "World",
+      "publishedAt": "2026-12-27T08:22:25Z"
+    },
+    {
+      "id": "8a0e18a01ee1d63f57bc",
+      "title": "International Mixed Football Cup: A New Game, A New Vision for World Football -By Onyejaka Alexander Arinzechukwu - Opinion Nigeria",
+      "description": "International Mixed Football Cup: A New Game, A New Vision for World Football -By Onyejaka Alexander Arinzechukwu Opinion Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdGJWaGtLYm9TaF9sU3V0aVVuZ01yVzJkSkN3X0pqVm1wbXJoWUdHR1V3SE9OTHFER1N3dXExc3JDRVJQYkk3QWV3T21DV3Q5LTJxMXRQU01KeWVkZ2lkV2ZYVjd3a1U4bnlqMm9KQVhXMGRia0JacUZrYjJyRG1yMzlReVJCcENPUGRXSDFKbTdvY2lkcUFLQjl0RTVGYmZOYmpyb0k4UXRLWm9OLU5BTWRGSUZIRFJnM0NfMk5yTkMxTW4ySWVoME1uM2JRQ05XbURPVzdYX1VIUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdGJWaGtLYm9TaF9sU3V0aVVuZ01yVzJkSkN3X0pqVm1wbXJoWUdHR1V3SE9OTHFER1N3dXExc3JDRVJQYkk3QWV3T21DV3Q5LTJxMXRQU01KeWVkZ2lkV2ZYVjd3a1U4bnlqMm9KQVhXMGRia0JacUZrYjJyRG1yMzlReVJCcENPUGRXSDFKbTdvY2lkcUFLQjl0RTVGYmZOYmpyb0k4UXRLWm9OLU5BTWRGSUZIRFJnM0NfMk5yTkMxTW4ySWVoME1uM2JRQ05XbURPVzdYX1VIUQ?oc=5",
+      "source": "Opinion Nigeria",
+      "category": "World",
+      "publishedAt": "2026-12-27T06:26:13Z"
+    },
+    {
+      "id": "7a82ad8e0bb3d3c41771",
+      "title": "Deadlock, denial and disowning war: how international law was undermined in 2026 - The Guardian",
+      "description": "Deadlock, denial and disowning war: how international law was undermined in 2026 The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM0czYkQ1dlN3X25hM3l1WE4xZm1kRUljbVllZHhZYkh2TV9uSDlHVnF3RFVQOW4tTTlWSnpKVGVYdV9KRTRYUUJjQWxqOENjNFIzaTF5bWY1X0plYmpZbkJ4S3FwaEFZRl9XaDhhdUVrMGM3dXFMSkxUNnJIenRJaHptUEkta2IyOUxaN0k5WXotRVA2OExpV0wxRTl4QQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM0czYkQ1dlN3X25hM3l1WE4xZm1kRUljbVllZHhZYkh2TV9uSDlHVnF3RFVQOW4tTTlWSnpKVGVYdV9KRTRYUUJjQWxqOENjNFIzaTF5bWY1X0plYmpZbkJ4S3FwaEFZRl9XaDhhdUVrMGM3dXFMSkxUNnJIenRJaHptUEkta2IyOUxaN0k5WXotRVA2OExpV0wxRTl4QQ?oc=5",
+      "source": "The Guardian",
+      "category": "World",
+      "publishedAt": "2026-12-27T06:02:00Z"
+    },
+    {
+      "id": "4a9aa95a43b6f2b97077",
+      "title": "Czech PM Babiš pledges to cut budget deficit from 2027 — Radio Prague International - UA.NEWS",
+      "description": "Czech PM Babiš pledges to cut budget deficit from 2027 — Radio Prague International UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMlNkRUt5eUhfNmlQblVIaDUxSkVNNVVHMGpRanF3WVd5Skx1eEY2Sm00NVlETXAxWWtka1hLTTdZTDAxQXUzTVhqMGJFWXZOelVVTGh0RXlncFllZmNTWDRSQmc2bmwzZmZ0bzdBeDRLejJtSEJvdU54ajV0R0pfRlN1MnlnWmkwcGRqVmlnTjZtRXlXUFVLdDlLZkc0TDB4TjJUWXM1cFhPT05ZTUVrdHRFeEI3d0FSSk1ZanJCMDJwaUlYNVNTbE1oV09NaUl2TTdrWQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMlNkRUt5eUhfNmlQblVIaDUxSkVNNVVHMGpRanF3WVd5Skx1eEY2Sm00NVlETXAxWWtka1hLTTdZTDAxQXUzTVhqMGJFWXZOelVVTGh0RXlncFllZmNTWDRSQmc2bmwzZmZ0bzdBeDRLejJtSEJvdU54ajV0R0pfRlN1MnlnWmkwcGRqVmlnTjZtRXlXUFVLdDlLZkc0TDB4TjJUWXM1cFhPT05ZTUVrdHRFeEI3d0FSSk1ZanJCMDJwaUlYNVNTbE1oV09NaUl2TTdrWQ?oc=5",
+      "source": "UA.NEWS",
+      "category": "World",
+      "publishedAt": "2026-12-27T03:49:43Z"
+    },
+    {
+      "id": "7828cdced99b88ce69ca",
+      "title": "Suzuki International Series: Mitch Rees Extends His Winning Run - Roadracing World",
+      "description": "Suzuki International Series: Mitch Rees Extends His Winning Run Roadracing World",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZjdqMGtlVDJJVXZXR1U5Wm9iYnFoU2VrV1d0bVhFc3Ntb0FLcFpUdFJ1eng5SDVoU0dta1lfUHlkWi1BOWVxdnRsWnk0Mzl4OTRqZGxRU0syRE5FR25XSXB6Y3FVbjJJSUtKUFUydE5sMjVRX1htbTJjRWlaVGVTWjNONEJjazdQa01DQkQzYzVKZWZTTGpSRWJacy1SYnhDa2c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZjdqMGtlVDJJVXZXR1U5Wm9iYnFoU2VrV1d0bVhFc3Ntb0FLcFpUdFJ1eng5SDVoU0dta1lfUHlkWi1BOWVxdnRsWnk0Mzl4OTRqZGxRU0syRE5FR25XSXB6Y3FVbjJJSUtKUFUydE5sMjVRX1htbTJjRWlaVGVTWjNONEJjazdQa01DQkQzYzVKZWZTTGpSRWJacy1SYnhDa2c?oc=5",
+      "source": "Roadracing World",
+      "category": "World",
+      "publishedAt": "2026-12-27T00:35:03Z"
+    },
     {
       "id": "06de2aa91cd52ab7849b",
       "title": "Which Asian country is home to world's busiest international airport? - VnExpress International",
@@ -406,6 +472,16 @@
       "source": "Ahram Online",
       "category": "World",
       "publishedAt": "2026-12-25T14:52:43Z"
+    },
+    {
+      "id": "3de15174fb791e43583b",
+      "title": "China warns of global economic chaos over US chip law - BBC",
+      "description": "China warns of global economic chaos over US chip law BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44alk5MDBSbWNrU3JUYWtOeUM0M2FhWkZFQWZUMEp2THZaUVBzbGkyOC1Ra2EtMFRrYVFiQVF0S0RPUi1NZmJoQ2x0R1EzX0JpdHdJVFh6ZEdBd0U?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44alk5MDBSbWNrU3JUYWtOeUM0M2FhWkZFQWZUMEp2THZaUVBzbGkyOC1Ra2EtMFRrYVFiQVF0S0RPUi1NZmJoQ2x0R1EzX0JpdHdJVFh6ZEdBd0U?oc=5",
+      "source": "BBC",
+      "category": "World",
+      "publishedAt": "2026-12-25T14:01:20Z"
     },
     {
       "id": "4e241ec14f8df316f67e",
@@ -1696,78 +1772,8 @@
       "source": "The Indian Express",
       "category": "World",
       "publishedAt": "2026-12-20T11:34:01Z"
-    },
-    {
-      "id": "39d133561ba426444a79",
-      "title": "Malaysian Islamic Organisation Warns: No President Is Above International Law; World Must Act to Prevent Military Aggression Against Iran - ABNA English",
-      "description": "Malaysian Islamic Organisation Warns: No President Is Above International Law; World Must Act to Prevent Military Aggression Against Iran ABNA English",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1IwS0dDSjd0dXUtWGpZb2ZDeDhBaFVQNzA3bTJqcVF3VXVYcXZsNk41ODZLOTJxN1FaaGVIMkl6b2ZhOEFIem9Ia2xOXzU5MTh1VW90RFFxaUxzaW9teEFfQ1duUkhXeEVCSjRrMjY3ZWQxRnRONzBoSENVQ1cwUWJMdmZNUjJnMkoxdXNTM3RXa2xKa0J6SVlsT0RxR3FnUVBJZDRqNEdZT2s?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1IwS0dDSjd0dXUtWGpZb2ZDeDhBaFVQNzA3bTJqcVF3VXVYcXZsNk41ODZLOTJxN1FaaGVIMkl6b2ZhOEFIem9Ia2xOXzU5MTh1VW90RFFxaUxzaW9teEFfQ1duUkhXeEVCSjRrMjY3ZWQxRnRONzBoSENVQ1cwUWJMdmZNUjJnMkoxdXNTM3RXa2xKa0J6SVlsT0RxR3FnUVBJZDRqNEdZT2s?oc=5",
-      "source": "ABNA English",
-      "category": "World",
-      "publishedAt": "2026-12-20T09:17:00Z"
-    },
-    {
-      "id": "8ab750076c414202d1f9",
-      "title": "The World’s Best Bourbon—According To The 2026 International Whisky Competition - Forbes",
-      "description": "The World’s Best Bourbon—According To The 2026 International Whisky Competition Forbes",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcG0zVFJDUXVSVDJvcFBMZ3ljV0loSkhpQlRnUlZqOF96RzlMdVBPREJUWWVuRjJtTk9LMGdqVWxwMnV0WGc5R1A4NTNQZkRBZVpqenI0bThpSEtnX2QxUkJzVlF1RlBDX0l2eGZyRnZEZlY1b0ZzM3ctOEpSVzh5Yl9kYzRXQ1N3dXNnYy1pNEVKdDB4STRKcXhGS29uX2R0WnBLZTF0VFVFRGRUNGZtZEpyX1NZTmdpUEdBNWxmbWZ1V0pvSzhJVw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcG0zVFJDUXVSVDJvcFBMZ3ljV0loSkhpQlRnUlZqOF96RzlMdVBPREJUWWVuRjJtTk9LMGdqVWxwMnV0WGc5R1A4NTNQZkRBZVpqenI0bThpSEtnX2QxUkJzVlF1RlBDX0l2eGZyRnZEZlY1b0ZzM3ctOEpSVzh5Yl9kYzRXQ1N3dXNnYy1pNEVKdDB4STRKcXhGS29uX2R0WnBLZTF0VFVFRGRUNGZtZEpyX1NZTmdpUEdBNWxmbWZ1V0pvSzhJVw?oc=5",
-      "source": "Forbes",
-      "category": "World",
-      "publishedAt": "2026-12-20T09:15:00Z"
-    },
-    {
-      "id": "c553c88a8288a88eaa42",
-      "title": "“Ensure respect for sanctity of International Border\": MEA summons Pak HC diplomat; lodges demarche over infiltration attempt - ANI News",
-      "description": "“Ensure respect for sanctity of International Border\": MEA summons Pak HC diplomat; lodges demarche over infiltration attempt ANI News",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZk5MZnE5MHBHbW90aThIcUlGc2JvUm5telVsNlJHZjlEemxseHNFdnpmeEhYN3E4NXJ3RXJ2RHl3VlRLQVpILVowaWRsWTlWaWNPV3cxN2lZNDFWYmVrckFuazdFcjdVTFNEWWtvdFFaZE5HRlZvS183OGxmOW8xeldyekZEOUlla3lKTGtvNE1rN2hoWjRjYjhmSDAydFBRMFZXZ2h1ZWlUY0hWc2RjeHJTYVdFVHc1WE4zSmRqQndIQWhodUZYdHY5dG00YXdqNHBQVlVWZnJMLTAyWWdrVE03cUhvbUZlS3BKLXJZNkZOOFFIRTBEWHBzY1pwSG1SU0dtS0p2N1h5R1k?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZk5MZnE5MHBHbW90aThIcUlGc2JvUm5telVsNlJHZjlEemxseHNFdnpmeEhYN3E4NXJ3RXJ2RHl3VlRLQVpILVowaWRsWTlWaWNPV3cxN2lZNDFWYmVrckFuazdFcjdVTFNEWWtvdFFaZE5HRlZvS183OGxmOW8xeldyekZEOUlla3lKTGtvNE1rN2hoWjRjYjhmSDAydFBRMFZXZ2h1ZWlUY0hWc2RjeHJTYVdFVHc1WE4zSmRqQndIQWhodUZYdHY5dG00YXdqNHBQVlVWZnJMLTAyWWdrVE03cUhvbUZlS3BKLXJZNkZOOFFIRTBEWHBzY1pwSG1SU0dtS0p2N1h5R1k?oc=5",
-      "source": "ANI News",
-      "category": "World",
-      "publishedAt": "2026-12-20T09:07:00Z"
-    },
-    {
-      "id": "869bfb5cc1dba5773e51",
-      "title": "British universities can no longer take international students for granted - Al Jazeera",
-      "description": "British universities can no longer take international students for granted Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSElUc04tSjMySW5JWUlheFg0cm42WlJUSlRBWFkwUlQ0eGFnM1BiMUVmSkZvVkZRSUlwRHR5dlFEMWJrM1VtMDV2UDZMblVvYWhrRlRta19FamszNE5RWVhUcEJiTGVuVjc0QkNVQUZpYmstVDZPYUxhdFpRT0Q5aUkzaVQxSjVkTVFndC1nbmN1b3V2SGtMU2RULTNvRmVYMnYwQ3J0YzZCTng5Tk02WTVvTGRpRVoxb0lXUtIBwgFBVV95cUxOOERqM1lNMVFYMzFQNVlJTnRTemhhd2I1d2xPZVB4LWEtSnVlanJ3RldGT0lGZm9xd2NBQ3hKWlVSVmt4N2F2LUswVU9XV2I1XzVHQWhqQW5yclE2cFFJclhUcHhOTGMtajB5eVdEZ29yeHdyb0dKQ3E0UUFmWThuNnJuczN3UF9ZWHY5NFBxRnNpV1llYmM2RjBXYzF4WTBHZ1Z4YWpsTHJtU1RKN1J4aEU2ZUxQOVdfWUJuZ0tCRU5Ddw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSElUc04tSjMySW5JWUlheFg0cm42WlJUSlRBWFkwUlQ0eGFnM1BiMUVmSkZvVkZRSUlwRHR5dlFEMWJrM1VtMDV2UDZMblVvYWhrRlRta19FamszNE5RWVhUcEJiTGVuVjc0QkNVQUZpYmstVDZPYUxhdFpRT0Q5aUkzaVQxSjVkTVFndC1nbmN1b3V2SGtMU2RULTNvRmVYMnYwQ3J0YzZCTng5Tk02WTVvTGRpRVoxb0lXUtIBwgFBVV95cUxOOERqM1lNMVFYMzFQNVlJTnRTemhhd2I1d2xPZVB4LWEtSnVlanJ3RldGT0lGZm9xd2NBQ3hKWlVSVmt4N2F2LUswVU9XV2I1XzVHQWhqQW5yclE2cFFJclhUcHhOTGMtajB5eVdEZ29yeHdyb0dKQ3E0UUFmWThuNnJuczN3UF9ZWHY5NFBxRnNpV1llYmM2RjBXYzF4WTBHZ1Z4YWpsTHJtU1RKN1J4aEU2ZUxQOVdfWUJuZ0tCRU5Ddw?oc=5",
-      "source": "Al Jazeera",
-      "category": "World",
-      "publishedAt": "2026-12-20T07:49:16Z"
-    },
-    {
-      "id": "9b9bfaf38df38a600ff3",
-      "title": "Serbia seeks international help to investigate massive blasts at explosives factory; sabotage not ruled out - CBS News",
-      "description": "Serbia seeks international help to investigate massive blasts at explosives factory; sabotage not ruled out CBS News",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1LTVsM2tvRklnbjRyTDVhV3VqYnA1M2FnQ0pwVjlEVzduLUJBVkliWFFhaGc5Z1p4dTltZzh6dU9HYzhpVUZsQU9CekF0Q3Mxa2wxcGx2UDNnV1dGXzE5cC1qMTBnX210N2dQZG5mbzJ4WWZ0UEE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1LTVsM2tvRklnbjRyTDVhV3VqYnA1M2FnQ0pwVjlEVzduLUJBVkliWFFhaGc5Z1p4dTltZzh6dU9HYzhpVUZsQU9CekF0Q3Mxa2wxcGx2UDNnV1dGXzE5cC1qMTBnX210N2dQZG5mbzJ4WWZ0UEE?oc=5",
-      "source": "CBS News",
-      "category": "World",
-      "publishedAt": "2026-12-20T06:37:04Z"
-    },
-    {
-      "id": "11d493cf6765c1383d75",
-      "title": "Why the Kashmir Cause Needs a Comprehensive International Advocacy Strategy...Dr. Ghulam Nabi Fai Chairman World Forum for peace & Justice - sabahnews.net",
-      "description": "Why the Kashmir Cause Needs a Comprehensive International Advocacy Strategy...Dr. Ghulam Nabi Fai Chairman World Forum for peace & Justice sabahnews.net",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVUxOQnJ4bDhPVndjWXdHczFlMzMtNGFoVnNpaUN1T2N4YjRLcGZtdWRjbkNXaEwwVzJHbklHQXluTlpoa0lhM2Q4VFN1SFFES3dhMUpWNUJoZ3pReFExc0xsbDdjeTJtQjBsUHNRbUtBaVRvZVh2d2hvUHk0TFIzYjJVeFVMTTZWTl9XaUd2TjFDalh1VVpSdGRwN2VRTVh0enhiVHo5RVd0dld3NWlSb0o2bFh3aHVMRVV2TzNHXzliU1VMVzF1alFEdnBHb1VYWnN2TlVpTEQwRW1oWnBlOU5IZ2pGOFhXUlpqem81OW9lcVN2WTY2SGgxRDQ2Zw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVUxOQnJ4bDhPVndjWXdHczFlMzMtNGFoVnNpaUN1T2N4YjRLcGZtdWRjbkNXaEwwVzJHbklHQXluTlpoa0lhM2Q4VFN1SFFES3dhMUpWNUJoZ3pReFExc0xsbDdjeTJtQjBsUHNRbUtBaVRvZVh2d2hvUHk0TFIzYjJVeFVMTTZWTl9XaUd2TjFDalh1VVpSdGRwN2VRTVh0enhiVHo5RVd0dld3NWlSb0o2bFh3aHVMRVV2TzNHXzliU1VMVzF1alFEdnBHb1VYWnN2TlVpTEQwRW1oWnBlOU5IZ2pGOFhXUlpqem81OW9lcVN2WTY2SGgxRDQ2Zw?oc=5",
-      "source": "sabahnews.net",
-      "category": "World",
-      "publishedAt": "2026-12-20T05:26:22Z"
-    },
-    {
-      "id": "0b6cfe4ae163f8e9fb95",
-      "title": "Trump administration loses appeal over Harvard ban on international students | Hindustan Times - Hindustan Times",
-      "description": "Trump administration loses appeal over Harvard ban on international students | Hindustan Times Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOY0ZoQUhESi1UaW1aYzRQa1lFV25ZU3VvMjVaVmt2em40aExvVGJadVpvWWVKVEtwNWtRWHkzRzZUOFplaFJiOUxtOHFibUxQeEJGRm4yWHBkN0EzUEEwZUVibTlHcDI0Rm9WNUlUN1VVWmJZNno5NDhqX0NzMVZrWXJPcE5ERDNCTng0eHk2UmpsUFhCT0EtTGRhTm9QbUVIeUpZUTRTZHNpUEluSUxObnB1LWc5bVVkc2tsNHJqa3hJOXFqN3NYUU5ZNEswTUpYRUdIQ2IwcWR2NDhBMlNZVtIB5gFBVV95cUxPelJpMzVmYWpRd0NBUVNZTFBBYW5yWUVEQUtubG5ZNDdSWUZDbklZQ19NREtZMUlmQW9kdHI1c3RpM3ZWbXVZblk2MlB1azdkTWd3MmEwSzlhZEFJRUZlY1RjcWxsWU5fYUwtVmx3ckNjRDFnanBySnJTc2w5TXBwc1Q3c3k1Z3l5b2FQa1dheWxPV21CYWt5UnJkUmgwUjV5TU8yYTFPZ2NlcnFacm1RZWtMcDE1bzZrWm9HdzhQVFRSTXVPV1RaXzlVT3RXdEE5U0wxd19oTEk4S2hZRkxVWVZpQ2VMQQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOY0ZoQUhESi1UaW1aYzRQa1lFV25ZU3VvMjVaVmt2em40aExvVGJadVpvWWVKVEtwNWtRWHkzRzZUOFplaFJiOUxtOHFibUxQeEJGRm4yWHBkN0EzUEEwZUVibTlHcDI0Rm9WNUlUN1VVWmJZNno5NDhqX0NzMVZrWXJPcE5ERDNCTng0eHk2UmpsUFhCT0EtTGRhTm9QbUVIeUpZUTRTZHNpUEluSUxObnB1LWc5bVVkc2tsNHJqa3hJOXFqN3NYUU5ZNEswTUpYRUdIQ2IwcWR2NDhBMlNZVtIB5gFBVV95cUxPelJpMzVmYWpRd0NBUVNZTFBBYW5yWUVEQUtubG5ZNDdSWUZDbklZQ19NREtZMUlmQW9kdHI1c3RpM3ZWbXVZblk2MlB1azdkTWd3MmEwSzlhZEFJRUZlY1RjcWxsWU5fYUwtVmx3ckNjRDFnanBySnJTc2w5TXBwc1Q3c3k1Z3l5b2FQa1dheWxPV21CYWt5UnJkUmgwUjV5TU8yYTFPZ2NlcnFacm1RZWtMcDE1bzZrWm9HdzhQVFRSTXVPV1RaXzlVT3RXdEE5U0wxd19oTEk4S2hZRkxVWVZpQ2VMQQ?oc=5",
-      "source": "Hindustan Times",
-      "category": "World",
-      "publishedAt": "2026-12-20T04:27:05Z"
     }
   ],
-  "lastUpdated": "2026-12-27T02:46:33Z",
-  "updatedAt": "2026-12-27T02:46:33Z"
+  "lastUpdated": "2026-12-27T09:56:40Z",
+  "updatedAt": "2026-12-27T09:56:40Z"
 }
