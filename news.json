@@ -240,39 +240,66 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-27T09:56:40Z",
-    "lastSuccessfulRun": "2026-12-27T09:56:40Z",
-    "lastUpdated": "2026-12-27T09:56:40Z",
-    "articlesAdded": 7,
+    "lastRun": "2026-12-27T16:52:47Z",
+    "lastSuccessfulRun": "2026-12-27T16:52:47Z",
+    "lastUpdated": "2026-12-27T16:52:47Z",
+    "articlesAdded": 4,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 20,
+    "duplicatesRemoved": 22,
     "failedSources": [],
     "newArticleIds": [
-      "39c1bd5860b85018728d",
-      "29e20b214fb87115d29a",
-      "8a0e18a01ee1d63f57bc",
-      "7a82ad8e0bb3d3c41771",
-      "4a9aa95a43b6f2b97077",
-      "7828cdced99b88ce69ca",
-      "3de15174fb791e43583b"
+      "96303ce25e059130d617",
+      "acfbd0aea7092a74039d",
+      "cfd4233569de21c9b072",
+      "fc4e6657b7106f92bacc"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 7,
+    "articlesRemoved": 6,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 150,
+    "totalArticles": 148,
     "categories": {
-      "World": 117,
+      "World": 116,
       "India": 3,
       "Technology": 3,
-      "Environment": 16,
+      "Environment": 15,
       "Disaster": 11
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "96303ce25e059130d617",
+      "title": "December 28: Check today’s latest national and international headlines for your school assembly. - Mathrubhumi English",
+      "description": "December 28: Check today’s latest national and international headlines for your school assembly. Mathrubhumi English",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWFhQYUkzWUFJamp6Q3lqTVVfSmVyMnE4TjJFUXZOTkx4TE92QTk2a3pVVU5oXzIzdUFGLXZGR0tTWlp2OEltclV3bmV1R3VxVzRWZjRrakNqUFduUm1hNzNBVWo3TFQ0QkMzejhfOGlpZGhmVHdNUEwwb1pnSVJjTXJod2Q2OGNRbjhEei1mS3dGQVlGbTZSTkU2ZWVYOVF3WEIyaHVfOERZV3R0N2JoTWlkbV9SVG54YS1QandOdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWFhQYUkzWUFJamp6Q3lqTVVfSmVyMnE4TjJFUXZOTkx4TE92QTk2a3pVVU5oXzIzdUFGLXZGR0tTWlp2OEltclV3bmV1R3VxVzRWZjRrakNqUFduUm1hNzNBVWo3TFQ0QkMzejhfOGlpZGhmVHdNUEwwb1pnSVJjTXJod2Q2OGNRbjhEei1mS3dGQVlGbTZSTkU2ZWVYOVF3WEIyaHVfOERZV3R0N2JoTWlkbV9SVG54YS1QandOdw?oc=5",
+      "source": "Mathrubhumi English",
+      "category": "World",
+      "publishedAt": "2026-12-27T16:21:16Z"
+    },
+    {
+      "id": "acfbd0aea7092a74039d",
+      "title": "Critical mission underway at International Space Station - Central Oregon Daily",
+      "description": "Critical mission underway at International Space Station Central Oregon Daily",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY2RSU3pPY0VsLVVpQVp4a2Z1UER3UENJZEFBOUxiel9VYzh0dl94c2tkUDg3Nnh0SU90QTBPZFJtajFReGRCMFBFV1FKMTRLYTVVSVYzTS1JUG9TMzlzUmN0d2cwUTNWd25hNW5FRGZpa1Q3aC0yamMwaERPV2ZLLXBCeHRSREk3OVZ0U3FLNy1XZHV6VTM0LXo4RDloTEF1QVZBdS1wTU5HSERzMDBSRTMwMHAyYmFaT29Uc0lXLUluUDZWdDlCMk02V21sekVEYkhkMnczZXY0SmVVNXdZby0weXhrcUl0M0ZqLUh3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY2RSU3pPY0VsLVVpQVp4a2Z1UER3UENJZEFBOUxiel9VYzh0dl94c2tkUDg3Nnh0SU90QTBPZFJtajFReGRCMFBFV1FKMTRLYTVVSVYzTS1JUG9TMzlzUmN0d2cwUTNWd25hNW5FRGZpa1Q3aC0yamMwaERPV2ZLLXBCeHRSREk3OVZ0U3FLNy1XZHV6VTM0LXo4RDloTEF1QVZBdS1wTU5HSERzMDBSRTMwMHAyYmFaT29Uc0lXLUluUDZWdDlCMk02V21sekVEYkhkMnczZXY0SmVVNXdZby0weXhrcUl0M0ZqLUh3?oc=5",
+      "source": "Central Oregon Daily",
+      "category": "World",
+      "publishedAt": "2026-12-27T15:41:02Z"
+    },
+    {
+      "id": "cfd4233569de21c9b072",
+      "title": "11 Of The World’s Best Whiskies Of 2026, According To Multiple International Competitions - Forbes",
+      "description": "11 Of The World’s Best Whiskies Of 2026, According To Multiple International Competitions Forbes",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMEpqMUhpUWRnSnZZMDZNSWtqaE9jVGt6Nm1KSk1Udm1GNTgyMGJGaGpoa01RM0xQbGVpN1VJSjRURXFrZnZMNmNVTGh6YndvT0owVDlnZUsyTWY1QzJKWUp6LXZKSnQtLURPRnRhdkxHZzhNZ3FNenUtb1Q0UVA2TnpvVGpxMmd5Yl9vamJaUlM3WnIyY1N4dWlOU0s1VUhFdnVMR296WnJWWjN5dDhycGR2S3FhVFJZMEFrakp6WkYwNDF6WHNUV2ZPdXU5NjlDNG5BMVpB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMEpqMUhpUWRnSnZZMDZNSWtqaE9jVGt6Nm1KSk1Udm1GNTgyMGJGaGpoa01RM0xQbGVpN1VJSjRURXFrZnZMNmNVTGh6YndvT0owVDlnZUsyTWY1QzJKWUp6LXZKSnQtLURPRnRhdkxHZzhNZ3FNenUtb1Q0UVA2TnpvVGpxMmd5Yl9vamJaUlM3WnIyY1N4dWlOU0s1VUhFdnVMR296WnJWWjN5dDhycGR2S3FhVFJZMEFrakp6WkYwNDF6WHNUV2ZPdXU5NjlDNG5BMVpB?oc=5",
+      "source": "Forbes",
+      "category": "World",
+      "publishedAt": "2026-12-27T13:00:00Z"
+    },
     {
       "id": "39c1bd5860b85018728d",
       "title": "Photos: Secretariat members of International Omana al-Rosol Congress meet with Secretary-General of AhlulBayt (a.s.) World Assembly - ABNA English",
@@ -322,6 +349,16 @@
       "source": "UA.NEWS",
       "category": "World",
       "publishedAt": "2026-12-27T03:49:43Z"
+    },
+    {
+      "id": "fc4e6657b7106f92bacc",
+      "title": "OPEC was down in 2026, but the world shouldn’t want it out - Awani International",
+      "description": "OPEC was down in 2026, but the world shouldn’t want it out Awani International",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOUc4WEp6TndreDkyay1KdjcwS0ViVkhsUjIwdUtxazNIdlhLaDZqVEFVckI2NFNSQ3UtVjNGU3BvdDBWUURwV0NHOUllQ3JUNFoyZXExVG5sNXhoX1k1ZHpSRFNNbmk3T3AzMUJMMWJxTXMxS2hRV2gybVFCby15Mk9jS1ROSWlFbnphMW04WFNIdHdlV2ZJQ3Jkams?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOUc4WEp6TndreDkyay1KdjcwS0ViVkhsUjIwdUtxazNIdlhLaDZqVEFVckI2NFNSQ3UtVjNGU3BvdDBWUURwV0NHOUllQ3JUNFoyZXExVG5sNXhoX1k1ZHpSRFNNbmk3T3AzMUJMMWJxTXMxS2hRV2gybVFCby15Mk9jS1ROSWlFbnphMW04WFNIdHdlV2ZJQ3Jkams?oc=5",
+      "source": "Awani International",
+      "category": "World",
+      "publishedAt": "2026-12-27T01:37:13Z"
     },
     {
       "id": "7828cdced99b88ce69ca",
@@ -1712,68 +1749,8 @@
       "source": "Lawrence Journal-World",
       "category": "World",
       "publishedAt": "2026-12-20T17:09:00Z"
-    },
-    {
-      "id": "065b2eb963c45d7c31b8",
-      "title": "World Boxing appoints Sting International as equipment supplier for LA28 cycle - Inside The Games",
-      "description": "World Boxing appoints Sting International as equipment supplier for LA28 cycle Inside The Games",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1dRaTFIcE84SzU2SzZGNnIwLXptVnJDRDJSSEZ2WWRRZDFLQ1NEN3JnYnFzUzZLMHY1cWswYTVmUE04Z2lra0s5S3ZuZWdnYUREUHhXMEdUM0VqSDNSN2FmRG5pRC11VDFNVTVqNEY2UzJNamlsUHhqdnZxa2Zkb1pPRGhlN1RMN2NXRXlmRFAwZElWVGF5dXQzMXhkOXVGU3llZWJ4eXFKUEtmMXpJUUluQTYtVGpCYnc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1dRaTFIcE84SzU2SzZGNnIwLXptVnJDRDJSSEZ2WWRRZDFLQ1NEN3JnYnFzUzZLMHY1cWswYTVmUE04Z2lra0s5S3ZuZWdnYUREUHhXMEdUM0VqSDNSN2FmRG5pRC11VDFNVTVqNEY2UzJNamlsUHhqdnZxa2Zkb1pPRGhlN1RMN2NXRXlmRFAwZElWVGF5dXQzMXhkOXVGU3llZWJ4eXFKUEtmMXpJUUluQTYtVGpCYnc?oc=5",
-      "source": "Inside The Games",
-      "category": "World",
-      "publishedAt": "2026-12-20T16:48:41Z"
-    },
-    {
-      "id": "c9cba113f751d7b4bb1c",
-      "title": "Hasina Accuses Bangladesh Regime Of 'Massacre', Calls For International Probe - NDTV",
-      "description": "Hasina Accuses Bangladesh Regime Of 'Massacre', Calls For International Probe NDTV",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRWRQNUo5Q1E2elBJQzJ6Z2o1c3JORkNkZXRPS2FyVWh5Z2xiTFYxT3VFMUEyYXpKMy0yc1E2QnU1Zno2UFVhTEhPMk5yMHZrM1A5NUJnMEd2YmswRWdub2JnY1Axc1lCX1VWWTZrWDMzTEVxcFpyeV9pMlJpNnpxUEU3bmxLQ2dJMTA0eW00ejB3dUxVSkR4YWQ1eVBwRU9lRFVlaFhpd3l4QXVtczN6czB6SUt0QdIBvgFBVV95cUxPenJmbU1jYWhZck12Z1RRa1RKTF8tZkozdWtmTFpXU3JDcERoZjkwc3l2bUY4VWphUjA4c1J2ZHhETWZBMjRDckN1cjJOLTBUTldsVXpZTk9hY3B4R08ybEtVejVpa2pFTVFmaDZEc0lXVHBpcE1KcDBleTdzUmluaFVXaVRaLVdwLTliQ2lLV3UyTWF0VjVndDlFU1ZFcVFTS2x6RTBPUWlnOTF3cXNhZXRHM1M0SjlBR0FtTHd3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRWRQNUo5Q1E2elBJQzJ6Z2o1c3JORkNkZXRPS2FyVWh5Z2xiTFYxT3VFMUEyYXpKMy0yc1E2QnU1Zno2UFVhTEhPMk5yMHZrM1A5NUJnMEd2YmswRWdub2JnY1Axc1lCX1VWWTZrWDMzTEVxcFpyeV9pMlJpNnpxUEU3bmxLQ2dJMTA0eW00ejB3dUxVSkR4YWQ1eVBwRU9lRFVlaFhpd3l4QXVtczN6czB6SUt0QdIBvgFBVV95cUxPenJmbU1jYWhZck12Z1RRa1RKTF8tZkozdWtmTFpXU3JDcERoZjkwc3l2bUY4VWphUjA4c1J2ZHhETWZBMjRDckN1cjJOLTBUTldsVXpZTk9hY3B4R08ybEtVejVpa2pFTVFmaDZEc0lXVHBpcE1KcDBleTdzUmluaFVXaVRaLVdwLTliQ2lLV3UyTWF0VjVndDlFU1ZFcVFTS2x6RTBPUWlnOTF3cXNhZXRHM1M0SjlBR0FtTHd3?oc=5",
-      "source": "NDTV",
-      "category": "World",
-      "publishedAt": "2026-12-20T14:59:53Z"
-    },
-    {
-      "id": "0ba8d147cd7e290ad3d6",
-      "title": "\"Rule of law prevails over law of force\": Mauritius President Dharambeer Gokhool warns against decline of multilateralism - ANI News",
-      "description": "\"Rule of law prevails over law of force\": Mauritius President Dharambeer Gokhool warns against decline of multilateralism ANI News",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTWU1R0ozTUZsdDdMNGtBeURMVG1lTU5GN0hUN2wwLVNPRll2X2FzUThOdmpkX3FNcGthc0xyUkMtQTRiZmNrd2NXQlU0WjlXWUxsUGhoUGtUR0tHTFQ4OW5WOHgzVkFsUjRDWFBzNzNfYVU4NVV1LURMQ2pfZlRaRGc3cTRvd2JwZFZ2cEVvdFpQRURXd2RNbFR5VUFudS1IcEVUMTRLX0NTTGZTLUVJNFZ1VmhCVXo2bG1ma1J5VDN5UTJzdXI4UkFFcVJ4bWxYaHBkRWN2ZXZacl9IZWxUeFFuc05CRm5YeF9aZXVia04zdnZzeXctSTgxOFJXY0NjUVE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTWU1R0ozTUZsdDdMNGtBeURMVG1lTU5GN0hUN2wwLVNPRll2X2FzUThOdmpkX3FNcGthc0xyUkMtQTRiZmNrd2NXQlU0WjlXWUxsUGhoUGtUR0tHTFQ4OW5WOHgzVkFsUjRDWFBzNzNfYVU4NVV1LURMQ2pfZlRaRGc3cTRvd2JwZFZ2cEVvdFpQRURXd2RNbFR5VUFudS1IcEVUMTRLX0NTTGZTLUVJNFZ1VmhCVXo2bG1ma1J5VDN5UTJzdXI4UkFFcVJ4bWxYaHBkRWN2ZXZacl9IZWxUeFFuc05CRm5YeF9aZXVia04zdnZzeXctSTgxOFJXY0NjUVE?oc=5",
-      "source": "ANI News",
-      "category": "World",
-      "publishedAt": "2026-12-20T14:41:00Z"
-    },
-    {
-      "id": "1b770a6cca75e38802b5",
-      "title": "Oman ratifies global AI agreement, seeks greater role in shaping international policy - Gulf News",
-      "description": "Oman ratifies global AI agreement, seeks greater role in shaping international policy Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUnl0X1Z2VWhjdGlHcHdWd1c5aFhOZWJLa1FlSWZtdHRReGRmUWNjeGNOcHpYcDBqdnctZWxkR2E1ZFR1aHZNNmdHTF9lUjdBUVVhYVZNOHBWYzBpSmE4bGdDSHE2VHZmN0xRM0VMbjFmdXBONjlhTFZ6UXZEaWRKaDVQYml6XzJ0a2NlOTN6TnJrRkt4dmU0T3d3Tjc5dERLODVOektmRENJTmFJUXJSQmV5Z0RQdF9PUWlveWV1Z2VKVldQUFIwR3QtMkFNUdIB4wFBVV95cUxQYVVmWU0xZUFfNWpWY3NiakdyRjJWTi1uWDhmdUEyLXRqZno1XzFGWl8tMXR0UzZjLXhsVU5uRVh0ZHRUTUtoR0xTMzEwUC1OYjFmSXRsZ1kxdDNVeENKME1LZnh2WEY5Z19tbHJJUjQzNU5sRnNuRkZXR3l5X2xZYmpfYlJKM0JpVFdVaFl6c201OGMxaGxYYnByUGk5R0t0ajVYVElOS1V5QUF6MUpzSW1JZkRhOTVjLWJRWm1QTnJwd3dyZi1Ha0dCQkgyNjcxMXdtVDc2RlQ5RHFDT1NnUUh3SQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUnl0X1Z2VWhjdGlHcHdWd1c5aFhOZWJLa1FlSWZtdHRReGRmUWNjeGNOcHpYcDBqdnctZWxkR2E1ZFR1aHZNNmdHTF9lUjdBUVVhYVZNOHBWYzBpSmE4bGdDSHE2VHZmN0xRM0VMbjFmdXBONjlhTFZ6UXZEaWRKaDVQYml6XzJ0a2NlOTN6TnJrRkt4dmU0T3d3Tjc5dERLODVOektmRENJTmFJUXJSQmV5Z0RQdF9PUWlveWV1Z2VKVldQUFIwR3QtMkFNUdIB4wFBVV95cUxQYVVmWU0xZUFfNWpWY3NiakdyRjJWTi1uWDhmdUEyLXRqZno1XzFGWl8tMXR0UzZjLXhsVU5uRVh0ZHRUTUtoR0xTMzEwUC1OYjFmSXRsZ1kxdDNVeENKME1LZnh2WEY5Z19tbHJJUjQzNU5sRnNuRkZXR3l5X2xZYmpfYlJKM0JpVFdVaFl6c201OGMxaGxYYnByUGk5R0t0ajVYVElOS1V5QUF6MUpzSW1JZkRhOTVjLWJRWm1QTnJwd3dyZi1Ha0dCQkgyNjcxMXdtVDc2RlQ5RHFDT1NnUUh3SQ?oc=5",
-      "source": "Gulf News",
-      "category": "World",
-      "publishedAt": "2026-12-20T13:04:30Z"
-    },
-    {
-      "id": "c3d2bf5c02aa519d155d",
-      "title": "AI Is Causing an Absolutely Staggering Increase in Global Carbon Emissions, New Paper Finds - Futurism",
-      "description": "AI Is Causing an Absolutely Staggering Increase in Global Carbon Emissions, New Paper Finds Futurism",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTEdybTRIUHhrNDVJUERFZm1MNHBRTzhGMW01STcxS2NGQnlvNHhmc1YteWJiS0RlMDJwb1p4OEs5Vl8wcHJGMnA0U2lQeGNCWlVIMU1Yc2dTTlJmaU5EZnVQZDYyNGVuTnpMMjBTVHpsNkRodXNITGNFUEYtMVlBM29qZjMxTTltbmRnYU12Z184REFT?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTEdybTRIUHhrNDVJUERFZm1MNHBRTzhGMW01STcxS2NGQnlvNHhmc1YteWJiS0RlMDJwb1p4OEs5Vl8wcHJGMnA0U2lQeGNCWlVIMU1Yc2dTTlJmaU5EZnVQZDYyNGVuTnpMMjBTVHpsNkRodXNITGNFUEYtMVlBM29qZjMxTTltbmRnYU12Z184REFT?oc=5",
-      "source": "Futurism",
-      "category": "Environment",
-      "publishedAt": "2026-12-20T12:50:00Z"
-    },
-    {
-      "id": "85ce14d786abffc2a6a4",
-      "title": "Nikhat Zareen set to return to international arena with National title - The Indian Express",
-      "description": "Nikhat Zareen set to return to international arena with National title The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX2dmQ25hM05jZGVoT2I1S2hEWl84NFVQZVpyb0kzcnkwUTd4SzNnN3FPTmMtdElJaHZ2dGIyYjdGRUNXSllLZWlXSE9aUkowRzkxT1EyTi1yeDBSemo5cmpHWXRtYnB2bERicTllZUhWSGVRM1NKRTk5aUIzMm9MRWlxdnlBbTRBWU1WQ1RjOTNPU3l3b1RBOGU2WmdZOWs0c3g0ZTYzeHQ4VDhuMEpneXpmRHZXZ9IBvAFBVV95cUxQMEo5WF95clI4RWd6QTFsZDlPTXRRakJHV3pBc1hvdHUwcmlrY0NRWnRIa3hXamVKU0pocUZTckpwWXFqT0lsbGE0ejFIR2EtU01tRVdEUEp3SHNWa0NxeHF1eG9LbC1SbGZFMkZMSmRFVE9nRkxZa0VGUXRSODctaUZsTnlMWklDUHhoTDM1cmFZV1JPT1FDWnhHVzdtN29WOEN1WlRjTXpnUzQ3VmM1R1hYT212UUZHLUVPNw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX2dmQ25hM05jZGVoT2I1S2hEWl84NFVQZVpyb0kzcnkwUTd4SzNnN3FPTmMtdElJaHZ2dGIyYjdGRUNXSllLZWlXSE9aUkowRzkxT1EyTi1yeDBSemo5cmpHWXRtYnB2bERicTllZUhWSGVRM1NKRTk5aUIzMm9MRWlxdnlBbTRBWU1WQ1RjOTNPU3l3b1RBOGU2WmdZOWs0c3g0ZTYzeHQ4VDhuMEpneXpmRHZXZ9IBvAFBVV95cUxQMEo5WF95clI4RWd6QTFsZDlPTXRRakJHV3pBc1hvdHUwcmlrY0NRWnRIa3hXamVKU0pocUZTckpwWXFqT0lsbGE0ejFIR2EtU01tRVdEUEp3SHNWa0NxeHF1eG9LbC1SbGZFMkZMSmRFVE9nRkxZa0VGUXRSODctaUZsTnlMWklDUHhoTDM1cmFZV1JPT1FDWnhHVzdtN29WOEN1WlRjTXpnUzQ3VmM1R1hYT212UUZHLUVPNw?oc=5",
-      "source": "The Indian Express",
-      "category": "World",
-      "publishedAt": "2026-12-20T11:34:01Z"
     }
   ],
-  "lastUpdated": "2026-12-27T09:56:40Z",
-  "updatedAt": "2026-12-27T09:56:40Z"
+  "lastUpdated": "2026-12-27T16:52:47Z",
+  "updatedAt": "2026-12-27T16:52:47Z"
 }
