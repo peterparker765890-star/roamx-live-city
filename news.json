@@ -240,27 +240,24 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-27T16:52:47Z",
-    "lastSuccessfulRun": "2026-12-27T16:52:47Z",
-    "lastUpdated": "2026-12-27T16:52:47Z",
-    "articlesAdded": 4,
+    "lastRun": "2026-12-27T21:18:11Z",
+    "lastSuccessfulRun": "2026-12-27T21:18:11Z",
+    "lastUpdated": "2026-12-27T21:18:11Z",
+    "articlesAdded": 1,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 22,
+    "duplicatesRemoved": 26,
     "failedSources": [],
     "newArticleIds": [
-      "96303ce25e059130d617",
-      "acfbd0aea7092a74039d",
-      "cfd4233569de21c9b072",
-      "fc4e6657b7106f92bacc"
+      "eac5ca9d5fee3ae5a4f8"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 6,
+    "articlesRemoved": 5,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 148,
+    "totalArticles": 144,
     "categories": {
-      "World": 116,
+      "World": 112,
       "India": 3,
       "Technology": 3,
       "Environment": 15,
@@ -289,6 +286,16 @@
       "source": "Central Oregon Daily",
       "category": "World",
       "publishedAt": "2026-12-27T15:41:02Z"
+    },
+    {
+      "id": "eac5ca9d5fee3ae5a4f8",
+      "title": "Suzuki International Series Wraps Up In Style - Roadracing World",
+      "description": "Suzuki International Series Wraps Up In Style Roadracing World",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYlpYMG9XT2RnaFZSdllaQ282M1JjQzRMVS1ncURZeG8tem1aSm9OUVJiRjRLTXJJWUR5bXllYWtnTFZnUUY5SzBrY1piQjVsTG5qRS12SWRXbmVOc0JJR3AwU1lWYW1NUTREYXhUUmpHOWdSaDEzem84dE1rcEROOUN0TjRNc3VpaGww?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYlpYMG9XT2RnaFZSdllaQ282M1JjQzRMVS1ncURZeG8tem1aSm9OUVJiRjRLTXJJWUR5bXllYWtnTFZnUUY5SzBrY1piQjVsTG5qRS12SWRXbmVOc0JJR3AwU1lWYW1NUTREYXhUUmpHOWdSaDEzem84dE1rcEROOUN0TjRNc3VpaGww?oc=5",
+      "source": "Roadracing World",
+      "category": "World",
+      "publishedAt": "2026-12-27T14:13:47Z"
     },
     {
       "id": "cfd4233569de21c9b072",
@@ -1699,58 +1706,8 @@
       "source": "Tempo.co English",
       "category": "World",
       "publishedAt": "2026-12-21T00:54:52Z"
-    },
-    {
-      "id": "2864dd1bb7175f300396",
-      "title": "Zelenskyy thanks Canada for $3.15 billion budget commitment, urges international partners to follow suit - ANI News",
-      "description": "Zelenskyy thanks Canada for $3.15 billion budget commitment, urges international partners to follow suit ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNDNWVXVRNnY3b3U1QkFITkQxXzV6cDVpdjRadlhiVXpPZE1yR0d0SzdwUWFmZzR4UjVkMDBnU2Q4dWo4S2Q4aDNCYjZEeG1sUEM2TGowakd1Zmkzb2VmNzR3U3cweXJNcXY5bXRfQWJrbkFkOFVBVkJ2SVZYS1NZRFJ6QlBqZWRJVXlrM0R1WlNHdVlKcElQcFlKeDZRSlFYVWp3d0ZIQnFodDJtUDlWYWhaSFB5bk1ELXlicmVudmZXaFhWUm9JR2NLMkdJbndybXNUY1k5S0ZoSE9Id1E1Z1BPNWYyZGNMVmxQTVNn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNDNWVXVRNnY3b3U1QkFITkQxXzV6cDVpdjRadlhiVXpPZE1yR0d0SzdwUWFmZzR4UjVkMDBnU2Q4dWo4S2Q4aDNCYjZEeG1sUEM2TGowakd1Zmkzb2VmNzR3U3cweXJNcXY5bXRfQWJrbkFkOFVBVkJ2SVZYS1NZRFJ6QlBqZWRJVXlrM0R1WlNHdVlKcElQcFlKeDZRSlFYVWp3d0ZIQnFodDJtUDlWYWhaSFB5bk1ELXlicmVudmZXaFhWUm9JR2NLMkdJbndybXNUY1k5S0ZoSE9Id1E1Z1BPNWYyZGNMVmxQTVNn?oc=5",
-      "source": "ANI News",
-      "category": "World",
-      "publishedAt": "2026-12-20T20:07:00Z"
-    },
-    {
-      "id": "068de98fb8f86e086a32",
-      "title": "Newcastle photographer earns place among world’s best in international awards - Newcastle Weekly",
-      "description": "Newcastle photographer earns place among world’s best in international awards Newcastle Weekly",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdWVPNXBFSW9JUF8yRks5Z0dJLXVHZ0tTSG1naWp0Mk5sZ3VFc2dmLWNFVWhSZmk5dnNNMENzREF6cXE5MmVFYk9RbHJJS0JuQWRTSVhxWVdraVlTcWw3bzVqd3FFSEZmbFJaN0c3Z0hGYlV5aU5KLVpFNjNkd01xTy1Sc3RlZWlMQmFaSTBkUmhRaEFraklTOFAyNkVRRl9RVEhjV1Q1VTZ1OUpD?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdWVPNXBFSW9JUF8yRks5Z0dJLXVHZ0tTSG1naWp0Mk5sZ3VFc2dmLWNFVWhSZmk5dnNNMENzREF6cXE5MmVFYk9RbHJJS0JuQWRTSVhxWVdraVlTcWw3bzVqd3FFSEZmbFJaN0c3Z0hGYlV5aU5KLVpFNjNkd01xTy1Sc3RlZWlMQmFaSTBkUmhRaEFraklTOFAyNkVRRl9RVEhjV1Q1VTZ1OUpD?oc=5",
-      "source": "Newcastle Weekly",
-      "category": "World",
-      "publishedAt": "2026-12-20T20:00:00Z"
-    },
-    {
-      "id": "ce7429ec85c85e063a05",
-      "title": "Iraqi, Kurdish Authorities Strike International Borders Deal After Tensions - U.S. News & World Report",
-      "description": "Iraqi, Kurdish Authorities Strike International Borders Deal After Tensions U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ0RfUFNkSTJIaHk2TjVCRFQ3cDFjRVliY243aDBSNVNpd3VLeXJJNVRNeTlmUmJUYlYwR21PWV9yZXlzZExnMW1PdlRybkVPRVRCLXEwLTQ0MlNLZ1NTS0FmYXhRbGdwM3ZRUFJHcGE3eDJrSkZ2TmJIODlQeU15VDdBUnUtY1RhMTVKaVR0TzA2RWRpV3JUYk11MFhLWTdTTG1YeGF0aUxOSjBXcTR2d2FlQ2ZtbW40a3EwX3BMUmh4TzRNdkctMg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ0RfUFNkSTJIaHk2TjVCRFQ3cDFjRVliY243aDBSNVNpd3VLeXJJNVRNeTlmUmJUYlYwR21PWV9yZXlzZExnMW1PdlRybkVPRVRCLXEwLTQ0MlNLZ1NTS0FmYXhRbGdwM3ZRUFJHcGE3eDJrSkZ2TmJIODlQeU15VDdBUnUtY1RhMTVKaVR0TzA2RWRpV3JUYk11MFhLWTdTTG1YeGF0aUxOSjBXcTR2d2FlQ2ZtbW40a3EwX3BMUmh4TzRNdkctMg?oc=5",
-      "source": "U.S. News & World Report",
-      "category": "World",
-      "publishedAt": "2026-12-20T19:06:50Z"
-    },
-    {
-      "id": "0aef81acbb43e94d6a72",
-      "title": "Paula Badosa headlines Hobart International field of 14 top-60 players - Pulse Tasmania",
-      "description": "Paula Badosa headlines Hobart International field of 14 top-60 players Pulse Tasmania",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdTFGeFJIUGZqQURoc19GdHptVEQzVlVnbVQ4OFhiS2I2eW42ZmpaX3gzQVE1UUZXRTJ6VTVyVzNTSFhYWGZVT3RfV29OTE1sbEF2Q1NUbjlnX0ZyaXRZNjdpQ1AzcmZNR1U3eHNTaUFlTHh5M2I1YW5XQlVXdlRoTUhFdUpYcm1OTzhfVzVVbWdxWXNSZDZoRHJxNVppMlBhcFF1SDljeDU?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdTFGeFJIUGZqQURoc19GdHptVEQzVlVnbVQ4OFhiS2I2eW42ZmpaX3gzQVE1UUZXRTJ6VTVyVzNTSFhYWGZVT3RfV29OTE1sbEF2Q1NUbjlnX0ZyaXRZNjdpQ1AzcmZNR1U3eHNTaUFlTHh5M2I1YW5XQlVXdlRoTUhFdUpYcm1OTzhfVzVVbWdxWXNSZDZoRHJxNVppMlBhcFF1SDljeDU?oc=5",
-      "source": "Pulse Tasmania",
-      "category": "World",
-      "publishedAt": "2026-12-20T18:00:00Z"
-    },
-    {
-      "id": "bcaa78e769180476097e",
-      "title": "Protect College Sports Act’s international athlete limit could dramatically impact several KU sports teams - Lawrence Journal-World",
-      "description": "Protect College Sports Act’s international athlete limit could dramatically impact several KU sports teams Lawrence Journal-World",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNc2pqTE5xdHRhOFlwMzRyTmhZei1EdnBNeEhoc1k1TE8zeloySnUxMkZON0pqeEtreFJzQTlhOWh2TnBqMXZxWmlwY0xtbFpJRmFyVmxrb2VwOWJFN2gtNEk5dklnSF9IVkk5T1AtY1RvdmlZM3Y0WkNheWg3LVYtZmUzbzBRVlRsODdQa3F3TjRXaWJEMUhOVXNzR1BzQU1UMG95YU5pODNGd0lmSmllWGNIY194MnVOUFRnRmdJZ1BuOTJBbFA3NU5XenNYQm1ZeXRLQ1NSM2JGOWVXN2RLUVlLUlA4TFg5ZEtnUmg5SjZxdw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNc2pqTE5xdHRhOFlwMzRyTmhZei1EdnBNeEhoc1k1TE8zeloySnUxMkZON0pqeEtreFJzQTlhOWh2TnBqMXZxWmlwY0xtbFpJRmFyVmxrb2VwOWJFN2gtNEk5dklnSF9IVkk5T1AtY1RvdmlZM3Y0WkNheWg3LVYtZmUzbzBRVlRsODdQa3F3TjRXaWJEMUhOVXNzR1BzQU1UMG95YU5pODNGd0lmSmllWGNIY194MnVOUFRnRmdJZ1BuOTJBbFA3NU5XenNYQm1ZeXRLQ1NSM2JGOWVXN2RLUVlLUlA4TFg5ZEtnUmg5SjZxdw?oc=5",
-      "source": "Lawrence Journal-World",
-      "category": "World",
-      "publishedAt": "2026-12-20T17:09:00Z"
     }
   ],
-  "lastUpdated": "2026-12-27T16:52:47Z",
-  "updatedAt": "2026-12-27T16:52:47Z"
+  "lastUpdated": "2026-12-27T21:18:11Z",
+  "updatedAt": "2026-12-27T21:18:11Z"
 }
