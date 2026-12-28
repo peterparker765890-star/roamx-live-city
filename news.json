@@ -240,33 +240,55 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-27T21:18:11Z",
-    "lastSuccessfulRun": "2026-12-27T21:18:11Z",
-    "lastUpdated": "2026-12-27T21:18:11Z",
-    "articlesAdded": 1,
+    "lastRun": "2026-12-28T01:30:33Z",
+    "lastSuccessfulRun": "2026-12-28T01:30:33Z",
+    "lastUpdated": "2026-12-28T01:30:33Z",
+    "articlesAdded": 3,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 26,
+    "duplicatesRemoved": 25,
     "failedSources": [],
     "newArticleIds": [
-      "eac5ca9d5fee3ae5a4f8"
+      "209a5c82eae60f4df554",
+      "a018a88be2ef5c029402",
+      "655953ac987e5170bace"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 5,
+    "articlesRemoved": 2,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 144,
+    "totalArticles": 145,
     "categories": {
       "World": 112,
-      "India": 3,
+      "India": 2,
       "Technology": 3,
       "Environment": 15,
-      "Disaster": 11
+      "Disaster": 13
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "209a5c82eae60f4df554",
+      "title": "Region saved from cyclone as heat surges - News.com.au",
+      "description": "Region saved from cyclone as heat surges News.com.au",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRlRoekRoYWw0RjUyel9ISGxVZEFhOVNQTHVhWUhqZTJYV2I2X2RGYXBxR0d2dDRyYXBaY24zcVFHUFF1LUE1cW5EUVlJRXNndzlZZ0Vib0szR3ByVW0yay04UFZ0dnkxZEVhSmxWM0VIR1NwUkg4R2YzVVdISHItVVgyZ3RrMWpFdnFtSDFPZ0hfN0d1c3dkYTVwampRakVOWUM1ZVlYWnNLYlI2ZHlVWHd4UUgwU1h5Z3R0MUhwY1lsTmNPRFBsbFd0Qjk5S1J4V1VfV2NqcGV3X3ZMMmRHSGtIazdEYXBIUkhwYk1RN0E0Z9IB9wFBVV95cUxOcTdSc0R2aGJZVkZmOTYwMmMxckJSWDczSjBrWGpsQzU1MGtOQTV5cTRrMUtMRVZtM3JQMVNXS25JcU10cmtKVG5JSklyRUlObTd4Rmw4YzYtX3B4UkhGb2NxemlFcjBMVWFOcmpqZk9lWVBld3YzQ2hHZHNfVHBLXzdTcml0V0twRGFKckZJQnBBVDQ5WmE0V1pKenlxeFkzZmNEVW5Qd0lsWmxvTEd5dFZXRzA5blRoaG0xOTFTUzFsWnNsRVU1NEdlRnhuYzhQTC1qQWhnbndjVDRvMkk1M1diTXQ1QVRuRlhrclA4TC12OG4ydHFv?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRlRoekRoYWw0RjUyel9ISGxVZEFhOVNQTHVhWUhqZTJYV2I2X2RGYXBxR0d2dDRyYXBaY24zcVFHUFF1LUE1cW5EUVlJRXNndzlZZ0Vib0szR3ByVW0yay04UFZ0dnkxZEVhSmxWM0VIR1NwUkg4R2YzVVdISHItVVgyZ3RrMWpFdnFtSDFPZ0hfN0d1c3dkYTVwampRakVOWUM1ZVlYWnNLYlI2ZHlVWHd4UUgwU1h5Z3R0MUhwY1lsTmNPRFBsbFd0Qjk5S1J4V1VfV2NqcGV3X3ZMMmRHSGtIazdEYXBIUkhwYk1RN0E0Z9IB9wFBVV95cUxOcTdSc0R2aGJZVkZmOTYwMmMxckJSWDczSjBrWGpsQzU1MGtOQTV5cTRrMUtMRVZtM3JQMVNXS25JcU10cmtKVG5JSklyRUlObTd4Rmw4YzYtX3B4UkhGb2NxemlFcjBMVWFOcmpqZk9lWVBld3YzQ2hHZHNfVHBLXzdTcml0V0twRGFKckZJQnBBVDQ5WmE0V1pKenlxeFkzZmNEVW5Qd0lsWmxvTEd5dFZXRzA5blRoaG0xOTFTUzFsWnNsRVU1NEdlRnhuYzhQTC1qQWhnbndjVDRvMkk1M1diTXQ1QVRuRlhrclA4TC12OG4ydHFv?oc=5",
+      "source": "News.com.au",
+      "category": "Disaster",
+      "publishedAt": "2026-12-27T23:06:38Z"
+    },
+    {
+      "id": "a018a88be2ef5c029402",
+      "title": "Creighton basketball hosting international NBA prospect on an official visit - Omaha World-Herald",
+      "description": "Creighton basketball hosting international NBA prospect on an official visit Omaha World-Herald",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVG1KRktpZXZFaWJkeWgxdVVYSXdLY2NmZVBqVkRHZElGY1dlZnRaWG5NWEQwbkhMd2thV1dpcXQza0tGOUdncjlpazRQeHYtMzFtZ3VZZTVMMVRVUmloRlEwSnZLSGlXVVNVMVppRzB1X2dJdTVNM3lvWEVhUmNSOV9lenpsTnRPbFhWT1FOQm9iMVFZeDZF?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVG1KRktpZXZFaWJkeWgxdVVYSXdLY2NmZVBqVkRHZElGY1dlZnRaWG5NWEQwbkhMd2thV1dpcXQza0tGOUdncjlpazRQeHYtMzFtZ3VZZTVMMVRVUmloRlEwSnZLSGlXVVNVMVppRzB1X2dJdTVNM3lvWEVhUmNSOV9lenpsTnRPbFhWT1FOQm9iMVFZeDZF?oc=5",
+      "source": "Omaha World-Herald",
+      "category": "World",
+      "publishedAt": "2026-12-27T21:10:00Z"
+    },
     {
       "id": "96303ce25e059130d617",
       "title": "December 28: Check today’s latest national and international headlines for your school assembly. - Mathrubhumi English",
@@ -386,6 +408,16 @@
       "source": "VnExpress International",
       "category": "World",
       "publishedAt": "2026-12-26T23:00:00Z"
+    },
+    {
+      "id": "655953ac987e5170bace",
+      "title": "Indian Ocean Tsunami Reshapes Coastal Warning Systems - Demokratis.co.id",
+      "description": "Indian Ocean Tsunami Reshapes Coastal Warning Systems Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LYU05bmtwdmJ1X2R3TG5vbFVhWlc0Z3JscDhWMjVlMW15QzRIdzdZM1NPejl0eWpGOFdsZ0Fjc0JRcmFBTHQ4UkJYNUVDTFEyZDU1dDVNUnFZd2JySXBTQXRXRmtzSnZmQW9IWGJIbDJ5UQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LYU05bmtwdmJ1X2R3TG5vbFVhWlc0Z3JscDhWMjVlMW15QzRIdzdZM1NPejl0eWpGOFdsZ0Fjc0JRcmFBTHQ4UkJYNUVDTFEyZDU1dDVNUnFZd2JySXBTQXRXRmtzSnZmQW9IWGJIbDJ5UQ?oc=5",
+      "source": "Demokratis.co.id",
+      "category": "Disaster",
+      "publishedAt": "2026-12-26T22:49:00Z"
     },
     {
       "id": "24ff8533a91f710953a0",
@@ -1686,28 +1718,8 @@
       "source": "Indian Masterminds",
       "category": "Disaster",
       "publishedAt": "2026-12-21T03:25:43Z"
-    },
-    {
-      "id": "e96778b392989c14d663",
-      "title": "India’s Richest City Body Eyes Foreign Debt in Infrastructure Push - Bloomberg.com",
-      "description": "India’s Richest City Body Eyes Foreign Debt in Infrastructure Push Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMkV1X3JkUGR0cnI4djJhZ1dJNUxnUGZpa2Q5V3dxNGUtQUxpamZ6RFFCZlVTQ0E3TlNoUG5JLVdpdWxVdTVTclE4ZlFmUDducjJTcnJTQlQ3QnpvOU5VODl1LTJTeGdWa3VmY05WdEM1MXVLS2t3bUlKRE1UYm5mYzBzeGRHdjNMbmZyUWRPVlNxbnAyR0g3djNGdGZjaDdPZG1QZ1d3NXRnUlg4dXBZbzhFY0pqcUxr?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMkV1X3JkUGR0cnI4djJhZ1dJNUxnUGZpa2Q5V3dxNGUtQUxpamZ6RFFCZlVTQ0E3TlNoUG5JLVdpdWxVdTVTclE4ZlFmUDducjJTcnJTQlQ3QnpvOU5VODl1LTJTeGdWa3VmY05WdEM1MXVLS2t3bUlKRE1UYm5mYzBzeGRHdjNMbmZyUWRPVlNxbnAyR0g3djNGdGZjaDdPZG1QZ1d3NXRnUlg4dXBZbzhFY0pqcUxr?oc=5",
-      "source": "Bloomberg.com",
-      "category": "India",
-      "publishedAt": "2026-12-21T01:30:00Z"
-    },
-    {
-      "id": "2e7a5c4766cc29e75320",
-      "title": "Serbia to Seek International Help Over Arms Factory Blast - Tempo.co English",
-      "description": "Serbia to Seek International Help Over Arms Factory Blast Tempo.co English",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXE0aUhOcXRtQXB6OFA4azVTWWtaN2doaUc5SjJRTXBJYktGX2Rwc2NzVkpsMjB0cENxY1Y0dHpmYXVmaUhXQnVCYU45SkV0dkMxajVXelQ4QUYtdGlsNERYSXRnZDZYOFByZHpvQ2liYXhDYjhYX3V1Y0hOWnA3UkU3NnhHVTJQZDJKNndJQVVhYXhQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXE0aUhOcXRtQXB6OFA4azVTWWtaN2doaUc5SjJRTXBJYktGX2Rwc2NzVkpsMjB0cENxY1Y0dHpmYXVmaUhXQnVCYU45SkV0dkMxajVXelQ4QUYtdGlsNERYSXRnZDZYOFByZHpvQ2liYXhDYjhYX3V1Y0hOWnA3UkU3NnhHVTJQZDJKNndJQVVhYXhQ?oc=5",
-      "source": "Tempo.co English",
-      "category": "World",
-      "publishedAt": "2026-12-21T00:54:52Z"
     }
   ],
-  "lastUpdated": "2026-12-27T21:18:11Z",
-  "updatedAt": "2026-12-27T21:18:11Z"
+  "lastUpdated": "2026-12-28T01:30:33Z",
+  "updatedAt": "2026-12-28T01:30:33Z"
 }
