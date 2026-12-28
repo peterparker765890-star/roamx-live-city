@@ -240,35 +240,71 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-28T01:30:33Z",
-    "lastSuccessfulRun": "2026-12-28T01:30:33Z",
-    "lastUpdated": "2026-12-28T01:30:33Z",
-    "articlesAdded": 3,
+    "lastRun": "2026-12-28T09:31:04Z",
+    "lastSuccessfulRun": "2026-12-28T09:31:04Z",
+    "lastUpdated": "2026-12-28T09:31:04Z",
+    "articlesAdded": 4,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 25,
-    "failedSources": [],
+    "duplicatesRemoved": 13,
+    "failedSources": [
+      {
+        "source": "disaster_global",
+        "error": "HTTP Error 429: Too Many Requests"
+      }
+    ],
     "newArticleIds": [
-      "209a5c82eae60f4df554",
-      "a018a88be2ef5c029402",
-      "655953ac987e5170bace"
+      "766ae543133eb8fafd2f",
+      "ebca9a751367ae230ca0",
+      "84ce126b230f0c47ac7a",
+      "eb15581ce96a56987a2a"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 2,
-    "successfulSources": 9
+    "articlesRemoved": 8,
+    "successfulSources": 8
   },
   "statistics": {
-    "totalArticles": 145,
+    "totalArticles": 141,
     "categories": {
-      "World": 112,
+      "World": 111,
       "India": 2,
       "Technology": 3,
       "Environment": 15,
-      "Disaster": 13
+      "Disaster": 10
     },
-    "successfulSources": 9,
-    "failedSources": 0
+    "successfulSources": 8,
+    "failedSources": 1
   },
   "articles": [
+    {
+      "id": "766ae543133eb8fafd2f",
+      "title": "US F-35s strike Havana port, Trump warns Cuba against retaliation - International - World - Ahram Online",
+      "description": "US F-35s strike Havana port, Trump warns Cuba against retaliation - International - World Ahram Online",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZkJQWFNOcXB0c29PMm1Qb2JKVjE0ZWNSNEplaGs3QklQN0JNSERSUzhlVm9pSzF5Q3lHaVN1R0JNSjVzandpLTM1SGtScjlNUENsSEg3akpPZEsxRkxaeFFlZ1JOOElRLWtTRUttb0dsQkR3RFBPZUgxU3BLMHJmcUxsa2xiRVNveXFoWVk4cTlYNUo3S1IxQ1BSS2pSVFAyRVlaeldrUm9SZk9YTjVkNFJB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZkJQWFNOcXB0c29PMm1Qb2JKVjE0ZWNSNEplaGs3QklQN0JNSERSUzhlVm9pSzF5Q3lHaVN1R0JNSjVzandpLTM1SGtScjlNUENsSEg3akpPZEsxRkxaeFFlZ1JOOElRLWtTRUttb0dsQkR3RFBPZUgxU3BLMHJmcUxsa2xiRVNveXFoWVk4cTlYNUo3S1IxQ1BSS2pSVFAyRVlaeldrUm9SZk9YTjVkNFJB?oc=5",
+      "source": "Ahram Online",
+      "category": "World",
+      "publishedAt": "2026-12-28T08:13:03Z"
+    },
+    {
+      "id": "ebca9a751367ae230ca0",
+      "title": "Invested $3 billion in 2026.. International expansion of DP World - صوت الإمارات",
+      "description": "Invested $3 billion in 2026.. International expansion of DP World صوت الإمارات",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc09saXlkOS1UZ2tSekdCUERtT2lBSmR2eENtZTl0S0ZMRlk4d0pBUWt3cGdkTnFTTHV6dG5odWdYXzhDNGJaVWU4YktKa19sMWJDcWpwa1NwZm1seFFLZGlHVzVMX3hNLWh6VWhGQVlsTzZZNUJpTmozSGNnckJxUzJRbkk3VUduRW1VYTZ1T3VOR1JPMXM5dk1KYXhOSVFmNDRpWFpQbHJLcnluNjNoX1NyOHMxcDI2VEE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc09saXlkOS1UZ2tSekdCUERtT2lBSmR2eENtZTl0S0ZMRlk4d0pBUWt3cGdkTnFTTHV6dG5odWdYXzhDNGJaVWU4YktKa19sMWJDcWpwa1NwZm1seFFLZGlHVzVMX3hNLWh6VWhGQVlsTzZZNUJpTmozSGNnckJxUzJRbkk3VUduRW1VYTZ1T3VOR1JPMXM5dk1KYXhOSVFmNDRpWFpQbHJLcnluNjNoX1NyOHMxcDI2VEE?oc=5",
+      "source": "صوت الإمارات",
+      "category": "World",
+      "publishedAt": "2026-12-28T08:03:47Z"
+    },
+    {
+      "id": "84ce126b230f0c47ac7a",
+      "title": "Singapore cloud company Megaspeed International faces two charges — Channel NewsAsia - UA.NEWS",
+      "description": "Singapore cloud company Megaspeed International faces two charges — Channel NewsAsia UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZEdEX18xazdyYUtlV2VFV2FMZVlmWm9qZVc1cGd1cllfNUZMOUpNaDVSOUI5cU1ZSmpQbXFEb3Q0QjJ3cEUwR2x3Q0dLeDVEdnhWY09iWFlsSDhhMjM0V0U1cUkwOEhndWNoT0ozclNBZndpV1VkenE0MDFKRTFPYW5DNW5ZQzI1Z2g3WGUta2NXTGZNQXV1V3VzMk1QbG5aWDJycnp4N2ozcnpXNHpXaXpMM3hzVU1DSEgyRnJtWG03RlI3cFBMbGMtM1NZSTQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZEdEX18xazdyYUtlV2VFV2FMZVlmWm9qZVc1cGd1cllfNUZMOUpNaDVSOUI5cU1ZSmpQbXFEb3Q0QjJ3cEUwR2x3Q0dLeDVEdnhWY09iWFlsSDhhMjM0V0U1cUkwOEhndWNoT0ozclNBZndpV1VkenE0MDFKRTFPYW5DNW5ZQzI1Z2g3WGUta2NXTGZNQXV1V3VzMk1QbG5aWDJycnp4N2ozcnpXNHpXaXpMM3hzVU1DSEgyRnJtWG03RlI3cFBMbGMtM1NZSTQ?oc=5",
+      "source": "UA.NEWS",
+      "category": "World",
+      "publishedAt": "2026-12-28T02:39:20Z"
+    },
     {
       "id": "209a5c82eae60f4df554",
       "title": "Region saved from cyclone as heat surges - News.com.au",
@@ -468,6 +504,16 @@
       "source": "Euronews.com",
       "category": "World",
       "publishedAt": "2026-12-26T14:59:27Z"
+    },
+    {
+      "id": "eb15581ce96a56987a2a",
+      "title": "Climate Yearender 2026: Heatwaves, Floods And Extreme Weather That Shook India - Dynamite News",
+      "description": "Climate Yearender 2026: Heatwaves, Floods And Extreme Weather That Shook India Dynamite News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZW5ZQXJQTmpCSzFQaGlxV2N3VkJoS1EydGQxcGFvcEVrRi0xMVdGbDVBVXhqTEREWkFDS2R0eVZGZGRvTFBERkExcURoUFotT3ZJdF9nY0FxOU5nVF80UE9YNkdtbi1XYmFISGFjR3k4TGlzRzRYMGZVTF83TUs1ZnJNRGx3eEl5OU43QWZaSFFFZW5WTXMxZE84VU0zQVZkSXNVLUlpOFlXRTQ5R3piZXNn0gG3AUFVX3lxTFA0WjdPR1JtUHJVSklDZ01reEp6aXJ0U1hUcnNobnBDUHpubzlrLV9TZVA3R3QwYV9hLVp4TGZSLWE5OHdnUVlKRGlQd1M1enZvSjdKM0FnTnI4a0hpb1RWWlI0Um1FU25nN2o0RDd2YnFHV2MwWVFPQnFIcXJUOXFEQkdQZG92UDU4Mm04RFpJT0hVbk1KMnJWTThMeWV5UW5ac1Bvdks0cXY5TzhTMUxKN3BxRG9kVQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZW5ZQXJQTmpCSzFQaGlxV2N3VkJoS1EydGQxcGFvcEVrRi0xMVdGbDVBVXhqTEREWkFDS2R0eVZGZGRvTFBERkExcURoUFotT3ZJdF9nY0FxOU5nVF80UE9YNkdtbi1XYmFISGFjR3k4TGlzRzRYMGZVTF83TUs1ZnJNRGx3eEl5OU43QWZaSFFFZW5WTXMxZE84VU0zQVZkSXNVLUlpOFlXRTQ5R3piZXNn0gG3AUFVX3lxTFA0WjdPR1JtUHJVSklDZ01reEp6aXJ0U1hUcnNobnBDUHpubzlrLV9TZVA3R3QwYV9hLVp4TGZSLWE5OHdnUVlKRGlQd1M1enZvSjdKM0FnTnI4a0hpb1RWWlI0Um1FU25nN2o0RDd2YnFHV2MwWVFPQnFIcXJUOXFEQkdQZG92UDU4Mm04RFpJT0hVbk1KMnJWTThMeWV5UW5ac1Bvdks0cXY5TzhTMUxKN3BxRG9kVQ?oc=5",
+      "source": "Dynamite News",
+      "category": "Disaster",
+      "publishedAt": "2026-12-26T14:35:54Z"
     },
     {
       "id": "7b7f3333859e796c1c63",
@@ -1638,88 +1684,8 @@
       "source": "The Conversation",
       "category": "Environment",
       "publishedAt": "2026-12-21T10:38:55Z"
-    },
-    {
-      "id": "747625c97a86e4e4f851",
-      "title": "Heatwave strikes Victoria, but conditions ease for cooler Christmas - The Age",
-      "description": "Heatwave strikes Victoria, but conditions ease for cooler Christmas The Age",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd2c0YVVBYlRQdmtyUEc4WXVjcFFiVHZJUzM1Mk5xeGhoZ3ZKUkJMQmlDdDFUSEs4U3BzMkhMS1lURHUwdVhxMS05QTVyaGFrSGM5ZUl3NzB6THhiUWlMcl9WeGhGR25EX25FakRLQjJBRGM3enA5UGVzYmVCV2lXb1Y5OVJNUGVDcElBNXVWalhCR082d0UwVzB2RmpicDlGd3ZnUmRmcll0eDJWTFI4UzVvRXNIWEc3c2U0T09GQTRuSDQtZC1scmlQVQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd2c0YVVBYlRQdmtyUEc4WXVjcFFiVHZJUzM1Mk5xeGhoZ3ZKUkJMQmlDdDFUSEs4U3BzMkhMS1lURHUwdVhxMS05QTVyaGFrSGM5ZUl3NzB6THhiUWlMcl9WeGhGR25EX25FakRLQjJBRGM3enA5UGVzYmVCV2lXb1Y5OVJNUGVDcElBNXVWalhCR082d0UwVzB2RmpicDlGd3ZnUmRmcll0eDJWTFI4UzVvRXNIWEc3c2U0T09GQTRuSDQtZC1scmlQVQ?oc=5",
-      "source": "The Age",
-      "category": "Disaster",
-      "publishedAt": "2026-12-21T07:23:41Z"
-    },
-    {
-      "id": "15ef033f25b3ef3781df",
-      "title": "Incheon Airport Expected to Rank Second in World for International Passengers - 조선일보",
-      "description": "Incheon Airport Expected to Rank Second in World for International Passengers 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRHl1M3JkY01pN0lNbEItWkpuQmliSzhMRVZjenNxZXdDN0NlVDY2c1E4MFFoQlFVeF9aa2xDYVZocFN0MDYyMEl0dWZKanlsTmlnVGZ1cDU1RXBZakszcWk0U2tITHZMcjFvSTYzOURWU19EdDZ5MWpEZGktNXVRWkJ2QUtfcW9Z?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRHl1M3JkY01pN0lNbEItWkpuQmliSzhMRVZjenNxZXdDN0NlVDY2c1E4MFFoQlFVeF9aa2xDYVZocFN0MDYyMEl0dWZKanlsTmlnVGZ1cDU1RXBZakszcWk0U2tITHZMcjFvSTYzOURWU19EdDZ5MWpEZGktNXVRWkJ2QUtfcW9Z?oc=5",
-      "source": "조선일보",
-      "category": "World",
-      "publishedAt": "2026-12-21T07:22:19Z"
-    },
-    {
-      "id": "93ac1b707c97a65651dd",
-      "title": "Rome's Colosseo - Fori Imperiali named world's most beautiful passenger station - VnExpress International",
-      "description": "Rome's Colosseo - Fori Imperiali named world's most beautiful passenger station VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRjV5VnlPV2UwRUJIT3VHd0p2MTg5YS1XeUt1dnJWTHJxVHdEUVFVMjlBcGdMcmZ6OXRDdmF0QlNvRkhCekxYMjFVUVlHaXQzdFVXTURxaHFEaTk3bkNLRGh3bnVFWTJmSWJRalR2dU1GWEtWU3dsTXVSYUw4cjVCMlVGblBGV1BBdWFQdTB2RXV4YV9jLTNVZ1BvRk5zckQtdHprV090bWZxdHg5OXp4Ym9IeHlQZWVIczQzY0JOdmEtVU1MMDRfSzU2LTNpQQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRjV5VnlPV2UwRUJIT3VHd0p2MTg5YS1XeUt1dnJWTHJxVHdEUVFVMjlBcGdMcmZ6OXRDdmF0QlNvRkhCekxYMjFVUVlHaXQzdFVXTURxaHFEaTk3bkNLRGh3bnVFWTJmSWJRalR2dU1GWEtWU3dsTXVSYUw4cjVCMlVGblBGV1BBdWFQdTB2RXV4YV9jLTNVZ1BvRk5zckQtdHprV090bWZxdHg5OXp4Ym9IeHlQZWVIczQzY0JOdmEtVU1MMDRfSzU2LTNpQQ?oc=5",
-      "source": "VnExpress International",
-      "category": "World",
-      "publishedAt": "2026-12-21T06:52:03Z"
-    },
-    {
-      "id": "ef67a3879e2ec8af202c",
-      "title": "Nagaland: Naga Wrestling Makes Historic International Debut At UWW World Belt Wrestling Championship 2026 - Northeast Today",
-      "description": "Nagaland: Naga Wrestling Makes Historic International Debut At UWW World Belt Wrestling Championship 2026 Northeast Today",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMU04c3FFZUlKZmZxeTVIOUl1NmprX0daeTczOFNXSEJkYy1HMlA4Rk9SVFBnRDBCUjU0eVZpNVBIcVA1aDRfcmYzMEF6d2N2bUQ0bXROWUZuSVVmemY5LXo2UGNEak53SjAwQ3oyQk9FaV85dkpFUnhGZjdxRkFyaEtoalNYU0tMMWRVVU50WF95aUVzOElvR09WMXBJQTV3M3dsMzl2LUJtWk9VRHk4SHYtQXZzYkhmdm02VklaLTZCRm50TS02YW1ialdwNUh5R1JNcms2LUo?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMU04c3FFZUlKZmZxeTVIOUl1NmprX0daeTczOFNXSEJkYy1HMlA4Rk9SVFBnRDBCUjU0eVZpNVBIcVA1aDRfcmYzMEF6d2N2bUQ0bXROWUZuSVVmemY5LXo2UGNEak53SjAwQ3oyQk9FaV85dkpFUnhGZjdxRkFyaEtoalNYU0tMMWRVVU50WF95aUVzOElvR09WMXBJQTV3M3dsMzl2LUJtWk9VRHk4SHYtQXZzYkhmdm02VklaLTZCRm50TS02YW1ialdwNUh5R1JNcms2LUo?oc=5",
-      "source": "Northeast Today",
-      "category": "World",
-      "publishedAt": "2026-12-21T06:50:44Z"
-    },
-    {
-      "id": "ba7bb1baf379a354043e",
-      "title": "Robert Whitaker Leads All-British Podium in London World Cup! - Equnews International",
-      "description": "Robert Whitaker Leads All-British Podium in London World Cup! Equnews International",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2k0ZWV6aTFXa3loVl9UOXVoZlRIcUVTZDdRMXlUQ0R4TGNWaE9fRG5maDQzV25xYjhWdGxKV051M3AzU0Q1SmRnOC1kbUZZYklnbFJ2cHgyb1J6alowQUVsMXRhQUV3T3oxOWhpX1ZDazJ1bGRkaWc1dzJFUE1NTGZzdWJmNzhEYi0zM09FTkRSNDVqbXlCQ2FNM0FLdXZ6YWtUQWd3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2k0ZWV6aTFXa3loVl9UOXVoZlRIcUVTZDdRMXlUQ0R4TGNWaE9fRG5maDQzV25xYjhWdGxKV051M3AzU0Q1SmRnOC1kbUZZYklnbFJ2cHgyb1J6alowQUVsMXRhQUV3T3oxOWhpX1ZDazJ1bGRkaWc1dzJFUE1NTGZzdWJmNzhEYi0zM09FTkRSNDVqbXlCQ2FNM0FLdXZ6YWtUQWd3?oc=5",
-      "source": "Equnews International",
-      "category": "World",
-      "publishedAt": "2026-12-21T04:51:21Z"
-    },
-    {
-      "id": "2518926afad413258c54",
-      "title": "Natural disasters of 2026: A year of earthquakes, floods and cyclones - Business Standard",
-      "description": "Natural disasters of 2026: A year of earthquakes, floods and cyclones Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa24yZk10SmpUUTRzOHFia1pvSVhUT1F5RFllcDNjak5nUUZhLTdBU3A5N1RiQkkzSElxSHZ0ZkQ2QXEwTFF3a01kSGplY3lnbkJHUnNCejBSS3JDM3dPWWk5c1Z4VGJ5N3JUY2FkVDRrMERna09qcHp1NkVOR1g1WFE3TUFaT3o4bHQtNWNOc3o3LXpmUnRacXh3S1J0aTNQejBudmFBT3lKdmFjaEU4eXBCRTl0dlU4eWVpNnpOTVFoN2Z3M0JzNHBFdmLSAdIBQVVfeXFMUDBmMXVjOXlIcjlOclMzVHc4anRHYk1xVjZGN1RzWmp5aFlnR2wzZ3RGcFhWZWF1M29DTmFOMnQ0V3JtR0JqVkoxckh1VWNRZmc4WjZhZlNmNEpOUk10eXoyTG9aU3RPVDdzeDRRRVppU3AxQW4weGdna0IxTkN2ZUdyTHJSanpGTWtGWVUwdDRnMzZCdHVXU2N6aVUzMWRsOTZUYW1rNWF2ckZiWGplVG1EUmlJYzdPbmlUbWFkQUdYclJOYWJ2ZVVlUDNjRVZETWx3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa24yZk10SmpUUTRzOHFia1pvSVhUT1F5RFllcDNjak5nUUZhLTdBU3A5N1RiQkkzSElxSHZ0ZkQ2QXEwTFF3a01kSGplY3lnbkJHUnNCejBSS3JDM3dPWWk5c1Z4VGJ5N3JUY2FkVDRrMERna09qcHp1NkVOR1g1WFE3TUFaT3o4bHQtNWNOc3o3LXpmUnRacXh3S1J0aTNQejBudmFBT3lKdmFjaEU4eXBCRTl0dlU4eWVpNnpOTVFoN2Z3M0JzNHBFdmLSAdIBQVVfeXFMUDBmMXVjOXlIcjlOclMzVHc4anRHYk1xVjZGN1RzWmp5aFlnR2wzZ3RGcFhWZWF1M29DTmFOMnQ0V3JtR0JqVkoxckh1VWNRZmc4WjZhZlNmNEpOUk10eXoyTG9aU3RPVDdzeDRRRVppU3AxQW4weGdna0IxTkN2ZUdyTHJSanpGTWtGWVUwdDRnMzZCdHVXU2N6aVUzMWRsOTZUYW1rNWF2ckZiWGplVG1EUmlJYzdPbmlUbWFkQUdYclJOYWJ2ZVVlUDNjRVZETWx3?oc=5",
-      "source": "Business Standard",
-      "category": "Disaster",
-      "publishedAt": "2026-12-21T04:44:00Z"
-    },
-    {
-      "id": "801d8b6a53b60f4b4be5",
-      "title": "Christmas weather bombshell: Heatwaves, storms and cyclone threat across Australia - 7NEWS",
-      "description": "Christmas weather bombshell: Heatwaves, storms and cyclone threat across Australia 7NEWS",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd2hhYTlSb3dLN3RMSjVLSnM0a3lJRGxueGxoX0Z6VmlqOF9UaG0zR21VTms1QlpHV3NMQlVBblNMV0NPWGVObzA2ckxXV1RTWXd6bE9KQTJYTGlmaFJZQTBaby1BNmt3NXdqMGZLUV9JMDV6V216UUpuckJTYXAzb1FoVmRkOFdvdHVVM1VrM04wWFZ5Mlk3RG5rRjByMXg2RThsVW1DZkNoWUp4MEFaTDVOZmhMUWJ0b25YeWZ30gHDAUFVX3lxTE9fVlhfS2R1QW5jbWtVNlozUmtULWZGLVZUQXNPRXRXaE53Zi1oekM5VzFTY2tTdk5mY1ZBRHhaVjN6VnhBdU4zWlEyOXZScnlYZ0F3R05WVEdsMWY3aEFFTHB4MWtqQUc1ZDRGdXh5Tk1FeV9qZnZOMV9vS1JPTTdNbU51R2p2Z2RtbV9mWEVWeENod0MwUng4dVJkYVQ2czhOS2dFMEtaNFB5V3RwUmFUZFc5QVRBV1Z3LVpHbm1fMFZKOA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd2hhYTlSb3dLN3RMSjVLSnM0a3lJRGxueGxoX0Z6VmlqOF9UaG0zR21VTms1QlpHV3NMQlVBblNMV0NPWGVObzA2ckxXV1RTWXd6bE9KQTJYTGlmaFJZQTBaby1BNmt3NXdqMGZLUV9JMDV6V216UUpuckJTYXAzb1FoVmRkOFdvdHVVM1VrM04wWFZ5Mlk3RG5rRjByMXg2RThsVW1DZkNoWUp4MEFaTDVOZmhMUWJ0b25YeWZ30gHDAUFVX3lxTE9fVlhfS2R1QW5jbWtVNlozUmtULWZGLVZUQXNPRXRXaE53Zi1oekM5VzFTY2tTdk5mY1ZBRHhaVjN6VnhBdU4zWlEyOXZScnlYZ0F3R05WVEdsMWY3aEFFTHB4MWtqQUc1ZDRGdXh5Tk1FeV9qZnZOMV9vS1JPTTdNbU51R2p2Z2RtbV9mWEVWeENod0MwUng4dVJkYVQ2czhOS2dFMEtaNFB5V3RwUmFUZFc5QVRBV1Z3LVpHbm1fMFZKOA?oc=5",
-      "source": "7NEWS",
-      "category": "Disaster",
-      "publishedAt": "2026-12-21T04:20:38Z"
-    },
-    {
-      "id": "e6d42e43b47f472dffbc",
-      "title": "Beyond Disaster Mapping: Why India Needs Infrastructure Intelligence for National Resilience - Indian Masterminds",
-      "description": "Beyond Disaster Mapping: Why India Needs Infrastructure Intelligence for National Resilience Indian Masterminds",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOaUpVR3M4NTF0eXY3LTk2T3pXOTlEVUNIYlJXRnBJVkRSa3BDLTZTVll3LTVxLWtIMGNzeUdJSFRVZ19jSjNWcXRSTzJtRlhveWhuenBLbVc1TDlwUWRFQzlVYWVLWU91dHN0RmRPY2FnV3NRLXhIcWx2WEJxUkxtV3A1dmM5RHdkU2s2RHV3a0FaVmZVSUZaeWtST0hVNEJhYVozUDZUbkVkaHpYWFo0a1NEUEw5NWI3aVRFbGpXaldGcGIyeFVzVEdLTnVhVEFrRWo4RVk4V3E3THpsdDkzSlNFOVJzZG4tVVkwVU5DRENfZVpVV0tJSWw4UUlNQ0NOWmw4?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOaUpVR3M4NTF0eXY3LTk2T3pXOTlEVUNIYlJXRnBJVkRSa3BDLTZTVll3LTVxLWtIMGNzeUdJSFRVZ19jSjNWcXRSTzJtRlhveWhuenBLbVc1TDlwUWRFQzlVYWVLWU91dHN0RmRPY2FnV3NRLXhIcWx2WEJxUkxtV3A1dmM5RHdkU2s2RHV3a0FaVmZVSUZaeWtST0hVNEJhYVozUDZUbkVkaHpYWFo0a1NEUEw5NWI3aVRFbGpXaldGcGIyeFVzVEdLTnVhVEFrRWo4RVk4V3E3THpsdDkzSlNFOVJzZG4tVVkwVU5DRENfZVpVV0tJSWw4UUlNQ0NOWmw4?oc=5",
-      "source": "Indian Masterminds",
-      "category": "Disaster",
-      "publishedAt": "2026-12-21T03:25:43Z"
     }
   ],
-  "lastUpdated": "2026-12-28T01:30:33Z",
-  "updatedAt": "2026-12-28T01:30:33Z"
+  "lastUpdated": "2026-12-28T09:31:04Z",
+  "updatedAt": "2026-12-28T09:31:04Z"
 }
