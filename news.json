@@ -240,47 +240,132 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-29T12:07:44Z",
-    "lastSuccessfulRun": "2026-12-29T12:07:44Z",
-    "lastUpdated": "2026-12-29T12:07:44Z",
-    "articlesAdded": 15,
+    "lastRun": "2026-12-29T20:18:31Z",
+    "lastSuccessfulRun": "2026-12-29T20:18:31Z",
+    "lastUpdated": "2026-12-29T20:18:31Z",
+    "articlesAdded": 10,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 35,
+    "duplicatesRemoved": 26,
     "failedSources": [],
     "newArticleIds": [
-      "0c5bd3a9c8c1914d4224",
-      "eff131fe048e54c5a6d2",
-      "80c350394677df07c780",
-      "36cb337d67e316691179",
-      "e785a54c457a345c8994",
-      "ab3d1e0b6a40e4757b3e",
-      "a6e16fa72feb899e2467",
-      "8c4b4de35e766b7a9de8",
-      "dddb25acab9758df1a16",
-      "a3e5d7c3be7a7f42f7e0",
-      "c9d61496ada6b9c8e884",
-      "0bdf7399423c65e6c088",
-      "3802aaad312ebb24e38a",
-      "58483167750ee7c90326",
-      "38d34bd9520c2e7d6354"
+      "b2b3efa95b65127ac0e6",
+      "b723a500d48a881ce099",
+      "fec300cb69dc0568cbc5",
+      "400414e46699fbef4411",
+      "5de1ea31e2d6ecced838",
+      "84f043cdbc3b8a3c5c55",
+      "f9026631a9c4a61947d2",
+      "8bcf85c282299dc8d132",
+      "3d15a1fd3c5d86317b2b",
+      "687d60fc274330055752"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 5,
+    "articlesRemoved": 13,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 169,
+    "totalArticles": 166,
     "categories": {
-      "World": 142,
+      "World": 141,
       "India": 1,
       "Technology": 3,
-      "Environment": 12,
+      "Environment": 10,
       "Disaster": 11
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "b2b3efa95b65127ac0e6",
+      "title": "AccuWeather Forecast: Level 4 storm with heavy rain, gusty winds, potential flooding arrives this afternoon - ABC7 Bay Area",
+      "description": "AccuWeather Forecast: Level 4 storm with heavy rain, gusty winds, potential flooding arrives this afternoon ABC7 Bay Area",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NMC1vaHF6bzNMaWRMVXJVMzBLWmN2ai1tcVVfUDVORjNSQXFNSXF5c2VzZ1JadFVpc2d6QU1QV0lpOXprTUJEYmJmOTdscmRoQmVkTWZoWEtxOUIzRkxja1luNFFWRkMzZ3BEMXgtMjhUZWFpWVkzd0kyZ9IBgAFBVV95cUxOWUlqWFp5X2otVDRzc0M3di1QRC1jV1BwaXBxeERwMzlobDF5OFVUNjlpVWQ0YVhzQjl6VzJqZHNrVHRiWXRzRDdTMC0wVm1GOG4wOWNaaF9WU2s2YlRlMElqTnFWNDNkNVFUWFM2V0ZMN3I4a25OelFndHdPNm44cw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NMC1vaHF6bzNMaWRMVXJVMzBLWmN2ai1tcVVfUDVORjNSQXFNSXF5c2VzZ1JadFVpc2d6QU1QV0lpOXprTUJEYmJmOTdscmRoQmVkTWZoWEtxOUIzRkxja1luNFFWRkMzZ3BEMXgtMjhUZWFpWVkzd0kyZ9IBgAFBVV95cUxOWUlqWFp5X2otVDRzc0M3di1QRC1jV1BwaXBxeERwMzlobDF5OFVUNjlpVWQ0YVhzQjl6VzJqZHNrVHRiWXRzRDdTMC0wVm1GOG4wOWNaaF9WU2s2YlRlMElqTnFWNDNkNVFUWFM2V0ZMN3I4a25OelFndHdPNm44cw?oc=5",
+      "source": "ABC7 Bay Area",
+      "category": "Disaster",
+      "publishedAt": "2026-12-29T19:52:47Z"
+    },
+    {
+      "id": "b723a500d48a881ce099",
+      "title": "The World Federation Of Trade Unions ‘Calls For International Working-Class Unity’ In 2027 - WNY Labor Today",
+      "description": "The World Federation Of Trade Unions ‘Calls For International Working-Class Unity’ In 2027 WNY Labor Today",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOTBQLWZoejBZYzF3UXpZOVh3cEJMNzBBRTAtc1N2aHBzT3Y1bUdpc0hlNUVDVmJWT2ZldXlVVmItRmhkc2RXb2ZGVW1BR2JuREFTemRFRmU0c0w4S2pjZmNaemJ2TVZzR0dXZjlNSDNoblNtNlctOFV4ZnJUZlh4N1Y2ZkxUcmNjdVlpanZtVFc1SENza1hEdkhicU5MZ21aOEtvc1QzUDY2d2p6a3FQQWN6QVFYXzc0U1E3UXZZU0pBbFMtWEJEVEF0SDF1cEVpM3Q5bm9TMDYwWXFDQ2xzc1VWQ3ptUjlqZGNhLWlmN0FPdVhDY1ptMGxXVQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOTBQLWZoejBZYzF3UXpZOVh3cEJMNzBBRTAtc1N2aHBzT3Y1bUdpc0hlNUVDVmJWT2ZldXlVVmItRmhkc2RXb2ZGVW1BR2JuREFTemRFRmU0c0w4S2pjZmNaemJ2TVZzR0dXZjlNSDNoblNtNlctOFV4ZnJUZlh4N1Y2ZkxUcmNjdVlpanZtVFc1SENza1hEdkhicU5MZ21aOEtvc1QzUDY2d2p6a3FQQWN6QVFYXzc0U1E3UXZZU0pBbFMtWEJEVEF0SDF1cEVpM3Q5bm9TMDYwWXFDQ2xzc1VWQ3ptUjlqZGNhLWlmN0FPdVhDY1ptMGxXVQ?oc=5",
+      "source": "WNY Labor Today",
+      "category": "World",
+      "publishedAt": "2026-12-29T18:43:08Z"
+    },
+    {
+      "id": "fec300cb69dc0568cbc5",
+      "title": "Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint - WXOW",
+      "description": "Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint WXOW",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcHc2R0Y5OF9BZHZFZVg4RkJqbTJST1JwV1NqMVFkOS1hbFFVQlpKaGtmc1FJdVR3aUo5Zl8xMXN2aDQzQU9IYUZCMGRSOElPUEZWTmJrYWFWelFjZjRObzlNanVHUlVWV2FleFpQRlg4RVVPVmtteWR3LTRaVi1XZjMwUzg1RnBXVU5nekpiTlpWcjJLclhsWklMVHZ3UjdPVFkzLWZtV3ZoRWNYVzJrVFFWVnVobDY3THFmUzV1QkE1c3o0QW42VXJaM0dUdXJpN2pEWnVkbEhwWk1jbGdibkFWM2pkYkRiSGVFY2FhS2ZkelNjdlpv?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcHc2R0Y5OF9BZHZFZVg4RkJqbTJST1JwV1NqMVFkOS1hbFFVQlpKaGtmc1FJdVR3aUo5Zl8xMXN2aDQzQU9IYUZCMGRSOElPUEZWTmJrYWFWelFjZjRObzlNanVHUlVWV2FleFpQRlg4RVVPVmtteWR3LTRaVi1XZjMwUzg1RnBXVU5nekpiTlpWcjJLclhsWklMVHZ3UjdPVFkzLWZtV3ZoRWNYVzJrVFFWVnVobDY3THFmUzV1QkE1c3o0QW42VXJaM0dUdXJpN2pEWnVkbEhwWk1jbGdibkFWM2pkYkRiSGVFY2FhS2ZkelNjdlpv?oc=5",
+      "source": "WXOW",
+      "category": "World",
+      "publishedAt": "2026-12-29T17:12:00Z"
+    },
+    {
+      "id": "400414e46699fbef4411",
+      "title": "‘We Can’t Support It’: Trump Faces Growing International Backlash Over Cuba Strikes - Time Magazine",
+      "description": "‘We Can’t Support It’: Trump Faces Growing International Backlash Over Cuba Strikes Time Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRkl4Q0VOQkhfZVpTWlp1WERudS1fUngzbUpTck5FOFVJYVlGRkNIRHkyMDVfdmVrRkZEVFRMRF9yeTNHSWZFMGFERHFxNmd0N0czSGtwcXFWaVA1UDhmMTI1czl0cklfTkNpd3pVT0lFeTFjR284QWNDaDhVOXRZV1VadGdWTlZzSlJzUVZ1Q25rdHNCN3FjTW5xTnJfR1o2Qjd5RjFIdnFsSlNZeWk5VUZOZ2ZlVzJoQkNXaUUtOEptYWdkNUZWRUdn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRkl4Q0VOQkhfZVpTWlp1WERudS1fUngzbUpTck5FOFVJYVlGRkNIRHkyMDVfdmVrRkZEVFRMRF9yeTNHSWZFMGFERHFxNmd0N0czSGtwcXFWaVA1UDhmMTI1czl0cklfTkNpd3pVT0lFeTFjR284QWNDaDhVOXRZV1VadGdWTlZzSlJzUVZ1Q25rdHNCN3FjTW5xTnJfR1o2Qjd5RjFIdnFsSlNZeWk5VUZOZ2ZlVzJoQkNXaUUtOEptYWdkNUZWRUdn?oc=5",
+      "source": "Time Magazine",
+      "category": "World",
+      "publishedAt": "2026-12-29T17:03:07Z"
+    },
+    {
+      "id": "5de1ea31e2d6ecced838",
+      "title": "UN Chief Condemns US Strikes On Cuba As 'Violation Of International Law’, Urges Restraint - NDTV Profit",
+      "description": "UN Chief Condemns US Strikes On Cuba As 'Violation Of International Law’, Urges Restraint NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZUpoc0dBYXZ0dVZiYy1hSS1BcDBIcmZ1SEhYZHU5Q2Y4QzB0Y1NQMWk0a3Zpa2ZpcHA3bExHcjhUZEFFSk1UNEEyV1NHb21Yc1V5NXF2ZE5xak1uSkp6OUVyU0tCeDZzSEhaUExhUTEtWGt4T0NaVDBRcFVpYmh5dEhHVzN6Y1JXY21NcFJWNFUzaFIySmJxRU12NDJBeWRUV19STGdRN3hxVGx4VXJLbnNZZ3VhbDJNLVJmbC0yN0ljVmVKcVFZ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZUpoc0dBYXZ0dVZiYy1hSS1BcDBIcmZ1SEhYZHU5Q2Y4QzB0Y1NQMWk0a3Zpa2ZpcHA3bExHcjhUZEFFSk1UNEEyV1NHb21Yc1V5NXF2ZE5xak1uSkp6OUVyU0tCeDZzSEhaUExhUTEtWGt4T0NaVDBRcFVpYmh5dEhHVzN6Y1JXY21NcFJWNFUzaFIySmJxRU12NDJBeWRUV19STGdRN3hxVGx4VXJLbnNZZ3VhbDJNLVJmbC0yN0ljVmVKcVFZ?oc=5",
+      "source": "NDTV Profit",
+      "category": "World",
+      "publishedAt": "2026-12-29T16:41:05Z"
+    },
+    {
+      "id": "84f043cdbc3b8a3c5c55",
+      "title": "Chosun Ilbo Picks 2026's Top 10 International News Stories - 조선일보",
+      "description": "Chosun Ilbo Picks 2026's Top 10 International News Stories 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWHVQM2gtZkJuUWxyMWtSd0lMd2hYQTFuVXJYbW1JaGFyUGlmZFNDcG5QV0tqeWFmeWQ3SEZlQmlCakpyNkZtS2dvUFJmM3praDQ2WG5LbzFoQnpIVXhTZWk1TGFSZzYzM2tHeWhlenZlcVZzZEdUZzR5YjQ1MEdPWDN4ZHI?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWHVQM2gtZkJuUWxyMWtSd0lMd2hYQTFuVXJYbW1JaGFyUGlmZFNDcG5QV0tqeWFmeWQ3SEZlQmlCakpyNkZtS2dvUFJmM3praDQ2WG5LbzFoQnpIVXhTZWk1TGFSZzYzM2tHeWhlenZlcVZzZEdUZzR5YjQ1MEdPWDN4ZHI?oc=5",
+      "source": "조선일보",
+      "category": "World",
+      "publishedAt": "2026-12-29T15:47:37Z"
+    },
+    {
+      "id": "f9026631a9c4a61947d2",
+      "title": "South Korea records zero foreign adoptions in 2026 as government takes control of system - The Times of India",
+      "description": "South Korea records zero foreign adoptions in 2026 as government takes control of system The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQX25UdWlOb3pVX0tFcWRaZFhZQWQzMzJCQ0NzeHEzYmJheXVpMmZfN0hYRU1mUEZzSlZOVzY5WmdQUW9KMExFN0RzUTd6dDQ4UWlsTHU5WjY4VEk0VE9kNkJHckxNRFg4R1YyWE9IRFg1elkyUEdxSXN2cjk2dzZmYVRKOFNNdjY1cnE3Sy1hbm5EWkhqaVYyaFFOT0hPeHBlT0NfSTF2QmpMSXVISWx1Q1ZPQ3lnMmtwNUh3RThfSjNuczk4a29sWFN1Z0E5UEs1d0xfUWNHOWkxLTNOanUyem4zbk03d1ZNeUNHTzJaT3ZQU1lYcGJENXhORjVPZ0nSAYQCQVVfeXFMTS05NFJUd1A2OGluOGhjU2g3UEs4YUNDSkpNZE1qY1N6dlVVTWhXOS1KMjUzWVNnaTlLa3NIa1BQcXJKZzBQYkVWc0FCTGNaWWxOelhuLWpvQ2xiSWtMRGktdmFNOEhCYl9xU2VyckgwTk5VR1NFeEFITW9OTWxxVEVhbDNYWkJEcXdST2hScWVfZFpvVjE0cXNIWkVyeUpQVm9XYlZSU0M3TGdyVFdlQlVFbllyZGdxWVVpYnMwT2lwRXlkdVY5VkFEVUVPdGtLT1NjdWhsb09WdGw4UVRGcUxtRXFRaFV1TE9aVXBWcFBQYXdIUDRlYThUYWRjNkJSZlFQalQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQX25UdWlOb3pVX0tFcWRaZFhZQWQzMzJCQ0NzeHEzYmJheXVpMmZfN0hYRU1mUEZzSlZOVzY5WmdQUW9KMExFN0RzUTd6dDQ4UWlsTHU5WjY4VEk0VE9kNkJHckxNRFg4R1YyWE9IRFg1elkyUEdxSXN2cjk2dzZmYVRKOFNNdjY1cnE3Sy1hbm5EWkhqaVYyaFFOT0hPeHBlT0NfSTF2QmpMSXVISWx1Q1ZPQ3lnMmtwNUh3RThfSjNuczk4a29sWFN1Z0E5UEs1d0xfUWNHOWkxLTNOanUyem4zbk03d1ZNeUNHTzJaT3ZQU1lYcGJENXhORjVPZ0nSAYQCQVVfeXFMTS05NFJUd1A2OGluOGhjU2g3UEs4YUNDSkpNZE1qY1N6dlVVTWhXOS1KMjUzWVNnaTlLa3NIa1BQcXJKZzBQYkVWc0FCTGNaWWxOelhuLWpvQ2xiSWtMRGktdmFNOEhCYl9xU2VyckgwTk5VR1NFeEFITW9OTWxxVEVhbDNYWkJEcXdST2hScWVfZFpvVjE0cXNIWkVyeUpQVm9XYlZSU0M3TGdyVFdlQlVFbllyZGdxWVVpYnMwT2lwRXlkdVY5VkFEVUVPdGtLT1NjdWhsb09WdGw4UVRGcUxtRXFRaFV1TE9aVXBWcFBQYXdIUDRlYThUYWRjNkJSZlFQalQ?oc=5",
+      "source": "The Times of India",
+      "category": "World",
+      "publishedAt": "2026-12-29T15:34:00Z"
+    },
+    {
+      "id": "8bcf85c282299dc8d132",
+      "title": "World Congress of the International Federation of Otorhinolaryngological Societies Reinforces International Miller School of Medicine Otolaryngology Leadership - University of Miami",
+      "description": "World Congress of the International Federation of Otorhinolaryngological Societies Reinforces International Miller School of Medicine Otolaryngology Leadership University of Miami",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sZmdJUC1sazFJeGpiWkZqVjlGejZlcUprenczbWpVcDVieVRZVEljbUdVZDV5V0ppeHA2dWtSSVBiMjdGem12VG1SeUVMMVhxMEdRVlNzTkgyTThpNmVkZmpPQ051U1BnQkgzS2RKdUc0c19o?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sZmdJUC1sazFJeGpiWkZqVjlGejZlcUprenczbWpVcDVieVRZVEljbUdVZDV5V0ppeHA2dWtSSVBiMjdGem12VG1SeUVMMVhxMEdRVlNzTkgyTThpNmVkZmpPQ051U1BnQkgzS2RKdUc0c19o?oc=5",
+      "source": "University of Miami",
+      "category": "World",
+      "publishedAt": "2026-12-29T14:44:14Z"
+    },
+    {
+      "id": "3d15a1fd3c5d86317b2b",
+      "title": "An idea whose time has come: lawyer Philippe Sands on making ecocide the fifth international crime - The Guardian",
+      "description": "An idea whose time has come: lawyer Philippe Sands on making ecocide the fifth international crime The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMVFSeVpxUUdFV3pjRUxzODUyTmtHeHVMU19CSXA4eG9vMFNiN3RoX0dIck14aHRhUFFWT3VDV19Pb1h6SVRBeEdSZXlRQ3JCZ0hMVnBpVng4MkNpYWVrenVTTm5fRHpVMUMzZl9BVi1XTTh0SC14LVpCRFMtZklsWFRuZlRQd05YTW0wTzJGT2dYMGVOR1ZONjEyZy1IQlc1S0tjbENxaklyZnphUElrQWRoLTMyNm1SRHB1ZXdVSi1qMm5iajZGTjk4NDc4UQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMVFSeVpxUUdFV3pjRUxzODUyTmtHeHVMU19CSXA4eG9vMFNiN3RoX0dIck14aHRhUFFWT3VDV19Pb1h6SVRBeEdSZXlRQ3JCZ0hMVnBpVng4MkNpYWVrenVTTm5fRHpVMUMzZl9BVi1XTTh0SC14LVpCRFMtZklsWFRuZlRQd05YTW0wTzJGT2dYMGVOR1ZONjEyZy1IQlc1S0tjbENxaklyZnphUElrQWRoLTMyNm1SRHB1ZXdVSi1qMm5iajZGTjk4NDc4UQ?oc=5",
+      "source": "The Guardian",
+      "category": "World",
+      "publishedAt": "2026-12-29T13:00:00Z"
+    },
     {
       "id": "0c5bd3a9c8c1914d4224",
       "title": "World Affairs Council builds on Dallas’ international history - Dallas News",
@@ -322,6 +407,16 @@
       "publishedAt": "2026-12-29T09:32:00Z"
     },
     {
+      "id": "ab3d1e0b6a40e4757b3e",
+      "title": "World leaders condemn Trump's airstrikes on Cuba as international crisis deepens - 7NEWS",
+      "description": "World leaders condemn Trump's airstrikes on Cuba as international crisis deepens 7NEWS",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNWF0SG9fR2liUnpmcFdwMFRFNUpKVWVYMlhZTkZIU2lJaUpCb25ORWFUWFFYRGhzMXo4YzI4VzgxT2labUFIblhHNVdtaHpKb0V5Q1BMQnluRHUxbjN2a01FS181d3poVGxUQkRRY0RoYVVuVkpaUGppODZQdFlHMzdfUU1ybGtPTmFPb0R3ZUtjTUNpRDBibFRtZWpFdmFjVWQ3YVNvQ09iNU16V0dxRmZmSjdVR3RFdUVQRU1Cb9IBxAFBVV95cUxNMzJqOU5mYk5DM2ZHT01saU1BT0tnQ0ZqOVYtcTFHNkUtQm02WlFPOHQyQ3JvN1ZDWGZxdllZQklGa1VkZjNWQXp3eC0tOHF2Z3AyVW1ZX19INl9zSWUwREFsTDRpZjI4bkl5VWlKSE4tbmt4dDZJcXdkcnN2cERTM3kzaEY4YjN4WmVFNWZ5MzJxUEdvZU96cDdULVc1VzlPNnhQT2NqUlJqd1U0aFRTS05IQVd0ZFRrU1N2Y2J4UDdSbnhh?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNWF0SG9fR2liUnpmcFdwMFRFNUpKVWVYMlhZTkZIU2lJaUpCb25ORWFUWFFYRGhzMXo4YzI4VzgxT2labUFIblhHNVdtaHpKb0V5Q1BMQnluRHUxbjN2a01FS181d3poVGxUQkRRY0RoYVVuVkpaUGppODZQdFlHMzdfUU1ybGtPTmFPb0R3ZUtjTUNpRDBibFRtZWpFdmFjVWQ3YVNvQ09iNU16V0dxRmZmSjdVR3RFdUVQRU1Cb9IBxAFBVV95cUxNMzJqOU5mYk5DM2ZHT01saU1BT0tnQ0ZqOVYtcTFHNkUtQm02WlFPOHQyQ3JvN1ZDWGZxdllZQklGa1VkZjNWQXp3eC0tOHF2Z3AyVW1ZX19INl9zSWUwREFsTDRpZjI4bkl5VWlKSE4tbmt4dDZJcXdkcnN2cERTM3kzaEY4YjN4WmVFNWZ5MzJxUEdvZU96cDdULVc1VzlPNnhQT2NqUlJqd1U0aFRTS05IQVd0ZFRrU1N2Y2J4UDdSbnhh?oc=5",
+      "source": "7NEWS",
+      "category": "World",
+      "publishedAt": "2026-12-29T09:04:00Z"
+    },
+    {
       "id": "36cb337d67e316691179",
       "title": "Macron says US strikes on Cuba violated international law, Trump hits back - Yeni Safak English",
       "description": "Macron says US strikes on Cuba violated international law, Trump hits back Yeni Safak English",
@@ -340,16 +435,6 @@
       "source": "eNCA",
       "category": "World",
       "publishedAt": "2026-12-29T08:48:34Z"
-    },
-    {
-      "id": "ab3d1e0b6a40e4757b3e",
-      "title": "World leaders condemn Trump's airstrikes on Cuba as international crisis deepens - 7NEWS",
-      "description": "World leaders condemn Trump's airstrikes on Cuba as international crisis deepens 7NEWS",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNWF0SG9fR2liUnpmcFdwMFRFNUpKVWVYMlhZTkZIU2lJaUpCb25ORWFUWFFYRGhzMXo4YzI4VzgxT2labUFIblhHNVdtaHpKb0V5Q1BMQnluRHUxbjN2a01FS181d3poVGxUQkRRY0RoYVVuVkpaUGppODZQdFlHMzdfUU1ybGtPTmFPb0R3ZUtjTUNpRDBibFRtZWpFdmFjVWQ3YVNvQ09iNU16V0dxRmZmSjdVR3RFdUVQRU1Cb9IBxAFBVV95cUxNMzJqOU5mYk5DM2ZHT01saU1BT0tnQ0ZqOVYtcTFHNkUtQm02WlFPOHQyQ3JvN1ZDWGZxdllZQklGa1VkZjNWQXp3eC0tOHF2Z3AyVW1ZX19INl9zSWUwREFsTDRpZjI4bkl5VWlKSE4tbmt4dDZJcXdkcnN2cERTM3kzaEY4YjN4WmVFNWZ5MzJxUEdvZU96cDdULVc1VzlPNnhQT2NqUlJqd1U0aFRTS05IQVd0ZFRrU1N2Y2J4UDdSbnhh?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNWF0SG9fR2liUnpmcFdwMFRFNUpKVWVYMlhZTkZIU2lJaUpCb25ORWFUWFFYRGhzMXo4YzI4VzgxT2labUFIblhHNVdtaHpKb0V5Q1BMQnluRHUxbjN2a01FS181d3poVGxUQkRRY0RoYVVuVkpaUGppODZQdFlHMzdfUU1ybGtPTmFPb0R3ZUtjTUNpRDBibFRtZWpFdmFjVWQ3YVNvQ09iNU16V0dxRmZmSjdVR3RFdUVQRU1Cb9IBxAFBVV95cUxNMzJqOU5mYk5DM2ZHT01saU1BT0tnQ0ZqOVYtcTFHNkUtQm02WlFPOHQyQ3JvN1ZDWGZxdllZQklGa1VkZjNWQXp3eC0tOHF2Z3AyVW1ZX19INl9zSWUwREFsTDRpZjI4bkl5VWlKSE4tbmt4dDZJcXdkcnN2cERTM3kzaEY4YjN4WmVFNWZ5MzJxUEdvZU96cDdULVc1VzlPNnhQT2NqUlJqd1U0aFRTS05IQVd0ZFRrU1N2Y2J4UDdSbnhh?oc=5",
-      "source": "7NEWS",
-      "category": "World",
-      "publishedAt": "2026-12-29T08:39:57Z"
     },
     {
       "id": "a6e16fa72feb899e2467",
@@ -570,6 +655,16 @@
       "source": "The Economic Times",
       "category": "World",
       "publishedAt": "2026-12-28T19:49:23Z"
+    },
+    {
+      "id": "687d60fc274330055752",
+      "title": "Macron calls US strikes on Cuba a violation of international law - Reuters",
+      "description": "Macron calls US strikes on Cuba a violation of international law Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdURYUDd4Yk05YlZhSUphUE9tUEtmaDdZbGxwSno1cXZiRzVMQ011T1hDNG1Vbnd4NExRVU1jYy1fM2hNazAycUF0em5VclBHWVdqZzJncEVhWXJoTVdmWHFEeG5ORURiT05IUDluTlVGLW1HRXB5Z09oR3BjTG9fSTJHdmJBSVZoRmJjWVZNZ005akRNQ1V1RVl3SHBibEpSTVlJeEwtTHdtR0U?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdURYUDd4Yk05YlZhSUphUE9tUEtmaDdZbGxwSno1cXZiRzVMQ011T1hDNG1Vbnd4NExRVU1jYy1fM2hNazAycUF0em5VclBHWVdqZzJncEVhWXJoTVdmWHFEeG5ORURiT05IUDluTlVGLW1HRXB5Z09oR3BjTG9fSTJHdmJBSVZoRmJjWVZNZ005akRNQ1V1RVl3SHBibEpSTVlJeEwtTHdtR0U?oc=5",
+      "source": "Reuters",
+      "category": "World",
+      "publishedAt": "2026-12-28T19:23:52Z"
     },
     {
       "id": "ff0485ae12a77def0717",
@@ -1840,138 +1935,8 @@
       "source": "Phys.org",
       "category": "Environment",
       "publishedAt": "2026-12-22T22:20:08Z"
-    },
-    {
-      "id": "420f4186089d82a72955",
-      "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain - The Guardian",
-      "description": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWUlHUExweVhFYlEySEhhZzBTNFI4S0VfdFZyOWEtU0dxTXZvcVRCajNBTFF6VUlpZ3plbWltRkxjVmRWcnZ6c3ZUOWxZSDJkdFBiZ1FxV1F2Q1VVRTNTdWl5WDZEelphNTZHOTJPNkZjelh6WWwta2kxUmswcmFHU1V6eF9odlpkUzBiajdGTXRsY1RyUlZUdDIybkM3ZlVxU0gtUTRrSjhEa0E?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWUlHUExweVhFYlEySEhhZzBTNFI4S0VfdFZyOWEtU0dxTXZvcVRCajNBTFF6VUlpZ3plbWltRkxjVmRWcnZ6c3ZUOWxZSDJkdFBiZ1FxV1F2Q1VVRTNTdWl5WDZEelphNTZHOTJPNkZjelh6WWwta2kxUmswcmFHU1V6eF9odlpkUzBiajdGTXRsY1RyUlZUdDIybkM3ZlVxU0gtUTRrSjhEa0E?oc=5",
-      "source": "The Guardian",
-      "category": "Disaster",
-      "publishedAt": "2026-12-22T19:59:00Z"
-    },
-    {
-      "id": "abaed3600180d5cd7144",
-      "title": "2027 Paris International Challenge: Foil World Cup canceled - Sortir à Paris",
-      "description": "2027 Paris International Challenge: Foil World Cup canceled Sortir à Paris",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTmdpU2NvdmNlVlNYOVllcFdrQVcwVHRaTXBaVGtESGFvd1drUGRCYlR4TURqeVFzbVBxUmJiRkpQcXJnVVprRHlXMTBmNXF3TkdWM0JlNFFuSzZXa3FybE5NOENyWHo2Mm1MUm41cmZYUmhKSS1NaEFOZFI5T1RkdkZYelo4cHJlY1ljanV3NEtpX1dMZnhUY1daNU5pZ2NEdExpMU5yekhUVkNFNExIRFNXYjFJcldOSFA1djBldkd6UXhkY0tzZU5ZbWZJVEJfMlpBMVZac3M?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTmdpU2NvdmNlVlNYOVllcFdrQVcwVHRaTXBaVGtESGFvd1drUGRCYlR4TURqeVFzbVBxUmJiRkpQcXJnVVprRHlXMTBmNXF3TkdWM0JlNFFuSzZXa3FybE5NOENyWHo2Mm1MUm41cmZYUmhKSS1NaEFOZFI5T1RkdkZYelo4cHJlY1ljanV3NEtpX1dMZnhUY1daNU5pZ2NEdExpMU5yekhUVkNFNExIRFNXYjFJcldOSFA1djBldkd6UXhkY0tzZU5ZbWZJVEJfMlpBMVZac3M?oc=5",
-      "source": "Sortir à Paris",
-      "category": "World",
-      "publishedAt": "2026-12-22T19:28:33Z"
-    },
-    {
-      "id": "4c3d292e8e7f5c636644",
-      "title": "Vivekananda International Foundation, Muslim World League unveil Delhi Declaration on ‘Religious Harmony and Peaceful Coexistence’ - The Hindu",
-      "description": "Vivekananda International Foundation, Muslim World League unveil Delhi Declaration on ‘Religious Harmony and Peaceful Coexistence’ The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQlhVNnRhLUtOdkZzQ0pfMWRmeDk2a2JlSXNrS3BVeGxfSWdBX1dDd1NEUTdQcURQQnRVUzFzOXBLWFE1X1NTektOQWhWOHNVb0dmSHItVUJDUERtQnFPS2NXUUpHSXZvNlpFRXE3djFHaXFPUm41eFMtWG1hMTgwYW9BdTd3VzNzeWJMb25MWm1GbG1OSzgwX1JMYXFZTDBiM2dLUDFFMDNjUmhFeTBJYnc4TF9TWGxHSEdZdzBYRU5GLTJuV1h5Y0x3M3NGUEhGNFphQk5xbUlaa0IwcmhHc3Y2c2x5S2tEa3hCLUdB0gH0AUFVX3lxTE96ejhtR0xVaDdobWVuWkQ4OHlYRXJhaHZ0aTJ5czVMYVJRM2N4emRmS3d5LXlKcXZGdUNseXUzR1BvUUZZZ3VLV0VuR19PNkU3aWJxWjlnNVlpcjJnaTAxUXI5SHU4bmFwY0w3dHhDcVZnT3FDNVZpQzZoNXNkY2U3TERBRVVvenRQNTBnTV9SX1NoSTA4cnFzQUh2RE55aDNVMENyUFRHLS1ZNXcwYkUyNzhRVVVicXFGelI2SHY2WE82dTBmTDhGdkdPSDZaUE9UellVeFJtR0ZkOVN0UjhTTkNaSXRXZFl2ZU5LSTB5empYb1M?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQlhVNnRhLUtOdkZzQ0pfMWRmeDk2a2JlSXNrS3BVeGxfSWdBX1dDd1NEUTdQcURQQnRVUzFzOXBLWFE1X1NTektOQWhWOHNVb0dmSHItVUJDUERtQnFPS2NXUUpHSXZvNlpFRXE3djFHaXFPUm41eFMtWG1hMTgwYW9BdTd3VzNzeWJMb25MWm1GbG1OSzgwX1JMYXFZTDBiM2dLUDFFMDNjUmhFeTBJYnc4TF9TWGxHSEdZdzBYRU5GLTJuV1h5Y0x3M3NGUEhGNFphQk5xbUlaa0IwcmhHc3Y2c2x5S2tEa3hCLUdB0gH0AUFVX3lxTE96ejhtR0xVaDdobWVuWkQ4OHlYRXJhaHZ0aTJ5czVMYVJRM2N4emRmS3d5LXlKcXZGdUNseXUzR1BvUUZZZ3VLV0VuR19PNkU3aWJxWjlnNVlpcjJnaTAxUXI5SHU4bmFwY0w3dHhDcVZnT3FDNVZpQzZoNXNkY2U3TERBRVVvenRQNTBnTV9SX1NoSTA4cnFzQUh2RE55aDNVMENyUFRHLS1ZNXcwYkUyNzhRVVVicXFGelI2SHY2WE82dTBmTDhGdkdPSDZaUE9UellVeFJtR0ZkOVN0UjhTTkNaSXRXZFl2ZU5LSTB5empYb1M?oc=5",
-      "source": "The Hindu",
-      "category": "World",
-      "publishedAt": "2026-12-22T19:23:04Z"
-    },
-    {
-      "id": "19b4120803f3eee4a9f9",
-      "title": "WFTU calls for international working-class unity in 2027 - People's World",
-      "description": "WFTU calls for international working-class unity in 2027 People's World",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc0Q5LTFnOTNpWEJZQ3dOb2hRLVBROVJVZTROLTQ0MXNzejhxeXRfX0E5RHRXRWVZU1A3cTBmbmlRYW9MbzMtREZ2R0VmUngtSTQ0VGdSelFrYUtUQ1JXdGxkNUJ6OTVHZ0lXVTBwRWRJQjEyeVNuNGZCSUtTcjcyaEUxZGNaZW9fMEdrcXZOc2haUlRuYUs5TENn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc0Q5LTFnOTNpWEJZQ3dOb2hRLVBROVJVZTROLTQ0MXNzejhxeXRfX0E5RHRXRWVZU1A3cTBmbmlRYW9MbzMtREZ2R0VmUngtSTQ0VGdSelFrYUtUQ1JXdGxkNUJ6OTVHZ0lXVTBwRWRJQjEyeVNuNGZCSUtTcjcyaEUxZGNaZW9fMEdrcXZOc2haUlRuYUs5TENn?oc=5",
-      "source": "People's World",
-      "category": "World",
-      "publishedAt": "2026-12-22T18:15:11Z"
-    },
-    {
-      "id": "00ad5dc3c60904d5205d",
-      "title": "Bessent says Iran threatens world but cannot keep lights on at home - Iran International",
-      "description": "Bessent says Iran threatens world but cannot keep lights on at home Iran International",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYci1VYU9adnAwRXVSeFN6ZnVHQ0cwMjdpd2gtRUpiNmh2U3Q0TnFGQ3BVTU94bUFGdzA5SWEyMkVDc19iMWs0dHIyMmFwRVlxcEE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYci1VYU9adnAwRXVSeFN6ZnVHQ0cwMjdpd2gtRUpiNmh2U3Q0TnFGQ3BVTU94bUFGdzA5SWEyMkVDc19iMWs0dHIyMmFwRVlxcEE?oc=5",
-      "source": "Iran International",
-      "category": "World",
-      "publishedAt": "2026-12-22T17:35:00Z"
-    },
-    {
-      "id": "c6b0f64dbc0f3353a68e",
-      "title": "Smriti Mandhana scripts history, sets world record for most international hundreds in women's cricket - The Times of India",
-      "description": "Smriti Mandhana scripts history, sets world record for most international hundreds in women's cricket The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNMG5naUdkS2NVMnFxUWF1bDNsdzhUYlFhRkpNNTlPZ3pzN1NHRXUydkRzVzZybnhnMHZJbk43TEtHN1FBb1FzbTR1Mlo1MXR3dHZCc0I1Wm5qdzFkMVlyNVozc3VZdGh1UVdENEY2dzY3bks4RjFVQzdFdl92M2gxcjFRSVJ5STI5UlFFYTNwRFZsYUhTcjc1cVlibGdwTk93Skg0R000czlDRVEwcFlkOVBJNWNOWjFkY3pjSzFpTGFjelpYN3ZTaGJTMnV6WWduU0o1VllHMFpFUXhGNER3TTllTWREcXk4aVVHSE9xcm1PN0RBZWJoVEhLTGZKTVZCRmFUeUlwbnp5d24xZVHSAZMCQVVfeXFMTm9yT2pjNGc1U2g1U2xhXzhUYU9TTGlydW9Wb3I3N3FXS1lIdjhELWpWaXl6c1dUOUg1aXBMX0o4aGlqQ0szbjZjdzBHdzBFYndfQmhUbXBPQmNUNGtoejB5RTVzb0IwQkQ4T0QwV3F6TFowMEhadWlIMy1LZURGX21iMWpSbkt2Y1ZMaEtDWER4akYxR0NSNzl5aUY5YjRPdFItVjVTQzM0T2g2UXZWNEszamRwSzZ4STdYOE9GZy16eFYxUHozUHlIRjJjMkJMVmZFdkI1TFQ4djgtZFhBYzR6WkRBblRkbi15RDRxZ2F5QVhOUk9ZRVB6R0RGdjB1emFXU0RlZThKaWRMdkxOTDJ4ZmM?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNMG5naUdkS2NVMnFxUWF1bDNsdzhUYlFhRkpNNTlPZ3pzN1NHRXUydkRzVzZybnhnMHZJbk43TEtHN1FBb1FzbTR1Mlo1MXR3dHZCc0I1Wm5qdzFkMVlyNVozc3VZdGh1UVdENEY2dzY3bks4RjFVQzdFdl92M2gxcjFRSVJ5STI5UlFFYTNwRFZsYUhTcjc1cVlibGdwTk93Skg0R000czlDRVEwcFlkOVBJNWNOWjFkY3pjSzFpTGFjelpYN3ZTaGJTMnV6WWduU0o1VllHMFpFUXhGNER3TTllTWREcXk4aVVHSE9xcm1PN0RBZWJoVEhLTGZKTVZCRmFUeUlwbnp5d24xZVHSAZMCQVVfeXFMTm9yT2pjNGc1U2g1U2xhXzhUYU9TTGlydW9Wb3I3N3FXS1lIdjhELWpWaXl6c1dUOUg1aXBMX0o4aGlqQ0szbjZjdzBHdzBFYndfQmhUbXBPQmNUNGtoejB5RTVzb0IwQkQ4T0QwV3F6TFowMEhadWlIMy1LZURGX21iMWpSbkt2Y1ZMaEtDWER4akYxR0NSNzl5aUY5YjRPdFItVjVTQzM0T2g2UXZWNEszamRwSzZ4STdYOE9GZy16eFYxUHozUHlIRjJjMkJMVmZFdkI1TFQ4djgtZFhBYzR6WkRBblRkbi15RDRxZ2F5QVhOUk9ZRVB6R0RGdjB1emFXU0RlZThKaWRMdkxOTDJ4ZmM?oc=5",
-      "source": "The Times of India",
-      "category": "World",
-      "publishedAt": "2026-12-22T15:49:00Z"
-    },
-    {
-      "id": "61a70dae0305ad326570",
-      "title": "The Best International Films of 2026 - Variety",
-      "description": "The Best International Films of 2026 Variety",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54VGlLQmZHZjVFOWNyZENBTWoyaGVCUjFWYWdjN3Q5ZTVEU2hKUXJINE93bll6amdNQUl5WEI5MFM4VWVWQ3F3ZElKem5lMUx4SDU2cEk1OGVtY3prR210c1NvMjg4Q3M?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54VGlLQmZHZjVFOWNyZENBTWoyaGVCUjFWYWdjN3Q5ZTVEU2hKUXJINE93bll6amdNQUl5WEI5MFM4VWVWQ3F3ZElKem5lMUx4SDU2cEk1OGVtY3prR210c1NvMjg4Q3M?oc=5",
-      "source": "Variety",
-      "category": "World",
-      "publishedAt": "2026-12-22T14:30:00Z"
-    },
-    {
-      "id": "0d7ca3c70cfc5078b81d",
-      "title": "Attorney Christopher A. Marinello Leads Watch Recovery International, a Global Specialist in Stolen Luxury Watch Recovery - en.worldtempus.com",
-      "description": "Attorney Christopher A. Marinello Leads Watch Recovery International, a Global Specialist in Stolen Luxury Watch Recovery en.worldtempus.com",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOb3RVRU5FS0RNWE8yZ1hTOXZ5Z0lrYkxiOHJGOGtncldnMWlhZjFwMFdWUXI4X0ZfeVIxOHlKQTZ2ejFYaGNscm42cTE2ZjVRQlF4a2dCQTFFM1RtcnEzaERPcGtfNVdRYUJYZmNzRDRUNlM0NzhKVnBVVVR5eU16bk5JQV9XQU5qOWx5VGYyYXV1aUZpYnhBcjVIZjFVem1uZ3BmdXpjTmRySTBRUjRKRUltNlZoRU5qSUFqeUdIMnh6MC1rMWpMd2NtVjlyZUhOMldrdXVuM056SDZYcDBwSHhGN3VBRzMzV290eTE3YWJ4bHBVVDlVOHVpVUt2Y2tfbGxEeHdR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOb3RVRU5FS0RNWE8yZ1hTOXZ5Z0lrYkxiOHJGOGtncldnMWlhZjFwMFdWUXI4X0ZfeVIxOHlKQTZ2ejFYaGNscm42cTE2ZjVRQlF4a2dCQTFFM1RtcnEzaERPcGtfNVdRYUJYZmNzRDRUNlM0NzhKVnBVVVR5eU16bk5JQV9XQU5qOWx5VGYyYXV1aUZpYnhBcjVIZjFVem1uZ3BmdXpjTmRySTBRUjRKRUltNlZoRU5qSUFqeUdIMnh6MC1rMWpMd2NtVjlyZUhOMldrdXVuM056SDZYcDBwSHhGN3VBRzMzV290eTE3YWJ4bHBVVDlVOHVpVUt2Y2tfbGxEeHdR?oc=5",
-      "source": "en.worldtempus.com",
-      "category": "World",
-      "publishedAt": "2026-12-22T14:00:00Z"
-    },
-    {
-      "id": "6bcd127b94641548692f",
-      "title": "Morocco Secures 85 Electoral Victories in International Organizations in 2026 - Morocco World News",
-      "description": "Morocco Secures 85 Electoral Victories in International Organizations in 2026 Morocco World News",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcHhmTXIwU0VvNTlPM29hVnJDS2o4ZWxhWXQ3QWxJcWlGWC16d0xzTXFTbHRTUm9rRkszbkRKTXdKdjJyNmRTa2Z4a3ZPa1JNcFIzTkU0bXpyLTlTNlJVSHpOSHlycGpzXzlVeVR2SlltRFEzdzdiTmdjUWNvZ2ZORWljU08xNEprOU1EeUwwdmU3WmstUkxuaWJOQmNwODRrVGFhcFVwUmU1YjhnNDZLZWxsQzkxNWFPWXVSMEJmdGhxY3Y4?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcHhmTXIwU0VvNTlPM29hVnJDS2o4ZWxhWXQ3QWxJcWlGWC16d0xzTXFTbHRTUm9rRkszbkRKTXdKdjJyNmRTa2Z4a3ZPa1JNcFIzTkU0bXpyLTlTNlJVSHpOSHlycGpzXzlVeVR2SlltRFEzdzdiTmdjUWNvZ2ZORWljU08xNEprOU1EeUwwdmU3WmstUkxuaWJOQmNwODRrVGFhcFVwUmU1YjhnNDZLZWxsQzkxNWFPWXVSMEJmdGhxY3Y4?oc=5",
-      "source": "Morocco World News",
-      "category": "World",
-      "publishedAt": "2026-12-22T13:53:32Z"
-    },
-    {
-      "id": "001cfd660412263b6077",
-      "title": "Muslim World League Secretary-General calls for global unity, AI ethics code; says polarisation has no winners - ANI News",
-      "description": "Muslim World League Secretary-General calls for global unity, AI ethics code; says polarisation has no winners ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMTJwdFVLVzU4djE2Qy0wSjB6N00xMUJXU3dxd2t5Q2hXT3hITG5Rd2V1aWM0RjNyeklDVVpIX0Zydkd5UjExQndVa3JLYTNXYXN3T1VwRGVLRzljdWV2YUV5Ykdid1loUjMtNm15cmw3blJMNFByVTBoSnRITUc4dktrNU1UV0JCQnc0UGd2aTByXzlqQnlfdkctWEtjN2c3UWVOM0pQWmIwSHJodjJRWEVuaFJlNm4tanEwaHI1RVN3WmIzdk5XUWtzelhVMXBtLV9Kd1Vvbkw5dC01LWJIYzNaNDB1M1NmdGtOVXMzNXl5aGV5?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMTJwdFVLVzU4djE2Qy0wSjB6N00xMUJXU3dxd2t5Q2hXT3hITG5Rd2V1aWM0RjNyeklDVVpIX0Zydkd5UjExQndVa3JLYTNXYXN3T1VwRGVLRzljdWV2YUV5Ykdid1loUjMtNm15cmw3blJMNFByVTBoSnRITUc4dktrNU1UV0JCQnc0UGd2aTByXzlqQnlfdkctWEtjN2c3UWVOM0pQWmIwSHJodjJRWEVuaFJlNm4tanEwaHI1RVN3WmIzdk5XUWtzelhVMXBtLV9Kd1Vvbkw5dC01LWJIYzNaNDB1M1NmdGtOVXMzNXl5aGV5?oc=5",
-      "source": "ANI News",
-      "category": "World",
-      "publishedAt": "2026-12-22T13:42:00Z"
-    },
-    {
-      "id": "d4f01493280b12f26033",
-      "title": "Local zero waste programs gaining recognition in climate change policy - Waste Dive",
-      "description": "Local zero waste programs gaining recognition in climate change policy Waste Dive",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRTIyZGU5ZTdCNTR6bkxObm1IaXFncUkyR19INUdrVzVZNkJFY0luelBjMW9zSldORzVoUlo4NURkSlVfdERYd09UclFVV2J5aFJkQ2JickIzWHBHLTllV1VQeEo2RjhpeVF1YndEbTBZTGVrZTItcng2SHhiWXhlbXJiSk5ja2MycnhoTjVjZ2tPSHZQZmlwTkUxRFdzR1dWWHBCdFdwU01KaXVkb1E?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRTIyZGU5ZTdCNTR6bkxObm1IaXFncUkyR19INUdrVzVZNkJFY0luelBjMW9zSldORzVoUlo4NURkSlVfdERYd09UclFVV2J5aFJkQ2JickIzWHBHLTllV1VQeEo2RjhpeVF1YndEbTBZTGVrZTItcng2SHhiWXhlbXJiSk5ja2MycnhoTjVjZ2tPSHZQZmlwTkUxRFdzR1dWWHBCdFdwU01KaXVkb1E?oc=5",
-      "source": "Waste Dive",
-      "category": "Environment",
-      "publishedAt": "2026-12-22T13:22:27Z"
-    },
-    {
-      "id": "70c1b571c6c050c436c8",
-      "title": "Local zero waste programs gaining recognition in climate change policy - Yahoo",
-      "description": "Local zero waste programs gaining recognition in climate change policy Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd3ZWUWNSSVhEbkJKX1NIQlp0eDlXaG00NmtKdkRxR19SMmpZSWFyZEM1SkVzN0tNVDZ4UFpTdWx4bGl2Q2xFZDZDYy1UM2Z3ekF5RldoalRWRTVQUHMzWHlOMmFLUlF3VEREbkliM1hkb0Q5OTQ0R1JQTTlGSmhkLXV6cEpBY2wxaDZ1bmI2VndSQzQwQUtF?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd3ZWUWNSSVhEbkJKX1NIQlp0eDlXaG00NmtKdkRxR19SMmpZSWFyZEM1SkVzN0tNVDZ4UFpTdWx4bGl2Q2xFZDZDYy1UM2Z3ekF5RldoalRWRTVQUHMzWHlOMmFLUlF3VEREbkliM1hkb0Q5OTQ0R1JQTTlGSmhkLXV6cEpBY2wxaDZ1bmI2VndSQzQwQUtF?oc=5",
-      "source": "Yahoo",
-      "category": "Environment",
-      "publishedAt": "2026-12-22T13:18:00Z"
-    },
-    {
-      "id": "047b565254cd06318596",
-      "title": "School assmebly news headlines for December 23: Top Indian, International, Sports and Business updates - Education Times",
-      "description": "School assmebly news headlines for December 23: Top Indian, International, Sports and Business updates Education Times",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYURDSjgza2p4ZDltZHRiYlVZd3EwY2hXMVNNZFYzOG9iaWNldzRIbmJsQUhoVkZ1a3FRWkowM1EwbTdGMFVxbVM1Z1FZUlhaa3luSmxjWEwwSjFWb3k0WV9YNjgwMWFubElBX0hxMm04OTRsVWNxcE03R054Qk5XWVZGNEo3QW0ybHduUklpcENvYTVJZ3EtWE9jQXRmaDVLbUtyM2NGNTJZV0pTVDNQeTJOZTZiZjVPU3F2dVNBMGNELTVscV9VX0UyblJxdmsxc1lCYWRqLWc0ZDJ0QnJLZ2ZxWmZ2bFlvSld5WDhmUG02ZE3SAfgBQVVfeXFMTzAtNEFMb3VnUnVaQmVIU0R3dFh4dFhTZml3Z05TOTVWZUg5bGc4ZHZQdzV6ZzdIbm43UDZqeTVRSDdEMjNmRHRQdjQ1T2pFd0RLNmdUNVhXb04yYVZRelo3WExDbEkwaGNieVd2RWNFREpTX3R3WnY0eWxyNVhYby16d0Rsckpidk81cG5ia3ZuendYakR0bTB0XzNqd3JGbk9qdzZTdjVFWnFDOEQ4MmpxcWJrbkRxX2c5RlU5NE9vWTZjSkR2N2ROVGJzZ1BuejU5MG4tSFZGbEtxQ1VFWUhvS1Vwc3dmMmFKcEJwT2Vqc3N3UmtNQjc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYURDSjgza2p4ZDltZHRiYlVZd3EwY2hXMVNNZFYzOG9iaWNldzRIbmJsQUhoVkZ1a3FRWkowM1EwbTdGMFVxbVM1Z1FZUlhaa3luSmxjWEwwSjFWb3k0WV9YNjgwMWFubElBX0hxMm04OTRsVWNxcE03R054Qk5XWVZGNEo3QW0ybHduUklpcENvYTVJZ3EtWE9jQXRmaDVLbUtyM2NGNTJZV0pTVDNQeTJOZTZiZjVPU3F2dVNBMGNELTVscV9VX0UyblJxdmsxc1lCYWRqLWc0ZDJ0QnJLZ2ZxWmZ2bFlvSld5WDhmUG02ZE3SAfgBQVVfeXFMTzAtNEFMb3VnUnVaQmVIU0R3dFh4dFhTZml3Z05TOTVWZUg5bGc4ZHZQdzV6ZzdIbm43UDZqeTVRSDdEMjNmRHRQdjQ1T2pFd0RLNmdUNVhXb04yYVZRelo3WExDbEkwaGNieVd2RWNFREpTX3R3WnY0eWxyNVhYby16d0Rsckpidk81cG5ia3ZuendYakR0bTB0XzNqd3JGbk9qdzZTdjVFWnFDOEQ4MmpxcWJrbkRxX2c5RlU5NE9vWTZjSkR2N2ROVGJzZ1BuejU5MG4tSFZGbEtxQ1VFWUhvS1Vwc3dmMmFKcEJwT2Vqc3N3UmtNQjc?oc=5",
-      "source": "Education Times",
-      "category": "World",
-      "publishedAt": "2026-12-22T12:35:00Z"
     }
   ],
-  "lastUpdated": "2026-12-29T12:07:44Z",
-  "updatedAt": "2026-12-29T12:07:44Z"
+  "lastUpdated": "2026-12-29T20:18:31Z",
+  "updatedAt": "2026-12-29T20:18:31Z"
 }
