@@ -240,46 +240,167 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-29T03:31:38Z",
-    "lastSuccessfulRun": "2026-12-29T03:31:38Z",
-    "lastUpdated": "2026-12-29T03:31:38Z",
-    "articlesAdded": 14,
+    "lastRun": "2026-12-29T12:07:44Z",
+    "lastSuccessfulRun": "2026-12-29T12:07:44Z",
+    "lastUpdated": "2026-12-29T12:07:44Z",
+    "articlesAdded": 15,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 30,
+    "duplicatesRemoved": 35,
     "failedSources": [],
     "newArticleIds": [
-      "19dc865828ec09599f93",
-      "a7bba7ce64e40da0e065",
-      "2d1a7cd9b1abe74f6dac",
-      "d83d888306236b963449",
-      "2202ebffd6f28f4d48d5",
-      "a9cb453af5ed27a61c31",
-      "56111af255b2d44be1aa",
-      "1c5008e4ef748922ab7d",
-      "37e0f44cfb806fe0b120",
-      "1cea192eb7f150ba4448",
-      "89c0c0bd51be9c85c30d",
-      "3b2b3112a37fef0b2b2f",
-      "1eb2d5158fdb5b11eb7b",
-      "cc0f8e33c4bec440a4bb"
+      "0c5bd3a9c8c1914d4224",
+      "eff131fe048e54c5a6d2",
+      "80c350394677df07c780",
+      "36cb337d67e316691179",
+      "e785a54c457a345c8994",
+      "ab3d1e0b6a40e4757b3e",
+      "a6e16fa72feb899e2467",
+      "8c4b4de35e766b7a9de8",
+      "dddb25acab9758df1a16",
+      "a3e5d7c3be7a7f42f7e0",
+      "c9d61496ada6b9c8e884",
+      "0bdf7399423c65e6c088",
+      "3802aaad312ebb24e38a",
+      "58483167750ee7c90326",
+      "38d34bd9520c2e7d6354"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 6,
+    "articlesRemoved": 5,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 159,
+    "totalArticles": 169,
     "categories": {
-      "World": 132,
+      "World": 142,
       "India": 1,
       "Technology": 3,
-      "Environment": 13,
-      "Disaster": 10
+      "Environment": 12,
+      "Disaster": 11
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "0c5bd3a9c8c1914d4224",
+      "title": "World Affairs Council builds on Dallas’ international history - Dallas News",
+      "description": "World Affairs Council builds on Dallas’ international history Dallas News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSFVSTEZjWHJYNXdFQldWX201UEpHX2J1Q0pfcjZnSEdFLWJDMFQ3VWhkc2ZMQ0dqNTBkc1FTQkY3WHJGZjhYVHhXbENVbjZUUHNKN0JHVWM0bllRWXJkTy05X0h0b3RlcWxkbDNfaGR0WldaOW5lQ3ZKRVBvakpRX20zaVhRdWZfTDkzbl8waG9yTS1za28wMTdYazUzRk4wb0EyNUpMZ0JMUmxUMExv?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSFVSTEZjWHJYNXdFQldWX201UEpHX2J1Q0pfcjZnSEdFLWJDMFQ3VWhkc2ZMQ0dqNTBkc1FTQkY3WHJGZjhYVHhXbENVbjZUUHNKN0JHVWM0bllRWXJkTy05X0h0b3RlcWxkbDNfaGR0WldaOW5lQ3ZKRVBvakpRX20zaVhRdWZfTDkzbl8waG9yTS1za28wMTdYazUzRk4wb0EyNUpMZ0JMUmxUMExv?oc=5",
+      "source": "Dallas News",
+      "category": "World",
+      "publishedAt": "2026-12-29T11:05:41Z"
+    },
+    {
+      "id": "087d19e833e16abe1340",
+      "title": "US military attack on Cuba violates international law says UN chief - UN News",
+      "description": "US military attack on Cuba violates international law says UN chief UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xb0NrVVFVQnBVei1ZU1hNVFd0UFRBVk81VkNoMWdLVEEzR1JHYkUzN09ndlpiTFo0b2NNYXNFYXRvOUFGU0p4ak5mSnpOVlJ3RVZDbXlfUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xb0NrVVFVQnBVei1ZU1hNVFd0UFRBVk81VkNoMWdLVEEzR1JHYkUzN09ndlpiTFo0b2NNYXNFYXRvOUFGU0p4ak5mSnpOVlJ3RVZDbXlfUQ?oc=5",
+      "source": "UN News",
+      "category": "World",
+      "publishedAt": "2026-12-29T10:08:06Z"
+    },
+    {
+      "id": "eff131fe048e54c5a6d2",
+      "title": "‘Illegitimate Act’: Iran's Araghchi Calls US Attack on Cuba ‘Violation of International Law’, Signs Energy Diplomacy MoU - Republic World",
+      "description": "‘Illegitimate Act’: Iran's Araghchi Calls US Attack on Cuba ‘Violation of International Law’, Signs Energy Diplomacy MoU Republic World",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSWhpZ1FxZ3hGT3AwTUZBRlJNUVRZb0w1TXVCV0hkLUZmZkZPSjZwdThJdk9MTkh2OXQzc0d0RkVvdG1ZYnp1VV9jUEN1YmFMX0ZJVVhlblRwZkZCTFN2ZjZLQVUydWdyb2NSRjNpZUNPZTQyWEZ4VWdMQmQ5YTJwRlN5enBnRVZ1c05LRVRfaV8yZEFBQXFadzgyS0ZqYmV3UkxxbUFrYUZhN0xDV25Wak9GX2ZCLWVJTUlMQjN3Z195dHpLVFNBWmVYLUFZeTAwUVFQQlQ2aXM0ODh6SlRqdncwV0hEZE9ObXVYS3NYQlNaanUyb0t6WlNWRU5aZ0F2MWFB0gGIAkFVX3lxTE1pWHM4andybnZGNDFMWmJNS2IwNU1ZazN0cnBONzI1cllOQUdMNEthcDNWeVNNc3NkRDEyVjV6VDctd3poeW51OUY5NXo2VVlwZWNDc29MN29zZmxXLWFrLU5ZNXU4ajJRY2lDcktEVjhFSkxON3FhWmpzbHZPVW5YTEtMdHd6MEJlcGpTeHVaOUViTlhhUlJfeXIwak5pME14VDdfNk1OcmtzeElzZ0JSR3FKT3dHU0ZqUnBhWU5UbDY3Z3BVYVNYdkcwRVd0dkRwam90M1hvNlFDUDV6T2ZuNDRLMXJ6dVpWbnJ4MjN2SmZ5bG5EUW5ldHB3ZmNyaEN0SEJnUUhPRg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSWhpZ1FxZ3hGT3AwTUZBRlJNUVRZb0w1TXVCV0hkLUZmZkZPSjZwdThJdk9MTkh2OXQzc0d0RkVvdG1ZYnp1VV9jUEN1YmFMX0ZJVVhlblRwZkZCTFN2ZjZLQVUydWdyb2NSRjNpZUNPZTQyWEZ4VWdMQmQ5YTJwRlN5enBnRVZ1c05LRVRfaV8yZEFBQXFadzgyS0ZqYmV3UkxxbUFrYUZhN0xDV25Wak9GX2ZCLWVJTUlMQjN3Z195dHpLVFNBWmVYLUFZeTAwUVFQQlQ2aXM0ODh6SlRqdncwV0hEZE9ObXVYS3NYQlNaanUyb0t6WlNWRU5aZ0F2MWFB0gGIAkFVX3lxTE1pWHM4andybnZGNDFMWmJNS2IwNU1ZazN0cnBONzI1cllOQUdMNEthcDNWeVNNc3NkRDEyVjV6VDctd3poeW51OUY5NXo2VVlwZWNDc29MN29zZmxXLWFrLU5ZNXU4ajJRY2lDcktEVjhFSkxON3FhWmpzbHZPVW5YTEtMdHd6MEJlcGpTeHVaOUViTlhhUlJfeXIwak5pME14VDdfNk1OcmtzeElzZ0JSR3FKT3dHU0ZqUnBhWU5UbDY3Z3BVYVNYdkcwRVd0dkRwam90M1hvNlFDUDV6T2ZuNDRLMXJ6dVpWbnJ4MjN2SmZ5bG5EUW5ldHB3ZmNyaEN0SEJnUUhPRg?oc=5",
+      "source": "Republic World",
+      "category": "World",
+      "publishedAt": "2026-12-29T10:00:12Z"
+    },
+    {
+      "id": "80c350394677df07c780",
+      "title": "British couple jailed for espionage in Iran go on hunger strike, appeal to international community for re - The Times of India",
+      "description": "British couple jailed for espionage in Iran go on hunger strike, appeal to international community for re The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNQi04V1NJSTE5WjhlVm5GVG82YUNtR1ROUF81RjRkTm1OMnp2b0tBMjNNR1Q0bXloR0tUQXhSaFdBMzVsYkNCdkJtWEdhRkd4STg5dWJRS1pDTjFmdEFEVUxBLWpGcWpqUnFPZkRiYXBnMHllaXZMLUNHSDRlTDRvOWhseGY3Y2Nfa1dNTTVpM2FPaEs2N29BUnNxVTZvNkFOY3o4NVluN2E2Z2Y2RVF3c0lJNG1YdU1iekp4N0lhSUV0Q1h5YldYY2g4eFVCUXdVMTdIbDdYYWd4S0tUbW1KejdfOHdBcEFZS2NsS1RfUVk3Ty1CQWFaajVvc0JrRVhpd2dFTXJFdncteE5n0gGSAkFVX3lxTE9QRjd0Z1lYWVRzVm1lOEdOOVh6UWF4dk55MElrYjZBOXpxMEltcjJIVUVuYVVzZ3JVS0taS29wdjgwQXZmbXlta1cya0VVVnh6ZmlfaGJqaWtFNWNUeHJDaWJ1MGpUanFMWGpfVkFQMUZSRkZJeWd4SWNMTjUwdjdobnQ3cFdwVnE5WjVlTTR0cFhSVXV4NWdpTTFtcDZMNHBTWVI1Yk5haHRtMlpTeDlnel8za3NJSTctMUlkaGFHMnhzNTR1U3dIQmVGUkJZX1lXekRqLTc2Y3MzRklvbVFKcDJhVWp5VzhWcUdlYnR3RlVwTDAyNUxKcXQ0aUxhSFpIZlo4ZTFWckVGbTE4b2lNa3c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNQi04V1NJSTE5WjhlVm5GVG82YUNtR1ROUF81RjRkTm1OMnp2b0tBMjNNR1Q0bXloR0tUQXhSaFdBMzVsYkNCdkJtWEdhRkd4STg5dWJRS1pDTjFmdEFEVUxBLWpGcWpqUnFPZkRiYXBnMHllaXZMLUNHSDRlTDRvOWhseGY3Y2Nfa1dNTTVpM2FPaEs2N29BUnNxVTZvNkFOY3o4NVluN2E2Z2Y2RVF3c0lJNG1YdU1iekp4N0lhSUV0Q1h5YldYY2g4eFVCUXdVMTdIbDdYYWd4S0tUbW1KejdfOHdBcEFZS2NsS1RfUVk3Ty1CQWFaajVvc0JrRVhpd2dFTXJFdncteE5n0gGSAkFVX3lxTE9QRjd0Z1lYWVRzVm1lOEdOOVh6UWF4dk55MElrYjZBOXpxMEltcjJIVUVuYVVzZ3JVS0taS29wdjgwQXZmbXlta1cya0VVVnh6ZmlfaGJqaWtFNWNUeHJDaWJ1MGpUanFMWGpfVkFQMUZSRkZJeWd4SWNMTjUwdjdobnQ3cFdwVnE5WjVlTTR0cFhSVXV4NWdpTTFtcDZMNHBTWVI1Yk5haHRtMlpTeDlnel8za3NJSTctMUlkaGFHMnhzNTR1U3dIQmVGUkJZX1lXekRqLTc2Y3MzRklvbVFKcDJhVWp5VzhWcUdlYnR3RlVwTDAyNUxKcXQ0aUxhSFpIZlo4ZTFWckVGbTE4b2lNa3c?oc=5",
+      "source": "The Times of India",
+      "category": "World",
+      "publishedAt": "2026-12-29T09:32:00Z"
+    },
+    {
+      "id": "36cb337d67e316691179",
+      "title": "Macron says US strikes on Cuba violated international law, Trump hits back - Yeni Safak English",
+      "description": "Macron says US strikes on Cuba violated international law, Trump hits back Yeni Safak English",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdnlTT2RScVRMc2RDbC1tN2JnVG90b2RFY3B5RFpqRWl5bTFYVmVHb0M4SndxQ3BqblNYRWt2cW9LRVh5azNUeERoRlpFaG5FbGYxOWczcEoyVWlCQ2hyY1JQY1IzTU9PZXMzWVNwWTVDSFUyUFVjOXBadWkzOGtqMEFZLWlBSDI5Z2g2ZzBHckRhNWl4dkZCUU02X2VhaDJnNFhZdmRwemxhbjVkREg1SXRn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdnlTT2RScVRMc2RDbC1tN2JnVG90b2RFY3B5RFpqRWl5bTFYVmVHb0M4SndxQ3BqblNYRWt2cW9LRVh5azNUeERoRlpFaG5FbGYxOWczcEoyVWlCQ2hyY1JQY1IzTU9PZXMzWVNwWTVDSFUyUFVjOXBadWkzOGtqMEFZLWlBSDI5Z2g2ZzBHckRhNWl4dkZCUU02X2VhaDJnNFhZdmRwemxhbjVkREg1SXRn?oc=5",
+      "source": "Yeni Safak English",
+      "category": "World",
+      "publishedAt": "2026-12-29T09:00:43Z"
+    },
+    {
+      "id": "e785a54c457a345c8994",
+      "title": "Limpopo luxury lodge puts SA on the world tourism map with international award - eNCA",
+      "description": "Limpopo luxury lodge puts SA on the world tourism map with international award eNCA",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNay1GZ2hNQVgwdmltN2NreHFValV3RklMOXJwZmc1UHF2R0hIVUQzTGR1UUc5ZW5NVlB3elBIRUs1cTFBSjFIaGZ2bDV5Sll5RXJZTWpCbUY5dUx5enBZS3hhcHgtMFM0dlNQZnNDakgyX1o0dHpvcE0zQmZ4SlphODl6VzNQQWZzdXFjVnVOOERyZkdQWUdSQWtjS0lrb2J6SFJMbEpLd2NzOTFkSV9zMDBOSm02WDA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNay1GZ2hNQVgwdmltN2NreHFValV3RklMOXJwZmc1UHF2R0hIVUQzTGR1UUc5ZW5NVlB3elBIRUs1cTFBSjFIaGZ2bDV5Sll5RXJZTWpCbUY5dUx5enBZS3hhcHgtMFM0dlNQZnNDakgyX1o0dHpvcE0zQmZ4SlphODl6VzNQQWZzdXFjVnVOOERyZkdQWUdSQWtjS0lrb2J6SFJMbEpLd2NzOTFkSV9zMDBOSm02WDA?oc=5",
+      "source": "eNCA",
+      "category": "World",
+      "publishedAt": "2026-12-29T08:48:34Z"
+    },
+    {
+      "id": "ab3d1e0b6a40e4757b3e",
+      "title": "World leaders condemn Trump's airstrikes on Cuba as international crisis deepens - 7NEWS",
+      "description": "World leaders condemn Trump's airstrikes on Cuba as international crisis deepens 7NEWS",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNWF0SG9fR2liUnpmcFdwMFRFNUpKVWVYMlhZTkZIU2lJaUpCb25ORWFUWFFYRGhzMXo4YzI4VzgxT2labUFIblhHNVdtaHpKb0V5Q1BMQnluRHUxbjN2a01FS181d3poVGxUQkRRY0RoYVVuVkpaUGppODZQdFlHMzdfUU1ybGtPTmFPb0R3ZUtjTUNpRDBibFRtZWpFdmFjVWQ3YVNvQ09iNU16V0dxRmZmSjdVR3RFdUVQRU1Cb9IBxAFBVV95cUxNMzJqOU5mYk5DM2ZHT01saU1BT0tnQ0ZqOVYtcTFHNkUtQm02WlFPOHQyQ3JvN1ZDWGZxdllZQklGa1VkZjNWQXp3eC0tOHF2Z3AyVW1ZX19INl9zSWUwREFsTDRpZjI4bkl5VWlKSE4tbmt4dDZJcXdkcnN2cERTM3kzaEY4YjN4WmVFNWZ5MzJxUEdvZU96cDdULVc1VzlPNnhQT2NqUlJqd1U0aFRTS05IQVd0ZFRrU1N2Y2J4UDdSbnhh?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNWF0SG9fR2liUnpmcFdwMFRFNUpKVWVYMlhZTkZIU2lJaUpCb25ORWFUWFFYRGhzMXo4YzI4VzgxT2labUFIblhHNVdtaHpKb0V5Q1BMQnluRHUxbjN2a01FS181d3poVGxUQkRRY0RoYVVuVkpaUGppODZQdFlHMzdfUU1ybGtPTmFPb0R3ZUtjTUNpRDBibFRtZWpFdmFjVWQ3YVNvQ09iNU16V0dxRmZmSjdVR3RFdUVQRU1Cb9IBxAFBVV95cUxNMzJqOU5mYk5DM2ZHT01saU1BT0tnQ0ZqOVYtcTFHNkUtQm02WlFPOHQyQ3JvN1ZDWGZxdllZQklGa1VkZjNWQXp3eC0tOHF2Z3AyVW1ZX19INl9zSWUwREFsTDRpZjI4bkl5VWlKSE4tbmt4dDZJcXdkcnN2cERTM3kzaEY4YjN4WmVFNWZ5MzJxUEdvZU96cDdULVc1VzlPNnhQT2NqUlJqd1U0aFRTS05IQVd0ZFRrU1N2Y2J4UDdSbnhh?oc=5",
+      "source": "7NEWS",
+      "category": "World",
+      "publishedAt": "2026-12-29T08:39:57Z"
+    },
+    {
+      "id": "a6e16fa72feb899e2467",
+      "title": "“Violation of International Law” “End Dictatorship”... World Divided Over Cuba Airstrikes - 매일경제",
+      "description": "“Violation of International Law” “End Dictatorship”... World Divided Over Cuba Airstrikes 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KR2RyU2RpWDRZLWVrVXhMb0Z5U0pJclBlQUlLcXdWcHZRS3BDdGZXekJTWEkwMDR6M05uRDhhTXVYSkpyVGZHSUVaaDFrdm8?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KR2RyU2RpWDRZLWVrVXhMb0Z5U0pJclBlQUlLcXdWcHZRS3BDdGZXekJTWEkwMDR6M05uRDhhTXVYSkpyVGZHSUVaaDFrdm8?oc=5",
+      "source": "매일경제",
+      "category": "World",
+      "publishedAt": "2026-12-29T08:20:09Z"
+    },
+    {
+      "id": "8c4b4de35e766b7a9de8",
+      "title": "US airstrikes: Cuba president leads protest as world leaders condemn attack - The Sun Nigeria",
+      "description": "US airstrikes: Cuba president leads protest as world leaders condemn attack The Sun Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQzBpVllGcDFhZ2twdTB3aDJRV2JTcWc3eXpQdklzajRvRHBqMWpXZlZSa20zXzBiV0Q3NGFxRlB4T0ZGQ1RydWNaS1hvTFZwbXZldGZfdkk1LTFNVlRadGVVbnBIMUdzSmFXLXktVTJrNXBieEVYT3NpRXdMWFpMb2JveDFiRnBnVThNN1VibGtZZzRrVkt2eA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQzBpVllGcDFhZ2twdTB3aDJRV2JTcWc3eXpQdklzajRvRHBqMWpXZlZSa20zXzBiV0Q3NGFxRlB4T0ZGQ1RydWNaS1hvTFZwbXZldGZfdkk1LTFNVlRadGVVbnBIMUdzSmFXLXktVTJrNXBieEVYT3NpRXdMWFpMb2JveDFiRnBnVThNN1VibGtZZzRrVkt2eA?oc=5",
+      "source": "The Sun Nigeria",
+      "category": "World",
+      "publishedAt": "2026-12-29T08:09:31Z"
+    },
+    {
+      "id": "dddb25acab9758df1a16",
+      "title": "Cuban President Urges International Community to Defend His Country After U.S. Strikes on Havana - Garowe Online",
+      "description": "Cuban President Urges International Community to Defend His Country After U.S. Strikes on Havana Garowe Online",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOWdCazV4TEdaeFpvb3FMMmJxcldIV3pRcDNiUTFLRWtiX2FaaWhBcGUxay0tNThRN1dUcUNKNFBxdUVZSDY4UW10WF92aThvcjJjZFVYS3B4NERXaVoyLWlaZkpQdHBDYlZaMXNtTkRmZVdqd0NXaHdzS3JFV1RRME0wQXh6a0dKRVYyR1BnMlY5LUxPY1NENXZBdTZCb0lnVDA3NGhWcFRyRHE1UFdkSkx1ZmhxNHdRWU41NHdDZHQ0Q2NzSW12SUV4anA0QXlqUkhR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOWdCazV4TEdaeFpvb3FMMmJxcldIV3pRcDNiUTFLRWtiX2FaaWhBcGUxay0tNThRN1dUcUNKNFBxdUVZSDY4UW10WF92aThvcjJjZFVYS3B4NERXaVoyLWlaZkpQdHBDYlZaMXNtTkRmZVdqd0NXaHdzS3JFV1RRME0wQXh6a0dKRVYyR1BnMlY5LUxPY1NENXZBdTZCb0lnVDA3NGhWcFRyRHE1UFdkSkx1ZmhxNHdRWU41NHdDZHQ0Q2NzSW12SUV4anA0QXlqUkhR?oc=5",
+      "source": "Garowe Online",
+      "category": "World",
+      "publishedAt": "2026-12-29T05:23:03Z"
+    },
+    {
+      "id": "a3e5d7c3be7a7f42f7e0",
+      "title": "Italian Exhibition Group targets doubling international buyers at SIGEP World - www.marketscreener.com",
+      "description": "Italian Exhibition Group targets doubling international buyers at SIGEP World www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOZTdUZlFDeGdpYkl2R0JCV1VpdVVHMkNHNExoNmJhWjBJUE1rY0tEalhxSTZWc0hLMnI1NUU4R3dmaGFoMFFrd18yTkJaZUVRenQ2alZqa1NOdVFrd1FyVFdKVjJtUTMtLVpnYWUyNGM0VUR3ZjhVRHpUbk5XWmhsRjVKWmJMLVFfRE9TeXVKRWdLWkc1QXFKQWNJb0JHLW9HM2N0b3hyS3VnZU1SS0RWbGtWeklWcUxLUk9kaDBTMzhBWl94dDF3ZWlETFFtUXZoajAyWGphM01vYVlFWW8xbjZqc2lSNmg0dVhaRGFCS29hOGx6YVFBQVRrdlYyY0FUMGVIX2szT09oRmFTSkVnZVJoeGpQLThBQzVKUTVrSFRlb0dOSjlEc0IyTDNoYkRwSVNrdGMwSGJPSjdQcHByLXFTSlhkdVU5V1BMUg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOZTdUZlFDeGdpYkl2R0JCV1VpdVVHMkNHNExoNmJhWjBJUE1rY0tEalhxSTZWc0hLMnI1NUU4R3dmaGFoMFFrd18yTkJaZUVRenQ2alZqa1NOdVFrd1FyVFdKVjJtUTMtLVpnYWUyNGM0VUR3ZjhVRHpUbk5XWmhsRjVKWmJMLVFfRE9TeXVKRWdLWkc1QXFKQWNJb0JHLW9HM2N0b3hyS3VnZU1SS0RWbGtWeklWcUxLUk9kaDBTMzhBWl94dDF3ZWlETFFtUXZoajAyWGphM01vYVlFWW8xbjZqc2lSNmg0dVhaRGFCS29hOGx6YVFBQVRrdlYyY0FUMGVIX2szT09oRmFTSkVnZVJoeGpQLThBQzVKUTVrSFRlb0dOSjlEc0IyTDNoYkRwSVNrdGMwSGJPSjdQcHByLXFTSlhkdVU5V1BMUg?oc=5",
+      "source": "www.marketscreener.com",
+      "category": "World",
+      "publishedAt": "2026-12-29T05:02:09Z"
+    },
+    {
+      "id": "c9d61496ada6b9c8e884",
+      "title": "US strikes on Cuba draw global concern as Canada, Brazil, Mexico, EU call for restraint - The Economic Times",
+      "description": "US strikes on Cuba draw global concern as Canada, Brazil, Mexico, EU call for restraint The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNU2l0Qm4wem5rNXprRE45M1JGWTF0WUJPeE1hdi01X0JlY2VYdTYxb3p5cUxmM0FsdnhKek1FYnp6NWY2VE1WaFR1anZWX19KOEJoenZub01ZazIwakNmalo2NC11aHF5R1BVWC1GeGoyQ3J3b0xCTUZmQUZvcXBubkVJYVVIMkMxcURBQ0lVSElrQTdMM3pGS09HbUppc0wyQzhORXV3b0k5b1o4NVNfeUZnOUxtMDBYaW5jQmwtUVV5R1FsUFkyYjlHd0tKWmN2d0NUYzU0M2FGUE52bDE0NFl4ZWNoZ2dhSjNGYtIB8gFBVV95cUxNSTk5S28yekZyb294aHVQZWFmUUE3aDF1UWNZVkFzWnpQS0NvWXJtc3R4V3JrQ2dBMmpHMnFFcVV2dm00U09iWWt5ZFRqazFRa3hhV2NmYVdxeTQ4VjJpcnRFd1RWZU5nQzlBWWc0V19RWXVoeFlGOVpEUnFINUdHeW5sSnhucnlZVEl4TnBMYkFKMHpUQUo5Qm9JQzhBVFZNVEluR09obTdOejZtaDduUy1CTlFUbzhsaWJ2cGxKWGE3SE0tTEh2LW5IN0VJYnNadW5uYUl3VklYN25NNGRTVFZRWDdMR2t3TUNuUTZsaVRDZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNU2l0Qm4wem5rNXprRE45M1JGWTF0WUJPeE1hdi01X0JlY2VYdTYxb3p5cUxmM0FsdnhKek1FYnp6NWY2VE1WaFR1anZWX19KOEJoenZub01ZazIwakNmalo2NC11aHF5R1BVWC1GeGoyQ3J3b0xCTUZmQUZvcXBubkVJYVVIMkMxcURBQ0lVSElrQTdMM3pGS09HbUppc0wyQzhORXV3b0k5b1o4NVNfeUZnOUxtMDBYaW5jQmwtUVV5R1FsUFkyYjlHd0tKWmN2d0NUYzU0M2FGUE52bDE0NFl4ZWNoZ2dhSjNGYtIB8gFBVV95cUxNSTk5S28yekZyb294aHVQZWFmUUE3aDF1UWNZVkFzWnpQS0NvWXJtc3R4V3JrQ2dBMmpHMnFFcVV2dm00U09iWWt5ZFRqazFRa3hhV2NmYVdxeTQ4VjJpcnRFd1RWZU5nQzlBWWc0V19RWXVoeFlGOVpEUnFINUdHeW5sSnhucnlZVEl4TnBMYkFKMHpUQUo5Qm9JQzhBVFZNVEluR09obTdOejZtaDduUy1CTlFUbzhsaWJ2cGxKWGE3SE0tTEh2LW5IN0VJYnNadW5uYUl3VklYN25NNGRTVFZRWDdMR2t3TUNuUTZsaVRDZw?oc=5",
+      "source": "The Economic Times",
+      "category": "World",
+      "publishedAt": "2026-12-29T04:25:01Z"
+    },
     {
       "id": "19dc865828ec09599f93",
       "title": "'Flagrant violations of international law': China condemns US strike on Cuba - The Times of India",
@@ -311,6 +432,16 @@
       "publishedAt": "2026-12-29T01:11:43Z"
     },
     {
+      "id": "1c5008e4ef748922ab7d",
+      "title": "International News: A 500-year legacy, Beretta celebrates being world’s oldest family-run gunmaker - Belize News and Opinion on www.breakingbelizenews.com",
+      "description": "International News: A 500-year legacy, Beretta celebrates being world’s oldest family-run gunmaker Belize News and Opinion on www.breakingbelizenews.com",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaUJDdzNQNHZ2eVZKVzZsclY2czV0MVY3MHFWMzRvN25rVzd2NHNzdUlFbHdFUFprdUZGd0Y4Wmo3d0ExOWx0MmUzN20xRHVSOGE1c3o0Z0x2Vkt3N3NodWVrVF9TbTN2R3REakRPWUcxODk2b240YVNzVDBkVEE0QkVYcTctRVdJVHVsOVBMbENhM25NTnE2elAtanhhOTU1c1FmZ2x2OWVKS3NwUkM2WTMzT1JNbUxIU3ZIX1FKMTdDQ05HNTFQbFB4dnBGV1IyOGZQc0ZKcXo2Zw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaUJDdzNQNHZ2eVZKVzZsclY2czV0MVY3MHFWMzRvN25rVzd2NHNzdUlFbHdFUFprdUZGd0Y4Wmo3d0ExOWx0MmUzN20xRHVSOGE1c3o0Z0x2Vkt3N3NodWVrVF9TbTN2R3REakRPWUcxODk2b240YVNzVDBkVEE0QkVYcTctRVdJVHVsOVBMbENhM25NTnE2elAtanhhOTU1c1FmZ2x2OWVKS3NwUkM2WTMzT1JNbUxIU3ZIX1FKMTdDQ05HNTFQbFB4dnBGV1IyOGZQc0ZKcXo2Zw?oc=5",
+      "source": "Belize News and Opinion on www.breakingbelizenews.com",
+      "category": "World",
+      "publishedAt": "2026-12-29T00:54:47Z"
+    },
+    {
       "id": "2d1a7cd9b1abe74f6dac",
       "title": "'THE WORLD MUST SPEAK UP': Mexico's President Condemns Trump's Cuba Aggression - The Times of India",
       "description": "'THE WORLD MUST SPEAK UP': Mexico's President Condemns Trump's Cuba Aggression The Times of India",
@@ -329,6 +460,16 @@
       "source": "ANI News",
       "category": "World",
       "publishedAt": "2026-12-29T00:51:00Z"
+    },
+    {
+      "id": "0bdf7399423c65e6c088",
+      "title": "Cuba President Diaz-Canel accuses US of 'genocide' against Cuban people after military strikes - The Economic Times",
+      "description": "Cuba President Diaz-Canel accuses US of 'genocide' against Cuban people after military strikes The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNX1BqWm1jV005bV9tM1dxZGlKNVJOanZHVl9heU1HcjdBbFZNVzFPRWN0VHpTY0RpcE9QU0lNdGNLc1hfX2tMT1B3WUoyQnJPc1U1MEpkU1U2alFUb1JRa3Z2MjAzT044eVg0U2RPdW5ZM0VyNmt5bmgzWENOUVZkR0l2V2JkcFhKeEVUb19sSjhVRnVpTllIYVFKM055dDJmNDlyOUp6MGFBQVl4cVVoNVhUZEcyTTA2WUFUZk1tZnhOcTNZSGNsbVZsQ2dqYkg1ZXJuTzl6aUh4RWUxQjdWR3kyXy1TVHVZRXJVaDU4eDJ6NlVpQmdEUnRtT3pYUFhQc2dibXdBMNIBjAJBVV95cUxOV1RQR1F4WTFfVnNlOU1oZjVSU0JCOXVJYlhUNExCcFlzMkpZbHltanpHTEk3ZzZ2OGQ1ZDNJdFZRLUVfWU8xMENnTS1fWFR2VHhiT0RyV29sVXYybHp4NFl4b2NGbzlBR0pSQjZvb1NOYlZTNlFTVnQ5WWxIV2pHTE5lSmIweGJJV0Q4LVNlTXBpcmRyM09jSm94eWtXWjVyc1M0QWt1cE13M1JVUUp1WGkzUERhbVk5RU1HWjRhdFQ0aHQzbGdhdHJjQ0xpLWxfY3hzcURkaS01X0JSWmNGc1hkajNXRl9XSENyMTlqZzVHR2xpVThWVl9zaWNYdkZ1a1NmeTFLNEpPcnox?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNX1BqWm1jV005bV9tM1dxZGlKNVJOanZHVl9heU1HcjdBbFZNVzFPRWN0VHpTY0RpcE9QU0lNdGNLc1hfX2tMT1B3WUoyQnJPc1U1MEpkU1U2alFUb1JRa3Z2MjAzT044eVg0U2RPdW5ZM0VyNmt5bmgzWENOUVZkR0l2V2JkcFhKeEVUb19sSjhVRnVpTllIYVFKM055dDJmNDlyOUp6MGFBQVl4cVVoNVhUZEcyTTA2WUFUZk1tZnhOcTNZSGNsbVZsQ2dqYkg1ZXJuTzl6aUh4RWUxQjdWR3kyXy1TVHVZRXJVaDU4eDJ6NlVpQmdEUnRtT3pYUFhQc2dibXdBMNIBjAJBVV95cUxOV1RQR1F4WTFfVnNlOU1oZjVSU0JCOXVJYlhUNExCcFlzMkpZbHltanpHTEk3ZzZ2OGQ1ZDNJdFZRLUVfWU8xMENnTS1fWFR2VHhiT0RyV29sVXYybHp4NFl4b2NGbzlBR0pSQjZvb1NOYlZTNlFTVnQ5WWxIV2pHTE5lSmIweGJJV0Q4LVNlTXBpcmRyM09jSm94eWtXWjVyc1M0QWt1cE13M1JVUUp1WGkzUERhbVk5RU1HWjRhdFQ0aHQzbGdhdHJjQ0xpLWxfY3hzcURkaS01X0JSWmNGc1hkajNXRl9XSENyMTlqZzVHR2xpVThWVl9zaWNYdkZ1a1NmeTFLNEpPcnox?oc=5",
+      "source": "The Economic Times",
+      "category": "World",
+      "publishedAt": "2026-12-29T00:45:42Z"
     },
     {
       "id": "2202ebffd6f28f4d48d5",
@@ -351,6 +492,16 @@
       "publishedAt": "2026-12-28T23:30:00Z"
     },
     {
+      "id": "3802aaad312ebb24e38a",
+      "title": "World Leaders Join Condemnation of US Strikes on Cuba - Bloomberg.com",
+      "description": "World Leaders Join Condemnation of US Strikes on Cuba Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLXdLVy1ucW5vNUpfRE80N0ZEZkpBMlNaMXZlRlB6WWx5ZzJPeGIwVktoWVlzT0tFOUNXOHBjR28tY1daNDcxbzkzRHF2dTNtY3BnUTV4UzczVHFkWWl2dnlqWm54VUZ0bHFLemFTdlhCRnI0RFJwQm5HU04zX3BrNElXSEpjRWxUWHZEam9HNWd3dkFLNTJGY1ZDZ216UzFlQnFFV1JxcF84WHBwb3c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLXdLVy1ucW5vNUpfRE80N0ZEZkpBMlNaMXZlRlB6WWx5ZzJPeGIwVktoWVlzT0tFOUNXOHBjR28tY1daNDcxbzkzRHF2dTNtY3BnUTV4UzczVHFkWWl2dnlqWm54VUZ0bHFLemFTdlhCRnI0RFJwQm5HU04zX3BrNElXSEpjRWxUWHZEam9HNWd3dkFLNTJGY1ZDZ216UzFlQnFFV1JxcF84WHBwb3c?oc=5",
+      "source": "Bloomberg.com",
+      "category": "World",
+      "publishedAt": "2026-12-28T23:01:26Z"
+    },
+    {
       "id": "56111af255b2d44be1aa",
       "title": "Trump's Cuba strikes spark international outcry, Argentina backs US - NST Online",
       "description": "Trump's Cuba strikes spark international outcry, Argentina backs US NST Online",
@@ -359,16 +510,6 @@
       "source": "NST Online",
       "category": "World",
       "publishedAt": "2026-12-28T22:22:02Z"
-    },
-    {
-      "id": "1c5008e4ef748922ab7d",
-      "title": "International News: A 500-year legacy, Beretta celebrates being world’s oldest family-run gunmaker - Belize News and Opinion on www.breakingbelizenews.com",
-      "description": "International News: A 500-year legacy, Beretta celebrates being world’s oldest family-run gunmaker Belize News and Opinion on www.breakingbelizenews.com",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaUJDdzNQNHZ2eVZKVzZsclY2czV0MVY3MHFWMzRvN25rVzd2NHNzdUlFbHdFUFprdUZGd0Y4Wmo3d0ExOWx0MmUzN20xRHVSOGE1c3o0Z0x2Vkt3N3NodWVrVF9TbTN2R3REakRPWUcxODk2b240YVNzVDBkVEE0QkVYcTctRVdJVHVsOVBMbENhM25NTnE2elAtanhhOTU1c1FmZ2x2OWVKS3NwUkM2WTMzT1JNbUxIU3ZIX1FKMTdDQ05HNTFQbFB4dnBGV1IyOGZQc0ZKcXo2Zw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaUJDdzNQNHZ2eVZKVzZsclY2czV0MVY3MHFWMzRvN25rVzd2NHNzdUlFbHdFUFprdUZGd0Y4Wmo3d0ExOWx0MmUzN20xRHVSOGE1c3o0Z0x2Vkt3N3NodWVrVF9TbTN2R3REakRPWUcxODk2b240YVNzVDBkVEE0QkVYcTctRVdJVHVsOVBMbENhM25NTnE2elAtanhhOTU1c1FmZ2x2OWVKS3NwUkM2WTMzT1JNbUxIU3ZIX1FKMTdDQ05HNTFQbFB4dnBGV1IyOGZQc0ZKcXo2Zw?oc=5",
-      "source": "Belize News and Opinion on www.breakingbelizenews.com",
-      "category": "World",
-      "publishedAt": "2026-12-28T22:04:55Z"
     },
     {
       "id": "37e0f44cfb806fe0b120",
@@ -399,6 +540,16 @@
       "source": "U.S. News & World Report",
       "category": "World",
       "publishedAt": "2026-12-28T21:19:06Z"
+    },
+    {
+      "id": "58483167750ee7c90326",
+      "title": "Heatwave warning for Queensland as more rain on way for far north - ABC News & Headlines – Australian Broadcasting Corporation",
+      "description": "Heatwave warning for Queensland as more rain on way for far north ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM3BuclFvbktCMmVvX1c4NENlTHFNRVZSZnRhVTlyNURQUVdTNnhmN2hEa3V0dVhGUzYyd3lXOXV3Tko0Rzdqd05CRzUweHo0dlRDdGVucUpuZEF4X1hLTXhNTVdfY2V5Z0FWY3JJOVlmdGhzaWJzY2tkQmRUcWt3LXUwaDhMSmFzMGhJbF80ek9hSnRUVnhDcVRPRDQ3QlY2bjBLVFN5azk5a0FTNlE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM3BuclFvbktCMmVvX1c4NENlTHFNRVZSZnRhVTlyNURQUVdTNnhmN2hEa3V0dVhGUzYyd3lXOXV3Tko0Rzdqd05CRzUweHo0dlRDdGVucUpuZEF4X1hLTXhNTVdfY2V5Z0FWY3JJOVlmdGhzaWJzY2tkQmRUcWt3LXUwaDhMSmFzMGhJbF80ek9hSnRUVnhDcVRPRDQ3QlY2bjBLVFN5azk5a0FTNlE?oc=5",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "category": "Disaster",
+      "publishedAt": "2026-12-28T20:52:04Z"
     },
     {
       "id": "e443fe5fd4e437b60a02",
@@ -481,6 +632,16 @@
       "publishedAt": "2026-12-28T18:34:03Z"
     },
     {
+      "id": "38d34bd9520c2e7d6354",
+      "title": "The U.S. strike on Cuba was almost certainly a violation of international law, experts say - CTV News",
+      "description": "The U.S. strike on Cuba was almost certainly a violation of international law, experts say CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRGRKSUlwQmxsMFZFamhvNmk3TERTUkFBZkI2MnlZNG1kNkcwcGlyTmM1cktTYVQ1bzBwLWRGdVYtaEFZbnRaNFdGbExXeWp6ZXdZRUhkNDU5S2RWNHdzLUtmOGhoWWRiMlFJb08zV3BVWG9aaTRhRUROdmExUEhjX0dMLXVYa2JMZzdXb2d5eVJiRzJGSjNNM2tHeGtjblpIYm9SSDBiMTBBVkRHMzFHNkpQTWctV3dGZmZ0aV9Vd0RKVVU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRGRKSUlwQmxsMFZFamhvNmk3TERTUkFBZkI2MnlZNG1kNkcwcGlyTmM1cktTYVQ1bzBwLWRGdVYtaEFZbnRaNFdGbExXeWp6ZXdZRUhkNDU5S2RWNHdzLUtmOGhoWWRiMlFJb08zV3BVWG9aaTRhRUROdmExUEhjX0dMLXVYa2JMZzdXb2d5eVJiRzJGSjNNM2tHeGtjblpIYm9SSDBiMTBBVkRHMzFHNkpQTWctV3dGZmZ0aV9Vd0RKVVU?oc=5",
+      "source": "CTV News",
+      "category": "World",
+      "publishedAt": "2026-12-28T18:11:17Z"
+    },
+    {
       "id": "f1423eb865d496be2002",
       "title": "Catherine Connolly among world leaders to condemn US attack on Cuba as ‘breach of international law’ - The Irish Times",
       "description": "Catherine Connolly among world leaders to condemn US attack on Cuba as ‘breach of international law’ The Irish Times",
@@ -519,16 +680,6 @@
       "source": "PBS",
       "category": "World",
       "publishedAt": "2026-12-28T15:51:17Z"
-    },
-    {
-      "id": "087d19e833e16abe1340",
-      "title": "US military attack on Cuba violates international law says UN chief - UN News",
-      "description": "US military attack on Cuba violates international law says UN chief UN News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xb0NrVVFVQnBVei1ZU1hNVFd0UFRBVk81VkNoMWdLVEEzR1JHYkUzN09ndlpiTFo0b2NNYXNFYXRvOUFGU0p4ak5mSnpOVlJ3RVZDbXlfUQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xb0NrVVFVQnBVei1ZU1hNVFd0UFRBVk81VkNoMWdLVEEzR1JHYkUzN09ndlpiTFo0b2NNYXNFYXRvOUFGU0p4ak5mSnpOVlJ3RVZDbXlfUQ?oc=5",
-      "source": "UN News",
-      "category": "World",
-      "publishedAt": "2026-12-28T15:50:43Z"
     },
     {
       "id": "fa080e0aabcf853122da",
@@ -1819,58 +1970,8 @@
       "source": "Education Times",
       "category": "World",
       "publishedAt": "2026-12-22T12:35:00Z"
-    },
-    {
-      "id": "55558bfa28c8719f3c0e",
-      "title": "European Commission approves state funding for two Dukovany NPP units — Radio Prague International - UA.NEWS",
-      "description": "European Commission approves state funding for two Dukovany NPP units — Radio Prague International UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdmVQM0VmREs1eHlwMW45TGpBaXVvbUJrQW5MU01aeUJYTnk4a3JJNXgxLWZiZHQ1aTI2dk1RZk1ZXzFKRm81Szd0MnhkWTZhOWROWHZFUHRENkhtajl0eUhkSTgzaWR3QTViVFhyRDVseEN0T2dXcG9JM0ZWZDNRSERBalJ3VHlnMzZ2dDdyY2NPSVVQRFBoS3VQcWNaS3JVLTZkeHk3V1lYTTVvOXYzNjhRYmptZi12dlRwM3lnY0hCZjlWM2c?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdmVQM0VmREs1eHlwMW45TGpBaXVvbUJrQW5MU01aeUJYTnk4a3JJNXgxLWZiZHQ1aTI2dk1RZk1ZXzFKRm81Szd0MnhkWTZhOWROWHZFUHRENkhtajl0eUhkSTgzaWR3QTViVFhyRDVseEN0T2dXcG9JM0ZWZDNRSERBalJ3VHlnMzZ2dDdyY2NPSVVQRFBoS3VQcWNaS3JVLTZkeHk3V1lYTTVvOXYzNjhRYmptZi12dlRwM3lnY0hCZjlWM2c?oc=5",
-      "source": "UA.NEWS",
-      "category": "World",
-      "publishedAt": "2026-12-22T11:49:42Z"
-    },
-    {
-      "id": "ddb5181fabae1ad626ad",
-      "title": "Macron calls for new international force for southern Lebanon - Hürriyet Daily News",
-      "description": "Macron calls for new international force for southern Lebanon Hürriyet Daily News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWtWUVByMHhUa3BsYi1DeVlRekpZSVh6Zm1kMGZRQzZjQ0FJbVQxcmF0MlFlWkhURVRySzNFMHlPQlQtdjlsMmpBVmhIa1RvaUd6SURYRmFzRDluUzBNYzAxTGVFcEd2YmFBM1hmVmh3UnFrVWk0LUw0UDNlM1NadVlwYWlWMDlEak82cnppaXN2S0djUWxiOFQxcXNXLXBzMkYwXw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWtWUVByMHhUa3BsYi1DeVlRekpZSVh6Zm1kMGZRQzZjQ0FJbVQxcmF0MlFlWkhURVRySzNFMHlPQlQtdjlsMmpBVmhIa1RvaUd6SURYRmFzRDluUzBNYzAxTGVFcEd2YmFBM1hmVmh3UnFrVWk0LUw0UDNlM1NadVlwYWlWMDlEak82cnppaXN2S0djUWxiOFQxcXNXLXBzMkYwXw?oc=5",
-      "source": "Hürriyet Daily News",
-      "category": "World",
-      "publishedAt": "2026-12-22T09:36:05Z"
-    },
-    {
-      "id": "c371673be4d363717250",
-      "title": "Tech Review 2026: Climate challenges and environmental responses - CGTN",
-      "description": "Tech Review 2026: Climate challenges and environmental responses CGTN",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSl9RWEZiSUFyTWxRcTJBaWxVWF9tOUs4QjZscTlLYzhDZ3Q2VVZSQmpKYlQ0SlA0MDRKaVV6bUxIOXppSGQxdWRCa1l1NnI4Z0EwT0x3cWJaaTZKMDVJX19BQWFCLUNxeUIxWVpKU0paLXZIVE5pUm5zekYzTEZWbWtUZjd5ZWlfMDctWGd0ZXhrWlVuSTJWOHRDN1g0eEs2b0hZaEx5REktbnk2Y1dfVnI0dlFXaTFfbDRmTQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSl9RWEZiSUFyTWxRcTJBaWxVWF9tOUs4QjZscTlLYzhDZ3Q2VVZSQmpKYlQ0SlA0MDRKaVV6bUxIOXppSGQxdWRCa1l1NnI4Z0EwT0x3cWJaaTZKMDVJX19BQWFCLUNxeUIxWVpKU0paLXZIVE5pUm5zekYzTEZWbWtUZjd5ZWlfMDctWGd0ZXhrWlVuSTJWOHRDN1g0eEs2b0hZaEx5REktbnk2Y1dfVnI0dlFXaTFfbDRmTQ?oc=5",
-      "source": "CGTN",
-      "category": "Environment",
-      "publishedAt": "2026-12-22T07:01:51Z"
-    },
-    {
-      "id": "8f81663917f6c6f3d450",
-      "title": "BLS International Strengthens Its Global Footprint With Technology-led Services - BW Marketing World",
-      "description": "BLS International Strengthens Its Global Footprint With Technology-led Services BW Marketing World",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcEkxUGpHUXhtWndZczlxZm9EQ0REQWpXUjNLZFlwRFlleHJCN1YwMEhtMUwtUkNzZ3ptbTRLR19CNHFjSDR1LW52ZlEyai1tSENpbUlHc3hyRWRNdEVRNVpCa3d3Slo2MEtXcGZhU3lESzZ4dkhRaWt1bUhNbWYteHJEbURMcXNzZm9fb1hmVUdteUJ0WjlLS25pUTUxeDg1Z1hSZjZwd1l4Tml1X3NQdFdNNDZqLU5HeE5ISno1NG5VVWNFVWc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcEkxUGpHUXhtWndZczlxZm9EQ0REQWpXUjNLZFlwRFlleHJCN1YwMEhtMUwtUkNzZ3ptbTRLR19CNHFjSDR1LW52ZlEyai1tSENpbUlHc3hyRWRNdEVRNVpCa3d3Slo2MEtXcGZhU3lESzZ4dkhRaWt1bUhNbWYteHJEbURMcXNzZm9fb1hmVUdteUJ0WjlLS25pUTUxeDg1Z1hSZjZwd1l4Tml1X3NQdFdNNDZqLU5HeE5ISno1NG5VVWNFVWc?oc=5",
-      "source": "BW Marketing World",
-      "category": "World",
-      "publishedAt": "2026-12-22T06:42:35Z"
-    },
-    {
-      "id": "1dd10dd56152f7381d33",
-      "title": "Sun World International Leans Into Category Trends; Elena Hernandez Highlights More Opportunities for Growth - AndNowUKnow",
-      "description": "Sun World International Leans Into Category Trends; Elena Hernandez Highlights More Opportunities for Growth AndNowUKnow",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZnZFTzdSazNwUFlIQnVSenFwdWF1YzNXeFBvX2lHMlpoQ192UHVhNUZsdHB4SUMxX2xWMmJwVWxZLUxSaHh4clB5UW1mR0JGV0xDTlZWSTd3T3hWdUZHR0ZwdlpyR0NaT0NTYlNESG1udnMybC1DNXFfQTV0V1dKWE1EdEY1d3Zva25WdFVDcGZiRWFYYnRCVXBkbHdnZGlZeXNYZXZBRklncHNCeDM2cmJyTTFPWHJpLXBzaTBrLWpwNm5lQjFrVzhQTVNCdw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZnZFTzdSazNwUFlIQnVSenFwdWF1YzNXeFBvX2lHMlpoQ192UHVhNUZsdHB4SUMxX2xWMmJwVWxZLUxSaHh4clB5UW1mR0JGV0xDTlZWSTd3T3hWdUZHR0ZwdlpyR0NaT0NTYlNESG1udnMybC1DNXFfQTV0V1dKWE1EdEY1d3Zva25WdFVDcGZiRWFYYnRCVXBkbHdnZGlZeXNYZXZBRklncHNCeDM2cmJyTTFPWHJpLXBzaTBrLWpwNm5lQjFrVzhQTVNCdw?oc=5",
-      "source": "AndNowUKnow",
-      "category": "World",
-      "publishedAt": "2026-12-22T04:48:13Z"
     }
   ],
-  "lastUpdated": "2026-12-29T03:31:38Z",
-  "updatedAt": "2026-12-29T03:31:38Z"
+  "lastUpdated": "2026-12-29T12:07:44Z",
+  "updatedAt": "2026-12-29T12:07:44Z"
 }
