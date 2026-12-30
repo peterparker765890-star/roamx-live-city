@@ -240,40 +240,135 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-30T01:28:18Z",
-    "lastSuccessfulRun": "2026-12-30T01:28:18Z",
-    "lastUpdated": "2026-12-30T01:28:18Z",
-    "articlesAdded": 8,
+    "lastRun": "2026-12-30T08:29:18Z",
+    "lastSuccessfulRun": "2026-12-30T08:29:18Z",
+    "lastUpdated": "2026-12-30T08:29:18Z",
+    "articlesAdded": 13,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 30,
+    "duplicatesRemoved": 28,
     "failedSources": [],
     "newArticleIds": [
-      "24d32d36c272beb5c6f6",
-      "544d2eaa94a7be69dfd8",
-      "40010ba5915f8a4ce6ea",
-      "43c2f5b7b9187056ed8b",
-      "537019e618ef2a8ccddf",
-      "d793f42a33c70cd2c31f",
-      "2295e110208ae1c9b1a0",
-      "bd400cb497a1e262353e"
+      "4267fa5431187f38a945",
+      "e1ac7cd69a8e0075b61a",
+      "a79eb91ae78963f54e2c",
+      "2135a5fa295b9859521b",
+      "3c94fe55e340947f09db",
+      "2d2ab268a043b2bdaccd",
+      "56e1be44cf53aa0aa23c",
+      "04463519abf15cb1db62",
+      "afb9ef96c5abf9120ced",
+      "16702a3afe1ae6ec34f8",
+      "6b05c257f78204eded63",
+      "891c80b7b8a3847e5cda",
+      "29912894c7ae1bc4a4f5"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 4,
+    "articlesRemoved": 11,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 170,
+    "totalArticles": 172,
     "categories": {
-      "World": 146,
-      "India": 1,
+      "World": 149,
+      "India": 0,
       "Technology": 3,
-      "Environment": 10,
-      "Disaster": 10
+      "Environment": 11,
+      "Disaster": 9
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "4267fa5431187f38a945",
+      "title": "Göteborg Festival Unveils First International Documentary Competition, Featuring ‘Hazara Town,’ ‘Father’s House,’ ‘Ashland’ - Yahoo News UK",
+      "description": "Göteborg Festival Unveils First International Documentary Competition, Featuring ‘Hazara Town,’ ‘Father’s House,’ ‘Ashland’ Yahoo News UK",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CRmo3VFdiMU82dnpleUZPa2RSdzBmMURyMFRZdFp1Q3NMVTZJbTVjc3JvSjlLbGUyMnF1WWFXTld6a1IwZmNVeVlTRWd3RHFXd05GazNlcmRTNWstelFMQXI4Z2hfdW9udVpXOEVhQk1raGYzQ3lEanp6VWI?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CRmo3VFdiMU82dnpleUZPa2RSdzBmMURyMFRZdFp1Q3NMVTZJbTVjc3JvSjlLbGUyMnF1WWFXTld6a1IwZmNVeVlTRWd3RHFXd05GazNlcmRTNWstelFMQXI4Z2hfdW9udVpXOEVhQk1raGYzQ3lEanp6VWI?oc=5",
+      "source": "Yahoo News UK",
+      "category": "World",
+      "publishedAt": "2026-12-30T08:00:03Z"
+    },
+    {
+      "id": "e1ac7cd69a8e0075b61a",
+      "title": "World No. 1 Elena Rybakina set for Brisbane International - Kursiv Media",
+      "description": "World No. 1 Elena Rybakina set for Brisbane International Kursiv Media",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdVZoMURGVmQzU1RadFJHanprRTBDNVhGT1VveFc1ekVUOGRiOVluVTJZRGFtcncxT1RFQ3Q2VFlpbktJb2hfQ2dPZlhjT0I1T1NxTHJWNDNVVUt0X1IwOVVyTkg2QXAtalNpYTEwSWFOT1FTYVc3LWNDRlpVUkkzZnlRWlNDTGNnTGFuNG94R2RmREg2STRMUXdHdi1ZTnRlOHdUcG11Sms?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdVZoMURGVmQzU1RadFJHanprRTBDNVhGT1VveFc1ekVUOGRiOVluVTJZRGFtcncxT1RFQ3Q2VFlpbktJb2hfQ2dPZlhjT0I1T1NxTHJWNDNVVUt0X1IwOVVyTkg2QXAtalNpYTEwSWFOT1FTYVc3LWNDRlpVUkkzZnlRWlNDTGNnTGFuNG94R2RmREg2STRMUXdHdi1ZTnRlOHdUcG11Sms?oc=5",
+      "source": "Kursiv Media",
+      "category": "World",
+      "publishedAt": "2026-12-30T05:42:22Z"
+    },
+    {
+      "id": "a79eb91ae78963f54e2c",
+      "title": "Over 100 US-based international law experts condemn Cuba strike, call US military action 'manifestly unlawful' - ANI News",
+      "description": "Over 100 US-based international law experts condemn Cuba strike, call US military action 'manifestly unlawful' ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNb0lsaVZvVER1b2R2Tmg5b3RsalBXTDVHbFFIRkdZTFljaFJWSksxN3E2endxU09qUGt0cnRVUGQwanhmN1VpTkNwT0dnXzJCbHAxVWM0amw5aUE4OFhBcTRVQ0JoVzVqcUFaR0VOdHFlMWdKLVlyYWs0c0YxTjBReFVNa0FsNkNrZUJTX25iN0c2cm1vaHB2X3lIRjJsR2p2MFFqWmxKbU9vUDVNcEN4dl9Wd2xKbW9nSWItdEs5TFZmVUkyOEIwdFhabUVfbkttaS1UNURxSEs4dmFLbk9MSXJvZ2VELVhwSmpPZHpoUXY?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNb0lsaVZvVER1b2R2Tmg5b3RsalBXTDVHbFFIRkdZTFljaFJWSksxN3E2endxU09qUGt0cnRVUGQwanhmN1VpTkNwT0dnXzJCbHAxVWM0amw5aUE4OFhBcTRVQ0JoVzVqcUFaR0VOdHFlMWdKLVlyYWs0c0YxTjBReFVNa0FsNkNrZUJTX25iN0c2cm1vaHB2X3lIRjJsR2p2MFFqWmxKbU9vUDVNcEN4dl9Wd2xKbW9nSWItdEs5TFZmVUkyOEIwdFhabUVfbkttaS1UNURxSEs4dmFLbk9MSXJvZ2VELVhwSmpPZHpoUXY?oc=5",
+      "source": "ANI News",
+      "category": "World",
+      "publishedAt": "2026-12-30T05:40:51Z"
+    },
+    {
+      "id": "2135a5fa295b9859521b",
+      "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport - thecanadianpressnews.ca",
+      "description": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport thecanadianpressnews.ca",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOTW9QR0RIWUxXVjh6ZVF2RVhXc2x4ZkdPd2VYVGJzVTBvRVluQWl3WHAxdHloREVTQ3hpUE5tU0lGUDlVdEZpUHhySnV3bE1TYnpuUGJwaXVKeUZ4dFJXNFBDNnBzT0FMVUY2dUsybWpLRWpTR2pHUm1fTXd5RDFFTWtITWNobWJlMlpBNzREUFVvUlFKWHZrcUNSdFhPcHZkN09FdW9LNUJ1WVI2d245eHdSOThsa0FFcXE1RENxMm5TdHgxM19zSzY3eU1LUkxWRmhMNy1VWTJMZ3VuREZKWVFCQU8xclRmVzl3cnRWWGhVWE94Y1UtT29TMDZ3WjM5MUxrRGMtTGFYOGJOQ245YzRXNXBvdE1vNmc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOTW9QR0RIWUxXVjh6ZVF2RVhXc2x4ZkdPd2VYVGJzVTBvRVluQWl3WHAxdHloREVTQ3hpUE5tU0lGUDlVdEZpUHhySnV3bE1TYnpuUGJwaXVKeUZ4dFJXNFBDNnBzT0FMVUY2dUsybWpLRWpTR2pHUm1fTXd5RDFFTWtITWNobWJlMlpBNzREUFVvUlFKWHZrcUNSdFhPcHZkN09FdW9LNUJ1WVI2d245eHdSOThsa0FFcXE1RENxMm5TdHgxM19zSzY3eU1LUkxWRmhMNy1VWTJMZ3VuREZKWVFCQU8xclRmVzl3cnRWWGhVWE94Y1UtT29TMDZ3WjM5MUxrRGMtTGFYOGJOQ245YzRXNXBvdE1vNmc?oc=5",
+      "source": "thecanadianpressnews.ca",
+      "category": "World",
+      "publishedAt": "2026-12-30T04:10:11Z"
+    },
+    {
+      "id": "3c94fe55e340947f09db",
+      "title": "F-16 jets collide at Tucson International Airport, fire extinguished - Mid-Day",
+      "description": "F-16 jets collide at Tucson International Airport, fire extinguished Mid-Day",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSmJFZ19kdHFtTW5yVGdIWnZ0dWpQN2hEYUNTQjkzc3JrTE9sYnRQWHVzVFJpZzJvMTFoa0dxVEphQjZDa05PLTBwTHZRaVpSczlxU0ZhZlp1VFNzQnlzbXpsT2dSOFlpUlZscFJtTVBxRFBnbE4tZHp2UmgyeUtRaFptbFEtNkdJcUJzWHJGUU1zbWM5cFl6cVdOLVN0RUJuZlJWZ1hQQ2tlU1dwbkx1elhhenVGVnBORlQ0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSmJFZ19kdHFtTW5yVGdIWnZ0dWpQN2hEYUNTQjkzc3JrTE9sYnRQWHVzVFJpZzJvMTFoa0dxVEphQjZDa05PLTBwTHZRaVpSczlxU0ZhZlp1VFNzQnlzbXpsT2dSOFlpUlZscFJtTVBxRFBnbE4tZHp2UmgyeUtRaFptbFEtNkdJcUJzWHJGUU1zbWM5cFl6cVdOLVN0RUJuZlJWZ1hQQ2tlU1dwbkx1elhhenVGVnBORlQ0?oc=5",
+      "source": "Mid-Day",
+      "category": "World",
+      "publishedAt": "2026-12-30T04:10:00Z"
+    },
+    {
+      "id": "2d2ab268a043b2bdaccd",
+      "title": "2 military jets catch fire after colliding on the ground at Tucson International Airport, World News - AsiaOne.com",
+      "description": "2 military jets catch fire after colliding on the ground at Tucson International Airport, World News AsiaOne.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZVk0Nnh3T3ZGNlhnM2ZqWnFmUEgwS1dwY0dWRnB2ZGVycllxcG9uV3B4alhzS0RKSGdRcXZzSFN3SkZmNXdEcGlCeVFUT3JzWVdjT3VfYjl1ZTJFUUM2YnFpX0xHWGtyOU9DZ0g5V0FhaFdkOVdGWkd4ZDNqVFRNSzM1Sm5Wbm9ORHhBenN2UzlJOS1oSXU4aVFOVEY0U1VKUGc4ZnNJNGtHLU10?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZVk0Nnh3T3ZGNlhnM2ZqWnFmUEgwS1dwY0dWRnB2ZGVycllxcG9uV3B4alhzS0RKSGdRcXZzSFN3SkZmNXdEcGlCeVFUT3JzWVdjT3VfYjl1ZTJFUUM2YnFpX0xHWGtyOU9DZ0g5V0FhaFdkOVdGWkd4ZDNqVFRNSzM1Sm5Wbm9ORHhBenN2UzlJOS1oSXU4aVFOVEY0U1VKUGc4ZnNJNGtHLU10?oc=5",
+      "source": "AsiaOne.com",
+      "category": "World",
+      "publishedAt": "2026-12-30T03:51:30Z"
+    },
+    {
+      "id": "56e1be44cf53aa0aa23c",
+      "title": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful' - Reuters",
+      "description": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful' Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMHVNU3hrelRXS1RfWXFBOWF4UWtQaXZKVllYWkxWbkt5aGlnYXRZSVRsSkdXS0ZETHplMUlwaWRiWmlDbnlKZkExSUFHWE00QW54YWY2WngwOHY0U1lHV1FxU194UDdvUDhNUkdFLUtUMEZCd050SktxZG1hMTJybUtxUlUxUFlzVWVvbHJ1M3M1MmoweDd4bVFZUDh2UHdPbmFHbC0zcFo5U214TEU4c1BWUnpSRFUyYWUtWVAzVS1jRTJ5UjRZ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMHVNU3hrelRXS1RfWXFBOWF4UWtQaXZKVllYWkxWbkt5aGlnYXRZSVRsSkdXS0ZETHplMUlwaWRiWmlDbnlKZkExSUFHWE00QW54YWY2WngwOHY0U1lHV1FxU194UDdvUDhNUkdFLUtUMEZCd050SktxZG1hMTJybUtxUlUxUFlzVWVvbHJ1M3M1MmoweDd4bVFZUDh2UHdPbmFHbC0zcFo5U214TEU4c1BWUnpSRFUyYWUtWVAzVS1jRTJ5UjRZ?oc=5",
+      "source": "Reuters",
+      "category": "World",
+      "publishedAt": "2026-12-30T03:17:39Z"
+    },
+    {
+      "id": "04463519abf15cb1db62",
+      "title": "Over 100 International Law Experts Say US Attack on Cuba Was 'Manifestly Unlawful' - U.S. News & World Report",
+      "description": "Over 100 International Law Experts Say US Attack on Cuba Was 'Manifestly Unlawful' U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdlFQZ2tXOGx6T1VvLUIzRWI2TDZJbHZLbU9mM1V0eDlDci1XbjF4T21yc3dxU1ZqbVY2eVZhMDZoR05TSDJvendrTUtoOWlFcWdqWlY3dm5UV0lqOVBUdzFlOFUyelZIM3Z0TjdYQkh0UGM5Q2JkZ1RySEEzall2c1paZW1QYzZBaTJVeGdvcnZyT0tOUHBVbDZhaFdQV3J0SU1paURUYVFOOTY4eHI0dW52RXdsYU50aXlRLTdXaEJuWHFrS2ZyLXZ3UUtfMjlY?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdlFQZ2tXOGx6T1VvLUIzRWI2TDZJbHZLbU9mM1V0eDlDci1XbjF4T21yc3dxU1ZqbVY2eVZhMDZoR05TSDJvendrTUtoOWlFcWdqWlY3dm5UV0lqOVBUdzFlOFUyelZIM3Z0TjdYQkh0UGM5Q2JkZ1RySEEzall2c1paZW1QYzZBaTJVeGdvcnZyT0tOUHBVbDZhaFdQV3J0SU1paURUYVFOOTY4eHI0dW52RXdsYU50aXlRLTdXaEJuWHFrS2ZyLXZ3UUtfMjlY?oc=5",
+      "source": "U.S. News & World Report",
+      "category": "World",
+      "publishedAt": "2026-12-30T02:54:50Z"
+    },
+    {
+      "id": "afb9ef96c5abf9120ced",
+      "title": "France & UK break ranks with NATO ally US over Cuba strikes at UN; Trump faces growing international criti - The Economic Times",
+      "description": "France & UK break ranks with NATO ally US over Cuba strikes at UN; Trump faces growing international criti The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQb01xeDdKUGEtRXdUUUF3LWoxUXZKRER6VU1nY3dpU2d6bllya29oUmJXa3RXd281NFZlZ1lRbDFnNUxremxHWjYyNzF6NF82TTJ1VlYwbHBlNWhfVFNwRGNsaGkydldTZ1J1dUNKMjUtaEtlMG92a0pDdkxYYnVVOVV4cHh5Vjk2Z0tYWkNYQzRtU1ZyalBpNzN3YVdUeFBkRkI0ZS1tdjdxR2NHaUYyWVJtd0JWQXhVMExpczhtbXpyM2dIbU1lbHhhdHBBZzlCSWZadkdYclZvWlpCVWZsVGlwYW9TejJNenJ0bWNxNE83SnM3dFhPSXhBbFlhX0lWdk9mRjJYem0zUFZwa0xad04ySFVkTmlfRm5N0gGgAkFVX3lxTE9lZW9wSjJ4V0poSS1aeFNnNW9FeXZJSXVoVkFoczRYRDgtYlMxZzdjeG9lMXJxZ2FQa2lZLWNzaGJiQTVZcEgtMzR2ejJGSXRQLVk4YUNUME5ja3dacFlUTUpYUjVHVU04RG81T2gwamY5eFhoVDBvMVJjVkU1YTFtaTFWR0VSTUVpRlE0WVUtelVqZ3BzMDZqaWtKQ1k5eW5RcnZGTnRNczdQczJNNVFSQjdJTl9sY3FJTkZjMXBaQlBUdk91bzZZejhkV3pYWHVaN0ZNdmYyV2E3UjJYOHlMT3pmVmREcDlxZDZIanI2aWdiYnZ5NFFabTJNMVVoMEtNZW9mNVdJM0FkMEhnX2RWY2FScjdJd01OTUdNQ180Zg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQb01xeDdKUGEtRXdUUUF3LWoxUXZKRER6VU1nY3dpU2d6bllya29oUmJXa3RXd281NFZlZ1lRbDFnNUxremxHWjYyNzF6NF82TTJ1VlYwbHBlNWhfVFNwRGNsaGkydldTZ1J1dUNKMjUtaEtlMG92a0pDdkxYYnVVOVV4cHh5Vjk2Z0tYWkNYQzRtU1ZyalBpNzN3YVdUeFBkRkI0ZS1tdjdxR2NHaUYyWVJtd0JWQXhVMExpczhtbXpyM2dIbU1lbHhhdHBBZzlCSWZadkdYclZvWlpCVWZsVGlwYW9TejJNenJ0bWNxNE83SnM3dFhPSXhBbFlhX0lWdk9mRjJYem0zUFZwa0xad04ySFVkTmlfRm5N0gGgAkFVX3lxTE9lZW9wSjJ4V0poSS1aeFNnNW9FeXZJSXVoVkFoczRYRDgtYlMxZzdjeG9lMXJxZ2FQa2lZLWNzaGJiQTVZcEgtMzR2ejJGSXRQLVk4YUNUME5ja3dacFlUTUpYUjVHVU04RG81T2gwamY5eFhoVDBvMVJjVkU1YTFtaTFWR0VSTUVpRlE0WVUtelVqZ3BzMDZqaWtKQ1k5eW5RcnZGTnRNczdQczJNNVFSQjdJTl9sY3FJTkZjMXBaQlBUdk91bzZZejhkV3pYWHVaN0ZNdmYyV2E3UjJYOHlMT3pmVmREcDlxZDZIanI2aWdiYnZ5NFFabTJNMVVoMEtNZW9mNVdJM0FkMEhnX2RWY2FScjdJd01OTUdNQ180Zg?oc=5",
+      "source": "The Economic Times",
+      "category": "World",
+      "publishedAt": "2026-12-30T02:34:26Z"
+    },
     {
       "id": "24d32d36c272beb5c6f6",
       "title": "Ramsden International secures global growth with Government support - Yorkshire Post",
@@ -292,7 +387,7 @@
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQamFTS3ZSM2c4U2FSVFczMnJrMGFTWTBJZGV6U0NVZTFvUE56Y09EVEF3UVJfMzVEam1vMURQeURCNEIyd0lKOUVZUXU5QTRhTjhreUdxNkNpU1lkcGxtdkVtR0l0czNnMF9aSWpKbDRiWktJYnhLZWNDd18tZWxFN282OEFLNDR3NmFfV0MwUDNQLUNrcWxwZjRDU29abXdSQUVKWDVwTVhNV1RBaG0ta2xSeTlfV0VvaGxPelpVWHFaMThxR1d3?oc=5",
       "source": "CTV News",
       "category": "World",
-      "publishedAt": "2026-12-29T23:31:30Z"
+      "publishedAt": "2026-12-29T23:45:25Z"
     },
     {
       "id": "40010ba5915f8a4ce6ea",
@@ -323,6 +418,26 @@
       "source": "ABC7 Bay Area",
       "category": "Disaster",
       "publishedAt": "2026-12-29T19:52:47Z"
+    },
+    {
+      "id": "16702a3afe1ae6ec34f8",
+      "title": "UK government refuses to back Trump’s Cuba strikes as international backlash grows - The Independent",
+      "description": "UK government refuses to back Trump’s Cuba strikes as international backlash grows The Independent",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUNDLWlYQTBfOWVFbkxGamdpQnc0VXZ2Zy1tLUJ6UUZlNGl1NGdsZGNYaV9lYzhHbHplc0tVbW9VVnJmcldWVnBCMEdnTlE3VVlybnhBbTJlQ0NyMXhMZ3ZvaWE1QzJtYUhMSEx4T1FsNTU1akpybkZJb0p0Q0RjZjd4cERjMDBtS3dXLUFZUWZjVkZkV1E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUNDLWlYQTBfOWVFbkxGamdpQnc0VXZ2Zy1tLUJ6UUZlNGl1NGdsZGNYaV9lYzhHbHplc0tVbW9VVnJmcldWVnBCMEdnTlE3VVlybnhBbTJlQ0NyMXhMZ3ZvaWE1QzJtYUhMSEx4T1FsNTU1akpybkZJb0p0Q0RjZjd4cERjMDBtS3dXLUFZUWZjVkZkV1E?oc=5",
+      "source": "The Independent",
+      "category": "World",
+      "publishedAt": "2026-12-29T19:52:00Z"
+    },
+    {
+      "id": "6b05c257f78204eded63",
+      "title": "Kurchatov School wins the World Schools Team Championship in Istanbul – International Chess Federation - FIDE",
+      "description": "Kurchatov School wins the World Schools Team Championship in Istanbul – International Chess Federation FIDE",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYzh3YWhOYUh3MHYzVk5JXzZxdDZWNEpJNklDNDRJNi1oSWF6eVJYdGdtT3RLMG82RHlQa0E3UERZa0xjcnJRMEdhZnRJcjVYLUpsdS1JbUY1LVFhaTZ0VWp3ekJ3TFhXeVoxSHJpRGhHRG1TQndBYWpuQXV3Rjh6M0RFdjdQOTRnbnB2aW1YR2ttZEhGd2c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYzh3YWhOYUh3MHYzVk5JXzZxdDZWNEpJNklDNDRJNi1oSWF6eVJYdGdtT3RLMG82RHlQa0E3UERZa0xjcnJRMEdhZnRJcjVYLUpsdS1JbUY1LVFhaTZ0VWp3ekJ3TFhXeVoxSHJpRGhHRG1TQndBYWpuQXV3Rjh6M0RFdjdQOTRnbnB2aW1YR2ttZEhGd2c?oc=5",
+      "source": "FIDE",
+      "category": "World",
+      "publishedAt": "2026-12-29T19:31:59Z"
     },
     {
       "id": "537019e618ef2a8ccddf",
@@ -393,6 +508,16 @@
       "source": "PBS",
       "category": "World",
       "publishedAt": "2026-12-29T16:03:13Z"
+    },
+    {
+      "id": "891c80b7b8a3847e5cda",
+      "title": "The EPA Is About to Make Decades of Environmental History Vanish - Mother Jones",
+      "description": "The EPA Is About to Make Decades of Environmental History Vanish Mother Jones",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWURRLVFEcEtPVnB6S2I2MUdVWVNDZktDb1FQdkVrSnZ6TXN2bUx1UGlFWFVSazNqT3FDWVBtRkc5QVM2Y1oyempucGd6NHJOeFY0NUhBbU1JbEY0TFBBMDk5M0g3WlFkRU8yX0F6c0dpMUF0Q0l4WVlIUWlzeThvemQ2TEZVNE9VTEU5ZWRHbHdXQXQxb3lXaWlkNlVtdTc2RlEtVXNvZXVLeGV2MEpuaFRONA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWURRLVFEcEtPVnB6S2I2MUdVWVNDZktDb1FQdkVrSnZ6TXN2bUx1UGlFWFVSazNqT3FDWVBtRkc5QVM2Y1oyempucGd6NHJOeFY0NUhBbU1JbEY0TFBBMDk5M0g3WlFkRU8yX0F6c0dpMUF0Q0l4WVlIUWlzeThvemQ2TEZVNE9VTEU5ZWRHbHdXQXQxb3lXaWlkNlVtdTc2RlEtVXNvZXVLeGV2MEpuaFRONA?oc=5",
+      "source": "Mother Jones",
+      "category": "Environment",
+      "publishedAt": "2026-12-29T15:57:16Z"
     },
     {
       "id": "84f043cdbc3b8a3c5c55",
@@ -923,6 +1048,16 @@
       "source": "Hindustan Times",
       "category": "World",
       "publishedAt": "2026-12-28T13:38:08Z"
+    },
+    {
+      "id": "29912894c7ae1bc4a4f5",
+      "title": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba - The New York Times",
+      "description": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOGNCNU9wSjFBbkpUa2pzSTRySUc2bTN5QmdVUWZ1ektWcUJtNVBnV0R2ZFM4TWI2MEE5OVVtU1hpaFdtUmRRa3VVSElLM3d4dnRfMUJsV0RBbnlxcjFTWTZ2MjJ5TUJ3TFdETGhEcmpmRmlSQ1pGSTdlb28tb29Bb3FFUG5nbjJOYkF1SkNNZzM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOGNCNU9wSjFBbkpUa2pzSTRySUc2bTN5QmdVUWZ1ektWcUJtNVBnV0R2ZFM4TWI2MEE5OVVtU1hpaFdtUmRRa3VVSElLM3d4dnRfMUJsV0RBbnlxcjFTWTZ2MjJ5TUJ3TFdETGhEcmpmRmlSQ1pGSTdlb28tb29Bb3FFUG5nbjJOYkF1SkNNZzM?oc=5",
+      "source": "The New York Times",
+      "category": "World",
+      "publishedAt": "2026-12-28T13:35:42Z"
     },
     {
       "id": "ba9b13c2e097324767b3",
@@ -1863,118 +1998,8 @@
       "source": "Yahoo",
       "category": "Environment",
       "publishedAt": "2026-12-23T09:00:00Z"
-    },
-    {
-      "id": "92e344143da95def4e7e",
-      "title": "Two-time Olympic champion Beatrice Chebet named International Event Ambassador for Tata Mumbai Marathon 2027 - ANI News",
-      "description": "Two-time Olympic champion Beatrice Chebet named International Event Ambassador for Tata Mumbai Marathon 2027 ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOV0pKQjNxXzV2cmZsZ1pNLXY1S3ZjQjNRc3NGNUZpd0VwX2NubERTdWtJSXUtTTdnRS11cXpGejhZYVl0VWhJZ3FOdTdLTUlla25JbDFLNkJvM01Md1FmY1F4cGJUZENqNDBqVXRyVmV4bktkYlVLOTRZZTloZF8tcmNTbTlKLWRMd3V5RTdPMURUWHpORmZ6b0NGZG5UT1BVUDRHeW96UklNSWVENzd4bVVmTzYyTmwzMTlKTGg1dmFRYnlnTWZTZ0xCYW9pRV9jMUZiVmw1NTFyWGhCUzhka2ZiU0pFaHJvZUJkdkdUWmRORmx5V3hMMA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOV0pKQjNxXzV2cmZsZ1pNLXY1S3ZjQjNRc3NGNUZpd0VwX2NubERTdWtJSXUtTTdnRS11cXpGejhZYVl0VWhJZ3FOdTdLTUlla25JbDFLNkJvM01Md1FmY1F4cGJUZENqNDBqVXRyVmV4bktkYlVLOTRZZTloZF8tcmNTbTlKLWRMd3V5RTdPMURUWHpORmZ6b0NGZG5UT1BVUDRHeW96UklNSWVENzd4bVVmTzYyTmwzMTlKTGg1dmFRYnlnTWZTZ0xCYW9pRV9jMUZiVmw1NTFyWGhCUzhka2ZiU0pFaHJvZUJkdkdUWmRORmx5V3hMMA?oc=5",
-      "source": "ANI News",
-      "category": "World",
-      "publishedAt": "2026-12-23T08:27:00Z"
-    },
-    {
-      "id": "dae0bc00956859482003",
-      "title": "World badminton champion Shi Yuqi narrowly defeats AI-powered robot - VnExpress International",
-      "description": "World badminton champion Shi Yuqi narrowly defeats AI-powered robot VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSWxzd2U2Rmh5aFpPZUY3VkJ2dUlId3N4M1FLUU84YXhoSW4yWWROVmNSdUs5cHJEOXpLMFROTFF5bDJsUURsbXY1MURVYWFUNXJfRVVxdnNGU0pJTHpiR0c2SEZaOUduUlR4Vmd6U3RyMWJVb19IN3dyOXk5ODZmc1ZpTFJ4Vm40SGM1eGRLMTRNcXBZNFE1LWxySVZDczJPME9IOG9oT3RsTzB4bzhPcVphZlR6MTZVb2lzVkpfTVg4N2I5UzRn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSWxzd2U2Rmh5aFpPZUY3VkJ2dUlId3N4M1FLUU84YXhoSW4yWWROVmNSdUs5cHJEOXpLMFROTFF5bDJsUURsbXY1MURVYWFUNXJfRVVxdnNGU0pJTHpiR0c2SEZaOUduUlR4Vmd6U3RyMWJVb19IN3dyOXk5ODZmc1ZpTFJ4Vm40SGM1eGRLMTRNcXBZNFE1LWxySVZDczJPME9IOG9oT3RsTzB4bzhPcVphZlR6MTZVb2lzVkpfTVg4N2I5UzRn?oc=5",
-      "source": "VnExpress International",
-      "category": "World",
-      "publishedAt": "2026-12-23T08:16:11Z"
-    },
-    {
-      "id": "80f41aa36c7a15d254ff",
-      "title": "Scorching heat gives way to dangerous storms for millions as pre-Christmas heatwave eases - Nine.com.au",
-      "description": "Scorching heat gives way to dangerous storms for millions as pre-Christmas heatwave eases Nine.com.au",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQmhhcC15MnBDbkdNZ2hpNjFGNVdxLWcyeE9kZnZuU0xpaW45c0liUkJQQ21nMElsdTQ4UHJoSDgwMExxb084U0tXU05mYmhTUmJjVEJuNVB1Z1VNOXBrT2sxaDlXRDVoTktoU3Q5a3JlRGtGbnJTUFduNHpjY3VrakIyMjh1MXB6ZFBZTzJJenlfUXpNVThyc2JXekdvUVAzTF9fNFJtSERTRVhqYUk3ZFN3UmtTTTdEM3hRc2UwUDFaOVZhZmMyd1E2RU9TQm9W?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQmhhcC15MnBDbkdNZ2hpNjFGNVdxLWcyeE9kZnZuU0xpaW45c0liUkJQQ21nMElsdTQ4UHJoSDgwMExxb084U0tXU05mYmhTUmJjVEJuNVB1Z1VNOXBrT2sxaDlXRDVoTktoU3Q5a3JlRGtGbnJTUFduNHpjY3VrakIyMjh1MXB6ZFBZTzJJenlfUXpNVThyc2JXekdvUVAzTF9fNFJtSERTRVhqYUk3ZFN3UmtTTTdEM3hRc2UwUDFaOVZhZmMyd1E2RU9TQm9W?oc=5",
-      "source": "Nine.com.au",
-      "category": "Disaster",
-      "publishedAt": "2026-12-23T07:48:52Z"
-    },
-    {
-      "id": "1cdc1355f6981c2cb1fe",
-      "title": "Vitol International Shipping Appoints Global Head of Bunkers Procurement - Ship & Bunker",
-      "description": "Vitol International Shipping Appoints Global Head of Bunkers Procurement Ship & Bunker",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb1lyMXZUMDFWeTRKb1BaWTFFU3N3WHY0MElkb2RLX3BqUHc3NVhMVkVLb3NlWlM3SkNrMWlna1pXNGk4M1BsMGZycWQ4dncySFR0dVlSWW1YNTZhcmYwdlJfWERTSGxCWWhHZXNRSEl0b1VqYk5jaVVVbkx4akFiLXdQT1FleGFZVlU2bFYtY0RWNmVLTVNldkw1dXBDczhDdURPQkZVajRzel9BZ3VEc1FFcDRYVE0?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb1lyMXZUMDFWeTRKb1BaWTFFU3N3WHY0MElkb2RLX3BqUHc3NVhMVkVLb3NlWlM3SkNrMWlna1pXNGk4M1BsMGZycWQ4dncySFR0dVlSWW1YNTZhcmYwdlJfWERTSGxCWWhHZXNRSEl0b1VqYk5jaVVVbkx4akFiLXdQT1FleGFZVlU2bFYtY0RWNmVLTVNldkw1dXBDczhDdURPQkZVajRzel9BZ3VEc1FFcDRYVE0?oc=5",
-      "source": "Ship & Bunker",
-      "category": "World",
-      "publishedAt": "2026-12-23T07:40:45Z"
-    },
-    {
-      "id": "3d596091904ac00d1e96",
-      "title": "Hema Malini Receives Prestigious Lakshminarayana International Award 2026 In Chennai - Republic World",
-      "description": "Hema Malini Receives Prestigious Lakshminarayana International Award 2026 In Chennai Republic World",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZDNFVUhtWTNaRTU4YTFac0txZEJJc1RGQndEWmFOSEVkX2U2NW9xdFdpM194TG1CRzI5djhZdUdGSW5LRVhfN0xKZm0tSElnQ3R0bnFTQVdTeWd4X2F4OFc0d3ZaVjBNQll6UGhyZnRJbDJCZnpqVmpUbEFPUmxjMFBnbGp2R3lrQkVMYjdxaGE5RkpLUzVhbE5scVRQQ3h4QmZkYnBCU3FMUmVuY1ZzWXdyQWxnejlsSXhzbkt5T3ZKb0VaWkt0SEF1NThORkpiYTlHb3ZSdl81M2JZamZXRENqZDc3Qk84WU1scG14c081UdIB9wFBVV95cUxPUXRjeDJCZkY0d1VxOTBaUjUwcXctM3gzZllGT3FaVFdxQXlySzlJUkxKZ3Jtc29YYmhITnV1Umd5SjQ2MjJhRlZOY2RFM011SjdfMXJQMFlSYjJ5eEdTRlM3NWlLbC05WjhPYXM1cUM0X0tSZnV1WFctX2FEaFp5SGd5eWQyQ0gwZUNVR2JZM0o3bHRHQ0I3eHpOVlFUR2NWSTMwRzRzRlZ1MnlaazBqZTJ4dHc3M29ja01BYkVQbGdmSU5DeFJVdHp5R1NXVVBLYlo1SkF0ODhLTzBjT0RxR3AxdHgwcExRcFpXRGRrRGxzaTFLRzdr?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZDNFVUhtWTNaRTU4YTFac0txZEJJc1RGQndEWmFOSEVkX2U2NW9xdFdpM194TG1CRzI5djhZdUdGSW5LRVhfN0xKZm0tSElnQ3R0bnFTQVdTeWd4X2F4OFc0d3ZaVjBNQll6UGhyZnRJbDJCZnpqVmpUbEFPUmxjMFBnbGp2R3lrQkVMYjdxaGE5RkpLUzVhbE5scVRQQ3h4QmZkYnBCU3FMUmVuY1ZzWXdyQWxnejlsSXhzbkt5T3ZKb0VaWkt0SEF1NThORkpiYTlHb3ZSdl81M2JZamZXRENqZDc3Qk84WU1scG14c081UdIB9wFBVV95cUxPUXRjeDJCZkY0d1VxOTBaUjUwcXctM3gzZllGT3FaVFdxQXlySzlJUkxKZ3Jtc29YYmhITnV1Umd5SjQ2MjJhRlZOY2RFM011SjdfMXJQMFlSYjJ5eEdTRlM3NWlLbC05WjhPYXM1cUM0X0tSZnV1WFctX2FEaFp5SGd5eWQyQ0gwZUNVR2JZM0o3bHRHQ0I3eHpOVlFUR2NWSTMwRzRzRlZ1MnlaazBqZTJ4dHc3M29ja01BYkVQbGdmSU5DeFJVdHp5R1NXVVBLYlo1SkF0ODhLTzBjT0RxR3AxdHgwcExRcFpXRGRrRGxzaTFLRzdr?oc=5",
-      "source": "Republic World",
-      "category": "World",
-      "publishedAt": "2026-12-23T07:22:22Z"
-    },
-    {
-      "id": "618ce4966ebbb9d00545",
-      "title": "Two-time Olympic champion Beatrice Chebet named International Event Ambassador for Tata Mumbai Marathon 2027 - Sportstar",
-      "description": "Two-time Olympic champion Beatrice Chebet named International Event Ambassador for Tata Mumbai Marathon 2027 Sportstar",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQXplUlJuS0Jod2V1ak91MWxKYzI4TUV0ODdteE80QXpFWUZ4V3czVDN5YkVmWFU1aFQ5T29LUXNtOVRFdm9BT1pTWlkza29SVk9SRUU3Y1RTdmlNcm1UaTFFblRNZGZTMWxxMTA2LTA0WXdRTm9WMkw0dm5LU1VrY08tX01Cd1pjUF9oOEtXQlozaER6b0tNTnJDOWJXcUppc1FPRmllb3FWVmlQaGEySFVaQVpnWi1KdldwU2lrd29uSEhIMW5panVacnJvUWhFZDZLZWEzONIB3gFBVV95cUxPRmRTSjZ3ZzZnOVZSRzJrNXZNODFyYl9iOGtlbi1HOEdPQ1dKVkNjTnhlVTJ1bGU2dnpVclhMeDZNWFB6QTNhNjZUaDlsR29ZcG5SQkpJU29CZzNES08tOVRHVEpEZFFacXV0MXFtR3pBYkwzX2dVNGJrSWlIZ0Iza0lSalRGSlZBMFJxeTF0Tk9NaHVkRmhGakpRcDd5dFpPaTRpN3dmV2J6UVlSUXNzVF9nVWQ1VDM1eTlVMjBtNjB4OEtnX3BKd19NRkxicm1UMHNXT0F0Z0d0Z2kzOWc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQXplUlJuS0Jod2V1ak91MWxKYzI4TUV0ODdteE80QXpFWUZ4V3czVDN5YkVmWFU1aFQ5T29LUXNtOVRFdm9BT1pTWlkza29SVk9SRUU3Y1RTdmlNcm1UaTFFblRNZGZTMWxxMTA2LTA0WXdRTm9WMkw0dm5LU1VrY08tX01Cd1pjUF9oOEtXQlozaER6b0tNTnJDOWJXcUppc1FPRmllb3FWVmlQaGEySFVaQVpnWi1KdldwU2lrd29uSEhIMW5panVacnJvUWhFZDZLZWEzONIB3gFBVV95cUxPRmRTSjZ3ZzZnOVZSRzJrNXZNODFyYl9iOGtlbi1HOEdPQ1dKVkNjTnhlVTJ1bGU2dnpVclhMeDZNWFB6QTNhNjZUaDlsR29ZcG5SQkpJU29CZzNES08tOVRHVEpEZFFacXV0MXFtR3pBYkwzX2dVNGJrSWlIZ0Iza0lSalRGSlZBMFJxeTF0Tk9NaHVkRmhGakpRcDd5dFpPaTRpN3dmV2J6UVlSUXNzVF9nVWQ1VDM1eTlVMjBtNjB4OEtnX3BKd19NRkxicm1UMHNXT0F0Z0d0Z2kzOWc?oc=5",
-      "source": "Sportstar",
-      "category": "World",
-      "publishedAt": "2026-12-23T06:51:54Z"
-    },
-    {
-      "id": "a75fdf5fb83d1340bbfb",
-      "title": "World Bank Group Secures $321.5 Million International Financing For India’s Solar Energy Infrastructure - SolarQuarter",
-      "description": "World Bank Group Secures $321.5 Million International Financing For India’s Solar Energy Infrastructure SolarQuarter",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON0hTTEFjWFZsZWNfVENfMUI5Q2dlQ0V4a3VtdEE5ZXdCbGRnN2Y5ZThGTDFnaDZFb1I5TkJ0TS11V0o1dGVCdHdubVZIc21IY21wOHY0YVI4Zl8wRVpnMy02RnlacVR3RTFLY0NfNmozVWFNY3luTy02cFVHWnA2Ri1RcUh1eHBoWDhTSEM0czBscDJCRkNFRzFnSUI3cEFsejl2NnQ3RUVQYWpfWE9IWXVGWjIxQ0VObTVCckJTc0duTTk3R3BBVUpZcGh2ZDNBcVRiaw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON0hTTEFjWFZsZWNfVENfMUI5Q2dlQ0V4a3VtdEE5ZXdCbGRnN2Y5ZThGTDFnaDZFb1I5TkJ0TS11V0o1dGVCdHdubVZIc21IY21wOHY0YVI4Zl8wRVpnMy02RnlacVR3RTFLY0NfNmozVWFNY3luTy02cFVHWnA2Ri1RcUh1eHBoWDhTSEM0czBscDJCRkNFRzFnSUI3cEFsejl2NnQ3RUVQYWpfWE9IWXVGWjIxQ0VObTVCckJTc0duTTk3R3BBVUpZcGh2ZDNBcVRiaw?oc=5",
-      "source": "SolarQuarter",
-      "category": "World",
-      "publishedAt": "2026-12-23T05:19:50Z"
-    },
-    {
-      "id": "89aab9e3861477ba19ae",
-      "title": "Philippines named world's leading dive destination - VnExpress International",
-      "description": "Philippines named world's leading dive destination VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ0I1Tm95aGszNndRWURvZUxaV1lrbllFdU1jYXl5blV4UjVUaEtaSk1rakJqVzZKcTlxM09wQTloQ1BDaXpaNHhmTDZiQUpOclRKT3RSVzVxNm1FUTgyako0OFd0Qy1lQVhrNXozVU5vSFI1S1JwM2ZvY2hTekY2b3ZSVUhLTTJjUmhIQ2FhU3hLSVBOaVFjTW1WNHg4VkJJTW16dkxwSExTZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ0I1Tm95aGszNndRWURvZUxaV1lrbllFdU1jYXl5blV4UjVUaEtaSk1rakJqVzZKcTlxM09wQTloQ1BDaXpaNHhmTDZiQUpOclRKT3RSVzVxNm1FUTgyako0OFd0Qy1lQVhrNXozVU5vSFI1S1JwM2ZvY2hTekY2b3ZSVUhLTTJjUmhIQ2FhU3hLSVBOaVFjTW1WNHg4VkJJTW16dkxwSExTZw?oc=5",
-      "source": "VnExpress International",
-      "category": "World",
-      "publishedAt": "2026-12-23T04:25:11Z"
-    },
-    {
-      "id": "c2b782e2cc66837a8ff2",
-      "title": "Captured, convicted, and assassinated: 2026 — a year of turmoil for world leaders - The Hindu",
-      "description": "Captured, convicted, and assassinated: 2026 — a year of turmoil for world leaders The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLWpwcDhTMHNWQlpYblZ0UTE4eDh0Z3hIRmZhN0stQ3hwbWxud1JVYnJ2cU95UTFmRnBNbWF6V0luSVBmVFNoamNZbHZZR3JZdDFvNE5BQTRiMy1rUTlKTktmWW9VMUpPM3I4V00xc3lGc3JmaDBYLXZUMWM1b0FFLUxCYVVNdVd1Z3NIRjVINE5wNGNzdTZkNHdXeDhYZmxUUzZBUEpBaTdqVUtaOVhEN0VXVWlNX1JoblpYb1Nibi1sZV82RUtQSWtsNXlzVl91WTVDUnBMTdIB3gFBVV95cUxQMW1iSDVac3ZOdS1Xa3BoRkpaN3RmOHE5Wmd4MVM0ZnZJSU1XMWZERzJVeWgwMy1WVHd2d3QxVnlCQlZzRkt3eERpVXNKcnVTd29CaU9ZMmFiYlhkSldpRURDQklUU1pYRG50QnZ4cGNaNUtXODE0M2d4dU1JNDhzSFZpQmN3NGw0MlpwTDY4SzBKYzVQS3ljLTNnREh1STAwRnlMUGNIaktMMTRWVWJDaUE0d3ZtckZmRjJTQWRzSUVsbndQNXZKRTdJQTVNaWp5OFlrRU9pTXRBTjBldkE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLWpwcDhTMHNWQlpYblZ0UTE4eDh0Z3hIRmZhN0stQ3hwbWxud1JVYnJ2cU95UTFmRnBNbWF6V0luSVBmVFNoamNZbHZZR3JZdDFvNE5BQTRiMy1rUTlKTktmWW9VMUpPM3I4V00xc3lGc3JmaDBYLXZUMWM1b0FFLUxCYVVNdVd1Z3NIRjVINE5wNGNzdTZkNHdXeDhYZmxUUzZBUEpBaTdqVUtaOVhEN0VXVWlNX1JoblpYb1Nibi1sZV82RUtQSWtsNXlzVl91WTVDUnBMTdIB3gFBVV95cUxQMW1iSDVac3ZOdS1Xa3BoRkpaN3RmOHE5Wmd4MVM0ZnZJSU1XMWZERzJVeWgwMy1WVHd2d3QxVnlCQlZzRkt3eERpVXNKcnVTd29CaU9ZMmFiYlhkSldpRURDQklUU1pYRG50QnZ4cGNaNUtXODE0M2d4dU1JNDhzSFZpQmN3NGw0MlpwTDY4SzBKYzVQS3ljLTNnREh1STAwRnlMUGNIaktMMTRWVWJDaUE0d3ZtckZmRjJTQWRzSUVsbndQNXZKRTdJQTVNaWp5OFlrRU9pTXRBTjBldkE?oc=5",
-      "source": "The Hindu",
-      "category": "World",
-      "publishedAt": "2026-12-23T03:30:00Z"
-    },
-    {
-      "id": "f56e28497a4848500cea",
-      "title": "CNN Rings in 2027 from Across the Asia Pacific, Delivers a Global New Year’s Eve Celebration with Live Coverage - CNN",
-      "description": "CNN Rings in 2027 from Across the Asia Pacific, Delivers a Global New Year’s Eve Celebration with Live Coverage CNN",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNLUhHZlJZWXAzXzJmeDd0V2hHdEhKQXVTemsza0pSSlgwNElVRjhCVmdRNEdYUGFNaGNqb2pUNXB1SC1aZ1g3NDJaYTd0RzhVdlFCelU4dWtMcm51OFNiTGVvODA1RFJ3a3gwa2tiLWY3WXVYMkN5R0prck9zM3RFLVBEaGRPbDBTM2JQRzY4cEpoUTRIVjRjcWkwQ0RPS29RZThjTjE2bWwxMnE4M3NoVWctRkY0ZEROU29OeFQ5cFZrcThDSC1zaGk4emVLUzVJdWJYSy1DaXBfbE85ZUFhSlhnVVFLcXg3SUY1RUgzY0pqTUJZZ2hfcV83ZnQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNLUhHZlJZWXAzXzJmeDd0V2hHdEhKQXVTemsza0pSSlgwNElVRjhCVmdRNEdYUGFNaGNqb2pUNXB1SC1aZ1g3NDJaYTd0RzhVdlFCelU4dWtMcm51OFNiTGVvODA1RFJ3a3gwa2tiLWY3WXVYMkN5R0prck9zM3RFLVBEaGRPbDBTM2JQRzY4cEpoUTRIVjRjcWkwQ0RPS29RZThjTjE2bWwxMnE4M3NoVWctRkY0ZEROU29OeFQ5cFZrcThDSC1zaGk4emVLUzVJdWJYSy1DaXBfbE85ZUFhSlhnVVFLcXg3SUY1RUgzY0pqTUJZZ2hfcV83ZnQ?oc=5",
-      "source": "CNN",
-      "category": "World",
-      "publishedAt": "2026-12-23T03:00:46Z"
-    },
-    {
-      "id": "5bfadd59f7a52b7e5016",
-      "title": "From Metro Lines To Expressways: 20 Infrastructure Projects India Got In 2026 - NDTV Profit",
-      "description": "From Metro Lines To Expressways: 20 Infrastructure Projects India Got In 2026 NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWDBrNkZ2aElRR2kxSVhWNEU2aGVWT1VLc2pRR3dHRUwzVGlsV1dtWmFMVE0wX1BtSlFmcU80SHk4OEhQX0UyZUJCUnlrQi04WEg0Nll4MkViYkRZR01jU1dLcEdzZ3JYMFlpNnZrSXlJZEgwX3NvTnBBbzEtWnNBYjQ0S294Z0hnNWRYd21oakRLeUctUXVHdFpnMnZXV0ZFMmJJSTViWTEwXzZuSk1KQXlEWG8yblFaOHNWM3VpeGVfRFpJWW11dW9EUmhWRndUN21ESnRpWDBVbk5FT2lKYg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWDBrNkZ2aElRR2kxSVhWNEU2aGVWT1VLc2pRR3dHRUwzVGlsV1dtWmFMVE0wX1BtSlFmcU80SHk4OEhQX0UyZUJCUnlrQi04WEg0Nll4MkViYkRZR01jU1dLcEdzZ3JYMFlpNnZrSXlJZEgwX3NvTnBBbzEtWnNBYjQ0S294Z0hnNWRYd21oakRLeUctUXVHdFpnMnZXV0ZFMmJJSTViWTEwXzZuSk1KQXlEWG8yblFaOHNWM3VpeGVfRFpJWW11dW9EUmhWRndUN21ESnRpWDBVbk5FT2lKYg?oc=5",
-      "source": "NDTV Profit",
-      "category": "India",
-      "publishedAt": "2026-12-23T01:42:51Z"
     }
   ],
-  "lastUpdated": "2026-12-30T01:28:18Z",
-  "updatedAt": "2026-12-30T01:28:18Z"
+  "lastUpdated": "2026-12-30T08:29:18Z",
+  "updatedAt": "2026-12-30T08:29:18Z"
 }
