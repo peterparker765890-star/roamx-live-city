@@ -240,40 +240,34 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-30T16:28:04Z",
-    "lastSuccessfulRun": "2026-12-30T16:28:04Z",
-    "lastUpdated": "2026-12-30T16:28:04Z",
-    "articlesAdded": 16,
-    "articlesUpdated": 0,
-    "duplicatesRemoved": 29,
+    "lastRun": "2026-12-30T22:22:42Z",
+    "lastSuccessfulRun": "2026-12-30T22:22:42Z",
+    "lastUpdated": "2026-12-30T22:22:42Z",
+    "articlesAdded": 8,
+    "articlesUpdated": 1,
+    "duplicatesRemoved": 36,
     "failedSources": [],
     "newArticleIds": [
-      "187ff9db57cffd79cf1a",
-      "50bec08cbb6eaa97f54d",
-      "3fe0cdaa67ae4a6336b8",
-      "8e687895e4967a801f08",
-      "b97113a5ea65929b3c88",
-      "eb4bd15fcbb38fb94400",
-      "41cb255c06ffad51c4fa",
-      "019f0ec99b31c6c6e3b2",
-      "fedf33501ab331259ea8",
-      "2546e7bba919ce92c3b5",
-      "8765dd52d14ad321f859",
-      "5828338bc3d87132c7f3",
-      "8a85e631b7d13f7958dd",
-      "39334386e550b0f2d660",
-      "eef0ab8ae25f31e9a1a1",
-      "b1cb4a3bc917ae8c180f"
+      "779e50109a77c7f891d1",
+      "fefa137ef9c7fb53eaab",
+      "3a79b07584b958fabb83",
+      "3a3c03595f02d06f9bb6",
+      "9b24e32419b18bbf01b8",
+      "1bb8ea5436fdb98d0c84",
+      "66cd5318090f73c58fb4",
+      "fc0d73ee2f247ff9eb6b"
     ],
-    "updatedArticleIds": [],
-    "articlesRemoved": 16,
+    "updatedArticleIds": [
+      "b97113a5ea65929b3c88"
+    ],
+    "articlesRemoved": 5,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 172,
+    "totalArticles": 175,
     "categories": {
-      "World": 151,
-      "India": 0,
+      "World": 153,
+      "India": 1,
       "Technology": 3,
       "Environment": 7,
       "Disaster": 11
@@ -282,6 +276,66 @@
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "779e50109a77c7f891d1",
+      "title": "International News: Cristiano Ronaldo calls on world leaders to end wars and bring peace - Belize News and Opinion on www.breakingbelizenews.com",
+      "description": "International News: Cristiano Ronaldo calls on world leaders to end wars and bring peace Belize News and Opinion on www.breakingbelizenews.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRndaS1JLWDZicDluYVU2SWlHYXNUU3NXNWdldzJmQS1TTm05TjRTR2VwaFIxbk9MOFlwaE0zd3lRQ1RwcUFpTTlOMk5UeFltMkZVOGFnOEVZSV80Sk9BY3hUTXFrbnFDQl9GSHhscmVPMHdpYmJsOTJ6S0RObzZpbzZ4SFZ5UE82dlNCeHV2UGhrcklxMWlsV1pEMGlnZS1nT05fSjJteXVtWmp2R21laDdzM1RMSVBUUEdEcy1KY29LTDI2OUlNdTVGOENkMk0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRndaS1JLWDZicDluYVU2SWlHYXNUU3NXNWdldzJmQS1TTm05TjRTR2VwaFIxbk9MOFlwaE0zd3lRQ1RwcUFpTTlOMk5UeFltMkZVOGFnOEVZSV80Sk9BY3hUTXFrbnFDQl9GSHhscmVPMHdpYmJsOTJ6S0RObzZpbzZ4SFZ5UE82dlNCeHV2UGhrcklxMWlsV1pEMGlnZS1nT05fSjJteXVtWmp2R21laDdzM1RMSVBUUEdEcy1KY29LTDI2OUlNdTVGOENkMk0?oc=5",
+      "source": "Belize News and Opinion on www.breakingbelizenews.com",
+      "category": "World",
+      "publishedAt": "2026-12-30T21:09:30Z"
+    },
+    {
+      "id": "b97113a5ea65929b3c88",
+      "title": "Terry Newman: Why has China named Carney its ‘international man of the year’? - National Post",
+      "description": "Terry Newman: Why has China named Carney its ‘international man of the year’? National Post",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjE3VlVpS2ZLdFlJNS03bWJPN1oteFpwWGtDMktsNG9IZzBKLW5oM1hlWFp3Q0tLY1BORmgyUkpuQk1IOGkzbDhiOHZDU1BGMFNvRUgtdWFSeFNZR2Y3d3ZIanlWWnBrVFdIaTd6MEVadDJpT3ZWcXhWSnFlR3U4cmFlb0V3WGNxSlNBa1pIZHhiMWNkbzdZRndkSkpjNDNBOUpTak9n?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjE3VlVpS2ZLdFlJNS03bWJPN1oteFpwWGtDMktsNG9IZzBKLW5oM1hlWFp3Q0tLY1BORmgyUkpuQk1IOGkzbDhiOHZDU1BGMFNvRUgtdWFSeFNZR2Y3d3ZIanlWWnBrVFdIaTd6MEVadDJpT3ZWcXhWSnFlR3U4cmFlb0V3WGNxSlNBa1pIZHhiMWNkbzdZRndkSkpjNDNBOUpTak9n?oc=5",
+      "source": "National Post",
+      "category": "World",
+      "publishedAt": "2026-12-30T20:36:17Z"
+    },
+    {
+      "id": "fefa137ef9c7fb53eaab",
+      "title": "Who Will Host the 2030 World Cup Final? Barcelona, Madrid in International Battle - Sports Illustrated",
+      "description": "Who Will Host the 2030 World Cup Final? Barcelona, Madrid in International Battle Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYVdmbTFQT3dWNEN0Y2VHc0hzaWtfMDdwblJBQ2tDVk9zT1hoaHZQMTFobl84azNYRElaY1Vnalo5TWhzd3owWllqZThFMGpvaWp5NjZ4Nmp6QlRCWTRpU1RjN3hoMElpcjVzQWhzOXpoRFpFR2VlRi1SdWxTTnlQbHFuTXNmS2FaQi1Bdy1DN1Y1b1JSQ3c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYVdmbTFQT3dWNEN0Y2VHc0hzaWtfMDdwblJBQ2tDVk9zT1hoaHZQMTFobl84azNYRElaY1Vnalo5TWhzd3owWllqZThFMGpvaWp5NjZ4Nmp6QlRCWTRpU1RjN3hoMElpcjVzQWhzOXpoRFpFR2VlRi1SdWxTTnlQbHFuTXNmS2FaQi1Bdy1DN1Y1b1JSQ3c?oc=5",
+      "source": "Sports Illustrated",
+      "category": "World",
+      "publishedAt": "2026-12-30T19:30:00Z"
+    },
+    {
+      "id": "3a79b07584b958fabb83",
+      "title": "Current Affairs Today, 31 December 2026: Important National and International News Updates - Education Times",
+      "description": "Current Affairs Today, 31 December 2026: Important National and International News Updates Education Times",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUnpNQ25MSXl4cEEyemVJZG1uenBkbXdpd2VCZDFTYTB4Q0lyRllLbmZJNTdQQ01DeDR2WEc2eUpZcEJpQ2ZrTm0wanR5cGR5X3pNaGpBdWNfTWhkV25SRVhhUEVBLXpLS0tCajY4V1hXQWhFRUo1bWVXNzJ5U3ZSczJjc3NlZERUeFF3TFBLZ04wODlyLWk1TUt2dDF0eFZoTE1Hb1Q3REVzcHN5Z1RzenNEQkpmN09jZDl5Yl9fZ1JGaGFqSGMwUzgtQjMyWjltX0Z3N0hfUFNMR0ZueUdzN240R1AtNnFzZ3N1VklUZjJFTU4tZVHSAfsBQVVfeXFMUDMzeVdVOW4zNFh1alhmb3doZjcxNTBsY08zN0lRUVZpSHNrTEdjcTNxZjBOZTVPQXhOSWNOWHEwU1hIWFR6SWtYSTFUdHZYOGNlY0U3RGN0Y0x1ZDR2ZkkwWjFhV2stTHpFS05IRXJCT19lakd4RjZxX2g1SFowOHNPb0hxZDhWT0JGb210dU9sMDZ4VHc3eWRnMGducm5Tb1c5Yzdoa1l6N1JfSEo5NmZ6eERGYWVYTVJEZjd1R2Y4aXpyWFQ4b0pkeGllTUFWbEpQVkJvQ1AxOFJNRHN2aVdZVmZheUYyYUJPWVQwMGhBSXhBTTYzRTZWYkE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUnpNQ25MSXl4cEEyemVJZG1uenBkbXdpd2VCZDFTYTB4Q0lyRllLbmZJNTdQQ01DeDR2WEc2eUpZcEJpQ2ZrTm0wanR5cGR5X3pNaGpBdWNfTWhkV25SRVhhUEVBLXpLS0tCajY4V1hXQWhFRUo1bWVXNzJ5U3ZSczJjc3NlZERUeFF3TFBLZ04wODlyLWk1TUt2dDF0eFZoTE1Hb1Q3REVzcHN5Z1RzenNEQkpmN09jZDl5Yl9fZ1JGaGFqSGMwUzgtQjMyWjltX0Z3N0hfUFNMR0ZueUdzN240R1AtNnFzZ3N1VklUZjJFTU4tZVHSAfsBQVVfeXFMUDMzeVdVOW4zNFh1alhmb3doZjcxNTBsY08zN0lRUVZpSHNrTEdjcTNxZjBOZTVPQXhOSWNOWHEwU1hIWFR6SWtYSTFUdHZYOGNlY0U3RGN0Y0x1ZDR2ZkkwWjFhV2stTHpFS05IRXJCT19lakd4RjZxX2g1SFowOHNPb0hxZDhWT0JGb210dU9sMDZ4VHc3eWRnMGducm5Tb1c5Yzdoa1l6N1JfSEo5NmZ6eERGYWVYTVJEZjd1R2Y4aXpyWFQ4b0pkeGllTUFWbEpQVkJvQ1AxOFJNRHN2aVdZVmZheUYyYUJPWVQwMGhBSXhBTTYzRTZWYkE?oc=5",
+      "source": "Education Times",
+      "category": "World",
+      "publishedAt": "2026-12-30T18:43:00Z"
+    },
+    {
+      "id": "3a3c03595f02d06f9bb6",
+      "title": "World Girmitiya Games 2027: Trinidad & Tobago–India friendship unit first international delegation to arrive in Kolkata - Greater Kashmir",
+      "description": "World Girmitiya Games 2027: Trinidad & Tobago–India friendship unit first international delegation to arrive in Kolkata Greater Kashmir",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQUpOaUZ0MGc2V2hTcklTVHdsUFViYmJhVmpoVmFZOXFmdkF3bkE4VGs2dVNJSDZva3lEbVVjOXoxX3N3Q2p6MThGTloxdGk2cUV3SVN0dGRtVVd3OVgzaHpyc2pWUFpXLUliXy1vSGRBUnl3N05reGZ0RC16ZVR1bGlrN2wyQThJRWs4aUlpZW9nYk8td1FuVDZUNVdzQjZrT1gtb193aEc0MktSTXN1ZkN2eFJ6NzNKb0l1RU1rQk1CaUlrTWdSXzdMdU5PM3ZiY3djUkQ5NEp1cFlnNWdLSXU0d3BwTENRRVVNcU91MzFjX0hC0gH6AUFVX3lxTE1ocGctVnVKLWZ0ZlNXTk1QMDRRUklLU1hheEtKNVhialdGTjNQTFRSSnZ1VVFLTjJDZWxQdURjMFFiZWIzNGw3WUJyRjFSZVVING00NGVFTEc0b18wbDBhT2VQS3BxLURHaW9YeHB6U011a2YwdVpSTl9sZU9ESmZkbjU4SHhOU3JFbGx5LUUyWldnZVE1YUtTOVk0WEhNUU5FUWhNeXVKYUJQWmNkMkxaNTR3RFlRLW0zTlhPWW80UVp0YkVhZXpYNXRSTnpENDJUQnUwWm5wUEQ2cWJWVVYtRTNMeGkzcTlWUU80LWpTaUVhTUFCVVhMYUE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQUpOaUZ0MGc2V2hTcklTVHdsUFViYmJhVmpoVmFZOXFmdkF3bkE4VGs2dVNJSDZva3lEbVVjOXoxX3N3Q2p6MThGTloxdGk2cUV3SVN0dGRtVVd3OVgzaHpyc2pWUFpXLUliXy1vSGRBUnl3N05reGZ0RC16ZVR1bGlrN2wyQThJRWs4aUlpZW9nYk8td1FuVDZUNVdzQjZrT1gtb193aEc0MktSTXN1ZkN2eFJ6NzNKb0l1RU1rQk1CaUlrTWdSXzdMdU5PM3ZiY3djUkQ5NEp1cFlnNWdLSXU0d3BwTENRRVVNcU91MzFjX0hC0gH6AUFVX3lxTE1ocGctVnVKLWZ0ZlNXTk1QMDRRUklLU1hheEtKNVhialdGTjNQTFRSSnZ1VVFLTjJDZWxQdURjMFFiZWIzNGw3WUJyRjFSZVVING00NGVFTEc0b18wbDBhT2VQS3BxLURHaW9YeHB6U011a2YwdVpSTl9sZU9ESmZkbjU4SHhOU3JFbGx5LUUyWldnZVE1YUtTOVk0WEhNUU5FUWhNeXVKYUJQWmNkMkxaNTR3RFlRLW0zTlhPWW80UVp0YkVhZXpYNXRSTnpENDJUQnUwWm5wUEQ2cWJWVVYtRTNMeGkzcTlWUU80LWpTaUVhTUFCVVhMYUE?oc=5",
+      "source": "Greater Kashmir",
+      "category": "World",
+      "publishedAt": "2026-12-30T18:23:43Z"
+    },
+    {
+      "id": "9b24e32419b18bbf01b8",
+      "title": "Cape Town International’s global passengers increased by 93%, while OR Tambo declined by 7% - newsday.co.za",
+      "description": "Cape Town International’s global passengers increased by 93%, while OR Tambo declined by 7% newsday.co.za",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONmthM1BnQk5jN2YxTmNmY1I5WkpUUjJCcWNmSGpTTFc1X3ZuVVVybnpySm0xMzk4M2lxQWRSRzgtMzNLX3ZHeTVtX2JPcHZYS3ZHTzBsMEJFc2pIMXZybnJuQV8zMzRHU2VXWmpWaDM5bEdPdkhzNk1rR0t1bGNoaFZJYWxGZ01IMjdsT3dab09Ha0JPWmR5OFJyS08zNXJ3RnlmWXJ5WTFqWU52WnRvOURfdmh6Q05Mbk94a1JfYzkwZFU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONmthM1BnQk5jN2YxTmNmY1I5WkpUUjJCcWNmSGpTTFc1X3ZuVVVybnpySm0xMzk4M2lxQWRSRzgtMzNLX3ZHeTVtX2JPcHZYS3ZHTzBsMEJFc2pIMXZybnJuQV8zMzRHU2VXWmpWaDM5bEdPdkhzNk1rR0t1bGNoaFZJYWxGZ01IMjdsT3dab09Ha0JPWmR5OFJyS08zNXJ3RnlmWXJ5WTFqWU52WnRvOURfdmh6Q05Mbk94a1JfYzkwZFU?oc=5",
+      "source": "newsday.co.za",
+      "category": "World",
+      "publishedAt": "2026-12-30T16:32:06Z"
+    },
     {
       "id": "187ff9db57cffd79cf1a",
       "title": "Guterres: World needs strong United Nations and Security Council that respects international law - وكالة سبأ",
@@ -323,14 +377,14 @@
       "publishedAt": "2026-12-30T15:33:32Z"
     },
     {
-      "id": "b97113a5ea65929b3c88",
-      "title": "Terry Newman: Why has China named Carney its ‘international man of year’? - National Post",
-      "description": "Terry Newman: Why has China named Carney its ‘international man of year’? National Post",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjE3VlVpS2ZLdFlJNS03bWJPN1oteFpwWGtDMktsNG9IZzBKLW5oM1hlWFp3Q0tLY1BORmgyUkpuQk1IOGkzbDhiOHZDU1BGMFNvRUgtdWFSeFNZR2Y3d3ZIanlWWnBrVFdIaTd6MEVadDJpT3ZWcXhWSnFlR3U4cmFlb0V3WGNxSlNBa1pIZHhiMWNkbzdZRndkSkpjNDNBOUpTak9n?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjE3VlVpS2ZLdFlJNS03bWJPN1oteFpwWGtDMktsNG9IZzBKLW5oM1hlWFp3Q0tLY1BORmgyUkpuQk1IOGkzbDhiOHZDU1BGMFNvRUgtdWFSeFNZR2Y3d3ZIanlWWnBrVFdIaTd6MEVadDJpT3ZWcXhWSnFlR3U4cmFlb0V3WGNxSlNBa1pIZHhiMWNkbzdZRndkSkpjNDNBOUpTak9n?oc=5",
-      "source": "National Post",
+      "id": "1bb8ea5436fdb98d0c84",
+      "title": "'His fifth World Cup!' - Neto drops bombshell over Neymar's international future as Santos star targets Brazil comeback - Goal.com",
+      "description": "'His fifth World Cup!' - Neto drops bombshell over Neymar's international future as Santos star targets Brazil comeback Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVXVjVDl1OXZXZW9EelVlVmZwampDcXJud1dXMHkwM0wzUmVtcC1DRXZZTGlnT0RFVmJEZWJBcXpYVVRuOVFkLUxScXlqbGkyVmhrREZUR1Z1UTZ3SjhoQk5SUWhwUm53cVdVa1BETVNTc3U3UUpWSVhuc1dCQkd0QWlFWl9zaWUwTUd4TjloRlVJUFlzZFhLT0xnYXNteWYtME1rSWpFV2F0c2ZOODIxb0tFOGlZNFZ3dmUyOFdYVDBkRkJDY1NkTWhCNUdFUUxobFhYcXBXVWQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVXVjVDl1OXZXZW9EelVlVmZwampDcXJud1dXMHkwM0wzUmVtcC1DRXZZTGlnT0RFVmJEZWJBcXpYVVRuOVFkLUxScXlqbGkyVmhrREZUR1Z1UTZ3SjhoQk5SUWhwUm53cVdVa1BETVNTc3U3UUpWSVhuc1dCQkd0QWlFWl9zaWUwTUd4TjloRlVJUFlzZFhLT0xnYXNteWYtME1rSWpFV2F0c2ZOODIxb0tFOGlZNFZ3dmUyOFdYVDBkRkJDY1NkTWhCNUdFUUxobFhYcXBXVWQ?oc=5",
+      "source": "Goal.com",
       "category": "World",
-      "publishedAt": "2026-12-30T14:20:43Z"
+      "publishedAt": "2026-12-30T15:33:32Z"
     },
     {
       "id": "eb4bd15fcbb38fb94400",
@@ -341,6 +395,16 @@
       "source": "ANI News",
       "category": "World",
       "publishedAt": "2026-12-30T13:59:00Z"
+    },
+    {
+      "id": "66cd5318090f73c58fb4",
+      "title": "Hyderabad’s Urban Transformation: An ₹85,000 Crore Infrastructure Push Towards Telangana Rising 2047 - Elets Technomedia",
+      "description": "Hyderabad’s Urban Transformation: An ₹85,000 Crore Infrastructure Push Towards Telangana Rising 2047 Elets Technomedia",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUk9IX3FHOGNrR1RxeUxTdVI4d1ZaTWpOWkpkV28yN2RicU1mTFpmN3plWEh2TXNKS2hnTkxQOWZqSWZaZjBWX1JURnY3b2JGQnYxdFhJVDltQllKVFdWdmN6QWRETzBjakR5czJfdnlPUzBIemxUUDRfSldlWUs0ckZmOTNvSVJiTFBTbnNmM2tQWWFnZkJzN2NnLXRuVEVHWGk5YVlWbHJObXNyNXhxWXZRVndQOFBYcE1WWFFBUFJ5THpQVi11amlhMENqMGw5WUVObjc5OA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUk9IX3FHOGNrR1RxeUxTdVI4d1ZaTWpOWkpkV28yN2RicU1mTFpmN3plWEh2TXNKS2hnTkxQOWZqSWZaZjBWX1JURnY3b2JGQnYxdFhJVDltQllKVFdWdmN6QWRETzBjakR5czJfdnlPUzBIemxUUDRfSldlWUs0ckZmOTNvSVJiTFBTbnNmM2tQWWFnZkJzN2NnLXRuVEVHWGk5YVlWbHJObXNyNXhxWXZRVndQOFBYcE1WWFFBUFJ5THpQVi11amlhMENqMGw5WUVObjc5OA?oc=5",
+      "source": "Elets Technomedia",
+      "category": "India",
+      "publishedAt": "2026-12-30T12:29:12Z"
     },
     {
       "id": "41cb255c06ffad51c4fa",
@@ -421,6 +485,16 @@
       "source": "Yahoo News UK",
       "category": "World",
       "publishedAt": "2026-12-30T08:00:03Z"
+    },
+    {
+      "id": "fc0d73ee2f247ff9eb6b",
+      "title": "Seattle-Tacoma International Airport - Airport World",
+      "description": "Seattle-Tacoma International Airport Airport World",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TSXhYaVN4djc3eW9SdkhGdkRHdjliandGNl9uaV83MGRqcEZ4ZGdkQjNBb3cyZWxROXA5ZTU2cDJsa2loTTlqYVo1aHJTQjF3dGJjcWc1YVhFQkh1dC1BdWJTb0g4QTFUemI4RXAzZTI?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TSXhYaVN4djc3eW9SdkhGdkRHdjliandGNl9uaV83MGRqcEZ4ZGdkQjNBb3cyZWxROXA5ZTU2cDJsa2loTTlqYVo1aHJTQjF3dGJjcWc1YVhFQkh1dC1BdWJTb0g4QTFUemI4RXAzZTI?oc=5",
+      "source": "Airport World",
+      "category": "World",
+      "publishedAt": "2026-12-30T06:00:35Z"
     },
     {
       "id": "e1ac7cd69a8e0075b61a",
@@ -1951,58 +2025,8 @@
       "source": "civicus lens",
       "category": "Disaster",
       "publishedAt": "2026-12-24T01:39:52Z"
-    },
-    {
-      "id": "f32a56365aab26bde23c",
-      "title": "Russia Strikes Kyiv Offices of International Committee of the Red Cross, Ukrainian Minister Says - U.S. News & World Report",
-      "description": "Russia Strikes Kyiv Offices of International Committee of the Red Cross, Ukrainian Minister Says U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRW1HdGlmaC1BRjFaVF9OejNaTldWVHZDYkNsNnh5OEFzaVV3VnRlbnRlbTg2TVREMEdlSnRjT2lDUWN1TjRmb3piV1BYSWQtVFRld2JrQmdQV3ZFLXZQa0poUmlyakVXUmtxenp2YUdyQ2ZQNWFsUldfcWk2LUdreDhHSlpablRnbFMtejBvc0Nzajc2OEFyM0dMOHRQYV9sVTg3c1pKVGdmTkI2cFZoMHVhQTVsbnpYTjdIejRWZWhTZUpoQXZqbWdFMzZFTFJWYzhjQ1liMlBCQ01Eak95d043RQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRW1HdGlmaC1BRjFaVF9OejNaTldWVHZDYkNsNnh5OEFzaVV3VnRlbnRlbTg2TVREMEdlSnRjT2lDUWN1TjRmb3piV1BYSWQtVFRld2JrQmdQV3ZFLXZQa0poUmlyakVXUmtxenp2YUdyQ2ZQNWFsUldfcWk2LUdreDhHSlpablRnbFMtejBvc0Nzajc2OEFyM0dMOHRQYV9sVTg3c1pKVGdmTkI2cFZoMHVhQTVsbnpYTjdIejRWZWhTZUpoQXZqbWdFMzZFTFJWYzhjQ1liMlBCQ01Eak95d043RQ?oc=5",
-      "source": "U.S. News & World Report",
-      "category": "World",
-      "publishedAt": "2026-12-23T19:16:40Z"
-    },
-    {
-      "id": "9133a49e70a60e19132d",
-      "title": "Morocco Arrests 87 Foreign Fugitives, Handles Over 7,200 International Security Cases in 2026 - Morocco World News",
-      "description": "Morocco Arrests 87 Foreign Fugitives, Handles Over 7,200 International Security Cases in 2026 Morocco World News",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX1dFano2eURxTW83MEpSanlRVDVvZzVLQnFzeTZmMUgya3ZTbGNTelpCa1FuZzBINnJjZkVHclNodW5JX0xDQmQ1MFlzbVBJZXZtZ2JKM2RRZTJsMURvOGUzRlBQZzQ3WGVDY255LWdvVFZsaXY0b1RablVOcjJTVjlSTHctcFZ2SlRIcFd1YTJtY0N0VllYSVJlT29zSjE3dDFaYUZnLTJkd0ZKeU9zMTZwTnJHZHNEc3hUVGRhbEFaUDh5V0xiYjJHQV9jdkVjUmtmVDZOSQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX1dFano2eURxTW83MEpSanlRVDVvZzVLQnFzeTZmMUgya3ZTbGNTelpCa1FuZzBINnJjZkVHclNodW5JX0xDQmQ1MFlzbVBJZXZtZ2JKM2RRZTJsMURvOGUzRlBQZzQ3WGVDY255LWdvVFZsaXY0b1RablVOcjJTVjlSTHctcFZ2SlRIcFd1YTJtY0N0VllYSVJlT29zSjE3dDFaYUZnLTJkd0ZKeU9zMTZwTnJHZHNEc3hUVGRhbEFaUDh5V0xiYjJHQV9jdkVjUmtmVDZOSQ?oc=5",
-      "source": "Morocco World News",
-      "category": "World",
-      "publishedAt": "2026-12-23T18:22:25Z"
-    },
-    {
-      "id": "fcca51ee61512cb422a3",
-      "title": "Arsenal will sell World Cup winner to sign England international - Just Arsenal News",
-      "description": "Arsenal will sell World Cup winner to sign England international Just Arsenal News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVGp0RldNbmVTclFCWmNQWm5fQWhBTzlUNURIaU5kYVlUNWh6MzR0dFZqc2ktem9hUEl5MXhLLXRnT3lYQjg0ZmFCSW10TmNJNGNkblBkUXplTnd6SFYwcWFUT3BsMERIOHJZaDRZcGV1b2Ruelh5N2wwcUV4QTNvLWJEN3NfOG8yNTIwcFkwOS1teks2Z0RlWE85MUZBSnQ20gGmAUFVX3lxTFBpQmlxWWFzMU1GUnBjSmJGaVVWXzBPNkNFdGJKb090aVcxMkc3NnFHNVU3d2NwU1FvSXI1aV95RWNERG50NEVNX2dQNDRaQ2Vmd1R5NV9zUWhYV3ZpUjlLYlljU3lENFBPeTY1LThYenFiYks3dTduanNQZHkwVDYwTDZzbm5FeG1nclF0YXl4SXVEdHloZXgwVWM2WnlaZmd0ejR2MWc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVGp0RldNbmVTclFCWmNQWm5fQWhBTzlUNURIaU5kYVlUNWh6MzR0dFZqc2ktem9hUEl5MXhLLXRnT3lYQjg0ZmFCSW10TmNJNGNkblBkUXplTnd6SFYwcWFUT3BsMERIOHJZaDRZcGV1b2Ruelh5N2wwcUV4QTNvLWJEN3NfOG8yNTIwcFkwOS1teks2Z0RlWE85MUZBSnQ20gGmAUFVX3lxTFBpQmlxWWFzMU1GUnBjSmJGaVVWXzBPNkNFdGJKb090aVcxMkc3NnFHNVU3d2NwU1FvSXI1aV95RWNERG50NEVNX2dQNDRaQ2Vmd1R5NV9zUWhYV3ZpUjlLYlljU3lENFBPeTY1LThYenFiYks3dTduanNQZHkwVDYwTDZzbm5FeG1nclF0YXl4SXVEdHloZXgwVWM2WnlaZmd0ejR2MWc?oc=5",
-      "source": "Just Arsenal News",
-      "category": "World",
-      "publishedAt": "2026-12-23T18:00:00Z"
-    },
-    {
-      "id": "d3d130ade66ac806daad",
-      "title": "Edmonton sports centre only Canadian project to earn international architecture award - CTV News",
-      "description": "Edmonton sports centre only Canadian project to earn international architecture award CTV News",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNldDSkFwZmpaS3huUS1tdFdscUNwTDU3dUVKQnlzNTVmb0pCazNLRmFtNVR4bEpIcndUMjdUajJ0RmtOZ0E1aTRpSkJELWlVcF9SMmRJZzY3dHczbWx5NHNwazZVV3J4dVJzY21hcmZvcmdfWHJWQ0RyTEpEU1JqbVA2WnNpNlVhVk1DTHRrYXBwcWxKdFR4UHh0c2plbHFNTHNFUjVncC1RWHd3eVppWUYtZ05PZFd6djRVRWhaSFdfWGxz?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNldDSkFwZmpaS3huUS1tdFdscUNwTDU3dUVKQnlzNTVmb0pCazNLRmFtNVR4bEpIcndUMjdUajJ0RmtOZ0E1aTRpSkJELWlVcF9SMmRJZzY3dHczbWx5NHNwazZVV3J4dVJzY21hcmZvcmdfWHJWQ0RyTEpEU1JqbVA2WnNpNlVhVk1DTHRrYXBwcWxKdFR4UHh0c2plbHFNTHNFUjVncC1RWHd3eVppWUYtZ05PZFd6djRVRWhaSFdfWGxz?oc=5",
-      "source": "CTV News",
-      "category": "World",
-      "publishedAt": "2026-12-23T17:10:32Z"
-    },
-    {
-      "id": "3ddcb5a1c6917d1a66d6",
-      "title": "Ryan Murphy Makes Solid International Return at ISL All-Star Match - Swimming World",
-      "description": "Ryan Murphy Makes Solid International Return at ISL All-Star Match Swimming World",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdER2SmVDUTJsVGUwR0YwWlU1dTdQQ3pFREFvNWdZclJjODlaV2ZwWnNjZC1nMWFHbHNTM21WakVWMTEwVWUzbTBDNW1IbE5STGRSbGVRQWlsb1liTWp6dkRXWENHM3ZZclgtVlhqWkRTMGhMdFdibEZYUTYyN3RsNTVjeW1nb2gzSWJpMUZ2UkU5UEpDMzctSmxkNW94WVdqdElBNnNNcTM1RmIxcjVv?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdER2SmVDUTJsVGUwR0YwWlU1dTdQQ3pFREFvNWdZclJjODlaV2ZwWnNjZC1nMWFHbHNTM21WakVWMTEwVWUzbTBDNW1IbE5STGRSbGVRQWlsb1liTWp6dkRXWENHM3ZZclgtVlhqWkRTMGhMdFdibEZYUTYyN3RsNTVjeW1nb2gzSWJpMUZ2UkU5UEpDMzctSmxkNW94WVdqdElBNnNNcTM1RmIxcjVv?oc=5",
-      "source": "Swimming World",
-      "category": "World",
-      "publishedAt": "2026-12-23T16:45:00Z"
     }
   ],
-  "lastUpdated": "2026-12-30T16:28:04Z",
-  "updatedAt": "2026-12-30T16:28:04Z"
+  "lastUpdated": "2026-12-30T22:22:42Z",
+  "updatedAt": "2026-12-30T22:22:42Z"
 }
