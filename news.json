@@ -240,42 +240,80 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-29T20:18:31Z",
-    "lastSuccessfulRun": "2026-12-29T20:18:31Z",
-    "lastUpdated": "2026-12-29T20:18:31Z",
-    "articlesAdded": 10,
+    "lastRun": "2026-12-30T01:28:18Z",
+    "lastSuccessfulRun": "2026-12-30T01:28:18Z",
+    "lastUpdated": "2026-12-30T01:28:18Z",
+    "articlesAdded": 8,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 26,
+    "duplicatesRemoved": 30,
     "failedSources": [],
     "newArticleIds": [
-      "b2b3efa95b65127ac0e6",
-      "b723a500d48a881ce099",
-      "fec300cb69dc0568cbc5",
-      "400414e46699fbef4411",
-      "5de1ea31e2d6ecced838",
-      "84f043cdbc3b8a3c5c55",
-      "f9026631a9c4a61947d2",
-      "8bcf85c282299dc8d132",
-      "3d15a1fd3c5d86317b2b",
-      "687d60fc274330055752"
+      "24d32d36c272beb5c6f6",
+      "544d2eaa94a7be69dfd8",
+      "40010ba5915f8a4ce6ea",
+      "43c2f5b7b9187056ed8b",
+      "537019e618ef2a8ccddf",
+      "d793f42a33c70cd2c31f",
+      "2295e110208ae1c9b1a0",
+      "bd400cb497a1e262353e"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 13,
+    "articlesRemoved": 4,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 166,
+    "totalArticles": 170,
     "categories": {
-      "World": 141,
+      "World": 146,
       "India": 1,
       "Technology": 3,
       "Environment": 10,
-      "Disaster": 11
+      "Disaster": 10
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "24d32d36c272beb5c6f6",
+      "title": "Ramsden International secures global growth with Government support - Yorkshire Post",
+      "description": "Ramsden International secures global growth with Government support Yorkshire Post",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaFAyYUFkcmZRd3A4WUZuakU1bGxISWtIRDNGalM3TFc4cFNOVEtWcDA2YTM2Ul9GaUU3UFpJZzlBUm93b0hJeUNGM1dsRXFKXzUtbFVqUUE3OHowbkFwd1c5Z19GMTdkYzRPRjFUcEh3RE1JYy1nUHM3Rm1FUTgxUXQ4RVdnMjBLYUxZMDNlVTF4dUtNLVFnTWhVdnYzQ1N6a2VxX2NaR21UcXhkeUlaOGxLaDUwaXc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaFAyYUFkcmZRd3A4WUZuakU1bGxISWtIRDNGalM3TFc4cFNOVEtWcDA2YTM2Ul9GaUU3UFpJZzlBUm93b0hJeUNGM1dsRXFKXzUtbFVqUUE3OHowbkFwd1c5Z19GMTdkYzRPRjFUcEh3RE1JYy1nUHM3Rm1FUTgxUXQ4RVdnMjBLYUxZMDNlVTF4dUtNLVFnTWhVdnYzQ1N6a2VxX2NaR21UcXhkeUlaOGxLaDUwaXc?oc=5",
+      "source": "Yorkshire Post",
+      "category": "World",
+      "publishedAt": "2026-12-30T01:00:00Z"
+    },
+    {
+      "id": "544d2eaa94a7be69dfd8",
+      "title": "Two military jets catch fire after colliding on the ground at Tucson International Airport - CTV News",
+      "description": "Two military jets catch fire after colliding on the ground at Tucson International Airport CTV News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQamFTS3ZSM2c4U2FSVFczMnJrMGFTWTBJZGV6U0NVZTFvUE56Y09EVEF3UVJfMzVEam1vMURQeURCNEIyd0lKOUVZUXU5QTRhTjhreUdxNkNpU1lkcGxtdkVtR0l0czNnMF9aSWpKbDRiWktJYnhLZWNDd18tZWxFN282OEFLNDR3NmFfV0MwUDNQLUNrcWxwZjRDU29abXdSQUVKWDVwTVhNV1RBaG0ta2xSeTlfV0VvaGxPelpVWHFaMThxR1d3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQamFTS3ZSM2c4U2FSVFczMnJrMGFTWTBJZGV6U0NVZTFvUE56Y09EVEF3UVJfMzVEam1vMURQeURCNEIyd0lKOUVZUXU5QTRhTjhreUdxNkNpU1lkcGxtdkVtR0l0czNnMF9aSWpKbDRiWktJYnhLZWNDd18tZWxFN282OEFLNDR3NmFfV0MwUDNQLUNrcWxwZjRDU29abXdSQUVKWDVwTVhNV1RBaG0ta2xSeTlfV0VvaGxPelpVWHFaMThxR1d3?oc=5",
+      "source": "CTV News",
+      "category": "World",
+      "publishedAt": "2026-12-29T23:31:30Z"
+    },
+    {
+      "id": "40010ba5915f8a4ce6ea",
+      "title": "Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint - WQOW",
+      "description": "Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint WQOW",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbk0xM0NHTFJDRE1xSVlEYy0xVTRsejkxTGNvS3ZUM1hrMlh3b1JqeVJyRzVyOG82MndoTWdiRlN5N1M2QTM2MWlDWTJwMUUyRXBlZTdFRW5GMzhQYmpJWFplUFdMcUV6TzA0VzY4T080Wi1sZTdmc04wTk9MU0ZkTkdXR0ZzTW9LXzBhYjN1SzVVZ3pWWWdQNi1DSDNieXVteHZDX2hPR2ZLUC1QSDNGVlRzTURiVVp0ZmFRY1JKVjZ1dXlueGRudlJKVFFuclN6WXYtRHdwVEpDTmZEdmNrWHMtUE9xZ2xZTkNrSjRwWDYtdHFrTmpV?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbk0xM0NHTFJDRE1xSVlEYy0xVTRsejkxTGNvS3ZUM1hrMlh3b1JqeVJyRzVyOG82MndoTWdiRlN5N1M2QTM2MWlDWTJwMUUyRXBlZTdFRW5GMzhQYmpJWFplUFdMcUV6TzA0VzY4T080Wi1sZTdmc04wTk9MU0ZkTkdXR0ZzTW9LXzBhYjN1SzVVZ3pWWWdQNi1DSDNieXVteHZDX2hPR2ZLUC1QSDNGVlRzTURiVVp0ZmFRY1JKVjZ1dXlueGRudlJKVFFuclN6WXYtRHdwVEpDTmZEdmNrWHMtUE9xZ2xZTkNrSjRwWDYtdHFrTmpV?oc=5",
+      "source": "WQOW",
+      "category": "World",
+      "publishedAt": "2026-12-29T22:30:00Z"
+    },
+    {
+      "id": "43c2f5b7b9187056ed8b",
+      "title": "World leaders condemn US strikes on Cuba - Moneyweb",
+      "description": "World leaders condemn US strikes on Cuba Moneyweb",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX21VMjZlVEVKSUoxMU9BQW85aDdIR3NkVmFfSkJVVXVyR290UE9yencxb1ZnTk5FS0hvQmNzY0pnRnJUWnhqX19QamFmclhkSjJ3bUpEemJNR0JLSFlfSmtMYVNubXpKMUlZaFJvVkljbXdBLUlERUNpQjlFc1ZhdTBWSnVoSlBUTVRlYXQyR2g?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX21VMjZlVEVKSUoxMU9BQW85aDdIR3NkVmFfSkJVVXVyR290UE9yencxb1ZnTk5FS0hvQmNzY0pnRnJUWnhqX19QamFmclhkSjJ3bUpEemJNR0JLSFlfSmtMYVNubXpKMUlZaFJvVkljbXdBLUlERUNpQjlFc1ZhdTBWSnVoSlBUTVRlYXQyR2g?oc=5",
+      "source": "Moneyweb",
+      "category": "World",
+      "publishedAt": "2026-12-29T21:55:18Z"
+    },
     {
       "id": "b2b3efa95b65127ac0e6",
       "title": "AccuWeather Forecast: Level 4 storm with heavy rain, gusty winds, potential flooding arrives this afternoon - ABC7 Bay Area",
@@ -287,6 +325,16 @@
       "publishedAt": "2026-12-29T19:52:47Z"
     },
     {
+      "id": "537019e618ef2a8ccddf",
+      "title": "Opinion — The solution to climate change is not more plastic - VTDigger",
+      "description": "Opinion — The solution to climate change is not more plastic VTDigger",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX3l1OFAtMFMtcWpkeHVCbm5Ec0hyVHYyeVZKMmE4Z0Y4TEZVZU91TjZkVWYzU3hnbnI3T3N4ODF6YWR6dzFmNjdaUEpndWw3cTluY2l3SnJleFN5ek1hdmNPdV9nNFV0ODJiSVl3TFF5ZnFyWXJ2YkF3VTVSNFV6M0QzcWlfVk9WcEZJ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX3l1OFAtMFMtcWpkeHVCbm5Ec0hyVHYyeVZKMmE4Z0Y4TEZVZU91TjZkVWYzU3hnbnI3T3N4ODF6YWR6dzFmNjdaUEpndWw3cTluY2l3SnJleFN5ek1hdmNPdV9nNFV0ODJiSVl3TFF5ZnFyWXJ2YkF3VTVSNFV6M0QzcWlfVk9WcEZJ?oc=5",
+      "source": "VTDigger",
+      "category": "Environment",
+      "publishedAt": "2026-12-29T19:19:08Z"
+    },
+    {
       "id": "b723a500d48a881ce099",
       "title": "The World Federation Of Trade Unions ‘Calls For International Working-Class Unity’ In 2027 - WNY Labor Today",
       "description": "The World Federation Of Trade Unions ‘Calls For International Working-Class Unity’ In 2027 WNY Labor Today",
@@ -295,6 +343,16 @@
       "source": "WNY Labor Today",
       "category": "World",
       "publishedAt": "2026-12-29T18:43:08Z"
+    },
+    {
+      "id": "d793f42a33c70cd2c31f",
+      "title": "U.S. military attack on Cuba calls for the lifeline of international solidarity - People's World",
+      "description": "U.S. military attack on Cuba calls for the lifeline of international solidarity People's World",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0Fab09hZTBibFdpWmlvVHAxZjRCb2ktakJlbUxjekhsRnh4YjJQeEhGbnB5empMd21WRGgtQkJQQ21CMFFvLWI1bVdOTlU4ZjdmRHNRMDVJSzNRNUUyZVdRa05abUJGRWttY2VpNE92MW83SXQyLXVRQ3ZiMEotRjh5RFpCOFhJUmhqd2JNcDFnc3pPUUFVdDBmVnQxR2VsNU9OeVpqYXhkUUlma25CallTdzlXb0E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0Fab09hZTBibFdpWmlvVHAxZjRCb2ktakJlbUxjekhsRnh4YjJQeEhGbnB5empMd21WRGgtQkJQQ21CMFFvLWI1bVdOTlU4ZjdmRHNRMDVJSzNRNUUyZVdRa05abUJGRWttY2VpNE92MW83SXQyLXVRQ3ZiMEotRjh5RFpCOFhJUmhqd2JNcDFnc3pPUUFVdDBmVnQxR2VsNU9OeVpqYXhkUUlma25CallTdzlXb0E?oc=5",
+      "source": "People's World",
+      "category": "World",
+      "publishedAt": "2026-12-29T18:22:09Z"
     },
     {
       "id": "fec300cb69dc0568cbc5",
@@ -325,6 +383,16 @@
       "source": "NDTV Profit",
       "category": "World",
       "publishedAt": "2026-12-29T16:41:05Z"
+    },
+    {
+      "id": "2295e110208ae1c9b1a0",
+      "title": "WATCH: U.S. and Cuban diplomats spar at emergency United Nations Security Council meeting - PBS",
+      "description": "WATCH: U.S. and Cuban diplomats spar at emergency United Nations Security Council meeting PBS",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkVCM3hJRU5PVXZYRjA3V3FlOVNKZXRHNDJTYVdEM2xPVWdlUkZmNDVCUWIxcHcwekxWZGpWeU5RZ2p2R3BwREQxQVlXS2xoeThLdlNtZ2hsOUJ6NlM0YlM4WTFlbXdyazk3cW0yYXp0RGloUjRXclBCM1NYX0RmRVBCMlNLc2VUZDlDcUdnTEo2cUJrUTRhTjU0d0Mwa0xpdTdDbUxPNHB0RmUwQnF2OXBlLVEzQkNSLW9kc29Mdzg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkVCM3hJRU5PVXZYRjA3V3FlOVNKZXRHNDJTYVdEM2xPVWdlUkZmNDVCUWIxcHcwekxWZGpWeU5RZ2p2R3BwREQxQVlXS2xoeThLdlNtZ2hsOUJ6NlM0YlM4WTFlbXdyazk3cW0yYXp0RGloUjRXclBCM1NYX0RmRVBCMlNLc2VUZDlDcUdnTEo2cUJrUTRhTjU0d0Mwa0xpdTdDbUxPNHB0RmUwQnF2OXBlLVEzQkNSLW9kc29Mdzg?oc=5",
+      "source": "PBS",
+      "category": "World",
+      "publishedAt": "2026-12-29T16:03:13Z"
     },
     {
       "id": "84f043cdbc3b8a3c5c55",
@@ -565,6 +633,16 @@
       "source": "Daily Express",
       "category": "World",
       "publishedAt": "2026-12-29T00:33:00Z"
+    },
+    {
+      "id": "bd400cb497a1e262353e",
+      "title": "Which World Leaders Support Trump’s Cuba Strikes as Allies Condemn Attack - Newsweek",
+      "description": "Which World Leaders Support Trump’s Cuba Strikes as Allies Condemn Attack Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNE9XUkdFYWhrTmVXZGFJVjIwY2E5UjJFV0l1R3BNWVN3RkJqX3BQS01BSFFuMUNWSmZDblRzQTlySWRhRkwxcUdmMlV6dTI5SmtBaFIxakZOeG1WR01vbWlNNXgzYkF6c0ttWEJTaXlwWkZKa0dCOUZBVGJVSlFiVXlFU2tJd1ZoMzlWY1BGN1BYZkkwaV9iMUpteFUxU0RMV1haQmM4blhjZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNE9XUkdFYWhrTmVXZGFJVjIwY2E5UjJFV0l1R3BNWVN3RkJqX3BQS01BSFFuMUNWSmZDblRzQTlySWRhRkwxcUdmMlV6dTI5SmtBaFIxakZOeG1WR01vbWlNNXgzYkF6c0ttWEJTaXlwWkZKa0dCOUZBVGJVSlFiVXlFU2tJd1ZoMzlWY1BGN1BYZkkwaV9iMUpteFUxU0RMV1haQmM4blhjZw?oc=5",
+      "source": "Newsweek",
+      "category": "World",
+      "publishedAt": "2026-12-29T00:02:00Z"
     },
     {
       "id": "a9cb453af5ed27a61c31",
@@ -1895,48 +1973,8 @@
       "source": "NDTV Profit",
       "category": "India",
       "publishedAt": "2026-12-23T01:42:51Z"
-    },
-    {
-      "id": "5626d5e86fb624fd5ddd",
-      "title": "Babcock International : completes landmark Submarine Recycling Programme using world-first methodology at Rosyth - www.marketscreener.com",
-      "description": "Babcock International : completes landmark Submarine Recycling Programme using world-first methodology at Rosyth www.marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNWlNBSG1md0JnOGZBYlBEdTZRSm5ERHdMN2VGSndrRHktS1dCVHM1MW1vUGMtWkFxOHVIZXcwOVFRS0xDendVS3N4LUVQZkhjTk1nQ0FyTENkallCb1hFbkY0eF8zMzdTYTlXU2tJNHd4VXpBeURyeEloRHJGNHdxUFVVRHh2QlJYWTBYcUtBaExIOFBzWHc2blZmR0ROZm1sYzdZcnlORmlPR0hyMVNlQ3NMYzBHdVMtd0wwcmlrcVB2RHZmWEREQ3l1QzhKa21IU21IQ3BWLVpNNTJ6OWNmajlrTGctLXhYU3owaGo3WEJQYjMwQ0czc1BNdzhJRUNuUGNvRnNxYnBlY0hBODVKaUoteVNFR29qMFZrOE1vY0gwc3doa1V3UzFnMXhqXzh5ZmhsQ3JkbWZUUy1KMUIwRDM1eDhqT2IxaXJhZ2xuVVZQa2NFTld1YUhId05xbU15dmMzMXZlaw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNWlNBSG1md0JnOGZBYlBEdTZRSm5ERHdMN2VGSndrRHktS1dCVHM1MW1vUGMtWkFxOHVIZXcwOVFRS0xDendVS3N4LUVQZkhjTk1nQ0FyTENkallCb1hFbkY0eF8zMzdTYTlXU2tJNHd4VXpBeURyeEloRHJGNHdxUFVVRHh2QlJYWTBYcUtBaExIOFBzWHc2blZmR0ROZm1sYzdZcnlORmlPR0hyMVNlQ3NMYzBHdVMtd0wwcmlrcVB2RHZmWEREQ3l1QzhKa21IU21IQ3BWLVpNNTJ6OWNmajlrTGctLXhYU3owaGo3WEJQYjMwQ0czc1BNdzhJRUNuUGNvRnNxYnBlY0hBODVKaUoteVNFR29qMFZrOE1vY0gwc3doa1V3UzFnMXhqXzh5ZmhsQ3JkbWZUUy1KMUIwRDM1eDhqT2IxaXJhZ2xuVVZQa2NFTld1YUhId05xbU15dmMzMXZlaw?oc=5",
-      "source": "www.marketscreener.com",
-      "category": "World",
-      "publishedAt": "2026-12-23T00:15:04Z"
-    },
-    {
-      "id": "5a69028ad12691ba1d31",
-      "title": "Los Angeles weather: Southern California to see wind, cold, coastal flooding risk for Christmas week - ABC7 Los Angeles",
-      "description": "Los Angeles weather: Southern California to see wind, cold, coastal flooding risk for Christmas week ABC7 Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaHBveFJoaFppc1F5bWJYdDNscnYtM1BEb1l3UHI0UDFkUkdZdWpLcHo2UGNtLXVMbFl6cTRFYW96UjBScDJFbHJCelZLaE5oSnZJeFhUWmFfVGZtS1Znd3RHWnpEVnFWVXlQWFBtX2VJZGtSWTFYMnJuTFprdzdsWDJsY1ZqaEFJ0gGOAUFVX3lxTE53M1lpY0dkY2g2RXVsR1hYcUlVeThwUWdHS29WUVhuMDg1dXkzWlFFTVBxTFNZOXIwQXIxY2dJemRDdjQ1THFXa0EtWERDZ1VMcE5RblZuOWRqOHdJOXpEVG5yVUd5STFUYU5aNHdvbFZ6d0dSZFFQMG9SakhPY3pZZHNDQ05EdXBsdGVES1E?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaHBveFJoaFppc1F5bWJYdDNscnYtM1BEb1l3UHI0UDFkUkdZdWpLcHo2UGNtLXVMbFl6cTRFYW96UjBScDJFbHJCelZLaE5oSnZJeFhUWmFfVGZtS1Znd3RHWnpEVnFWVXlQWFBtX2VJZGtSWTFYMnJuTFprdzdsWDJsY1ZqaEFJ0gGOAUFVX3lxTE53M1lpY0dkY2g2RXVsR1hYcUlVeThwUWdHS29WUVhuMDg1dXkzWlFFTVBxTFNZOXIwQXIxY2dJemRDdjQ1THFXa0EtWERDZ1VMcE5RblZuOWRqOHdJOXpEVG5yVUd5STFUYU5aNHdvbFZ6d0dSZFFQMG9SakhPY3pZZHNDQ05EdXBsdGVES1E?oc=5",
-      "source": "ABC7 Los Angeles",
-      "category": "Disaster",
-      "publishedAt": "2026-12-23T00:11:42Z"
-    },
-    {
-      "id": "f89cf74af9308a59d5f6",
-      "title": "U.S. Senate confirms Cissie Graham Lynch as international religious freedom ambassador - Catholic World Report",
-      "description": "U.S. Senate confirms Cissie Graham Lynch as international religious freedom ambassador Catholic World Report",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOS14UzFDRDRoQVR4aHhnZTBGOTlwdmFiZ3BqeXdlQzBCbW1VQjN2M2RCMUZraXpmcmpkQ2JBWWlKTUhLeWVaVmR5RmplbDV4YTBRTzlQRTk2QXQ5dmo3RTEyRzZUTFhhZGVMbE1ydUZEN3VNN0kyUFNRLWdIaTFQMjc5SDNBS0tnc2NUMElqOGg5eFNzcDFkNThWSmtKVTVmMHlfaC16dFEweVlsN3hPal80QzloeVdBSGx4LWw0cmlUUnFPZmU5ZE9kZ3hzUQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOS14UzFDRDRoQVR4aHhnZTBGOTlwdmFiZ3BqeXdlQzBCbW1VQjN2M2RCMUZraXpmcmpkQ2JBWWlKTUhLeWVaVmR5RmplbDV4YTBRTzlQRTk2QXQ5dmo3RTEyRzZUTFhhZGVMbE1ydUZEN3VNN0kyUFNRLWdIaTFQMjc5SDNBS0tnc2NUMElqOGg5eFNzcDFkNThWSmtKVTVmMHlfaC16dFEweVlsN3hPal80QzloeVdBSGx4LWw0cmlUUnFPZmU5ZE9kZ3hzUQ?oc=5",
-      "source": "Catholic World Report",
-      "category": "World",
-      "publishedAt": "2026-12-22T23:16:11Z"
-    },
-    {
-      "id": "4cf2262f162d5ade577b",
-      "title": "'Contrail predictor' could help reduce global warming from flights - Phys.org",
-      "description": "'Contrail predictor' could help reduce global warming from flights Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QZ2RUY2xxaWNzVnE3LVJOWlhVWUVzSWU5ekhRVzYzZUxvazQ4QmhFcG85WmFyd2Jtb1F2eW83RjFiakNCNk9faVp2ZmJXNEk0ZHpXeG0zSllOdDljbExmOTQ5bVg1QzBrdjVCT1NrNG5WM0JxM2Jz?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QZ2RUY2xxaWNzVnE3LVJOWlhVWUVzSWU5ekhRVzYzZUxvazQ4QmhFcG85WmFyd2Jtb1F2eW83RjFiakNCNk9faVp2ZmJXNEk0ZHpXeG0zSllOdDljbExmOTQ5bVg1QzBrdjVCT1NrNG5WM0JxM2Jz?oc=5",
-      "source": "Phys.org",
-      "category": "Environment",
-      "publishedAt": "2026-12-22T22:20:08Z"
     }
   ],
-  "lastUpdated": "2026-12-29T20:18:31Z",
-  "updatedAt": "2026-12-29T20:18:31Z"
+  "lastUpdated": "2026-12-30T01:28:18Z",
+  "updatedAt": "2026-12-30T01:28:18Z"
 }
