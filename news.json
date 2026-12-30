@@ -240,45 +240,178 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-30T08:29:18Z",
-    "lastSuccessfulRun": "2026-12-30T08:29:18Z",
-    "lastUpdated": "2026-12-30T08:29:18Z",
-    "articlesAdded": 13,
+    "lastRun": "2026-12-30T16:28:04Z",
+    "lastSuccessfulRun": "2026-12-30T16:28:04Z",
+    "lastUpdated": "2026-12-30T16:28:04Z",
+    "articlesAdded": 16,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 28,
+    "duplicatesRemoved": 29,
     "failedSources": [],
     "newArticleIds": [
-      "4267fa5431187f38a945",
-      "e1ac7cd69a8e0075b61a",
-      "a79eb91ae78963f54e2c",
-      "2135a5fa295b9859521b",
-      "3c94fe55e340947f09db",
-      "2d2ab268a043b2bdaccd",
-      "56e1be44cf53aa0aa23c",
-      "04463519abf15cb1db62",
-      "afb9ef96c5abf9120ced",
-      "16702a3afe1ae6ec34f8",
-      "6b05c257f78204eded63",
-      "891c80b7b8a3847e5cda",
-      "29912894c7ae1bc4a4f5"
+      "187ff9db57cffd79cf1a",
+      "50bec08cbb6eaa97f54d",
+      "3fe0cdaa67ae4a6336b8",
+      "8e687895e4967a801f08",
+      "b97113a5ea65929b3c88",
+      "eb4bd15fcbb38fb94400",
+      "41cb255c06ffad51c4fa",
+      "019f0ec99b31c6c6e3b2",
+      "fedf33501ab331259ea8",
+      "2546e7bba919ce92c3b5",
+      "8765dd52d14ad321f859",
+      "5828338bc3d87132c7f3",
+      "8a85e631b7d13f7958dd",
+      "39334386e550b0f2d660",
+      "eef0ab8ae25f31e9a1a1",
+      "b1cb4a3bc917ae8c180f"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 11,
+    "articlesRemoved": 16,
     "successfulSources": 9
   },
   "statistics": {
     "totalArticles": 172,
     "categories": {
-      "World": 149,
+      "World": 151,
       "India": 0,
       "Technology": 3,
-      "Environment": 11,
-      "Disaster": 9
+      "Environment": 7,
+      "Disaster": 11
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "187ff9db57cffd79cf1a",
+      "title": "Guterres: World needs strong United Nations and Security Council that respects international law - وكالة سبأ",
+      "description": "Guterres: World needs strong United Nations and Security Council that respects international law وكالة سبأ",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IczN3OFgyWUdKYXRPTFdJZVV6TnVJLU8zSVFCWFpXNUJ4OUhHeGE3blZXUS1rT1lhVVo0NEREWXF6WGJsUVpDak5NOGNFMzQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IczN3OFgyWUdKYXRPTFdJZVV6TnVJLU8zSVFCWFpXNUJ4OUhHeGE3blZXUS1rT1lhVVo0NEREWXF6WGJsUVpDak5NOGNFMzQ?oc=5",
+      "source": "وكالة سبأ",
+      "category": "World",
+      "publishedAt": "2026-12-30T16:07:03Z"
+    },
+    {
+      "id": "50bec08cbb6eaa97f54d",
+      "title": "Former world champ Jehue Gordon among first international arrivals for World Girmitiya Games - The Statesman",
+      "description": "Former world champ Jehue Gordon among first international arrivals for World Girmitiya Games The Statesman",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcm5jbDFrMW5RZ2wtd2VGbllVR0VVcUxGUDFfVDQ5VkQ2SDRXZXRVc18zMHdkcTh3M2M0QTZSeEdRN0RCZUJ3MUhrQlNKN0xZbFp6ZFVpeGZDeU9QRHNMMElBdUQ1d0kyMHFwVC00Q1lrQ3Fkd293Wloxb3F5blI2dlpkZ3FndlZLWHc3Tm5uOHBoMVdsZ0NEMDZHUndSekpIWTJCWU5hcmhZdWRYVFgzb0dzNTF6QnprZWFPdFJWSXR5eWNROS1aT1lza0VEbU1wUWFTRXNFWlAwQURl0gHiAUFVX3lxTE4wOWx1RWVsUEpFOVlrNndRRmZieHgtUk9EZHhwS2gxcXI0Znpkcmg1UEhCbWlQVzlwSW9keTJSX1A5X3VpVGQ3QmU2VS1BSUhyZkUxOGd0M2x4bHJyQVR1WHluWE9SdkxmdWIwUkMxdDMwZ19EX3h1SjdjbjVIa1VPVW9tb254SU5rSC1MVkxyOElsWkx4WXpwYzlSTFhPNDhWWDgzYXBqMU5kREZaTTVLZlhWOFY0UU1NSnNOMmpEU2pxUFVzMDlIMHFxOG9GS0ZmcXp3LUpTSVFaaVcxd3hGakE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcm5jbDFrMW5RZ2wtd2VGbllVR0VVcUxGUDFfVDQ5VkQ2SDRXZXRVc18zMHdkcTh3M2M0QTZSeEdRN0RCZUJ3MUhrQlNKN0xZbFp6ZFVpeGZDeU9QRHNMMElBdUQ1d0kyMHFwVC00Q1lrQ3Fkd293Wloxb3F5blI2dlpkZ3FndlZLWHc3Tm5uOHBoMVdsZ0NEMDZHUndSekpIWTJCWU5hcmhZdWRYVFgzb0dzNTF6QnprZWFPdFJWSXR5eWNROS1aT1lza0VEbU1wUWFTRXNFWlAwQURl0gHiAUFVX3lxTE4wOWx1RWVsUEpFOVlrNndRRmZieHgtUk9EZHhwS2gxcXI0Znpkcmg1UEhCbWlQVzlwSW9keTJSX1A5X3VpVGQ3QmU2VS1BSUhyZkUxOGd0M2x4bHJyQVR1WHluWE9SdkxmdWIwUkMxdDMwZ19EX3h1SjdjbjVIa1VPVW9tb254SU5rSC1MVkxyOElsWkx4WXpwYzlSTFhPNDhWWDgzYXBqMU5kREZaTTVLZlhWOFY0UU1NSnNOMmpEU2pxUFVzMDlIMHFxOG9GS0ZmcXp3LUpTSVFaaVcxd3hGakE?oc=5",
+      "source": "The Statesman",
+      "category": "World",
+      "publishedAt": "2026-12-30T16:01:00Z"
+    },
+    {
+      "id": "3fe0cdaa67ae4a6336b8",
+      "title": "LILLEY: International law is a fantasy the world’s bullies ignore - Toronto Sun",
+      "description": "LILLEY: International law is a fantasy the world’s bullies ignore Toronto Sun",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLTRkaWI5ZE8xSGE0VWlwb2pIaU9iblhQVjRzS0VqU0pWUXFJTnNyLWplSjBkOWd1ODhyUmpyWFAzbDZ2OV8zd0dpOWRkLXdLUzQtdWhPS2s4VE9CbmV1UjQ1NjJHS3V1dHRQUThPbW5TYkNabXoydndTWnRiZkNOeFNWai0wUGVrMG4w?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLTRkaWI5ZE8xSGE0VWlwb2pIaU9iblhQVjRzS0VqU0pWUXFJTnNyLWplSjBkOWd1ODhyUmpyWFAzbDZ2OV8zd0dpOWRkLXdLUzQtdWhPS2s4VE9CbmV1UjQ1NjJHS3V1dHRQUThPbW5TYkNabXoydndTWnRiZkNOeFNWai0wUGVrMG4w?oc=5",
+      "source": "Toronto Sun",
+      "category": "World",
+      "publishedAt": "2026-12-30T15:53:16Z"
+    },
+    {
+      "id": "8e687895e4967a801f08",
+      "title": "'His fifth World Cup!' - Brazilian legend Craque Neto drops bombshell on Neymar's international future as Santos star eyes sensational Brazil comeback - Goal.com",
+      "description": "'His fifth World Cup!' - Brazilian legend Craque Neto drops bombshell on Neymar's international future as Santos star eyes sensational Brazil comeback Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYV84c0xoX18yc085eHp5Rl9Na0M0NzktUTJzZG95RFZKcUc1b1Jaby1lVmZ6SmdRc2p0bWVRRkxHdlowWmhFTUpyQ0NGekFaM1JSRnVFUHRPQ1p4Zjg1WUxkekhoXzFBWVRtWVNfejNDN0RuR0lwVmh1SDJWaGlXRTlMRnNNeWd1NjJ4dFhkYjAyWm9NRm8xWHNaZ0ZCRDVxalhuVnBIdjRHTmI2SldBTElBeW53bGJJY3ZITkRVcUhnVUFTYzZqTFhUZVFrVUdlQ1E4STNPZjFrcHct?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYV84c0xoX18yc085eHp5Rl9Na0M0NzktUTJzZG95RFZKcUc1b1Jaby1lVmZ6SmdRc2p0bWVRRkxHdlowWmhFTUpyQ0NGekFaM1JSRnVFUHRPQ1p4Zjg1WUxkekhoXzFBWVRtWVNfejNDN0RuR0lwVmh1SDJWaGlXRTlMRnNNeWd1NjJ4dFhkYjAyWm9NRm8xWHNaZ0ZCRDVxalhuVnBIdjRHTmI2SldBTElBeW53bGJJY3ZITkRVcUhnVUFTYzZqTFhUZVFrVUdlQ1E4STNPZjFrcHct?oc=5",
+      "source": "Goal.com",
+      "category": "World",
+      "publishedAt": "2026-12-30T15:33:32Z"
+    },
+    {
+      "id": "b97113a5ea65929b3c88",
+      "title": "Terry Newman: Why has China named Carney its ‘international man of year’? - National Post",
+      "description": "Terry Newman: Why has China named Carney its ‘international man of year’? National Post",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjE3VlVpS2ZLdFlJNS03bWJPN1oteFpwWGtDMktsNG9IZzBKLW5oM1hlWFp3Q0tLY1BORmgyUkpuQk1IOGkzbDhiOHZDU1BGMFNvRUgtdWFSeFNZR2Y3d3ZIanlWWnBrVFdIaTd6MEVadDJpT3ZWcXhWSnFlR3U4cmFlb0V3WGNxSlNBa1pIZHhiMWNkbzdZRndkSkpjNDNBOUpTak9n?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjE3VlVpS2ZLdFlJNS03bWJPN1oteFpwWGtDMktsNG9IZzBKLW5oM1hlWFp3Q0tLY1BORmgyUkpuQk1IOGkzbDhiOHZDU1BGMFNvRUgtdWFSeFNZR2Y3d3ZIanlWWnBrVFdIaTd6MEVadDJpT3ZWcXhWSnFlR3U4cmFlb0V3WGNxSlNBa1pIZHhiMWNkbzdZRndkSkpjNDNBOUpTak9n?oc=5",
+      "source": "National Post",
+      "category": "World",
+      "publishedAt": "2026-12-30T14:20:43Z"
+    },
+    {
+      "id": "eb4bd15fcbb38fb94400",
+      "title": "Trinidad & Tobago–India Friendship Unit first international delegation to arrive in Kolkata for World Girmitiya Games 2027 - ANI News",
+      "description": "Trinidad & Tobago–India Friendship Unit first international delegation to arrive in Kolkata for World Girmitiya Games 2027 ANI News",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOM2xZcXJxTkV1aGl5RnU1TmJwUlYyOE5ydFhLTktXdVNqZllyNk0yX2FWaGRTRldFdU5mWVpDWDVSTzlMSkZuVFcwb0t3TjlvYzVtN1FaZEp0cW9UWlBaMUlid0trT3BVOWxNYS1VZEVXNUZXNy1TU3I3RnVkZ2E5ZVJRbHN2V2tqbElycXBzbVQ4YzJ4amhiaDJJakYtNmJhaTVBeF9zMDlFb1RncnBwcHF2WE1fVHJGOGFkMGZaMUIyTzVpWTJCVEpIMXlvWUwwbmJEQ1ExMlgzUGl2M1hfU09fanYtVEFZemoxYnB5YWNwTnVDbTIyd1ljV3JmTmlZRkFqX2kxREdpSmVlRl9tVQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOM2xZcXJxTkV1aGl5RnU1TmJwUlYyOE5ydFhLTktXdVNqZllyNk0yX2FWaGRTRldFdU5mWVpDWDVSTzlMSkZuVFcwb0t3TjlvYzVtN1FaZEp0cW9UWlBaMUlid0trT3BVOWxNYS1VZEVXNUZXNy1TU3I3RnVkZ2E5ZVJRbHN2V2tqbElycXBzbVQ4YzJ4amhiaDJJakYtNmJhaTVBeF9zMDlFb1RncnBwcHF2WE1fVHJGOGFkMGZaMUIyTzVpWTJCVEpIMXlvWUwwbmJEQ1ExMlgzUGl2M1hfU09fanYtVEFZemoxYnB5YWNwTnVDbTIyd1ljV3JmTmlZRkFqX2kxREdpSmVlRl9tVQ?oc=5",
+      "source": "ANI News",
+      "category": "World",
+      "publishedAt": "2026-12-30T13:59:00Z"
+    },
+    {
+      "id": "41cb255c06ffad51c4fa",
+      "title": "France Convicts Seven in International Drug Trafficking Network Linked to Morocco - Morocco World News",
+      "description": "France Convicts Seven in International Drug Trafficking Network Linked to Morocco Morocco World News",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbWZfYV93a3VtdGIzT19Pa2JnUTkwYm5kSUoyMmxzWXVUQ0tjc2hBZDE3TkFUcWVJczJfMUl2WnJNV0lfVk1YQS1KZ1A2ME5LZFNmVnpKODNaYkZXekxGTUt1SlRnLWlQWTlsdW1HTWNMZjJyT2NCVmhhNHNrSGF3bGVudE03WEJQbktaRFc0SHB3UEU5bUxVZUJZZk11M3VSQXhSMVNMd0ZVX0Rnd3c4WktISUdqYWF0c0tkblozWFB0bFVyZVRWMG53?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbWZfYV93a3VtdGIzT19Pa2JnUTkwYm5kSUoyMmxzWXVUQ0tjc2hBZDE3TkFUcWVJczJfMUl2WnJNV0lfVk1YQS1KZ1A2ME5LZFNmVnpKODNaYkZXekxGTUt1SlRnLWlQWTlsdW1HTWNMZjJyT2NCVmhhNHNrSGF3bGVudE03WEJQbktaRFc0SHB3UEU5bUxVZUJZZk11M3VSQXhSMVNMd0ZVX0Rnd3c4WktISUdqYWF0c0tkblozWFB0bFVyZVRWMG53?oc=5",
+      "source": "Morocco World News",
+      "category": "World",
+      "publishedAt": "2026-12-30T12:03:37Z"
+    },
+    {
+      "id": "019f0ec99b31c6c6e3b2",
+      "title": "World 24h: NASA successfully replaces cooling pump on International Space Station - Laodong.vn",
+      "description": "World 24h: NASA successfully replaces cooling pump on International Space Station Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVm5NTUF0SC00YkNpN2JHU1E0LTVGWXpQVzJrV3g5dlM4d3RKcUNXejg0cGEtNDFiTXluaXJ1VmViWnMzeWNUQkRyS19WLUlmdDJyLUdVRDFvZXBtVV9DTm9oYmlRT2ZXVnZfWVpjWVpTRzdsSFpjcnRUa21acEJBajNDaUN2OE9VajdSaUtScUFSTUl4VzJsNjRtOUx6M3FwaElZa0RmbDhOUmdOMDNTYTc4R2FVcDZSc0xQY25odkU4YjNX?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVm5NTUF0SC00YkNpN2JHU1E0LTVGWXpQVzJrV3g5dlM4d3RKcUNXejg0cGEtNDFiTXluaXJ1VmViWnMzeWNUQkRyS19WLUlmdDJyLUdVRDFvZXBtVV9DTm9oYmlRT2ZXVnZfWVpjWVpTRzdsSFpjcnRUa21acEJBajNDaUN2OE9VajdSaUtScUFSTUl4VzJsNjRtOUx6M3FwaElZa0RmbDhOUmdOMDNTYTc4R2FVcDZSc0xQY25odkU4YjNX?oc=5",
+      "source": "Laodong.vn",
+      "category": "World",
+      "publishedAt": "2026-12-30T12:00:00Z"
+    },
+    {
+      "id": "fedf33501ab331259ea8",
+      "title": "Anarchy and national interest: Understanding state behaviour in international relations - The Indian Express",
+      "description": "Anarchy and national interest: Understanding state behaviour in international relations The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNall4UWY3WUhIaE9TMlpzeEVpdjRsbEhnX0p1ZDJHdE51X0w2anNqR25OTllRd0JXM0hqVGdsVG8xMUhHaXptVjZ0UnBXcWw4TV85VW1sUlVfTlpfMlBNVE5BT05TOEJ2V2d4VmNTOFpHdE5sSFN0eWh4UVhuQVdZc2hoTjc1cnVhcVMtbkg4aS00X0NTS0paMlhsVEZsZHpKV2JQQ24zdHh1S3RSUHlMZmx5MFNTRERoRG5PYUd4TlVaeWZlWE1GU1ZpMDBvZ9IB1AFBVV95cUxOajBveVI4R3VnbTVRYk40dGdIbjNsRk9NUDNoaFZRbU1lOHdMbXhFZFNPdUctWGhIWUlack5VbDVYcFVhQWtNajVOcHBsbGZvck5XeXI5NDNBZFJDSkNGajBNWlhFVk9qZUhFRDAyQ25HdWh0RFU2UnFtUEpMVldoSTk3TlNCc3NEdk1rWHlfc1pKMUNZTzZxaDF5NzVtMTh0RGJXRHVDZFZKSVRZSnYyZ29ySmkzdlEzSWRPWnFCaE1OaFpQZTV1cnY3dDN4Mk1xcDNaVw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNall4UWY3WUhIaE9TMlpzeEVpdjRsbEhnX0p1ZDJHdE51X0w2anNqR25OTllRd0JXM0hqVGdsVG8xMUhHaXptVjZ0UnBXcWw4TV85VW1sUlVfTlpfMlBNVE5BT05TOEJ2V2d4VmNTOFpHdE5sSFN0eWh4UVhuQVdZc2hoTjc1cnVhcVMtbkg4aS00X0NTS0paMlhsVEZsZHpKV2JQQ24zdHh1S3RSUHlMZmx5MFNTRERoRG5PYUd4TlVaeWZlWE1GU1ZpMDBvZ9IB1AFBVV95cUxOajBveVI4R3VnbTVRYk40dGdIbjNsRk9NUDNoaFZRbU1lOHdMbXhFZFNPdUctWGhIWUlack5VbDVYcFVhQWtNajVOcHBsbGZvck5XeXI5NDNBZFJDSkNGajBNWlhFVk9qZUhFRDAyQ25HdWh0RFU2UnFtUEpMVldoSTk3TlNCc3NEdk1rWHlfc1pKMUNZTzZxaDF5NzVtMTh0RGJXRHVDZFZKSVRZSnYyZ29ySmkzdlEzSWRPWnFCaE1OaFpQZTV1cnY3dDN4Mk1xcDNaVw?oc=5",
+      "source": "The Indian Express",
+      "category": "World",
+      "publishedAt": "2026-12-30T11:31:15Z"
+    },
+    {
+      "id": "2546e7bba919ce92c3b5",
+      "title": "SA weather alert: Seven provinces face thunderstorms while Western Cape battles heatwave - African Insider",
+      "description": "SA weather alert: Seven provinces face thunderstorms while Western Cape battles heatwave African Insider",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVFqOVN4SWsybFdqNW9hbGVVcU9aM3REZVlyNkh2NXJLaVBfalNfcmwxTk1HdW5aWHNYX1UwRGZwdDZDaktkcHlVdm1oUlpVenJMWklTWE9oNVkybnYtTDRYa3F6TG8tX3IzMHlVWXlCT2JTV3hxcXNCUG5HS1ZGQ3NpeHlKa0VDTjV0MW1McGhyRlFxY1RUdUlTVnh2S0RiSVU0R3hBSmJLYUJPcEZsWHR3SGppYUlzNkZTUjFkU2Exdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVFqOVN4SWsybFdqNW9hbGVVcU9aM3REZVlyNkh2NXJLaVBfalNfcmwxTk1HdW5aWHNYX1UwRGZwdDZDaktkcHlVdm1oUlpVenJMWklTWE9oNVkybnYtTDRYa3F6TG8tX3IzMHlVWXlCT2JTV3hxcXNCUG5HS1ZGQ3NpeHlKa0VDTjV0MW1McGhyRlFxY1RUdUlTVnh2S0RiSVU0R3hBSmJLYUJPcEZsWHR3SGppYUlzNkZTUjFkU2Exdw?oc=5",
+      "source": "African Insider",
+      "category": "Disaster",
+      "publishedAt": "2026-12-30T11:08:23Z"
+    },
+    {
+      "id": "8765dd52d14ad321f859",
+      "title": "Major Natural Disasters of 2026: Earthquakes, Floods and Heatwaves Batter the Globe - The Sentinel - of this Land, for its People",
+      "description": "Major Natural Disasters of 2026: Earthquakes, Floods and Heatwaves Batter the Globe The Sentinel - of this Land, for its People",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeUpWS1ZnNEFoUzk1T0RGWlhIREoyUzJVeF9mcHVScUNKbDFjWmFISkdzVTJpYkdiR3R5enV5dEd3VTlGQTN1Skdua1BaZXBVR244RzdhZ2UzYU5yYXQ5QmlKYjRPOUU4QU5vRWpmVjJma2JJMTZ3V194aTBHQzMxVzhnM2xzenhiVnd2RGVEdlRwVmc1M3FGRDBqM1R6Qk5JMHd4akFZczBrcE1VZW43VkFRRThhOUQ5bFhldTJ3VWM1Z9IBzwFBVV95cUxQYUYydG1SWGtGNVgwalNBOFJnQ0pDSXdFVlFYai1NNGE4dVV5eEk0N0hNbVNQZlYxQTRycS1wb3kyX1MtdXhoTlpWaEZONU96dm9hbDg4c19lcjFtdXNZcTN2NTFPQmJfdEVEM0FtMEFwS2VGTXZmM0lIWExPWXJfZjMweDFFbVlfaFNlTERLSmo2N1RSOG5BX1NLN1lTSmZoNFlvZ0Nlc2lFVnFoUWtpWHBlM2t4cEZMaldCaUgwVWJfVF9RYVpNTzhDWUVBc0k?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeUpWS1ZnNEFoUzk1T0RGWlhIREoyUzJVeF9mcHVScUNKbDFjWmFISkdzVTJpYkdiR3R5enV5dEd3VTlGQTN1Skdua1BaZXBVR244RzdhZ2UzYU5yYXQ5QmlKYjRPOUU4QU5vRWpmVjJma2JJMTZ3V194aTBHQzMxVzhnM2xzenhiVnd2RGVEdlRwVmc1M3FGRDBqM1R6Qk5JMHd4akFZczBrcE1VZW43VkFRRThhOUQ5bFhldTJ3VWM1Z9IBzwFBVV95cUxQYUYydG1SWGtGNVgwalNBOFJnQ0pDSXdFVlFYai1NNGE4dVV5eEk0N0hNbVNQZlYxQTRycS1wb3kyX1MtdXhoTlpWaEZONU96dm9hbDg4c19lcjFtdXNZcTN2NTFPQmJfdEVEM0FtMEFwS2VGTXZmM0lIWExPWXJfZjMweDFFbVlfaFNlTERLSmo2N1RSOG5BX1NLN1lTSmZoNFlvZ0Nlc2lFVnFoUWtpWHBlM2t4cEZMaldCaUgwVWJfVF9RYVpNTzhDWUVBc0k?oc=5",
+      "source": "The Sentinel - of this Land, for its People",
+      "category": "Disaster",
+      "publishedAt": "2026-12-30T10:41:48Z"
+    },
+    {
+      "id": "5828338bc3d87132c7f3",
+      "title": "Tata Mumbai Marathon 2026 announces star-studded elite field; Two-time champion Lemi Berhanu, Asian Games gold medallist Shitaye Eshete to lead international challenge - ANI News",
+      "description": "Tata Mumbai Marathon 2026 announces star-studded elite field; Two-time champion Lemi Berhanu, Asian Games gold medallist Shitaye Eshete to lead international challenge ANI News",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOdTZqdlJhM0JtUVpqSHMxYW10ZE1WZFBlb1BHanBqTjNJa2lXSlRvUUM1T0JCRTYyYzZCRlM5a0pxSU5CbDJHVWVJWVpvMERtTFR3QUh5blZYYnJHMmVubENVLTNqWkxkR1FpWVJjSU8tcFlYYmVrNWZfMWVfTDFaRHI3dFVLVU1KbkpLWW9hTl9IUElydWRLNzEyVE9jTGdLWUNqTVJfUkxIOTdxMjVqekpJNW1KVnZxVmFWUVRCdFVJcVE1cVRZMFgwRFV6Ui1waDUzcTVMQTFZbDRYQVYwSXFkbFU5SnQya24yNER6UFlZSjE4b1ZRdnBIV0d2Mm1RNmxmUnE2cFoxMUxvMkFLc0R3eXY1LXBqQm53eTl0S3hQaEtjTmpSR3ZCUm5pZzZlaDNCYjhSYjBnMDczU3NabG5BVGE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOdTZqdlJhM0JtUVpqSHMxYW10ZE1WZFBlb1BHanBqTjNJa2lXSlRvUUM1T0JCRTYyYzZCRlM5a0pxSU5CbDJHVWVJWVpvMERtTFR3QUh5blZYYnJHMmVubENVLTNqWkxkR1FpWVJjSU8tcFlYYmVrNWZfMWVfTDFaRHI3dFVLVU1KbkpLWW9hTl9IUElydWRLNzEyVE9jTGdLWUNqTVJfUkxIOTdxMjVqekpJNW1KVnZxVmFWUVRCdFVJcVE1cVRZMFgwRFV6Ui1waDUzcTVMQTFZbDRYQVYwSXFkbFU5SnQya24yNER6UFlZSjE4b1ZRdnBIV0d2Mm1RNmxmUnE2cFoxMUxvMkFLc0R3eXY1LXBqQm53eTl0S3hQaEtjTmpSR3ZCUm5pZzZlaDNCYjhSYjBnMDczU3NabG5BVGE?oc=5",
+      "source": "ANI News",
+      "category": "World",
+      "publishedAt": "2026-12-30T10:40:00Z"
+    },
+    {
+      "id": "8a85e631b7d13f7958dd",
+      "title": "Storm warning issued as wild weather tipped for NYE - The Courier Mail",
+      "description": "Storm warning issued as wild weather tipped for NYE The Courier Mail",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZDBsT3p4STF3dWs1RTdmNXlzaVhmSFdkS3JLaVpzSkRlSE16LUs5ZkhpbGJYcGNfQWpUVk9SY3FKZTBBc3ZPZGdMMW9sUWtqOHpoZFRYcDFQcXpoX21WMnFVSzNBVGlXaEFoTkhrcWk0NTM3czNZME9OMW1XczFKUUN5dGtFZXVtOFpHeTlaTE44Rk9rSjlPekNGbkdoM05zMmFxb2hIeDFoaGJpdGs0U2Eyc1ZmZGtCXy1Kdi1nVDV4Mm02bkdSY09RbVlIU19jUml3TlFhRkYyVzFCcjBvcEtnWGxhQXpUaWdqQkFhUUp1RG5BTTBTY24zb09nUGxxcnc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZDBsT3p4STF3dWs1RTdmNXlzaVhmSFdkS3JLaVpzSkRlSE16LUs5ZkhpbGJYcGNfQWpUVk9SY3FKZTBBc3ZPZGdMMW9sUWtqOHpoZFRYcDFQcXpoX21WMnFVSzNBVGlXaEFoTkhrcWk0NTM3czNZME9OMW1XczFKUUN5dGtFZXVtOFpHeTlaTE44Rk9rSjlPekNGbkdoM05zMmFxb2hIeDFoaGJpdGs0U2Eyc1ZmZGtCXy1Kdi1nVDV4Mm02bkdSY09RbVlIU19jUml3TlFhRkYyVzFCcjBvcEtnWGxhQXpUaWdqQkFhUUp1RG5BTTBTY24zb09nUGxxcnc?oc=5",
+      "source": "The Courier Mail",
+      "category": "Disaster",
+      "publishedAt": "2026-12-30T09:28:56Z"
+    },
     {
       "id": "4267fa5431187f38a945",
       "title": "Göteborg Festival Unveils First International Documentary Competition, Featuring ‘Hazara Town,’ ‘Father’s House,’ ‘Ashland’ - Yahoo News UK",
@@ -370,6 +503,36 @@
       "publishedAt": "2026-12-30T02:34:26Z"
     },
     {
+      "id": "39334386e550b0f2d660",
+      "title": "US defends operation in Cuba amid growing international backlash - Central Oregon Daily",
+      "description": "US defends operation in Cuba amid growing international backlash Central Oregon Daily",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUmFNeVBPaVBVWlktdjVEUl96bkNId2lOSC1tTG1oMHJWTzNCbDFId01wZldiNjVrYUEyU0tZeTJQWlBXdlN0aGhwRllsVm5CVnFjOWpZSTJCRWRac0dLQlFJUjN4UjBqT010Qk4xdVprVWkxV3dpdHdjdkR2bzRtczdtSG9iMEhxNlFwb2ZqZWlKT0hwSC1zYy15ZGJRc1VGUjF3UC1iSzVEazdmb1l3eDZEVlFOU3hKUUM2dXBaLTdVMDlzekp0U0Y5aTVKN0RDRUQ5dTMxcjdEc2ZXcjFuMUdhX1Q2OUhrb0lOYWVtSVEwdHd1UDV2bg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUmFNeVBPaVBVWlktdjVEUl96bkNId2lOSC1tTG1oMHJWTzNCbDFId01wZldiNjVrYUEyU0tZeTJQWlBXdlN0aGhwRllsVm5CVnFjOWpZSTJCRWRac0dLQlFJUjN4UjBqT010Qk4xdVprVWkxV3dpdHdjdkR2bzRtczdtSG9iMEhxNlFwb2ZqZWlKT0hwSC1zYy15ZGJRc1VGUjF3UC1iSzVEazdmb1l3eDZEVlFOU3hKUUM2dXBaLTdVMDlzekp0U0Y5aTVKN0RDRUQ5dTMxcjdEc2ZXcjFuMUdhX1Q2OUhrb0lOYWVtSVEwdHd1UDV2bg?oc=5",
+      "source": "Central Oregon Daily",
+      "category": "World",
+      "publishedAt": "2026-12-30T01:01:03Z"
+    },
+    {
+      "id": "eef0ab8ae25f31e9a1a1",
+      "title": "US defends strike on Cuba amid growing international backlash - Central Oregon Daily",
+      "description": "US defends strike on Cuba amid growing international backlash Central Oregon Daily",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUXR0Z0RnaS04dVcwbWhUWEF5MFMxVFRLaVdsU29lZ3dOdldhNHdGYXFuWFFUVGVfYlotc08tNE1nOXRnZEwzdEFqdDR4b212dVhYdVJUTWw2Yzk3S3lmWVR4SGZ3RTBrSFVaamlxS0dRRkY4Rmt1ZHMxX00weDVtdWdRM1JqeUJ5QlprbGVTZ2ljaXNHM2FjWlZEeldRSExPX2V2NUExdjFNMktBdUFpZ0RrR0psRnAxLUpoQjMzMlI3SXZEZFdIU1ZhRGgxenNIYVVhZkM2Zlp0TzZxRVRoUjQxUGZxaUt2RTBuazRDRmlsbnhn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUXR0Z0RnaS04dVcwbWhUWEF5MFMxVFRLaVdsU29lZ3dOdldhNHdGYXFuWFFUVGVfYlotc08tNE1nOXRnZEwzdEFqdDR4b212dVhYdVJUTWw2Yzk3S3lmWVR4SGZ3RTBrSFVaamlxS0dRRkY4Rmt1ZHMxX00weDVtdWdRM1JqeUJ5QlprbGVTZ2ljaXNHM2FjWlZEeldRSExPX2V2NUExdjFNMktBdUFpZ0RrR0psRnAxLUpoQjMzMlI3SXZEZFdIU1ZhRGgxenNIYVVhZkM2Zlp0TzZxRVRoUjQxUGZxaUt2RTBuazRDRmlsbnhn?oc=5",
+      "source": "Central Oregon Daily",
+      "category": "World",
+      "publishedAt": "2026-12-30T01:01:03Z"
+    },
+    {
+      "id": "b1cb4a3bc917ae8c180f",
+      "title": "High-stakes spacewalk at the International Space Station - Central Oregon Daily",
+      "description": "High-stakes spacewalk at the International Space Station Central Oregon Daily",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOb0FVTlU5R2FJbDJmVjFEa2xEbElHdU5hTFN6Yy0wZHdmdkVmanU2SWZyQmhMbVJiaU55WXBOZ1p0MkNJV1lDRi1vNldDZFkzTFVwYThiOVZ5cDhKbWUxQjlaYVM2M3JWdl9hMmYyQXpFSEd2Nl9HRDFqTVJONnFZdXRENjJqU1M0OS1wN0EtRldkUmRMZnV4X2c1TVpoZHRCWTdiRzUxajh3RFczVG9JMXhGb1hOejJhdmljbnYxUGhCa0YyOXdVMHJ6dDd6ZlllQ0dYSDc4ZG5FQVFyVVZTOHBPMVBqMTRLUkNUTmF3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOb0FVTlU5R2FJbDJmVjFEa2xEbElHdU5hTFN6Yy0wZHdmdkVmanU2SWZyQmhMbVJiaU55WXBOZ1p0MkNJV1lDRi1vNldDZFkzTFVwYThiOVZ5cDhKbWUxQjlaYVM2M3JWdl9hMmYyQXpFSEd2Nl9HRDFqTVJONnFZdXRENjJqU1M0OS1wN0EtRldkUmRMZnV4X2c1TVpoZHRCWTdiRzUxajh3RFczVG9JMXhGb1hOejJhdmljbnYxUGhCa0YyOXdVMHJ6dDd6ZlllQ0dYSDc4ZG5FQVFyVVZTOHBPMVBqMTRLUkNUTmF3?oc=5",
+      "source": "Central Oregon Daily",
+      "category": "World",
+      "publishedAt": "2026-12-30T01:01:03Z"
+    },
+    {
       "id": "24d32d36c272beb5c6f6",
       "title": "Ramsden International secures global growth with Government support - Yorkshire Post",
       "description": "Ramsden International secures global growth with Government support Yorkshire Post",
@@ -396,6 +559,16 @@
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbk0xM0NHTFJDRE1xSVlEYy0xVTRsejkxTGNvS3ZUM1hrMlh3b1JqeVJyRzVyOG82MndoTWdiRlN5N1M2QTM2MWlDWTJwMUUyRXBlZTdFRW5GMzhQYmpJWFplUFdMcUV6TzA0VzY4T080Wi1sZTdmc04wTk9MU0ZkTkdXR0ZzTW9LXzBhYjN1SzVVZ3pWWWdQNi1DSDNieXVteHZDX2hPR2ZLUC1QSDNGVlRzTURiVVp0ZmFRY1JKVjZ1dXlueGRudlJKVFFuclN6WXYtRHdwVEpDTmZEdmNrWHMtUE9xZ2xZTkNrSjRwWDYtdHFrTmpV?oc=5",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbk0xM0NHTFJDRE1xSVlEYy0xVTRsejkxTGNvS3ZUM1hrMlh3b1JqeVJyRzVyOG82MndoTWdiRlN5N1M2QTM2MWlDWTJwMUUyRXBlZTdFRW5GMzhQYmpJWFplUFdMcUV6TzA0VzY4T080Wi1sZTdmc04wTk9MU0ZkTkdXR0ZzTW9LXzBhYjN1SzVVZ3pWWWdQNi1DSDNieXVteHZDX2hPR2ZLUC1QSDNGVlRzTURiVVp0ZmFRY1JKVjZ1dXlueGRudlJKVFFuclN6WXYtRHdwVEpDTmZEdmNrWHMtUE9xZ2xZTkNrSjRwWDYtdHFrTmpV?oc=5",
       "source": "WQOW",
+      "category": "World",
+      "publishedAt": "2026-12-29T22:30:00Z"
+    },
+    {
+      "id": "fec300cb69dc0568cbc5",
+      "title": "Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint - WXOW",
+      "description": "Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint WXOW",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcHc2R0Y5OF9BZHZFZVg4RkJqbTJST1JwV1NqMVFkOS1hbFFVQlpKaGtmc1FJdVR3aUo5Zl8xMXN2aDQzQU9IYUZCMGRSOElPUEZWTmJrYWFWelFjZjRObzlNanVHUlVWV2FleFpQRlg4RVVPVmtteWR3LTRaVi1XZjMwUzg1RnBXVU5nekpiTlpWcjJLclhsWklMVHZ3UjdPVFkzLWZtV3ZoRWNYVzJrVFFWVnVobDY3THFmUzV1QkE1c3o0QW42VXJaM0dUdXJpN2pEWnVkbEhwWk1jbGdibkFWM2pkYkRiSGVFY2FhS2ZkelNjdlpv?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcHc2R0Y5OF9BZHZFZVg4RkJqbTJST1JwV1NqMVFkOS1hbFFVQlpKaGtmc1FJdVR3aUo5Zl8xMXN2aDQzQU9IYUZCMGRSOElPUEZWTmJrYWFWelFjZjRObzlNanVHUlVWV2FleFpQRlg4RVVPVmtteWR3LTRaVi1XZjMwUzg1RnBXVU5nekpiTlpWcjJLclhsWklMVHZ3UjdPVFkzLWZtV3ZoRWNYVzJrVFFWVnVobDY3THFmUzV1QkE1c3o0QW42VXJaM0dUdXJpN2pEWnVkbEhwWk1jbGdibkFWM2pkYkRiSGVFY2FhS2ZkelNjdlpv?oc=5",
+      "source": "WXOW",
       "category": "World",
       "publishedAt": "2026-12-29T22:30:00Z"
     },
@@ -468,16 +641,6 @@
       "source": "People's World",
       "category": "World",
       "publishedAt": "2026-12-29T18:22:09Z"
-    },
-    {
-      "id": "fec300cb69dc0568cbc5",
-      "title": "Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint - WXOW",
-      "description": "Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint WXOW",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcHc2R0Y5OF9BZHZFZVg4RkJqbTJST1JwV1NqMVFkOS1hbFFVQlpKaGtmc1FJdVR3aUo5Zl8xMXN2aDQzQU9IYUZCMGRSOElPUEZWTmJrYWFWelFjZjRObzlNanVHUlVWV2FleFpQRlg4RVVPVmtteWR3LTRaVi1XZjMwUzg1RnBXVU5nekpiTlpWcjJLclhsWklMVHZ3UjdPVFkzLWZtV3ZoRWNYVzJrVFFWVnVobDY3THFmUzV1QkE1c3o0QW42VXJaM0dUdXJpN2pEWnVkbEhwWk1jbGdibkFWM2pkYkRiSGVFY2FhS2ZkelNjdlpv?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcHc2R0Y5OF9BZHZFZVg4RkJqbTJST1JwV1NqMVFkOS1hbFFVQlpKaGtmc1FJdVR3aUo5Zl8xMXN2aDQzQU9IYUZCMGRSOElPUEZWTmJrYWFWelFjZjRObzlNanVHUlVWV2FleFpQRlg4RVVPVmtteWR3LTRaVi1XZjMwUzg1RnBXVU5nekpiTlpWcjJLclhsWklMVHZ3UjdPVFkzLWZtV3ZoRWNYVzJrVFFWVnVobDY3THFmUzV1QkE1c3o0QW42VXJaM0dUdXJpN2pEWnVkbEhwWk1jbGdibkFWM2pkYkRiSGVFY2FhS2ZkelNjdlpv?oc=5",
-      "source": "WXOW",
-      "category": "World",
-      "publishedAt": "2026-12-29T17:12:00Z"
     },
     {
       "id": "400414e46699fbef4411",
@@ -1838,168 +2001,8 @@
       "source": "Swimming World",
       "category": "World",
       "publishedAt": "2026-12-23T16:45:00Z"
-    },
-    {
-      "id": "1cb2c69be39fcab25285",
-      "title": "International softball community mourns the passing of Italian Olympian Samanta Bardini - World Baseball Softball Confederation (WBSC)",
-      "description": "International softball community mourns the passing of Italian Olympian Samanta Bardini World Baseball Softball Confederation (WBSC)",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTU1vaXBub0hoV3piOXQycFhiVWk3MFpYaGRfNUJxZng1ZV9YSnJ4NlNadEZhQnBIYlo1YWxURjd5Tjhwa2E0SWR1OEhuTzBydGJmN050UjMzekdTMnF6UzNGOU53R0k0UzlDb0Vnd2RIWkVQVXlUYjFmOGRLNHpoWWExSmhrVGo0ZVNiS3RVUktyYVFJZ1RsWlVveGl6SjBxX2VwQ0Nsd2pXTnNsQ0hQSQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTU1vaXBub0hoV3piOXQycFhiVWk3MFpYaGRfNUJxZng1ZV9YSnJ4NlNadEZhQnBIYlo1YWxURjd5Tjhwa2E0SWR1OEhuTzBydGJmN050UjMzekdTMnF6UzNGOU53R0k0UzlDb0Vnd2RIWkVQVXlUYjFmOGRLNHpoWWExSmhrVGo0ZVNiS3RVUktyYVFJZ1RsWlVveGl6SjBxX2VwQ0Nsd2pXTnNsQ0hQSQ?oc=5",
-      "source": "World Baseball Softball Confederation (WBSC)",
-      "category": "World",
-      "publishedAt": "2026-12-23T16:03:47Z"
-    },
-    {
-      "id": "3a02bebbe24fe1986df0",
-      "title": "International News: Team USA Roster Set for 2027 WBSC Women’s World Cup Finals (Dec. 23, 2026) - Line Drive Media",
-      "description": "International News: Team USA Roster Set for 2027 WBSC Women’s World Cup Finals (Dec. 23, 2026) Line Drive Media",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMmJNNnlFcXBVS0pvWlI5b0FLR3kxN3o4VDZvdWR1c0htb1lnQS1yOHdTVmg0TjJ4WTQ1NTdJS2ItaTlTQ1YtX2JWUjlvc1JaLWw5ejE0NzJtbzJHWjdJZnN5anBTZEl4c0h5Vzg4bTZ4UDVJdi1UOHROQVZ4Wnl0a2dSc0t1Ymh5N0t0T2FjVnd4Q3RmSTFCSWFmTnBZWUoxdGdoQTNqR1RqbzBNUVc5X1lOMkNzdlhtY1FqNHpn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMmJNNnlFcXBVS0pvWlI5b0FLR3kxN3o4VDZvdWR1c0htb1lnQS1yOHdTVmg0TjJ4WTQ1NTdJS2ItaTlTQ1YtX2JWUjlvc1JaLWw5ejE0NzJtbzJHWjdJZnN5anBTZEl4c0h5Vzg4bTZ4UDVJdi1UOHROQVZ4Wnl0a2dSc0t1Ymh5N0t0T2FjVnd4Q3RmSTFCSWFmTnBZWUoxdGdoQTNqR1RqbzBNUVc5X1lOMkNzdlhtY1FqNHpn?oc=5",
-      "source": "Line Drive Media",
-      "category": "World",
-      "publishedAt": "2026-12-23T16:01:02Z"
-    },
-    {
-      "id": "8bbb71d7123f979fc6d4",
-      "title": "International business travel to grow 11.2% in 2027: report - Yahoo",
-      "description": "International business travel to grow 11.2% in 2027: report Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbHU5bVdTaE50c3VQWGR3ZTNLNGpSUW02X21zYlJLN3VOeDkzRi1GYUQ4NEsxVEtMRlEtZ3dsX3BTU0lnYVJvUHVWMGs2RXZBVWx3MUsxbm5TWHJGNE8yekdORGxVTU1xMzd5ZVU3UVpaaVg0Y2QxQ21LeC1FWnU2WDZ2VExQQzNTYndaN04yd0ctdDVHb2c?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbHU5bVdTaE50c3VQWGR3ZTNLNGpSUW02X21zYlJLN3VOeDkzRi1GYUQ4NEsxVEtMRlEtZ3dsX3BTU0lnYVJvUHVWMGs2RXZBVWx3MUsxbm5TWHJGNE8yekdORGxVTU1xMzd5ZVU3UVpaaVg0Y2QxQ21LeC1FWnU2WDZ2VExQQzNTYndaN04yd0ctdDVHb2c?oc=5",
-      "source": "Yahoo",
-      "category": "World",
-      "publishedAt": "2026-12-23T14:10:04Z"
-    },
-    {
-      "id": "8fa09883833b415d70ce",
-      "title": "Air quality - UNEP - UN Environment Programme",
-      "description": "Air quality UNEP - UN Environment Programme",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kem1WbDg1YThUazFFVmhuTlhPMDB1SzhaM3ZPVDFnWEJNMGZvdXdWY0szaXBCd0l1YnNZby1GbGtueTJENV8wNnNERjZVdVdXdEJhVG9hZm5udw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kem1WbDg1YThUazFFVmhuTlhPMDB1SzhaM3ZPVDFnWEJNMGZvdXdWY0szaXBCd0l1YnNZby1GbGtueTJENV8wNnNERjZVdVdXdEJhVG9hZm5udw?oc=5",
-      "source": "UNEP - UN Environment Programme",
-      "category": "Environment",
-      "publishedAt": "2026-12-23T14:05:49Z"
-    },
-    {
-      "id": "6114b83337f7c2980957",
-      "title": "Cities - UNEP - UN Environment Programme",
-      "description": "Cities UNEP - UN Environment Programme",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnVE5rbl92d2tIR2JKd1E1MnAyd0xta0J0LUNDY0lMZmloTjRZb2hfVm1FVWdBTzNXbjlDUDZ0WFl3cGkycHBfZDNBQnRDMUxqaVlr?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnVE5rbl92d2tIR2JKd1E1MnAyd0xta0J0LUNDY0lMZmloTjRZb2hfVm1FVWdBTzNXbjlDUDZ0WFl3cGkycHBfZDNBQnRDMUxqaVlr?oc=5",
-      "source": "UNEP - UN Environment Programme",
-      "category": "Environment",
-      "publishedAt": "2026-12-23T14:05:49Z"
-    },
-    {
-      "id": "931e6554e95dde82aac6",
-      "title": "MWL Secretary-General calls for renewed commitment to UN Charter, shared values to counter global polarisation - ANI News",
-      "description": "MWL Secretary-General calls for renewed commitment to UN Charter, shared values to counter global polarisation ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPaWdDTTFvMmRfMFN2bFlQdDZHWkt3WUJDNkpGNGw3aVo0djBRSEZsY3F1UHJrMC1ibFUzaFZvTkJJOVNVakUwclFNVm02eUoyZG50cHZTNDdFZ2pFM1pPcVFRU2NZem54Zy14TURlODRFLUtOVXJ3Ni1KcXYxNnR1a2g0T3JhOGVRcjRyNElRV19yYWxSWlF1MHVza2ZTdDJBUGFZSUx6UmpqLWY5WGJyd0RqdWZMTjVna3ZjeFZJTUgtTEJxaUwtdWFXNHZHc0FBLThLdmoxTUZ5WkpVeUl1M2lKdFc3Tm15WF9ab3dCeENvek9zNFE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPaWdDTTFvMmRfMFN2bFlQdDZHWkt3WUJDNkpGNGw3aVo0djBRSEZsY3F1UHJrMC1ibFUzaFZvTkJJOVNVakUwclFNVm02eUoyZG50cHZTNDdFZ2pFM1pPcVFRU2NZem54Zy14TURlODRFLUtOVXJ3Ni1KcXYxNnR1a2g0T3JhOGVRcjRyNElRV19yYWxSWlF1MHVza2ZTdDJBUGFZSUx6UmpqLWY5WGJyd0RqdWZMTjVna3ZjeFZJTUgtTEJxaUwtdWFXNHZHc0FBLThLdmoxTUZ5WkpVeUl1M2lKdFc3Tm15WF9ab3dCeENvek9zNFE?oc=5",
-      "source": "ANI News",
-      "category": "World",
-      "publishedAt": "2026-12-23T13:32:00Z"
-    },
-    {
-      "id": "ee0043fd010a1db8bbde",
-      "title": "Former Dutch international Promes loses appeal against conviction for cocaine smuggling and stabbing - WSLS",
-      "description": "Former Dutch international Promes loses appeal against conviction for cocaine smuggling and stabbing WSLS",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSlFmMHhwTWhuMGJrNmhLcjZmRFpPLWNEVEo3aUJuT0hyLVdVTGZoY09jT1Z0dUZrbTY0SjZTelhfczZKS2VoVnlWaVg5NEQtZmM1RkRFVjBOWEh2b2xnWERJV3pqV0hSRndhd2tkckloV1FIMW9XblEwSkVTd25Ebk5TMk52cndVSWVXVTZiTjJ4aTAzMDBmM2ZKeGJOeWN0RGhMYWZING5NNHI0ZFg4Uy1yOG1DU1lPSkhlcmlxbVBnQnd1eXNIaU1WRmNDSERYUmFRVWJTUDhvelNF?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSlFmMHhwTWhuMGJrNmhLcjZmRFpPLWNEVEo3aUJuT0hyLVdVTGZoY09jT1Z0dUZrbTY0SjZTelhfczZKS2VoVnlWaVg5NEQtZmM1RkRFVjBOWEh2b2xnWERJV3pqV0hSRndhd2tkckloV1FIMW9XblEwSkVTd25Ebk5TMk52cndVSWVXVTZiTjJ4aTAzMDBmM2ZKeGJOeWN0RGhMYWZING5NNHI0ZFg4Uy1yOG1DU1lPSkhlcmlxbVBnQnd1eXNIaU1WRmNDSERYUmFRVWJTUDhvelNF?oc=5",
-      "source": "WSLS",
-      "category": "World",
-      "publishedAt": "2026-12-23T12:47:43Z"
-    },
-    {
-      "id": "2f4a9f1f264ebb9e8d5b",
-      "title": "Former Dutch international Promes loses appeal against conviction for cocaine smuggling and stabbing - News4JAX",
-      "description": "Former Dutch international Promes loses appeal against conviction for cocaine smuggling and stabbing News4JAX",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQS2ZhVlo1am5rWm50Y1NQd3d3T1NHeTEwakkxU1Y5UUhOTHhPY2FqWjVaQ3ZSNjhRR3p3OUloVi1DTjRZdDlhdWdFOUUxM0cxUE5XYnc0MTAwSkRiYjVCY2NwakhsTXo5eHpyNFN6MG5RbkR3by1KQzlaRjFPa3BxTTMwanJtXzEtdEpjSEF5QUlWVFE3aWhCdFBNSEVzSmVkMFBCU19ubWdFWXpIczBWUXlYMDlVMUpxUUx4Vy00Vk1KV0dIMFRGQmFrS3NVbVRtWER2elFlQzZtRnI1X2dLRmtR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQS2ZhVlo1am5rWm50Y1NQd3d3T1NHeTEwakkxU1Y5UUhOTHhPY2FqWjVaQ3ZSNjhRR3p3OUloVi1DTjRZdDlhdWdFOUUxM0cxUE5XYnc0MTAwSkRiYjVCY2NwakhsTXo5eHpyNFN6MG5RbkR3by1KQzlaRjFPa3BxTTMwanJtXzEtdEpjSEF5QUlWVFE3aWhCdFBNSEVzSmVkMFBCU19ubWdFWXpIczBWUXlYMDlVMUpxUUx4Vy00Vk1KV0dIMFRGQmFrS3NVbVRtWER2elFlQzZtRnI1X2dLRmtR?oc=5",
-      "source": "News4JAX",
-      "category": "World",
-      "publishedAt": "2026-12-23T12:47:43Z"
-    },
-    {
-      "id": "617efd69f487278f185e",
-      "title": "Former Dutch International Promes Loses Appeal Against Conviction for Cocaine Smuggling and Stabbing - U.S. News & World Report",
-      "description": "Former Dutch International Promes Loses Appeal Against Conviction for Cocaine Smuggling and Stabbing U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeWNEY1pCY2Fsd2NuR3ZDa2RuVVZLTlpRWER6ZU9iNVJxNkJDRnpkV1ZKNmtULVhPcm43UENFMjNVeDJtS0llV0xXVHhOUVM2R0MwUzJUTVZUaWNiRl9HQVdSMWxlS1owRVZaSW80MVJ2STdNVG1zVG4wNzZSRFQxa0ZIb0d0N21ybzIzTnVVY1RiWElCeDBZekZMb3VpeG9ocG9aUnJLOU9rbUZMU3k5a1JaV19qRnMxdHVqOUlpczFGVWRReGt3YVY2cE1laWdyT0wtY1pYdFlFcWpUUFFwZi1IV0VUWXZhQ3c?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeWNEY1pCY2Fsd2NuR3ZDa2RuVVZLTlpRWER6ZU9iNVJxNkJDRnpkV1ZKNmtULVhPcm43UENFMjNVeDJtS0llV0xXVHhOUVM2R0MwUzJUTVZUaWNiRl9HQVdSMWxlS1owRVZaSW80MVJ2STdNVG1zVG4wNzZSRFQxa0ZIb0d0N21ybzIzTnVVY1RiWElCeDBZekZMb3VpeG9ocG9aUnJLOU9rbUZMU3k5a1JaV19qRnMxdHVqOUlpczFGVWRReGt3YVY2cE1laWdyT0wtY1pYdFlFcWpUUFFwZi1IV0VUWXZhQ3c?oc=5",
-      "source": "U.S. News & World Report",
-      "category": "World",
-      "publishedAt": "2026-12-23T12:47:00Z"
-    },
-    {
-      "id": "842557680022614ca90d",
-      "title": "\"Clash of civilisations\" theory pessimistic, political selfishness fuelling global divisions: MWL chief Al-Issa - ANI News",
-      "description": "\"Clash of civilisations\" theory pessimistic, political selfishness fuelling global divisions: MWL chief Al-Issa ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeTFGVTg4OUZwd1B1ZWxiX1VJU1FJZWlVTElSYVpWSnp1WXVsZFBlM2luVXduRXVpd0N4MTNlb1o4TktTWTIxSHA0UVRXXzdoelAwYmVnTmJ1bVRxUGZoQTdNdXhHOFJ4Mkhwcktmc0l0ZmhsOGUxRHJiWEVzaGVVQ1dKbkJlcnlCd254d2NJaFdsaWRRSHBxc29BN1RvcEtNYzJqazN5blliUm5yZFRnS1hnd0lnUjdwVVdXUTg1aTM3NkM0bTB5WjEtWlVaS3Z4c3RtS1I2WENUTFdnNE1LVnMzaUR3elBIU2ZMRnB6R1ZkUTg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeTFGVTg4OUZwd1B1ZWxiX1VJU1FJZWlVTElSYVpWSnp1WXVsZFBlM2luVXduRXVpd0N4MTNlb1o4TktTWTIxSHA0UVRXXzdoelAwYmVnTmJ1bVRxUGZoQTdNdXhHOFJ4Mkhwcktmc0l0ZmhsOGUxRHJiWEVzaGVVQ1dKbkJlcnlCd254d2NJaFdsaWRRSHBxc29BN1RvcEtNYzJqazN5blliUm5yZFRnS1hnd0lnUjdwVVdXUTg1aTM3NkM0bTB5WjEtWlVaS3Z4c3RtS1I2WENUTFdnNE1LVnMzaUR3elBIU2ZMRnB6R1ZkUTg?oc=5",
-      "source": "ANI News",
-      "category": "World",
-      "publishedAt": "2026-12-23T12:19:00Z"
-    },
-    {
-      "id": "b18ea0849d0b5007fd12",
-      "title": "Cold front eastern Australia tracker: severe thunderstorm warning for Sydney after heatwave - www.mltzm.com",
-      "description": "Cold front eastern Australia tracker: severe thunderstorm warning for Sydney after heatwave www.mltzm.com",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBrLXNIZmdMX2VWcU50bWZDQkYxOG92WUpnSzYybmh6YmtQYkgwY1lUakFBYjRSTlA3WklXQU1CajBubl9a?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBrLXNIZmdMX2VWcU50bWZDQkYxOG92WUpnSzYybmh6YmtQYkgwY1lUakFBYjRSTlA3WklXQU1CajBubl9a?oc=5",
-      "source": "www.mltzm.com",
-      "category": "Disaster",
-      "publishedAt": "2026-12-23T11:52:02Z"
-    },
-    {
-      "id": "754c8104176855158170",
-      "title": "Muslim World League Secretary-General calls meeting with PM Modi \"very positive\", discusses Alliance of Civilizations and world peace - ANI News",
-      "description": "Muslim World League Secretary-General calls meeting with PM Modi \"very positive\", discusses Alliance of Civilizations and world peace ANI News",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNYjR2YVRsUFhOR25OeURXZnh3Ym9oX1JoeXRBNDZiakwyZ3c2TVhnSUdjVGtoS1BhVWUwUkgxYWpKRHJvaGphRjJnekthOUVwcE1DMk5XenVRTk13LXVicHFyOTBTbUhPdlNobkxRZUZfTmNEelRNa1ZCdlF6QUk2QmhYeVEzWmJFcFhCOUFDckYzLUlRd0c1RnZUWGhNSW53Mks3MlpSNnZSUjVmekFUTGp6RDVCRlloQndtWUV0aDE4X181VExuckt6SDNNbG5ucVJhR2dYbXRjODJDOEwxSy1iTHhaQklsTmNEaExGTVJkc2gtTko3TUZUU0xBeEtxc2pUMlVSZ0JESUdTQUcxNk9R?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNYjR2YVRsUFhOR25OeURXZnh3Ym9oX1JoeXRBNDZiakwyZ3c2TVhnSUdjVGtoS1BhVWUwUkgxYWpKRHJvaGphRjJnekthOUVwcE1DMk5XenVRTk13LXVicHFyOTBTbUhPdlNobkxRZUZfTmNEelRNa1ZCdlF6QUk2QmhYeVEzWmJFcFhCOUFDckYzLUlRd0c1RnZUWGhNSW53Mks3MlpSNnZSUjVmekFUTGp6RDVCRlloQndtWUV0aDE4X181VExuckt6SDNNbG5ucVJhR2dYbXRjODJDOEwxSy1iTHhaQklsTmNEaExGTVJkc2gtTko3TUZUU0xBeEtxc2pUMlVSZ0JESUdTQUcxNk9R?oc=5",
-      "source": "ANI News",
-      "category": "World",
-      "publishedAt": "2026-12-23T11:22:00Z"
-    },
-    {
-      "id": "d033dd9f16c65a23f157",
-      "title": "Olympic champion Beatrice Chebet named International Event Ambassador for Mumbai Marathon - Hindustan Times",
-      "description": "Olympic champion Beatrice Chebet named International Event Ambassador for Mumbai Marathon Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMTQyVTBDcnhuRkZsdWZseTFwdXJFM2RacjNiSFRvb0lUU1k0MTFLN25EanplNTZYcUFMUERNR2hwUkJqenZCeGsyb1ZIZFhmZnZQdm1wYWNPTkRBSWdGWlFPWEVuZDljTnVlMmtpQnJBejZ1bG1ZajdTaHpGeG8zc2RiWFpxMFJ3bWFLa2RwQ0RXNjlsdTdTdzd5MTZONk45b1hROWNfUmE5YjJSeFE0V1YwSXpmcnFRNGU4cWtZaWx1djdlbEFlRTVRU1NMcC01dE1Cd1RmYmlOVU5QNjM1TU9EMF9YZHYtelNj?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMTQyVTBDcnhuRkZsdWZseTFwdXJFM2RacjNiSFRvb0lUU1k0MTFLN25EanplNTZYcUFMUERNR2hwUkJqenZCeGsyb1ZIZFhmZnZQdm1wYWNPTkRBSWdGWlFPWEVuZDljTnVlMmtpQnJBejZ1bG1ZajdTaHpGeG8zc2RiWFpxMFJ3bWFLa2RwQ0RXNjlsdTdTdzd5MTZONk45b1hROWNfUmE5YjJSeFE0V1YwSXpmcnFRNGU4cWtZaWx1djdlbEFlRTVRU1NMcC01dE1Cd1RmYmlOVU5QNjM1TU9EMF9YZHYtelNj?oc=5",
-      "source": "Hindustan Times",
-      "category": "World",
-      "publishedAt": "2026-12-23T09:25:48Z"
-    },
-    {
-      "id": "8a05a513033331f42cf4",
-      "title": "International Fencing Federation moves six World Cup events over EU sanctions against Russia and Belarus - Бабель",
-      "description": "International Fencing Federation moves six World Cup events over EU sanctions against Russia and Belarus Бабель",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNREt1TW8wVUlENGJnWmhONW1RdHFjV3B5b1FWNUI3b0JOME9LcllLekpfMEkwbHZfaWtfYk1uZFcxWkhhTGh4ZEgtY3FEUGVpQ05lbjZiWHRFV3RGMnRmNnc3THE3UEtGeTdiUjB3ZEZSVTBfWGZ6U2c3R2hKMnZrMjI2ZVA5R3pIREx4R0JfTEYtUzI0c1RmNUswZktRZ2xTWHkyNXdsYlpVb0JFeHB3bEo5VmJFTDVxVnhmNnR4UktkM04weGJEV3BEbzA2b1VvREHSAdcBQVVfeXFMTWd2NGs1LTk1bV9GdXY3TGZKWUxwTFhTNU1NZzJWY2hYTW1lZDJLZ1FfMHJpNmpjMWltajJJczVRYWFVNHRTZ3E5bmpyNUpvMG4zOTBnTVljOWRvc2x1X1RZOTFpQlg2N2cxRV8tSFp5SUd6Z1Eza0o2TV9IUUJnVjllYjctV3otYUl0aVJlNml5eHZ1dUhqVk01N2xTaGNMLUktZTRVZlJrcjg4eFRwbzhqd0g5RDZ1bG9YLWJRSmszWjlTMGtxUjFCQnZybVh4X2VJaFEzWFE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNREt1TW8wVUlENGJnWmhONW1RdHFjV3B5b1FWNUI3b0JOME9LcllLekpfMEkwbHZfaWtfYk1uZFcxWkhhTGh4ZEgtY3FEUGVpQ05lbjZiWHRFV3RGMnRmNnc3THE3UEtGeTdiUjB3ZEZSVTBfWGZ6U2c3R2hKMnZrMjI2ZVA5R3pIREx4R0JfTEYtUzI0c1RmNUswZktRZ2xTWHkyNXdsYlpVb0JFeHB3bEo5VmJFTDVxVnhmNnR4UktkM04weGJEV3BEbzA2b1VvREHSAdcBQVVfeXFMTWd2NGs1LTk1bV9GdXY3TGZKWUxwTFhTNU1NZzJWY2hYTW1lZDJLZ1FfMHJpNmpjMWltajJJczVRYWFVNHRTZ3E5bmpyNUpvMG4zOTBnTVljOWRvc2x1X1RZOTFpQlg2N2cxRV8tSFp5SUd6Z1Eza0o2TV9IUUJnVjllYjctV3otYUl0aVJlNml5eHZ1dUhqVk01N2xTaGNMLUktZTRVZlJrcjg4eFRwbzhqd0g5RDZ1bG9YLWJRSmszWjlTMGtxUjFCQnZybVh4X2VJaFEzWFE?oc=5",
-      "source": "Бабель",
-      "category": "World",
-      "publishedAt": "2026-12-23T09:13:38Z"
-    },
-    {
-      "id": "d73c7f41c3fb5c9b5f2f",
-      "title": "How climate change is helping trees fight climate change - Grist",
-      "description": "How climate change is helping trees fight climate change Grist",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDhCWEx0X0MyWTRhYm9yU0w5ajJIOEVHdzNYT1JLa2w4N21XcU91U1BXYmxudXRKM1NJNGpMQ1RNRjI0ejhSaHlERWxWcW1yR1JQbkcxbkRVSEtjbXNmLXdFc1RuSGJ3b0c2a2FBTjYxTHZKNElUcWpDNGc3cGtaTFlocGczQWhEMHBwVGtR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDhCWEx0X0MyWTRhYm9yU0w5ajJIOEVHdzNYT1JLa2w4N21XcU91U1BXYmxudXRKM1NJNGpMQ1RNRjI0ejhSaHlERWxWcW1yR1JQbkcxbkRVSEtjbXNmLXdFc1RuSGJ3b0c2a2FBTjYxTHZKNElUcWpDNGc3cGtaTFlocGczQWhEMHBwVGtR?oc=5",
-      "source": "Grist",
-      "category": "Environment",
-      "publishedAt": "2026-12-23T09:00:19Z"
-    },
-    {
-      "id": "e88f060e0d4f1ca97bd2",
-      "title": "How climate change is helping trees fight climate change - Yahoo",
-      "description": "How climate change is helping trees fight climate change Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkJEMm1rekUxeFg5WVFhcVBGUFZzRTlIV1d5Snh3bzgzTjVsLVlGTHUtaDR1SG1jYVF3ZUJhRW93dzh1TlVhRWk1aEIyQ2I1MmQ1Qy1GbXM5V09OUHZGMFJwUW9nNVlIVHQyaVFOS3FiNEFfcmFNeEhvcl9WZ1VUQ0RqWnBaNzZGUnFoakNQVklZVm9Cd0RNNQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkJEMm1rekUxeFg5WVFhcVBGUFZzRTlIV1d5Snh3bzgzTjVsLVlGTHUtaDR1SG1jYVF3ZUJhRW93dzh1TlVhRWk1aEIyQ2I1MmQ1Qy1GbXM5V09OUHZGMFJwUW9nNVlIVHQyaVFOS3FiNEFfcmFNeEhvcl9WZ1VUQ0RqWnBaNzZGUnFoakNQVklZVm9Cd0RNNQ?oc=5",
-      "source": "Yahoo",
-      "category": "Environment",
-      "publishedAt": "2026-12-23T09:00:00Z"
     }
   ],
-  "lastUpdated": "2026-12-30T08:29:18Z",
-  "updatedAt": "2026-12-30T08:29:18Z"
+  "lastUpdated": "2026-12-30T16:28:04Z",
+  "updatedAt": "2026-12-30T16:28:04Z"
 }
