@@ -240,42 +240,44 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-30T22:22:42Z",
-    "lastSuccessfulRun": "2026-12-30T22:22:42Z",
-    "lastUpdated": "2026-12-30T22:22:42Z",
-    "articlesAdded": 8,
-    "articlesUpdated": 1,
-    "duplicatesRemoved": 36,
+    "lastRun": "2026-12-31T02:56:43Z",
+    "lastSuccessfulRun": "2026-12-31T02:56:43Z",
+    "lastUpdated": "2026-12-31T02:56:43Z",
+    "articlesAdded": 2,
+    "articlesUpdated": 0,
+    "duplicatesRemoved": 40,
     "failedSources": [],
     "newArticleIds": [
-      "779e50109a77c7f891d1",
-      "fefa137ef9c7fb53eaab",
-      "3a79b07584b958fabb83",
-      "3a3c03595f02d06f9bb6",
-      "9b24e32419b18bbf01b8",
-      "1bb8ea5436fdb98d0c84",
-      "66cd5318090f73c58fb4",
-      "fc0d73ee2f247ff9eb6b"
+      "1b432e56dc76ae39199f",
+      "828c42026ec5e987198a"
     ],
-    "updatedArticleIds": [
-      "b97113a5ea65929b3c88"
-    ],
-    "articlesRemoved": 5,
+    "updatedArticleIds": [],
+    "articlesRemoved": 1,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 175,
+    "totalArticles": 176,
     "categories": {
-      "World": 153,
+      "World": 154,
       "India": 1,
-      "Technology": 3,
+      "Technology": 4,
       "Environment": 7,
-      "Disaster": 11
+      "Disaster": 10
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "1b432e56dc76ae39199f",
+      "title": "IShowSpeed explores world's second tallest building in Malaysia - VnExpress International",
+      "description": "IShowSpeed explores world's second tallest building in Malaysia VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVG15VnRjdy0wcFRETXRfM0Y5dEFYRVNQNGlPNWMzV04ya0JacmVQc205U0NwMWpIM3FITnU4VW1BZ3JDbkQtdGU5bEtsYktEREUzNjAtejRoWjJXMXZPWmZRT0t0aXhpY2JJSFZKWXNmblVfaE5Semx4eEN6SXR6RW81VVp5RmdyTWh5enpEMkhFRXhOVEFtLTdHSkZLMXpNNkVxd3hxXzFOM1VPdDMweDNTU3VVZ1R5Z0Iw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVG15VnRjdy0wcFRETXRfM0Y5dEFYRVNQNGlPNWMzV04ya0JacmVQc205U0NwMWpIM3FITnU4VW1BZ3JDbkQtdGU5bEtsYktEREUzNjAtejRoWjJXMXZPWmZRT0t0aXhpY2JJSFZKWXNmblVfaE5Semx4eEN6SXR6RW81VVp5RmdyTWh5enpEMkhFRXhOVEFtLTdHSkZLMXpNNkVxd3hxXzFOM1VPdDMweDNTU3VVZ1R5Z0Iw?oc=5",
+      "source": "VnExpress International",
+      "category": "World",
+      "publishedAt": "2026-12-31T01:11:38Z"
+    },
     {
       "id": "779e50109a77c7f891d1",
       "title": "International News: Cristiano Ronaldo calls on world leaders to end wars and bring peace - Belize News and Opinion on www.breakingbelizenews.com",
@@ -284,7 +286,7 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRndaS1JLWDZicDluYVU2SWlHYXNUU3NXNWdldzJmQS1TTm05TjRTR2VwaFIxbk9MOFlwaE0zd3lRQ1RwcUFpTTlOMk5UeFltMkZVOGFnOEVZSV80Sk9BY3hUTXFrbnFDQl9GSHhscmVPMHdpYmJsOTJ6S0RObzZpbzZ4SFZ5UE82dlNCeHV2UGhrcklxMWlsV1pEMGlnZS1nT05fSjJteXVtWmp2R21laDdzM1RMSVBUUEdEcy1KY29LTDI2OUlNdTVGOENkMk0?oc=5",
       "source": "Belize News and Opinion on www.breakingbelizenews.com",
       "category": "World",
-      "publishedAt": "2026-12-30T21:09:30Z"
+      "publishedAt": "2026-12-30T21:24:40Z"
     },
     {
       "id": "b97113a5ea65929b3c88",
@@ -1467,6 +1469,16 @@
       "publishedAt": "2026-12-27T15:41:02Z"
     },
     {
+      "id": "828c42026ec5e987198a",
+      "title": "Riyadh Ranks Second Globally in Smart City Tech Innovation for 'Bus On Demand' Service - وكالة الأنباء السعودية",
+      "description": "Riyadh Ranks Second Globally in Smart City Tech Innovation for 'Bus On Demand' Service وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Md1drbzE3ZzRNT2VXUTNoeTlOYmtMYUI1bDJUTjBkQm00S1d3WTROaWQ3NjFyRDlJdV9aZkhmNV8yWG5kR2dhb2pR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Md1drbzE3ZzRNT2VXUTNoeTlOYmtMYUI1bDJUTjBkQm00S1d3WTROaWQ3NjFyRDlJdV9aZkhmNV8yWG5kR2dhb2pR?oc=5",
+      "source": "وكالة الأنباء السعودية",
+      "category": "Technology",
+      "publishedAt": "2026-12-27T15:12:32Z"
+    },
+    {
       "id": "eac5ca9d5fee3ae5a4f8",
       "title": "Suzuki International Series Wraps Up In Style - Roadracing World",
       "description": "Suzuki International Series Wraps Up In Style Roadracing World",
@@ -2015,18 +2027,8 @@
       "source": "The Hindu",
       "category": "World",
       "publishedAt": "2026-12-24T03:30:00Z"
-    },
-    {
-      "id": "ac7f41177d3aa5daf7be",
-      "title": "Natural disasters, political failures - civicus lens",
-      "description": "Natural disasters, political failures civicus lens",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TRzlPNkhBWEdMMmZrczVONDVVVXB0aEw4WDhNbnlaR3Z1dG1hZXFMMDh6U1JUQVhuOE8tY3BmYzctbmJZWHRsNV9rcG9yZGpkclhpbkJzRlQxaWpLZ1BBMGUxS3NSanItbi1JX3RzYw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TRzlPNkhBWEdMMmZrczVONDVVVXB0aEw4WDhNbnlaR3Z1dG1hZXFMMDh6U1JUQVhuOE8tY3BmYzctbmJZWHRsNV9rcG9yZGpkclhpbkJzRlQxaWpLZ1BBMGUxS3NSanItbi1JX3RzYw?oc=5",
-      "source": "civicus lens",
-      "category": "Disaster",
-      "publishedAt": "2026-12-24T01:39:52Z"
     }
   ],
-  "lastUpdated": "2026-12-30T22:22:42Z",
-  "updatedAt": "2026-12-30T22:22:42Z"
+  "lastUpdated": "2026-12-31T02:56:43Z",
+  "updatedAt": "2026-12-31T02:56:43Z"
 }
