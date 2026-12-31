@@ -240,34 +240,176 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-31T10:30:20Z",
-    "lastSuccessfulRun": "2026-12-31T10:30:20Z",
-    "lastUpdated": "2026-12-31T10:30:20Z",
-    "articlesAdded": 2,
+    "lastRun": "2026-12-31T18:30:27Z",
+    "lastSuccessfulRun": "2026-12-31T18:30:27Z",
+    "lastUpdated": "2026-12-31T18:30:27Z",
+    "articlesAdded": 14,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 31,
+    "duplicatesRemoved": 22,
     "failedSources": [],
     "newArticleIds": [
-      "e59862a8b1e779c120d6",
-      "8b5228379de155004f09"
+      "7b3b6167c23f00201d65",
+      "64620f60e56f8c8c5527",
+      "9743bb755f3a484e7b04",
+      "8b22f9ae6abffd9e2b13",
+      "556e3135565fd6d4c652",
+      "341cf1132b1c70785d5d",
+      "eadafa66ce9055d4fd43",
+      "8d674e180977a3660fa3",
+      "b3f70f538b3078b13918",
+      "6989743a52b6c0424116",
+      "a8f9159e3757f28744b9",
+      "a3a303b97027fdaeb987",
+      "dbfc218459fb5561a0ec",
+      "38ab5b9effe6e6c56c60"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 7,
+    "articlesRemoved": 6,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 171,
+    "totalArticles": 179,
     "categories": {
-      "World": 152,
+      "World": 162,
       "India": 1,
       "Technology": 2,
-      "Environment": 6,
-      "Disaster": 10
+      "Environment": 5,
+      "Disaster": 9
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "7b3b6167c23f00201d65",
+      "title": "Neymar eyes 2030 World Cup return – Ex-Brazil international - Punch Newspapers",
+      "description": "Neymar eyes 2030 World Cup return – Ex-Brazil international Punch Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTE1BSThPM1BtajNrLU1vckFLeW9ZV0JTWldDMkRQWjhIN0RyR196TGxDajVIQmFmY2Frc1ZSLVJzcHNRRE93dlhkVEwzc1RLakZqdFdlTmFNMmJKcWVwd0JFaFdOUzBGbmVySURoN0gzRHlZd1A0cVN6MW9WaHNuLXpmcGE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTE1BSThPM1BtajNrLU1vckFLeW9ZV0JTWldDMkRQWjhIN0RyR196TGxDajVIQmFmY2Frc1ZSLVJzcHNRRE93dlhkVEwzc1RLakZqdFdlTmFNMmJKcWVwd0JFaFdOUzBGbmVySURoN0gzRHlZd1A0cVN6MW9WaHNuLXpmcGE?oc=5",
+      "source": "Punch Newspapers",
+      "category": "World",
+      "publishedAt": "2026-12-31T17:52:45Z"
+    },
+    {
+      "id": "64620f60e56f8c8c5527",
+      "title": "Liwa International Festival 2027 makes history with three Guinness World Records - whatson.ae",
+      "description": "Liwa International Festival 2027 makes history with three Guinness World Records whatson.ae",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa09qWlNHNXdGeGhzS1o1T212ckdveVJlQU12emRmTkpyZXBXMWh2d0JJWlFEcFQ4dHowMl9iazJ6cHZITHNlV0syd015SzFLdXUwbjZvMHNDamI3Mi1pc2FMc3ZrVnZxT0FhNTI4UkdEbE1lSE0yNFRubDRHME9DRVZNMUg3azFBUTFLYUJOeDFYSFhJSms0bUJYSmExWHl6STl3TGxaQnBrNzE1?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa09qWlNHNXdGeGhzS1o1T212ckdveVJlQU12emRmTkpyZXBXMWh2d0JJWlFEcFQ4dHowMl9iazJ6cHZITHNlV0syd015SzFLdXUwbjZvMHNDamI3Mi1pc2FMc3ZrVnZxT0FhNTI4UkdEbE1lSE0yNFRubDRHME9DRVZNMUg3azFBUTFLYUJOeDFYSFhJSms0bUJYSmExWHl6STl3TGxaQnBrNzE1?oc=5",
+      "source": "whatson.ae",
+      "category": "World",
+      "publishedAt": "2026-12-31T16:11:57Z"
+    },
+    {
+      "id": "9743bb755f3a484e7b04",
+      "title": "Remembering the International Cultural Icons We Lost in 2026 - Morocco World News",
+      "description": "Remembering the International Cultural Icons We Lost in 2026 Morocco World News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQndEdDB1V09fQ0txazRDTDJwVVdvQnI1aV9zN0FldnRiQ0Q4OE1tMG81Sjg0ZlJmOEhRdGFmcTF2V2tpVXdvVmRhczdndEpFRm9aRHpFUE5BNDk3aEpVQzloUDl1eURNbks5WnE0YTNwLTI5cHU0YVJZanRweDZ1TE9RdTB5aV91VlZVNm9ORURzUGs5cWRDeTExbVFCZWV3dWRybTUtSWFMRGZ1Mnc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQndEdDB1V09fQ0txazRDTDJwVVdvQnI1aV9zN0FldnRiQ0Q4OE1tMG81Sjg0ZlJmOEhRdGFmcTF2V2tpVXdvVmRhczdndEpFRm9aRHpFUE5BNDk3aEpVQzloUDl1eURNbks5WnE0YTNwLTI5cHU0YVJZanRweDZ1TE9RdTB5aV91VlZVNm9ORURzUGs5cWRDeTExbVFCZWV3dWRybTUtSWFMRGZ1Mnc?oc=5",
+      "source": "Morocco World News",
+      "category": "World",
+      "publishedAt": "2026-12-31T15:59:34Z"
+    },
+    {
+      "id": "8b22f9ae6abffd9e2b13",
+      "title": "LIVE | ‘Phase 1 of what?’ Trump’s Cuba op. draws heated debate at United Nations with Russia & China - The Economic Times",
+      "description": "LIVE | ‘Phase 1 of what?’ Trump’s Cuba op. draws heated debate at United Nations with Russia & China The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOYnV1TzVvZkx4eG1ZNzl4MVhNZUNTNDByTW9CRnNwOHZ4MFFpM25GM0pEWHdoaHFkSENqLWozQkdPb05mMEhHaG04WXBDS2dMSVktX1NGc2FWVXBKZWdZSllUVGZJOTJTY1dfZmgxQ3NuTERPX2tTd1pkWDZ1ckZUSHdLOGhlOTF1T2lTSEhZTlFkQ1FtRDRZalVhSVk2b3pXUXptZGoyRS1zYkNlWGZ0MG1GVHZjQ2VJcF9DTHlDbE93SGdfRGRXR3JObzBrU0ZIbGtVVGM5dDdBR1pVVmIxbDA1UHFPU0owaVBJZzM0UE9fYXFJWTRiQjNwbTZOeENobHdN0gGIAkFVX3lxTFBVeHJfNFplYW9HVXFqQnl4NXM1YXVHbHBvT2ZXeDRhSzJtUnlXN2Q2Tkk3d1ItRExMYzRxX0NTQ01kODY3ODJOMmRDRDJ2RnE0eHdyZVIxT1VrNkVvWUE4b0tORlUwNzlXX2x6a2lIdC1sUS1uSURTRHNnSmxrYm9OcGVkTkFmVnJ4MDF0d1FmdmJmNTFtdmVKY3BreE12MGk3a0FaRHJUOW9qQlMtOTNpRzNQQWplSFl5TFRPZGRqcGNTeDBOcm9Za1NVN0NpVnBrUlBXNEhadUY3MFhwNGdUWnBseUIxMGpsdmpQVWZGS09SX0l5dExxZXMxMFI0SXNrMGJScG83NQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOYnV1TzVvZkx4eG1ZNzl4MVhNZUNTNDByTW9CRnNwOHZ4MFFpM25GM0pEWHdoaHFkSENqLWozQkdPb05mMEhHaG04WXBDS2dMSVktX1NGc2FWVXBKZWdZSllUVGZJOTJTY1dfZmgxQ3NuTERPX2tTd1pkWDZ1ckZUSHdLOGhlOTF1T2lTSEhZTlFkQ1FtRDRZalVhSVk2b3pXUXptZGoyRS1zYkNlWGZ0MG1GVHZjQ2VJcF9DTHlDbE93SGdfRGRXR3JObzBrU0ZIbGtVVGM5dDdBR1pVVmIxbDA1UHFPU0owaVBJZzM0UE9fYXFJWTRiQjNwbTZOeENobHdN0gGIAkFVX3lxTFBVeHJfNFplYW9HVXFqQnl4NXM1YXVHbHBvT2ZXeDRhSzJtUnlXN2Q2Tkk3d1ItRExMYzRxX0NTQ01kODY3ODJOMmRDRDJ2RnE0eHdyZVIxT1VrNkVvWUE4b0tORlUwNzlXX2x6a2lIdC1sUS1uSURTRHNnSmxrYm9OcGVkTkFmVnJ4MDF0d1FmdmJmNTFtdmVKY3BreE12MGk3a0FaRHJUOW9qQlMtOTNpRzNQQWplSFl5TFRPZGRqcGNTeDBOcm9Za1NVN0NpVnBrUlBXNEhadUY3MFhwNGdUWnBseUIxMGpsdmpQVWZGS09SX0l5dExxZXMxMFI0SXNrMGJScG83NQ?oc=5",
+      "source": "The Economic Times",
+      "category": "World",
+      "publishedAt": "2026-12-31T15:45:00Z"
+    },
+    {
+      "id": "556e3135565fd6d4c652",
+      "title": "IMF Exit, Gold Exports, World Cup Glory: 7 moments Ghana made international headlines in 2026 - GhanaWeb",
+      "description": "IMF Exit, Gold Exports, World Cup Glory: 7 moments Ghana made international headlines in 2026 GhanaWeb",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOGZ0cHh0OWNKbS1HM1BOQ0FMemhPZjgwbXF2ZFdxT29NdEtRaEhFS0R2U2YtUVdpUGMwa3Vpa3UxVExRN3N5ZjQtOVRmS0NjVmszaEhEb0JFdnNDeTVjYU9XN2hpMjFrOFJFNHM0akRVazN4SVN1LVdXY3YxUFVIeVZqSlQ0ejZKVlRmbFJuMkJfZmZjUWhaTTFLcVZpRGtrblJqb3pHQ3ZRQndOckNlaENuQlplNUZobFg5VkRzaXdqWS0yU1Z6OHNyc01ZZUdlbGNwaDBETk5oNVZ2TlhxOUpSbw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOGZ0cHh0OWNKbS1HM1BOQ0FMemhPZjgwbXF2ZFdxT29NdEtRaEhFS0R2U2YtUVdpUGMwa3Vpa3UxVExRN3N5ZjQtOVRmS0NjVmszaEhEb0JFdnNDeTVjYU9XN2hpMjFrOFJFNHM0akRVazN4SVN1LVdXY3YxUFVIeVZqSlQ0ejZKVlRmbFJuMkJfZmZjUWhaTTFLcVZpRGtrblJqb3pHQ3ZRQndOckNlaENuQlplNUZobFg5VkRzaXdqWS0yU1Z6OHNyc01ZZUdlbGNwaDBETk5oNVZ2TlhxOUpSbw?oc=5",
+      "source": "GhanaWeb",
+      "category": "World",
+      "publishedAt": "2026-12-31T15:11:15Z"
+    },
+    {
+      "id": "341cf1132b1c70785d5d",
+      "title": "The world rings in 2027 - VnExpress International",
+      "description": "The world rings in 2027 VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wMlRSVlBCeTYwTXByaGIyMVVQODZ6R0N0UWxmWXBlaTJhdFFoMGhCUDU3N0xKUGpGVjc3SGNhVlpfbmxBWWRpdkxubGl6QTdvRFVmZ2hJWG96SGZkbHpReFlVWFdqak9VYkkwdnlQTk9wOXZPZlNRS2k2bw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wMlRSVlBCeTYwTXByaGIyMVVQODZ6R0N0UWxmWXBlaTJhdFFoMGhCUDU3N0xKUGpGVjc3SGNhVlpfbmxBWWRpdkxubGl6QTdvRFVmZ2hJWG96SGZkbHpReFlVWFdqak9VYkkwdnlQTk9wOXZPZlNRS2k2bw?oc=5",
+      "source": "VnExpress International",
+      "category": "World",
+      "publishedAt": "2026-12-31T14:47:36Z"
+    },
+    {
+      "id": "eadafa66ce9055d4fd43",
+      "title": "International News: World Health Organization WHO reports possible new MERS infection in China - Belize News and Opinion on www.breakingbelizenews.com",
+      "description": "International News: World Health Organization WHO reports possible new MERS infection in China Belize News and Opinion on www.breakingbelizenews.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbFhyMWktdnN4c1luaGQ2dmltQy1kRGx1UDI5S3g4dUJCZmpOZTVhbm5lYTZPZ1lWV3RaaTNibm1aNVBKN2lKQTB5TzdHWmQtN3dENmgtVVRqQk5RYnBFSUlQRWJ1cVd3VVhlWkNRWHdzT0UtTVlLSUNvdERXVmZOeHRPMnlNdlRWZDhvYmxsd2lfSHNJT2NhaTJkcGxwTU5RQy1nV3BfSjdZdHd4MWhJWjBJQXlMd2ZCVmFBS0w4VjduYXNRYkhDUDNEWloxZWNyVlE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbFhyMWktdnN4c1luaGQ2dmltQy1kRGx1UDI5S3g4dUJCZmpOZTVhbm5lYTZPZ1lWV3RaaTNibm1aNVBKN2lKQTB5TzdHWmQtN3dENmgtVVRqQk5RYnBFSUlQRWJ1cVd3VVhlWkNRWHdzT0UtTVlLSUNvdERXVmZOeHRPMnlNdlRWZDhvYmxsd2lfSHNJT2NhaTJkcGxwTU5RQy1nV3BfSjdZdHd4MWhJWjBJQXlMd2ZCVmFBS0w4VjduYXNRYkhDUDNEWloxZWNyVlE?oc=5",
+      "source": "Belize News and Opinion on www.breakingbelizenews.com",
+      "category": "World",
+      "publishedAt": "2026-12-31T14:41:40Z"
+    },
+    {
+      "id": "8d674e180977a3660fa3",
+      "title": "International contigents start to arrive for World Girmitiya Games to be held in Kolkata from January 3 - News On AIR",
+      "description": "International contigents start to arrive for World Girmitiya Games to be held in Kolkata from January 3 News On AIR",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeUxSRk9ZbEJpYmxmODhlRXpoVFBkdzdfZ0FVaUhXb2EzMnRxZEJncVlUY1FRMU1VbF82ZmNJTUYwVURaTjBySHRLU2lVWEptN0ludlZUQjg2bFRGbThmdHZqVlFodl9JN1VmN1NPc2JRSlpaLTY4ZVNKVW9xOE5kWnpaZW9UVi1jYmVjcXVPRnhVWVQwV0t3M0JqVFNvU0JKWjhvSnVCRG50dlZZeDFqd0RWNl80VHBydDFscXpaTUdUSzBPaGlBUw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeUxSRk9ZbEJpYmxmODhlRXpoVFBkdzdfZ0FVaUhXb2EzMnRxZEJncVlUY1FRMU1VbF82ZmNJTUYwVURaTjBySHRLU2lVWEptN0ludlZUQjg2bFRGbThmdHZqVlFodl9JN1VmN1NPc2JRSlpaLTY4ZVNKVW9xOE5kWnpaZW9UVi1jYmVjcXVPRnhVWVQwV0t3M0JqVFNvU0JKWjhvSnVCRG50dlZZeDFqd0RWNl80VHBydDFscXpaTUdUSzBPaGlBUw?oc=5",
+      "source": "News On AIR",
+      "category": "World",
+      "publishedAt": "2026-12-31T13:53:17Z"
+    },
+    {
+      "id": "b3f70f538b3078b13918",
+      "title": "What in the World? - Foreign Policy",
+      "description": "What in the World? Foreign Policy",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOby1mb3FDQUNUMW5kNFFNR3lna2NrUWI1SXI5VERwd1JIdVF5R01lXzN0Zmg2Nm9OM28wcHZnWVFicHJVbTZDTk5RQm45VVJpc2FMUjFtTVBraURuSGoyakE0Vkl6ZkhCRjhleEcxUGhGdzFxTEY5azRQVkdwVEJBUmJSOERCc2t5YzJodkU0WW4zSVdjOXBHa1pObEZwUzh1?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOby1mb3FDQUNUMW5kNFFNR3lna2NrUWI1SXI5VERwd1JIdVF5R01lXzN0Zmg2Nm9OM28wcHZnWVFicHJVbTZDTk5RQm45VVJpc2FMUjFtTVBraURuSGoyakE0Vkl6ZkhCRjhleEcxUGhGdzFxTEY5azRQVkdwVEJBUmJSOERCc2t5YzJodkU0WW4zSVdjOXBHa1pObEZwUzh1?oc=5",
+      "source": "Foreign Policy",
+      "category": "World",
+      "publishedAt": "2026-12-31T13:01:34Z"
+    },
+    {
+      "id": "6989743a52b6c0424116",
+      "title": "Bangladesh Krishi Bank wins Remittance Award as International Recognition in 7th World Fair and Fest in Florida, USA - The Financial Express",
+      "description": "Bangladesh Krishi Bank wins Remittance Award as International Recognition in 7th World Fair and Fest in Florida, USA The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdGJZZkpTejBUXzdGMVRyRUk1V1hIMVhEVDg1bWo4NzJHUDZaUzNPdzIyTlJ4aGFvVHRLaDRmeW1mTTIzNzNwZHFZWFRtdmRWLUVORkVleHBtYkc5Vm5xbzhGYWJNWUxfWURSRkhfQlp4SE5EMk1sNlFFOTN5TUxZY3ZkUTlnSlltQlozdmdDdlFiYmJQek9sb0RIcUo3eXdjVzFRdjVEVGlnZ3pTNFk5X1BKNEZzcFlFWVEyajd4WTY0UVZZMFFJRkR5cXJPQzlDRFRuNDEyUFAtR3lMNEQ0Vy1jV0JDUHh3OGU3eA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdGJZZkpTejBUXzdGMVRyRUk1V1hIMVhEVDg1bWo4NzJHUDZaUzNPdzIyTlJ4aGFvVHRLaDRmeW1mTTIzNzNwZHFZWFRtdmRWLUVORkVleHBtYkc5Vm5xbzhGYWJNWUxfWURSRkhfQlp4SE5EMk1sNlFFOTN5TUxZY3ZkUTlnSlltQlozdmdDdlFiYmJQek9sb0RIcUo3eXdjVzFRdjVEVGlnZ3pTNFk5X1BKNEZzcFlFWVEyajd4WTY0UVZZMFFJRkR5cXJPQzlDRFRuNDEyUFAtR3lMNEQ0Vy1jV0JDUHh3OGU3eA?oc=5",
+      "source": "The Financial Express",
+      "category": "World",
+      "publishedAt": "2026-12-31T12:55:00Z"
+    },
+    {
+      "id": "a8f9159e3757f28744b9",
+      "title": "School assembly news headlines for January 1, 2027: Top 12 national, international, sports and business news - Education Times",
+      "description": "School assembly news headlines for January 1, 2027: Top 12 national, international, sports and business news Education Times",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLW9CSTYzVHQtcDR5MW1IZFRmSXh4bHVXZDZVUS1EZFdkcnZVOUttZmdoY2V1emR3M2tMZzhMMlB1bGVHRURwT01KSFh2UENTM2ZQSWRvcHpJZjJvWlVIR1ZkS2Y2dnZxZkluRVE3dTZtTU9tdjctalhfZlo4bGZlMm05akZvQWs4M2dpMDRPOFVackZYdkZocHVRN1ZDQkk4VWNfRkJqaTMtS3lVQlRLTHl1V3ZYU3piM2VwbklGUmV0U0d2MUFMME1ycFZfNzlSWlJWTExYem92a1Nuazdxc3BJY1B2WFJtdVZfTXdMZTdaT0lJLVdHR2lR0gH_AUFVX3lxTFB6Qk5ScC1rTHJjS1hOUlNtNWdlWjdmcnlteW9zNDJCeWVqbXBVU2dmQkZUVmpOQlBZd1N4N2dfd2p3bUxQakpZOGJ3b2xJemViNWpMM2FpaTE0LXdUQVVjYnRsUXJLRUt1aV9NT18wZUpfYzlzbkFGVFd5TU0wc1kxY2pSZW5MQlJEaWxlVVlYMV95YzZqdG9LYkk4bElvaVNCaVh4NHVkZjRBSGxzSkJ1Q1VBLVJYX3lNaE0zQW9qRE5pRkVlUU5IU2NtSDdxMEczSnZicmhoTWdKV3EzTi1wbWs2TDdiZGk5Ulp5a2c0RENCZHF1M1hzdks1RnVmWQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLW9CSTYzVHQtcDR5MW1IZFRmSXh4bHVXZDZVUS1EZFdkcnZVOUttZmdoY2V1emR3M2tMZzhMMlB1bGVHRURwT01KSFh2UENTM2ZQSWRvcHpJZjJvWlVIR1ZkS2Y2dnZxZkluRVE3dTZtTU9tdjctalhfZlo4bGZlMm05akZvQWs4M2dpMDRPOFVackZYdkZocHVRN1ZDQkk4VWNfRkJqaTMtS3lVQlRLTHl1V3ZYU3piM2VwbklGUmV0U0d2MUFMME1ycFZfNzlSWlJWTExYem92a1Nuazdxc3BJY1B2WFJtdVZfTXdMZTdaT0lJLVdHR2lR0gH_AUFVX3lxTFB6Qk5ScC1rTHJjS1hOUlNtNWdlWjdmcnlteW9zNDJCeWVqbXBVU2dmQkZUVmpOQlBZd1N4N2dfd2p3bUxQakpZOGJ3b2xJemViNWpMM2FpaTE0LXdUQVVjYnRsUXJLRUt1aV9NT18wZUpfYzlzbkFGVFd5TU0wc1kxY2pSZW5MQlJEaWxlVVlYMV95YzZqdG9LYkk4bElvaVNCaVh4NHVkZjRBSGxzSkJ1Q1VBLVJYX3lNaE0zQW9qRE5pRkVlUU5IU2NtSDdxMEczSnZicmhoTWdKV3EzTi1wbWs2TDdiZGk5Ulp5a2c0RENCZHF1M1hzdks1RnVmWQ?oc=5",
+      "source": "Education Times",
+      "category": "World",
+      "publishedAt": "2026-12-31T11:37:00Z"
+    },
+    {
+      "id": "a3a303b97027fdaeb987",
+      "title": "Dubai International Airport anticipating a busy month ahead - Airport World",
+      "description": "Dubai International Airport anticipating a busy month ahead Airport World",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNy0weGtGUVZIYi1YejNXR0ppTUUzUFM0UktIekhUQm1RYzVtTDRVNUdlbDJreWw1cGxUOUcyS2ZxZ05xNnBZdl8xekxDY1h1eFJzZVF4T01qWnpyNzZaYjJqQ0xnR2tFNFZTZXZkVEg1SXlmUkZYb3JOWl9YdEx1anVGSWNhcWhCbzhrbzBlcw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNy0weGtGUVZIYi1YejNXR0ppTUUzUFM0UktIekhUQm1RYzVtTDRVNUdlbDJreWw1cGxUOUcyS2ZxZ05xNnBZdl8xekxDY1h1eFJzZVF4T01qWnpyNzZaYjJqQ0xnR2tFNFZTZXZkVEg1SXlmUkZYb3JOWl9YdEx1anVGSWNhcWhCbzhrbzBlcw?oc=5",
+      "source": "Airport World",
+      "category": "World",
+      "publishedAt": "2026-12-31T10:57:06Z"
+    },
+    {
+      "id": "dbfc218459fb5561a0ec",
+      "title": "US Attacks Cuba Amid International Law Debate - Ratopati",
+      "description": "US Attacks Cuba Amid International Law Debate Ratopati",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa3hWbG9QNWhfTjE3alM5VmNraUJwQWhic0tDR0ZfU2traWtJVy1UTzZrUzFYNVFzd2FRWnZfcTVLYmRLUHk4ck1aYmlmTnIwb21sd0pKYnUxWkx1bWllaE41SEZIODNZWUwtQVExMkVDNnRtaVJIQjRIOWlrNVpKV1dMRDFxd2FXVWRTVkhfLWk2eFh5NDA5RzNHa1BKOFNxUW5NOGtJTzZmLS1CZ2ZOV08xWQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa3hWbG9QNWhfTjE3alM5VmNraUJwQWhic0tDR0ZfU2traWtJVy1UTzZrUzFYNVFzd2FRWnZfcTVLYmRLUHk4ck1aYmlmTnIwb21sd0pKYnUxWkx1bWllaE41SEZIODNZWUwtQVExMkVDNnRtaVJIQjRIOWlrNVpKV1dMRDFxd2FXVWRTVkhfLWk2eFh5NDA5RzNHa1BKOFNxUW5NOGtJTzZmLS1CZ2ZOV08xWQ?oc=5",
+      "source": "Ratopati",
+      "category": "World",
+      "publishedAt": "2026-12-31T09:03:50Z"
+    },
     {
       "id": "e59862a8b1e779c120d6",
       "title": "Miami International Sets an Annual Executive Compensation Vote - CEOWORLD magazine",
@@ -307,6 +449,16 @@
       "source": "National Post",
       "category": "World",
       "publishedAt": "2026-12-30T20:36:17Z"
+    },
+    {
+      "id": "38ab5b9effe6e6c56c60",
+      "title": "World bids farewell to year of war, AI fears and climate devastation - RFI",
+      "description": "World bids farewell to year of war, AI fears and climate devastation RFI",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSk9BajhOQnV1dWdTOXFPR3ZUVjJ3RkRCZDhoR01qUUlzLW9oRHJEbHVFU0hkSHduS01lcFd5LU1UcjdCbGlZWEJIVDhRVlBuWXZlRGRpX1d0MGdEN2hHenVMWDh4dE9Rb2xUemJBemJZRFo3R0sza1FpY195NjZSaElEdUg3eUVvWjBfMm1qcXhZZ0thczd0bVdjZXFBMkE0cWptQTduckVqS3J3QUpVMHVB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSk9BajhOQnV1dWdTOXFPR3ZUVjJ3RkRCZDhoR01qUUlzLW9oRHJEbHVFU0hkSHduS01lcFd5LU1UcjdCbGlZWEJIVDhRVlBuWXZlRGRpX1d0MGdEN2hHenVMWDh4dE9Rb2xUemJBemJZRFo3R0sza1FpY195NjZSaElEdUg3eUVvWjBfMm1qcXhZZ0thczd0bVdjZXFBMkE0cWptQTduckVqS3J3QUpVMHVB?oc=5",
+      "source": "RFI",
+      "category": "World",
+      "publishedAt": "2026-12-30T20:06:28Z"
     },
     {
       "id": "8b5228379de155004f09",
@@ -487,6 +639,16 @@
       "source": "ANI News",
       "category": "World",
       "publishedAt": "2026-12-30T10:40:00Z"
+    },
+    {
+      "id": "3d15a1fd3c5d86317b2b",
+      "title": "An idea whose time has come: lawyer Philippe Sands on making ecocide the fifth international crime - The Guardian",
+      "description": "An idea whose time has come: lawyer Philippe Sands on making ecocide the fifth international crime The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMVFSeVpxUUdFV3pjRUxzODUyTmtHeHVMU19CSXA4eG9vMFNiN3RoX0dIck14aHRhUFFWT3VDV19Pb1h6SVRBeEdSZXlRQ3JCZ0hMVnBpVng4MkNpYWVrenVTTm5fRHpVMUMzZl9BVi1XTTh0SC14LVpCRFMtZklsWFRuZlRQd05YTW0wTzJGT2dYMGVOR1ZONjEyZy1IQlc1S0tjbENxaklyZnphUElrQWRoLTMyNm1SRHB1ZXdVSi1qMm5iajZGTjk4NDc4UQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMVFSeVpxUUdFV3pjRUxzODUyTmtHeHVMU19CSXA4eG9vMFNiN3RoX0dIck14aHRhUFFWT3VDV19Pb1h6SVRBeEdSZXlRQ3JCZ0hMVnBpVng4MkNpYWVrenVTTm5fRHpVMUMzZl9BVi1XTTh0SC14LVpCRFMtZklsWFRuZlRQd05YTW0wTzJGT2dYMGVOR1ZONjEyZy1IQlc1S0tjbENxaklyZnphUElrQWRoLTMyNm1SRHB1ZXdVSi1qMm5iajZGTjk4NDc4UQ?oc=5",
+      "source": "The Guardian",
+      "category": "World",
+      "publishedAt": "2026-12-30T10:06:00Z"
     },
     {
       "id": "8a85e631b7d13f7958dd",
@@ -807,16 +969,6 @@
       "source": "University of Miami",
       "category": "World",
       "publishedAt": "2026-12-29T14:44:14Z"
-    },
-    {
-      "id": "3d15a1fd3c5d86317b2b",
-      "title": "An idea whose time has come: lawyer Philippe Sands on making ecocide the fifth international crime - The Guardian",
-      "description": "An idea whose time has come: lawyer Philippe Sands on making ecocide the fifth international crime The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMVFSeVpxUUdFV3pjRUxzODUyTmtHeHVMU19CSXA4eG9vMFNiN3RoX0dIck14aHRhUFFWT3VDV19Pb1h6SVRBeEdSZXlRQ3JCZ0hMVnBpVng4MkNpYWVrenVTTm5fRHpVMUMzZl9BVi1XTTh0SC14LVpCRFMtZklsWFRuZlRQd05YTW0wTzJGT2dYMGVOR1ZONjEyZy1IQlc1S0tjbENxaklyZnphUElrQWRoLTMyNm1SRHB1ZXdVSi1qMm5iajZGTjk4NDc4UQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMVFSeVpxUUdFV3pjRUxzODUyTmtHeHVMU19CSXA4eG9vMFNiN3RoX0dIck14aHRhUFFWT3VDV19Pb1h6SVRBeEdSZXlRQ3JCZ0hMVnBpVng4MkNpYWVrenVTTm5fRHpVMUMzZl9BVi1XTTh0SC14LVpCRFMtZklsWFRuZlRQd05YTW0wTzJGT2dYMGVOR1ZONjEyZy1IQlc1S0tjbENxaklyZnphUElrQWRoLTMyNm1SRHB1ZXdVSi1qMm5iajZGTjk4NDc4UQ?oc=5",
-      "source": "The Guardian",
-      "category": "World",
-      "publishedAt": "2026-12-29T13:00:00Z"
     },
     {
       "id": "0c5bd3a9c8c1914d4224",
@@ -1917,68 +2069,8 @@
       "source": "Kaniva Tonga News",
       "category": "World",
       "publishedAt": "2026-12-24T18:58:19Z"
-    },
-    {
-      "id": "d0351fe785478de271a6",
-      "title": "Christmas Storm Brings Heavy Rain, Flooding And Travel Disruptions Across U.S.: 12 outlets compared - NewsCord",
-      "description": "Christmas Storm Brings Heavy Rain, Flooding And Travel Disruptions Across U.S.: 12 outlets compared NewsCord",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNlVxUHczOU92SG1GcEhuV0RaU1F6WmNLYVo5OGpfcU16d0ZXaFNYRW5QTEtMY2dzdHBPMFVFek1YYUpiME9Hdk8tcS1tdnZtSFowS2ZWVzAtMVJfN3RhLVhQT1N1cTJtaE11Wm9mS3NOMmd0MHdTM3NoQVN1Sjl4dkZmLXpGTVVyZldzNk5iZXFQNUlfd0R0TWQ1SE5SZlVLNVV3TEV0R1lnTC10TUJGSGIxWmcyaGdHNVRLb3czZnpIOWxKcGhGdXJkeEM1R3NB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNlVxUHczOU92SG1GcEhuV0RaU1F6WmNLYVo5OGpfcU16d0ZXaFNYRW5QTEtMY2dzdHBPMFVFek1YYUpiME9Hdk8tcS1tdnZtSFowS2ZWVzAtMVJfN3RhLVhQT1N1cTJtaE11Wm9mS3NOMmd0MHdTM3NoQVN1Sjl4dkZmLXpGTVVyZldzNk5iZXFQNUlfd0R0TWQ1SE5SZlVLNVV3TEV0R1lnTC10TUJGSGIxWmcyaGdHNVRLb3czZnpIOWxKcGhGdXJkeEM1R3NB?oc=5",
-      "source": "NewsCord",
-      "category": "Disaster",
-      "publishedAt": "2026-12-24T17:37:23Z"
-    },
-    {
-      "id": "3e3900c271511fc5183a",
-      "title": "The Changing World Order: International Law, Diplomacy and the Role of Youth - UNU | United Nations University",
-      "description": "The Changing World Order: International Law, Diplomacy and the Role of Youth UNU | United Nations University",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMldpeTRjZVF6cVNLNi0wbDVZRHZ6SG8zQnJOSUdoY3JfcXdhcUtic2w0Vm9LaWRObU90VXNwQ1E4dTRoT3NqZ1R1NW1VQzZZQWRRc3dDSVI0SjF1dFJFNnVVLVdXRVNYSzJuNmVDZnV1ZmpoUGFyQ2xQWGtOVGpTTlZYYS1JRjFKY2RGWnJ1Mlk5RnhfT1JPRnBWRjFsbHA1?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMldpeTRjZVF6cVNLNi0wbDVZRHZ6SG8zQnJOSUdoY3JfcXdhcUtic2w0Vm9LaWRObU90VXNwQ1E4dTRoT3NqZ1R1NW1VQzZZQWRRc3dDSVI0SjF1dFJFNnVVLVdXRVNYSzJuNmVDZnV1ZmpoUGFyQ2xQWGtOVGpTTlZYYS1JRjFKY2RGWnJ1Mlk5RnhfT1JPRnBWRjFsbHA1?oc=5",
-      "source": "UNU | United Nations University",
-      "category": "World",
-      "publishedAt": "2026-12-24T17:05:45Z"
-    },
-    {
-      "id": "0f561c2f88d2c795aa09",
-      "title": "Five extreme weather events in 2026 where climate change played a central role - Mongabay",
-      "description": "Five extreme weather events in 2026 where climate change played a central role Mongabay",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPclB6UFBQZmZoU1RDOG5ySUQ1UWo5c2pTSHhaT3N6NDdTeDZWbTNyTVpfS2gtMHpmNEFoU0V3TkJfeGRhMjFHT2x1NmZTS3FTNjMwQWRicDVzYkxZTVI2d3RBdkNBZlNIazhnNkxmR3dqdTI0cjFXWlVzOGpIcmp1QWJ2SmdaRFhzYXBTbldQS0FzSTNaTG56QjhKVGIyOFJSeW92V1BVcXVrUERnaHJQOFhfeHcySG9CNjdR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPclB6UFBQZmZoU1RDOG5ySUQ1UWo5c2pTSHhaT3N6NDdTeDZWbTNyTVpfS2gtMHpmNEFoU0V3TkJfeGRhMjFHT2x1NmZTS3FTNjMwQWRicDVzYkxZTVI2d3RBdkNBZlNIazhnNkxmR3dqdTI0cjFXWlVzOGpIcmp1QWJ2SmdaRFhzYXBTbldQS0FzSTNaTG56QjhKVGIyOFJSeW92V1BVcXVrUERnaHJQOFhfeHcySG9CNjdR?oc=5",
-      "source": "Mongabay",
-      "category": "Environment",
-      "publishedAt": "2026-12-24T15:38:09Z"
-    },
-    {
-      "id": "80277f7bd503908286ac",
-      "title": "Bisleri International Partners with Procam International for Tata Steel World 25K Kolkata 2026 - Business Standard",
-      "description": "Bisleri International Partners with Procam International for Tata Steel World 25K Kolkata 2026 Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVWtiZmFXcnpybmxqRGZlS2YwWExlSVJreU45T2c2VWNFUFpjRWV6ZU9ENVhlU3FzNE1NR2V3SW13MDdKQ3VmRjVPWXB3VF8xVXkxaW1XOVJJbDM0OUduM0ZsVWEwWm8yaXlST1BCRGhXck5QLTVtQXpvc085NTN0RWZkWnFfdUlwNXJreTIyTHFVVG5WV0tFV285NHJOVnhGRF9kbHc0ZUUtMTd3RjE4eUgzVE15Nk5MOTNQN3dtLTlZb0VQeDJTdkZqS1dGa2phSXpCT1RLTEVfWHpvUFNFZVRlREdwUTdzU1BTQXhvUVA5VU4zZV9LZUl3ZGhWZENDbU1iOXFR0gGLAkFVX3lxTE5pUC10ZzRWbkQ5YURfNHlRUEV0aG1PZFFIeFBCc0pwSGpRdUVCczFHWVc0OTFraUtHSkY2VlJGdl9pS2lsTjlCNG9DMkpHMDRrU0lLYUlMLW52UTJ1RzgxVEtzc2FxODFsM29PeDBtZGMtSHhrd0FKNXhYUVl0Z0RQRFVpSFlqMVVaMkw2MFdETTNtTTFvWGtYLU1ELTZ3WThJY0g2QXJLM1FHcUViUDlLc0Z3MG9UcDh1ZzRHREh3MU5hX21kQTktbTJmMDBFb09QWFdhbV9VNkZQVGtnbmtueFdzQV94MVdONWgxcC02bkpoY2VNMDV5ME8zY1YyUm9HUWZsQXE0ODVTZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVWtiZmFXcnpybmxqRGZlS2YwWExlSVJreU45T2c2VWNFUFpjRWV6ZU9ENVhlU3FzNE1NR2V3SW13MDdKQ3VmRjVPWXB3VF8xVXkxaW1XOVJJbDM0OUduM0ZsVWEwWm8yaXlST1BCRGhXck5QLTVtQXpvc085NTN0RWZkWnFfdUlwNXJreTIyTHFVVG5WV0tFV285NHJOVnhGRF9kbHc0ZUUtMTd3RjE4eUgzVE15Nk5MOTNQN3dtLTlZb0VQeDJTdkZqS1dGa2phSXpCT1RLTEVfWHpvUFNFZVRlREdwUTdzU1BTQXhvUVA5VU4zZV9LZUl3ZGhWZENDbU1iOXFR0gGLAkFVX3lxTE5pUC10ZzRWbkQ5YURfNHlRUEV0aG1PZFFIeFBCc0pwSGpRdUVCczFHWVc0OTFraUtHSkY2VlJGdl9pS2lsTjlCNG9DMkpHMDRrU0lLYUlMLW52UTJ1RzgxVEtzc2FxODFsM29PeDBtZGMtSHhrd0FKNXhYUVl0Z0RQRFVpSFlqMVVaMkw2MFdETTNtTTFvWGtYLU1ELTZ3WThJY0g2QXJLM1FHcUViUDlLc0Z3MG9UcDh1ZzRHREh3MU5hX21kQTktbTJmMDBFb09QWFdhbV9VNkZQVGtnbmtueFdzQV94MVdONWgxcC02bkpoY2VNMDV5ME8zY1YyUm9HUWZsQXE0ODVTZw?oc=5",
-      "source": "Business Standard",
-      "category": "World",
-      "publishedAt": "2026-12-24T14:25:22Z"
-    },
-    {
-      "id": "fe572869373bd72b6d42",
-      "title": "Arab African International Bank Partners with Egyptian World Squash Champion Amina Orfi - FLAIR MAGAZINE",
-      "description": "Arab African International Bank Partners with Egyptian World Squash Champion Amina Orfi FLAIR MAGAZINE",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQnpETm5UNDhRU3NrZ2hwYlJvNHdfdGRIUmozaUhJV3RhMmgwam1NT3NlUzJ5NnZuQWFQdzJ6OUVCdV9Ja0g2UXBpczFwNDdLQ1BCT3JJdjVCR1dLSlBnckV5M3I3OTktU0JBS2kxVGlfaGhTN2c4MEF6S2pYcmY2WkhLWm1QanVYb3NaVWtmXzZjbm1kalY1elpqN0NyaWlWMG56bENhRmVOVEt6VXR0MzJjYzZWNTZsWkFyalBqaVJ3Q0lC?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQnpETm5UNDhRU3NrZ2hwYlJvNHdfdGRIUmozaUhJV3RhMmgwam1NT3NlUzJ5NnZuQWFQdzJ6OUVCdV9Ja0g2UXBpczFwNDdLQ1BCT3JJdjVCR1dLSlBnckV5M3I3OTktU0JBS2kxVGlfaGhTN2c4MEF6S2pYcmY2WkhLWm1QanVYb3NaVWtmXzZjbm1kalY1elpqN0NyaWlWMG56bENhRmVOVEt6VXR0MzJjYzZWNTZsWkFyalBqaVJ3Q0lC?oc=5",
-      "source": "FLAIR MAGAZINE",
-      "category": "World",
-      "publishedAt": "2026-12-24T11:47:10Z"
-    },
-    {
-      "id": "f73371c586d00f08a719",
-      "title": "Around the World in one evening: “Winter divertissement” unites international students of Gomel Universities - Гомельский государственный медицинский университет",
-      "description": "Around the World in one evening: “Winter divertissement” unites international students of Gomel Universities Гомельский государственный медицинский университет",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5weDlrVGdJUUExSkNCN2Q4TEM4dnFJOEJjTzZDU3dlSzVTZGhQWGQ5OU9DV1IwMlRrSFl6T3J6UWFrVEdJZzJXV1BzYkZHMzhWZUttcExxekdIX0dSenZLSA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5weDlrVGdJUUExSkNCN2Q4TEM4dnFJOEJjTzZDU3dlSzVTZGhQWGQ5OU9DV1IwMlRrSFl6T3J6UWFrVEdJZzJXV1BzYkZHMzhWZUttcExxekdIX0dSenZLSA?oc=5",
-      "source": "Гомельский государственный медицинский университет",
-      "category": "World",
-      "publishedAt": "2026-12-24T11:20:32Z"
     }
   ],
-  "lastUpdated": "2026-12-31T10:30:20Z",
-  "updatedAt": "2026-12-31T10:30:20Z"
+  "lastUpdated": "2026-12-31T18:30:27Z",
+  "updatedAt": "2026-12-31T18:30:27Z"
 }
