@@ -240,34 +240,44 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-31T02:56:43Z",
-    "lastSuccessfulRun": "2026-12-31T02:56:43Z",
-    "lastUpdated": "2026-12-31T02:56:43Z",
+    "lastRun": "2026-12-31T10:30:20Z",
+    "lastSuccessfulRun": "2026-12-31T10:30:20Z",
+    "lastUpdated": "2026-12-31T10:30:20Z",
     "articlesAdded": 2,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 40,
+    "duplicatesRemoved": 31,
     "failedSources": [],
     "newArticleIds": [
-      "1b432e56dc76ae39199f",
-      "828c42026ec5e987198a"
+      "e59862a8b1e779c120d6",
+      "8b5228379de155004f09"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 1,
+    "articlesRemoved": 7,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 176,
+    "totalArticles": 171,
     "categories": {
-      "World": 154,
+      "World": 152,
       "India": 1,
-      "Technology": 4,
-      "Environment": 7,
+      "Technology": 2,
+      "Environment": 6,
       "Disaster": 10
     },
     "successfulSources": 9,
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "e59862a8b1e779c120d6",
+      "title": "Miami International Sets an Annual Executive Compensation Vote - CEOWORLD magazine",
+      "description": "Miami International Sets an Annual Executive Compensation Vote CEOWORLD magazine",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZkNSRWtrNXZ5OGkzY1A5U2ZiZFBSVjhVU01maW1BY2NJamdXTnlLNkM2NFpxWUNrV0ZfeEtuYzk3WDZna0hmRjE0ME55bFhKTkg1YWlIRFg3QkxDTmhPZkRLM19tdi1UUUxLV2lSLXhrR0U0RE1IYjNXZlY4dVRSYzM5c2NyTHdsaFlMek1JcHNiODRQU2V5Vk5JUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZkNSRWtrNXZ5OGkzY1A5U2ZiZFBSVjhVU01maW1BY2NJamdXTnlLNkM2NFpxWUNrV0ZfeEtuYzk3WDZna0hmRjE0ME55bFhKTkg1YWlIRFg3QkxDTmhPZkRLM19tdi1UUUxLV2lSLXhrR0U0RE1IYjNXZlY4dVRSYzM5c2NyTHdsaFlMek1JcHNiODRQU2V5Vk5JUQ?oc=5",
+      "source": "CEOWORLD magazine",
+      "category": "World",
+      "publishedAt": "2026-12-31T06:06:10Z"
+    },
     {
       "id": "1b432e56dc76ae39199f",
       "title": "IShowSpeed explores world's second tallest building in Malaysia - VnExpress International",
@@ -297,6 +307,16 @@
       "source": "National Post",
       "category": "World",
       "publishedAt": "2026-12-30T20:36:17Z"
+    },
+    {
+      "id": "8b5228379de155004f09",
+      "title": "Who Will Host the 2030 World Cup Final? Barcelona, Madrid in International Battle - LiveScore",
+      "description": "Who Will Host the 2030 World Cup Final? Barcelona, Madrid in International Battle LiveScore",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTVBFMDcwcDBOMGZjSE9WdHVNMmcxV210ZVFIZ21VZUNfX0pZMVBDckRsZWFhdnN2a0ZtUF9yTlpiM0lUZjNkczF4ZDJtdW5lMWxjV1g1M1hnWV80a1JpbGI4UTVlYlZBMHNQVDVya3gzTUx4b3ZxMlpJcFJmSDlOSGlVcUhCVmZISzFYcTJjSGhHYVRZbjJpZTk2Nkc2WGItdTYtX211Ml8xS09GbjFoSElJeGFxZ1RCQUtEVmI1anJVckhocVI2b0ZCRVYwdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTVBFMDcwcDBOMGZjSE9WdHVNMmcxV210ZVFIZ21VZUNfX0pZMVBDckRsZWFhdnN2a0ZtUF9yTlpiM0lUZjNkczF4ZDJtdW5lMWxjV1g1M1hnWV80a1JpbGI4UTVlYlZBMHNQVDVya3gzTUx4b3ZxMlpJcFJmSDlOSGlVcUhCVmZISzFYcTJjSGhHYVRZbjJpZTk2Nkc2WGItdTYtX211Ml8xS09GbjFoSElJeGFxZ1RCQUtEVmI1anJVckhocVI2b0ZCRVYwdw?oc=5",
+      "source": "LiveScore",
+      "category": "World",
+      "publishedAt": "2026-12-30T19:48:54Z"
     },
     {
       "id": "fefa137ef9c7fb53eaab",
@@ -1957,78 +1977,8 @@
       "source": "Гомельский государственный медицинский университет",
       "category": "World",
       "publishedAt": "2026-12-24T11:20:32Z"
-    },
-    {
-      "id": "3430110d0dfd8b104b84",
-      "title": "Sandbox \"paves the way\" for smart city development. - Vietnam.vn",
-      "description": "Sandbox \"paves the way\" for smart city development. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUV9mcElSN3VSSThyYUtlclZjSnBKNklNNlJrTE5sWWN4dTM2QS1wbVVlNDdwb2JHSHlYX2otXzRNN0JDdjRScXh1cVctaVAzT3NTY01xblRVVE5Ia1lVT1piS1hwUnJSWVlVRjJ2SXNUR2tKOGltdWJCWnJUQzNFSQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUV9mcElSN3VSSThyYUtlclZjSnBKNklNNlJrTE5sWWN4dTM2QS1wbVVlNDdwb2JHSHlYX2otXzRNN0JDdjRScXh1cVctaVAzT3NTY01xblRVVE5Ia1lVT1piS1hwUnJSWVlVRjJ2SXNUR2tKOGltdWJCWnJUQzNFSQ?oc=5",
-      "source": "Vietnam.vn",
-      "category": "Technology",
-      "publishedAt": "2026-12-24T10:20:30Z"
-    },
-    {
-      "id": "1b9f62c0c5f727fb4834",
-      "title": "Climate change legislation will never look the same after BAAJA - Washington Examiner",
-      "description": "Climate change legislation will never look the same after BAAJA Washington Examiner",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS1RwWTFFc29Fbnl0V3Z6a1dMNUtBNzlMd0tmUFN2YUY0dzN6ZGp2SG9LNnFzVjlzR0pvNFdwY0QyWXVhNkhVMjZvRUdZbllYQWtkaGUyUm5zMmxqUXNoY0RvNWxkOWQ3U28tYVN2MkJzcXNMTXdOcDFnenY3Rk5nZ1lMbDhfaUc3a01uUHFqV3N4UlRmMGt6OEQ4YXBINDhJb1ZnVm9uYVpKODJ6dVhDZ3NrclNMZDhHUnlVek5B?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS1RwWTFFc29Fbnl0V3Z6a1dMNUtBNzlMd0tmUFN2YUY0dzN6ZGp2SG9LNnFzVjlzR0pvNFdwY0QyWXVhNkhVMjZvRUdZbllYQWtkaGUyUm5zMmxqUXNoY0RvNWxkOWQ3U28tYVN2MkJzcXNMTXdOcDFnenY3Rk5nZ1lMbDhfaUc3a01uUHFqV3N4UlRmMGt6OEQ4YXBINDhJb1ZnVm9uYVpKODJ6dVhDZ3NrclNMZDhHUnlVek5B?oc=5",
-      "source": "Washington Examiner",
-      "category": "Environment",
-      "publishedAt": "2026-12-24T10:00:00Z"
-    },
-    {
-      "id": "e438245b970b408839b2",
-      "title": "Rene Mouawad Airport: Lebanon Opens Second International Airport - MiGFlug",
-      "description": "Rene Mouawad Airport: Lebanon Opens Second International Airport MiGFlug",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWENhTGFFYnpIYkRWZkZhblE1SWFlem5ySnNkWm1xaU5LcFlpTnJYT3ZObUdIcHlyaFlPZUQ1V3ZpWC1GblYwVi1mRGVOYi1Zc01SRG16UUlyc3o0WFF0dFpQYUJpZExyb05EbzM4cGlNWmRRZXJENUQ5VTVfSDR2SU4zSEdXenlYWDRCYmU5VjNla1BxWkJfVnZKYTFuWW1HUkhSSnIzc3ZtM1lMRGRKN2pZVFR4eG1TaW51REhSTQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWENhTGFFYnpIYkRWZkZhblE1SWFlem5ySnNkWm1xaU5LcFlpTnJYT3ZObUdIcHlyaFlPZUQ1V3ZpWC1GblYwVi1mRGVOYi1Zc01SRG16UUlyc3o0WFF0dFpQYUJpZExyb05EbzM4cGlNWmRRZXJENUQ5VTVfSDR2SU4zSEdXenlYWDRCYmU5VjNla1BxWkJfVnZKYTFuWW1HUkhSSnIzc3ZtM1lMRGRKN2pZVFR4eG1TaW51REhSTQ?oc=5",
-      "source": "MiGFlug",
-      "category": "World",
-      "publishedAt": "2026-12-24T09:36:13Z"
-    },
-    {
-      "id": "ed29154f5a8bfe403f09",
-      "title": "Air India expands Mumbai international operations to offset Pakistan airspace closure - Dawn",
-      "description": "Air India expands Mumbai international operations to offset Pakistan airspace closure Dawn",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ3pOa2d0LVBlUFF1WW5sc2lCZVNpZjlnV2pZNjRGV0RMLTFpb191S1FxaFBjMEptb3VxUjU0ZlJqS2FuQ3FicWk0X1kxUkFLRDJLM3M0eTljTkFuQ1pjd2hXeUNmZ2JvX3NGRkhzNWpWU2JYcVNtMGRoUEw1Y0lJeFotR0NQMGIwSjA3MGpEV1JJMVNKWEtXeGVCXzQ2bU01REtmQXp0M3RvSVp3RlFiWTlMazhXa0o0bFJJ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ3pOa2d0LVBlUFF1WW5sc2lCZVNpZjlnV2pZNjRGV0RMLTFpb191S1FxaFBjMEptb3VxUjU0ZlJqS2FuQ3FicWk0X1kxUkFLRDJLM3M0eTljTkFuQ1pjd2hXeUNmZ2JvX3NGRkhzNWpWU2JYcVNtMGRoUEw1Y0lJeFotR0NQMGIwSjA3MGpEV1JJMVNKWEtXeGVCXzQ2bU01REtmQXp0M3RvSVp3RlFiWTlMazhXa0o0bFJJ?oc=5",
-      "source": "Dawn",
-      "category": "World",
-      "publishedAt": "2026-12-24T08:16:04Z"
-    },
-    {
-      "id": "583503d679a3477ef0ee",
-      "title": "Megaspeed International to be charged in Singapore court on Monday over handling of criminal proceeds | World News - Hindustan Times",
-      "description": "Megaspeed International to be charged in Singapore court on Monday over handling of criminal proceeds | World News Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNajNBdm1obEJXQktCMDZrVXV0VVBxeFY4bWpDU0tPalBjVGpRSTlwNTF0YVFPWnd6QjBsU0xGcWR5S3kyc2NHcWhGaVVrUGtfcU5RbTFVeG1xalktX3VRU1B4dUNjdWtXbmVlQ0lZd2YtV2YzRTZsSWtzUWNDRllLSlJrRm1SQ0w0M01jSXJQWklBalZOb2U0TnFGYkdnRWluOHFZbFBLX1ZlcW5ybWkzNkdBYWVQZ3hpSGpka0RWY1A4dkxrc1dBR3E1YmM1cENVbWhtcElQajNVT0tEd0UzRUNIb0Z4RWl5Q2VtOXE1YkhJNVBpdlQ40gH8AUFVX3lxTFBwWFNfd0dmdjk3OVVWempUUU1uOE93LVFqZ0tsMVp4VVNhOVNzV3ZZMFg3YjBzUEtMTGRVZXVzaXU2ZmZBUTRoYzh1ZFlZQVpjclNRZUZFeDEyQjdPWlUweDB0VFNRalh3WnZKdGktazFyb3RXSjV0MHI2WUF5dW1kLTFaWUpEV2Z2Vm9taW5UR2pFalNYQ3FEMEYzdnhvTC1NSEdVRDJRMkdUYnNnWWNSeVJZal8zSDRfQnJicEZwZTBfWUI1emZTN1lyb0lFRjBnOEEybEZ6dkg5MUJPN08yamhldHpQR1NfbHZhOTJBaWc1ejNPcXdtblZzTw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNajNBdm1obEJXQktCMDZrVXV0VVBxeFY4bWpDU0tPalBjVGpRSTlwNTF0YVFPWnd6QjBsU0xGcWR5S3kyc2NHcWhGaVVrUGtfcU5RbTFVeG1xalktX3VRU1B4dUNjdWtXbmVlQ0lZd2YtV2YzRTZsSWtzUWNDRllLSlJrRm1SQ0w0M01jSXJQWklBalZOb2U0TnFGYkdnRWluOHFZbFBLX1ZlcW5ybWkzNkdBYWVQZ3hpSGpka0RWY1A4dkxrc1dBR3E1YmM1cENVbWhtcElQajNVT0tEd0UzRUNIb0Z4RWl5Q2VtOXE1YkhJNVBpdlQ40gH8AUFVX3lxTFBwWFNfd0dmdjk3OVVWempUUU1uOE93LVFqZ0tsMVp4VVNhOVNzV3ZZMFg3YjBzUEtMTGRVZXVzaXU2ZmZBUTRoYzh1ZFlZQVpjclNRZUZFeDEyQjdPWlUweDB0VFNRalh3WnZKdGktazFyb3RXSjV0MHI2WUF5dW1kLTFaWUpEV2Z2Vm9taW5UR2pFalNYQ3FEMEYzdnhvTC1NSEdVRDJRMkdUYnNnWWNSeVJZal8zSDRfQnJicEZwZTBfWUI1emZTN1lyb0lFRjBnOEEybEZ6dkg5MUJPN08yamhldHpQR1NfbHZhOTJBaWc1ejNPcXdtblZzTw?oc=5",
-      "source": "Hindustan Times",
-      "category": "World",
-      "publishedAt": "2026-12-24T05:59:27Z"
-    },
-    {
-      "id": "5ee22d0d4ec94a1dcd72",
-      "title": "Hue is developing a data-driven smart city. - Vietnam.vn",
-      "description": "Hue is developing a data-driven smart city. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTnc1MHhqV1VqX1RrbzN0LTdZNzZ1b0NtVVdKNno1S0FQcjA3TW93a1hWNXNPMDFJRDZWVlozWl94OWtSNWJKWHpobWFLdEpiUFpObEVvZk9vZFI5MzVLWHYtWkZVM19Fdk5uU3RjamJEXzRCMzdMb3haMEhvQldnRw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTnc1MHhqV1VqX1RrbzN0LTdZNzZ1b0NtVVdKNno1S0FQcjA3TW93a1hWNXNPMDFJRDZWVlozWl94OWtSNWJKWHpobWFLdEpiUFpObEVvZk9vZFI5MzVLWHYtWkZVM19Fdk5uU3RjamJEXzRCMzdMb3haMEhvQldnRw?oc=5",
-      "source": "Vietnam.vn",
-      "category": "Technology",
-      "publishedAt": "2026-12-24T04:33:33Z"
-    },
-    {
-      "id": "4e9fe84813182f11329a",
-      "title": "Captured, convicted, and assassinated: 2026 — a year of turmoil for world leaders | Part 2 - The Hindu",
-      "description": "Captured, convicted, and assassinated: 2026 — a year of turmoil for world leaders | Part 2 The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWEh1T29hdkRtT3VHUERWTk9xa2hORHUyLTd6cmtNMlhYYl9qeFpRbzk3dkkxTHJSTWVLLWFmcG9YMEFCNUpaS3p4VHdCUTNGTWRiallzaU55VkZOWU4xUWhjZGdSNENER29xTHZWR2hCS2s1V2x0a1h5R3hMb0RsNUNHZk5SczFhbDNMclk3YjIxQ01sRHRlaEkzTlI4RzYyU0FQQnA5NXM4UFJyNUpzeTdEdVVUQnp5ZUotM1VkbTlKQWpPWlY4RHYyb1Y0RUMxWE15ZzFXS0N1VFFLWDVxadIB5wFBVV95cUxNclhzdXVxY2duU0x0SHowblJsTVA0eW9qVEl5U2JfRHNuN0tieXhkQ2RYcmZWZ21vN2ZGOGZFU21MVEttUmlhTHd5emcwM1BuWlo5SlEtV21ob1Q4SVVMYm0xem4wTWxzQUtiYzQ0RzF1OEhSZGROVW1jTV9DUy1uVnNIVGlXTS04MU5MejRRZnBJaGdadlhVWWZNeWlEQzAyVGVGb2p0TkFNRzVzcVAyS1g4d19jZEg1N3REWkxzVFZWRVZTbFBlZDFQUExheVl0ai1TSi1rLVU4WWVQWnl0ZmJaSXJYeUE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWEh1T29hdkRtT3VHUERWTk9xa2hORHUyLTd6cmtNMlhYYl9qeFpRbzk3dkkxTHJSTWVLLWFmcG9YMEFCNUpaS3p4VHdCUTNGTWRiallzaU55VkZOWU4xUWhjZGdSNENER29xTHZWR2hCS2s1V2x0a1h5R3hMb0RsNUNHZk5SczFhbDNMclk3YjIxQ01sRHRlaEkzTlI4RzYyU0FQQnA5NXM4UFJyNUpzeTdEdVVUQnp5ZUotM1VkbTlKQWpPWlY4RHYyb1Y0RUMxWE15ZzFXS0N1VFFLWDVxadIB5wFBVV95cUxNclhzdXVxY2duU0x0SHowblJsTVA0eW9qVEl5U2JfRHNuN0tieXhkQ2RYcmZWZ21vN2ZGOGZFU21MVEttUmlhTHd5emcwM1BuWlo5SlEtV21ob1Q4SVVMYm0xem4wTWxzQUtiYzQ0RzF1OEhSZGROVW1jTV9DUy1uVnNIVGlXTS04MU5MejRRZnBJaGdadlhVWWZNeWlEQzAyVGVGb2p0TkFNRzVzcVAyS1g4d19jZEg1N3REWkxzVFZWRVZTbFBlZDFQUExheVl0ai1TSi1rLVU4WWVQWnl0ZmJaSXJYeUE?oc=5",
-      "source": "The Hindu",
-      "category": "World",
-      "publishedAt": "2026-12-24T03:30:00Z"
     }
   ],
-  "lastUpdated": "2026-12-31T02:56:43Z",
-  "updatedAt": "2026-12-31T02:56:43Z"
+  "lastUpdated": "2026-12-31T10:30:20Z",
+  "updatedAt": "2026-12-31T10:30:20Z"
 }
