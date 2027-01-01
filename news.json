@@ -240,68 +240,122 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2027-01-01T07:28:51Z",
-    "lastSuccessfulRun": "2027-01-01T00:06:52Z",
-    "lastUpdated": "2027-01-01T07:28:51Z",
-    "articlesAdded": 0,
+    "lastRun": "2027-01-01T15:59:10Z",
+    "lastSuccessfulRun": "2027-01-01T15:59:10Z",
+    "lastUpdated": "2027-01-01T15:59:10Z",
+    "articlesAdded": 10,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 0,
-    "failedSources": [
-      {
-        "source": "world_global",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "sdg_cities",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "india_news",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "technology_news",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "environment_news",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "india_environment",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "disaster_global",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "disaster_india",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "weather_global",
-        "error": "HTTP Error 503: Service Unavailable"
-      }
+    "duplicatesRemoved": 21,
+    "failedSources": [],
+    "newArticleIds": [
+      "64418e8d8fe68cc5b9e9",
+      "66dafac4df5dd92476ca",
+      "66dcff4add101bc111da",
+      "22657e3826179d9873b9",
+      "35f585b586382fe1a134",
+      "8f678dfdc6e914f647c1",
+      "b07a30e63bdc31758b19",
+      "f1a8e72d5dfd5408a63c",
+      "97bf3e430e246b14a69e",
+      "bdf2559e84e15cf0fe4c"
     ],
-    "newArticleIds": [],
     "updatedArticleIds": [],
-    "articlesRemoved": 7,
-    "successfulSources": 0
+    "articlesRemoved": 8,
+    "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 173,
+    "totalArticles": 175,
     "categories": {
-      "World": 158,
+      "World": 159,
       "India": 1,
       "Technology": 1,
       "Environment": 4,
-      "Disaster": 9
+      "Disaster": 10
     },
-    "successfulSources": 0,
-    "failedSources": 9
+    "successfulSources": 9,
+    "failedSources": 0
   },
   "articles": [
+    {
+      "id": "64418e8d8fe68cc5b9e9",
+      "title": "WADA announces that the 2027 World Anti-Doping Code and International Standards, including the Prohibited List, are now in force - World Anti Doping Agency",
+      "description": "WADA announces that the 2027 World Anti-Doping Code and International Standards, including the Prohibited List, are now in force World Anti Doping Agency",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRmdKc3gwcWM1djJwUFV4QzZzelByTnpIX3d3ZEVMcEtUUERKMkxuMmJwYlFsdTF6NEJFWVo5bTZmN1RHX2NtakQtZzc2NEpqYU5udWxTWG5fNWN2bm9Vdkl5aWdkMmVVdm9OOTZhazd0NFFWVC1YOTlzb2lOLVVXZXhuLUNLQ0NSblVtNTh4d09zcll3VDY5QjhMVDRseC1LUVRqencxV2UxVGJPUDVDRWNaZkozMzdBMkx0NFVoQWRPUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRmdKc3gwcWM1djJwUFV4QzZzelByTnpIX3d3ZEVMcEtUUERKMkxuMmJwYlFsdTF6NEJFWVo5bTZmN1RHX2NtakQtZzc2NEpqYU5udWxTWG5fNWN2bm9Vdkl5aWdkMmVVdm9OOTZhazd0NFFWVC1YOTlzb2lOLVVXZXhuLUNLQ0NSblVtNTh4d09zcll3VDY5QjhMVDRseC1LUVRqencxV2UxVGJPUDVDRWNaZkozMzdBMkx0NFVoQWRPUQ?oc=5",
+      "source": "World Anti Doping Agency",
+      "category": "World",
+      "publishedAt": "2027-01-01T15:02:34Z"
+    },
+    {
+      "id": "66dafac4df5dd92476ca",
+      "title": "Ten stories of hope in a world in crisis - EL PAÍS English",
+      "description": "Ten stories of hope in a world in crisis EL PAÍS English",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcldIelZpcVgxb25SY1g0MWlSd2tBTTVCWTJxbU43VmpkUlBSeWVkWUR6MDc0SGk5WElFc1JJS0NMTXdfRVg4OThNcTg1bXFSc1lYT3VoZEVVWjgycEx3Yk5NdWl5ZG82WnlkenI3SXRObm9UQ0txMmQ4MnFTYm90NG5YWGt5UGRhUU51S1l1OU9iSzRyc3BESVZTQW1CZ9IBsgFBVV95cUxQV0xmQ1ZQODN6c0hqREtJX3BZbFZmWnZIdU9GUDRYZ3ZvMzEwTkZ3ZDlDb2lFNXY1aGN5NmViVlN6MFpzSDU0TnVjY29COGxxYV9LOGM1djVsbEdnTFpzdUdFMnpINTFnX25Xd0dTbWNNVWwtN2NuSWVUU2hwcWdGNWlHYWZNRTVGWUlDb2J3Z3ZYa0NibmExd0NUWmdHRFJyY2tVeFlySThNXzE1aWhCbUt3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcldIelZpcVgxb25SY1g0MWlSd2tBTTVCWTJxbU43VmpkUlBSeWVkWUR6MDc0SGk5WElFc1JJS0NMTXdfRVg4OThNcTg1bXFSc1lYT3VoZEVVWjgycEx3Yk5NdWl5ZG82WnlkenI3SXRObm9UQ0txMmQ4MnFTYm90NG5YWGt5UGRhUU51S1l1OU9iSzRyc3BESVZTQW1CZ9IBsgFBVV95cUxQV0xmQ1ZQODN6c0hqREtJX3BZbFZmWnZIdU9GUDRYZ3ZvMzEwTkZ3ZDlDb2lFNXY1aGN5NmViVlN6MFpzSDU0TnVjY29COGxxYV9LOGM1djVsbEdnTFpzdUdFMnpINTFnX25Xd0dTbWNNVWwtN2NuSWVUU2hwcWdGNWlHYWZNRTVGWUlDb2J3Z3ZYa0NibmExd0NUWmdHRFJyY2tVeFlySThNXzE1aWhCbUt3?oc=5",
+      "source": "EL PAÍS English",
+      "category": "World",
+      "publishedAt": "2027-01-01T14:04:58Z"
+    },
+    {
+      "id": "66dcff4add101bc111da",
+      "title": "Ahmedabad International Flower Show 2027 sets two Guinness world records - ThePrint",
+      "description": "Ahmedabad International Flower Show 2027 sets two Guinness world records ThePrint",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNjJTMVdhZ1hqbS0wUV9hd1RjbUd5S2dRUlBkbWhHdmotUFoyZGdrVWkwRnd2T2hxclo0OFJmWUVlRG5QcG0zY1RLUm5rZHZsTDdqeDh6eHIwbDNZdUw0ajkyd2pFd3FzcnJyRUlpU1VUamkteUotaXAxdTFTeHNMaGRzMXl1VFAzanVtNXZXd0tDYmY4b1cyUWd3LVlMTVl4cGZRTC0tcHMtdTjSAbABQVVfeXFMTVlBQmZyYlFQRjlvOVp4VlZGVnlYTVlfZzRkSVZOY0ZpZEdQWXJWSGdaSUhaTW1OaFBFUzdyU1NnV0dlZ005TjFNbVQzT2psVDdRZnNXaThzajJkczhvaG5FRUJ6NzRjdTQzLW5fRzBIVXhidE1WRGtVWklpMElSZ0YtMHl2ZGtXaktlUHNsck9lUGZKcWJmVlhSMzI5MHVQQmZ5Nms3dUJpQXN2OTc1TmE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNjJTMVdhZ1hqbS0wUV9hd1RjbUd5S2dRUlBkbWhHdmotUFoyZGdrVWkwRnd2T2hxclo0OFJmWUVlRG5QcG0zY1RLUm5rZHZsTDdqeDh6eHIwbDNZdUw0ajkyd2pFd3FzcnJyRUlpU1VUamkteUotaXAxdTFTeHNMaGRzMXl1VFAzanVtNXZXd0tDYmY4b1cyUWd3LVlMTVl4cGZRTC0tcHMtdTjSAbABQVVfeXFMTVlBQmZyYlFQRjlvOVp4VlZGVnlYTVlfZzRkSVZOY0ZpZEdQWXJWSGdaSUhaTW1OaFBFUzdyU1NnV0dlZ005TjFNbVQzT2psVDdRZnNXaThzajJkczhvaG5FRUJ6NzRjdTQzLW5fRzBIVXhidE1WRGtVWklpMElSZ0YtMHl2ZGtXaktlUHNsck9lUGZKcWJmVlhSMzI5MHVQQmZ5Nms3dUJpQXN2OTc1TmE?oc=5",
+      "source": "ThePrint",
+      "category": "World",
+      "publishedAt": "2027-01-01T12:49:19Z"
+    },
+    {
+      "id": "22657e3826179d9873b9",
+      "title": "In Images: First international delegation arrives in Kolkata for World Girmitiya Games 2027 - Indiablooms",
+      "description": "In Images: First international delegation arrives in Kolkata for World Girmitiya Games 2027 Indiablooms",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSVhaaExpRkR0bENKckZTeERxQ1NfZUZHakRmVkNwdjMwMWNCT05oeVpuVG1oUGpnYlhwNVlYUmZxUzJqR1VZRVgyV2FISDBrcU4xaFFTNm5xbTRlc3NxSHhqcjcyWkp3Q1VKeGtCdzQ0Zko5dldCTGRBaHFQSXY0VzhIVDlSYU1FZEs2Z1R1bW45OXNvb3FhLUlva3o0UEMwRHg4Vi1WWEZyQ2lRZHdxb2R5SUZFSksxcUZPTlh5cnNqVUNZWmVFeXlrWnhSSnp0X24xbE9ITQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSVhaaExpRkR0bENKckZTeERxQ1NfZUZHakRmVkNwdjMwMWNCT05oeVpuVG1oUGpnYlhwNVlYUmZxUzJqR1VZRVgyV2FISDBrcU4xaFFTNm5xbTRlc3NxSHhqcjcyWkp3Q1VKeGtCdzQ0Zko5dldCTGRBaHFQSXY0VzhIVDlSYU1FZEs2Z1R1bW45OXNvb3FhLUlva3o0UEMwRHg4Vi1WWEZyQ2lRZHdxb2R5SUZFSksxcUZPTlh5cnNqVUNZWmVFeXlrWnhSSnp0X24xbE9ITQ?oc=5",
+      "source": "Indiablooms",
+      "category": "World",
+      "publishedAt": "2027-01-01T12:43:59Z"
+    },
+    {
+      "id": "35f585b586382fe1a134",
+      "title": "Trump Signs $26 Billion NASA Authorisation Law, Extends International Space Station Operations to 2032 - Republic World",
+      "description": "Trump Signs $26 Billion NASA Authorisation Law, Extends International Space Station Operations to 2032 Republic World",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWmE1ZEJwdzYtVHFqRGxrUWNlRTcwQVN2OVRISkpYV243cVVkOUl2dWowS2xSdWxIWGpfT3hMUE1uTjkwVExrcFhfZHZtMTZTd0JwS3F2cWZud1Z3T0JkbVJsb1AzVHZzaEZBTzZoWWNwZEZ6YkhBeTRwMUg3Z0VBZURjbE01Q2FWbWtqYVZsSHJxN3djRzhjQkpBcDlkZTd2RTh4RGk4N2VEV1daaXJMcjcxemxkQUpqMWJzUThmbnBVSEpRbDJaYTEwb051MHRJM1VERDktTkF3X2JvZXdfcWoxS0tYNEc5WEV2QnVBVjTSAfYBQVVfeXFMUDlSbWx6SUVmdFB3a202U0FIR1ZZYjB4Q0NXbFNrbUNta0J6cEcxbzZMeEgwWHBfR0JfakxJQVowQkdwMDdGc0hJZmRZWHBKaU5IMmYweGh1QXpmbUc4V0ozampSVXVpcEtyWHZsbW82RnFyX1dyQktTTHg1aHpoSmlpc3NWZnlfemt4MTdFdktRcG1UQVJrSHo3TVNiclRqNjluOFpVVUt1czhDOTIwUTNZdVNKOUJMN0lGelRBZkhmVmJRNXozbXNrelpXcDVIaUhQM2kxcnRuV1FUckpJZjl5Nm1oX3RKWTUyclJtV1BiUHIxMkxn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWmE1ZEJwdzYtVHFqRGxrUWNlRTcwQVN2OVRISkpYV243cVVkOUl2dWowS2xSdWxIWGpfT3hMUE1uTjkwVExrcFhfZHZtMTZTd0JwS3F2cWZud1Z3T0JkbVJsb1AzVHZzaEZBTzZoWWNwZEZ6YkhBeTRwMUg3Z0VBZURjbE01Q2FWbWtqYVZsSHJxN3djRzhjQkpBcDlkZTd2RTh4RGk4N2VEV1daaXJMcjcxemxkQUpqMWJzUThmbnBVSEpRbDJaYTEwb051MHRJM1VERDktTkF3X2JvZXdfcWoxS0tYNEc5WEV2QnVBVjTSAfYBQVVfeXFMUDlSbWx6SUVmdFB3a202U0FIR1ZZYjB4Q0NXbFNrbUNta0J6cEcxbzZMeEgwWHBfR0JfakxJQVowQkdwMDdGc0hJZmRZWHBKaU5IMmYweGh1QXpmbUc4V0ozampSVXVpcEtyWHZsbW82RnFyX1dyQktTTHg1aHpoSmlpc3NWZnlfemt4MTdFdktRcG1UQVJrSHo3TVNiclRqNjluOFpVVUt1czhDOTIwUTNZdVNKOUJMN0lGelRBZkhmVmJRNXozbXNrelpXcDVIaUhQM2kxcnRuV1FUckpJZjl5Nm1oX3RKWTUyclJtV1BiUHIxMkxn?oc=5",
+      "source": "Republic World",
+      "category": "World",
+      "publishedAt": "2027-01-01T10:48:36Z"
+    },
+    {
+      "id": "8f678dfdc6e914f647c1",
+      "title": "Did U.S. strikes on Cuba cross the line under International Law | Explained - The Hindu",
+      "description": "Did U.S. strikes on Cuba cross the line under International Law | Explained The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcjBVblhTME1qcFZiNHJEWldEVEdUTzhHMnIxMmJ1eGpnZnBQUFJDcGVwdmllek9vMGlTRE9WWVJNV3ZHS2JuT1ZxMkRIbEUwMVk2bG5CRzVNeGZseV84ZktlVmgwazFFaHVhYXRyOTUyUzdGZmI1QUQ2dXJCUXRpbmRCMUtJZXRnemlxd3NlVWYzX0NrTEhQZ0VHRHJWSGE0NDd1M0JSbXBzakc2NXhRLTR4OFRHNHNpS3VHUDV2c0R5YTNwVFRSdXY5NGxJVVQw0gHXAUFVX3lxTE5YWG9UU3lzc3JQZlBIUmVlV25NWkFOeDd3b05uQjhoRmo2X2ViQjBpUldfaWpfNkNpdXkxcFk4dW95Q2YzRzJUa01ZVGJGaXlaUk95cFhnRFFjZGtTR0lsWVV4b3RhWWVGS29Dc0hRajNDN1F4emNIT2J4OTFRdXJCRk5LVTR6QmtCcjdBUGd2R3dQSEdqdzkzNkp1WWdTd3BjYUx2cjRyUkdhMWpZQ3VSWGxEQ2NRT1FFRVB1YmdWTmxacm9KcVFrMVRKRDdUZHB3bXk3cnlN?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcjBVblhTME1qcFZiNHJEWldEVEdUTzhHMnIxMmJ1eGpnZnBQUFJDcGVwdmllek9vMGlTRE9WWVJNV3ZHS2JuT1ZxMkRIbEUwMVk2bG5CRzVNeGZseV84ZktlVmgwazFFaHVhYXRyOTUyUzdGZmI1QUQ2dXJCUXRpbmRCMUtJZXRnemlxd3NlVWYzX0NrTEhQZ0VHRHJWSGE0NDd1M0JSbXBzakc2NXhRLTR4OFRHNHNpS3VHUDV2c0R5YTNwVFRSdXY5NGxJVVQw0gHXAUFVX3lxTE5YWG9UU3lzc3JQZlBIUmVlV25NWkFOeDd3b05uQjhoRmo2X2ViQjBpUldfaWpfNkNpdXkxcFk4dW95Q2YzRzJUa01ZVGJGaXlaUk95cFhnRFFjZGtTR0lsWVV4b3RhWWVGS29Dc0hRajNDN1F4emNIT2J4OTFRdXJCRk5LVTR6QmtCcjdBUGd2R3dQSEdqdzkzNkp1WWdTd3BjYUx2cjRyUkdhMWpZQ3VSWGxEQ2NRT1FFRVB1YmdWTmxacm9KcVFrMVRKRDdUZHB3bXk3cnlN?oc=5",
+      "source": "The Hindu",
+      "category": "World",
+      "publishedAt": "2027-01-01T08:17:41Z"
+    },
+    {
+      "id": "b07a30e63bdc31758b19",
+      "title": "Partially deaf Team Canada goalie Will Lacelle shines on international stage - Global News",
+      "description": "Partially deaf Team Canada goalie Will Lacelle shines on international stage Global News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tNm5fSkZTaU9xdHJiLVVURnFfU3hQTmVxcW51Q0pFa1l5YnZOMmM5ajJiUTFuSXhtSGY3dUVVbGtXOTcyUE4tZXlHWHRDRUdrTGxQZkEzWFhWQVJURWZ0S0lVVUVDV1A5RDkwYjBvS0pqS3ZyRXFlaVZsdFI?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tNm5fSkZTaU9xdHJiLVVURnFfU3hQTmVxcW51Q0pFa1l5YnZOMmM5ajJiUTFuSXhtSGY3dUVVbGtXOTcyUE4tZXlHWHRDRUdrTGxQZkEzWFhWQVJURWZ0S0lVVUVDV1A5RDkwYjBvS0pqS3ZyRXFlaVZsdFI?oc=5",
+      "source": "Global News",
+      "category": "World",
+      "publishedAt": "2027-01-01T01:18:59Z"
+    },
+    {
+      "id": "f1a8e72d5dfd5408a63c",
+      "title": "Tour the World with the Winners of the International Landscape Photographer of the Year Competition - Yahoo",
+      "description": "Tour the World with the Winners of the International Landscape Photographer of the Year Competition Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFp1MWUxMGFIRTB6encyNk5fdFRydnZLdGV2enYzbnNKSWZuWG1MQkRZR21aeXpQakYwanpZdjFJS096dWtUZDNBaU5vTXVzaU1zQmV4TUI5Qi1mRHhjY09HWWw3T2dpWjVPQ3lXNHdveTMxQXpCOU5RTnBJX2lzTlVJdmFxaXZPU3BkOWF0Vi1hTl9mOW9ueGVKOEVaa3hpQzNTSw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFp1MWUxMGFIRTB6encyNk5fdFRydnZLdGV2enYzbnNKSWZuWG1MQkRZR21aeXpQakYwanpZdjFJS096dWtUZDNBaU5vTXVzaU1zQmV4TUI5Qi1mRHhjY09HWWw3T2dpWjVPQ3lXNHdveTMxQXpCOU5RTnBJX2lzTlVJdmFxaXZPU3BkOWF0Vi1hTl9mOW9ueGVKOEVaa3hpQzNTSw?oc=5",
+      "source": "Yahoo",
+      "category": "World",
+      "publishedAt": "2027-01-01T01:00:00Z"
+    },
     {
       "id": "55d6e13c749a1bd0a214",
       "title": "World welcomes 2027 with fireworks and hopes for peace - The Hindu",
@@ -311,6 +365,16 @@
       "source": "The Hindu",
       "category": "World",
       "publishedAt": "2026-12-31T22:50:00Z"
+    },
+    {
+      "id": "97bf3e430e246b14a69e",
+      "title": "2026: A world shaken by natural disasters - MedyaPress",
+      "description": "2026: A world shaken by natural disasters MedyaPress",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jNGlTZUMwWEQtSnZwdmhCQVVlZ1lnR1dXQ1JSazZKS3Jhc1dURnh6bFlUazF2QTNuLUdWUkxmdExFTFFQZmx2aHI4T05ROVZ4R1JCT0g0eTI3cmZLQjBVUFV3NGJ1aFlIZXlyM0x3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jNGlTZUMwWEQtSnZwdmhCQVVlZ1lnR1dXQ1JSazZKS3Jhc1dURnh6bFlUazF2QTNuLUdWUkxmdExFTFFQZmx2aHI4T05ROVZ4R1JCT0g0eTI3cmZLQjBVUFV3NGJ1aFlIZXlyM0x3?oc=5",
+      "source": "MedyaPress",
+      "category": "Disaster",
+      "publishedAt": "2026-12-31T19:21:03Z"
     },
     {
       "id": "9261f36c04b8a013d757",
@@ -481,6 +545,16 @@
       "source": "CEOWORLD magazine",
       "category": "World",
       "publishedAt": "2026-12-31T06:06:10Z"
+    },
+    {
+      "id": "bdf2559e84e15cf0fe4c",
+      "title": "Competition schedule adjusted for LaVita IBU World Cup Biathlon in Pokljuka - International Biathlon Union",
+      "description": "Competition schedule adjusted for LaVita IBU World Cup Biathlon in Pokljuka International Biathlon Union",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQkZRSWJrQmx0dFZRVzJ0Q2xmSFUydGk1dExLa01xMThqdzhKcXg1MFBXd3hsX29NM3EwQlZnaWtvS1BNLXkxOG1WLVdBcmlXczhfZHlJN3JQUXNIZENCd3RuajdTSDNWM3o0X2FkTHdrd2xPc3dZbnJjbDI2VFRDMFl3cWNxdWlzR0lob3VqVWJkM1JJNHFIWFRWSWZ1MTljQXZLQ3hWTThHLWp3UnBWX0RnNzJXRmd6ZVB1SHJhczV0NnJxeEt3VnF1NVc0QQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQkZRSWJrQmx0dFZRVzJ0Q2xmSFUydGk1dExLa01xMThqdzhKcXg1MFBXd3hsX29NM3EwQlZnaWtvS1BNLXkxOG1WLVdBcmlXczhfZHlJN3JQUXNIZENCd3RuajdTSDNWM3o0X2FkTHdrd2xPc3dZbnJjbDI2VFRDMFl3cWNxdWlzR0lob3VqVWJkM1JJNHFIWFRWSWZ1MTljQXZLQ3hWTThHLWp3UnBWX0RnNzJXRmd6ZVB1SHJhczV0NnJxeEt3VnF1NVc0QQ?oc=5",
+      "source": "International Biathlon Union",
+      "category": "World",
+      "publishedAt": "2026-12-31T06:00:00Z"
     },
     {
       "id": "1b432e56dc76ae39199f",
@@ -1951,88 +2025,8 @@
       "source": "Antigua News",
       "category": "World",
       "publishedAt": "2026-12-25T17:13:17Z"
-    },
-    {
-      "id": "d1465b4b4d45cee60d52",
-      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message - International - World - Ahram Online",
-      "description": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message - International - World Ahram Online",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSTZDWVdlNlItOUNKczJJaG0wUHgtQkhIZmg3SGRlVkEwa0RxT1AtckJ5OUxNeHZEX2VLR3gtVzBMX180MHQ5b29lSW43WEFvMDJRZlNKdWs5THRqX2pCVjZqOUlEOVZCdnNfUlhCeDgwakQwemZROWZfcFdDaEJnZU5lY20tdEdvbnlteVEtLUJndlg1UVg0eU9SaUtFamM3YjUwNXZoRnBzRXhZcXpISWlR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSTZDWVdlNlItOUNKczJJaG0wUHgtQkhIZmg3SGRlVkEwa0RxT1AtckJ5OUxNeHZEX2VLR3gtVzBMX180MHQ5b29lSW43WEFvMDJRZlNKdWs5THRqX2pCVjZqOUlEOVZCdnNfUlhCeDgwakQwemZROWZfcFdDaEJnZU5lY20tdEdvbnlteVEtLUJndlg1UVg0eU9SaUtFamM3YjUwNXZoRnBzRXhZcXpISWlR?oc=5",
-      "source": "Ahram Online",
-      "category": "World",
-      "publishedAt": "2026-12-25T15:51:49Z"
-    },
-    {
-      "id": "968c354510117e50afc3",
-      "title": "Urbi et Orbi: Pope Leo XIV condemns ‘grave violations of international humanitarian law’ - Catholic World Report",
-      "description": "Urbi et Orbi: Pope Leo XIV condemns ‘grave violations of international humanitarian law’ Catholic World Report",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMVg3T1Itbjg4THFqZFRpT2ZPUkFfZ0NsUlRzdklIWFZnMDBFUkpZTk5PUjJWNXRRS2Y4anBmMFdDMENhUl9DOTdsd09RZzRSazlRUi01dEN0WWtmNXdDRUhWYmFBakFPcmJiU1VyUnhrSU9wNW1DX2EyTU45N1VOUXdSZmplZGozYTdYYXpfTEk5VTRqRmxYMmpDNE41UkVUaVBOT0RSd1UyN1lOc1hHWGluckRjMUl6R0h0eWs2NHMtLWIydkFsUkFLOVgwQQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMVg3T1Itbjg4THFqZFRpT2ZPUkFfZ0NsUlRzdklIWFZnMDBFUkpZTk5PUjJWNXRRS2Y4anBmMFdDMENhUl9DOTdsd09RZzRSazlRUi01dEN0WWtmNXdDRUhWYmFBakFPcmJiU1VyUnhrSU9wNW1DX2EyTU45N1VOUXdSZmplZGozYTdYYXpfTEk5VTRqRmxYMmpDNE41UkVUaVBOT0RSd1UyN1lOc1hHWGluckRjMUl6R0h0eWs2NHMtLWIydkFsUkFLOVgwQQ?oc=5",
-      "source": "Catholic World Report",
-      "category": "World",
-      "publishedAt": "2026-12-25T15:51:19Z"
-    },
-    {
-      "id": "00126fdae90a6ec27b65",
-      "title": "China vows to retaliate against US chip export controls - International - World - Ahram Online",
-      "description": "China vows to retaliate against US chip export controls - International - World Ahram Online",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWRHbjBHcGdlM1hlc2xtOWM3QjRyeXdFSzcwWVd5WHltckltc2RDNks4NVNRVWlZNmZ0TzFXM01JZklYeGZhMkF3MEtDdkZCb2pvVmNHVTVoWldXVk50TExxN01GTkd2V2N0ZEwwWXlHRlBWdHRhVWtIVDhtcm1DcFczZDNNenAtLUVHYU1OMFVJM0stVzJyQ2NmWGtTSVQtQzE4bnlCT0ZWWTlfMlE3UlVn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWRHbjBHcGdlM1hlc2xtOWM3QjRyeXdFSzcwWVd5WHltckltc2RDNks4NVNRVWlZNmZ0TzFXM01JZklYeGZhMkF3MEtDdkZCb2pvVmNHVTVoWldXVk50TExxN01GTkd2V2N0ZEwwWXlHRlBWdHRhVWtIVDhtcm1DcFczZDNNenAtLUVHYU1OMFVJM0stVzJyQ2NmWGtTSVQtQzE4bnlCT0ZWWTlfMlE3UlVn?oc=5",
-      "source": "Ahram Online",
-      "category": "World",
-      "publishedAt": "2026-12-25T14:52:43Z"
-    },
-    {
-      "id": "3de15174fb791e43583b",
-      "title": "China warns of global economic chaos over US chip law - BBC",
-      "description": "China warns of global economic chaos over US chip law BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44alk5MDBSbWNrU3JUYWtOeUM0M2FhWkZFQWZUMEp2THZaUVBzbGkyOC1Ra2EtMFRrYVFiQVF0S0RPUi1NZmJoQ2x0R1EzX0JpdHdJVFh6ZEdBd0U?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44alk5MDBSbWNrU3JUYWtOeUM0M2FhWkZFQWZUMEp2THZaUVBzbGkyOC1Ra2EtMFRrYVFiQVF0S0RPUi1NZmJoQ2x0R1EzX0JpdHdJVFh6ZEdBd0U?oc=5",
-      "source": "BBC",
-      "category": "World",
-      "publishedAt": "2026-12-25T14:01:20Z"
-    },
-    {
-      "id": "4e241ec14f8df316f67e",
-      "title": "Pope urges international community to renew its sense of humanity - MaltaToday",
-      "description": "Pope urges international community to renew its sense of humanity MaltaToday",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTEJBWkVpX0pNWHEzMnRBX0VmZVJPRHJWTjFFd3FfTjNDYTFMTlJGZ1hORXZ0WDhEaW96UmNCX2VGdTdwNjNzZXdPU09hNlU3Si1OU0VWT3dDLWp0VzZuNGloLW9GSXBxQzZNZ08yNmFfVUZXc05GZ3NWX245blRXeU9BdXd3MVFIa21rSU9SNHdCbktXbzA1ZU4yS2NEOExjdUtGazl5VS1VX0dxM2x3NG1Kbw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTEJBWkVpX0pNWHEzMnRBX0VmZVJPRHJWTjFFd3FfTjNDYTFMTlJGZ1hORXZ0WDhEaW96UmNCX2VGdTdwNjNzZXdPU09hNlU3Si1OU0VWT3dDLWp0VzZuNGloLW9GSXBxQzZNZ08yNmFfVUZXc05GZ3NWX245blRXeU9BdXd3MVFIa21rSU9SNHdCbktXbzA1ZU4yS2NEOExjdUtGazl5VS1VX0dxM2x3NG1Kbw?oc=5",
-      "source": "MaltaToday",
-      "category": "World",
-      "publishedAt": "2026-12-25T12:28:00Z"
-    },
-    {
-      "id": "3e7e73c209ee8de67097",
-      "title": "Viet Nam among world's fastest-growing destinations for international tourism - Nhan Dan Online",
-      "description": "Viet Nam among world's fastest-growing destinations for international tourism Nhan Dan Online",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSy1TMG96cDhWaFFPRXowaXN3SEpFWUVaeTh3Ti1WU3BwS0RUaTRjM2JBOHRsSGltV213UjYtei11aGUzZ1d6cDJTQzczRVhvMEpkZmVTY2xteVZ3R0FONUhQRG9zX3Q2aExfM0ZnNmhBd29TX3N3d1Utck92eWZsTVh6czVyaHZVdFgyTkk3ZVF0aFJWZnNtN1dtX2lYQTVJcGdtUnQzb2dpZDROSzF0MnZYVVc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSy1TMG96cDhWaFFPRXowaXN3SEpFWUVaeTh3Ti1WU3BwS0RUaTRjM2JBOHRsSGltV213UjYtei11aGUzZ1d6cDJTQzczRVhvMEpkZmVTY2xteVZ3R0FONUhQRG9zX3Q2aExfM0ZnNmhBd29TX3N3d1Utck92eWZsTVh6czVyaHZVdFgyTkk3ZVF0aFJWZnNtN1dtX2lYQTVJcGdtUnQzb2dpZDROSzF0MnZYVVc?oc=5",
-      "source": "Nhan Dan Online",
-      "category": "World",
-      "publishedAt": "2026-12-25T11:49:05Z"
-    },
-    {
-      "id": "fdc65c7b23f6b9ee72ef",
-      "title": "Urbi et Orbi: Pope Leo XIV condemns ‘grave violations of international humanitarian law’ - EWTN News",
-      "description": "Urbi et Orbi: Pope Leo XIV condemns ‘grave violations of international humanitarian law’ EWTN News",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbUdHLWRHNzVCNGt1ZkczUzl0SnkxWE5qZkpUQjVIZnZtdk51RWVrSU9qelZ3ZVA1OG1RbmhXVGNLX3g5WXN1c0hVeGdScGVLMnNwcmFzMmhIQ1pEaXN1b05iUWdJRlJLbWh6TEMzeFowNWxnWVhuWFpOZ1lZZks5VlZBakVVSkYySXphRlYzb3dSYmd5ZjNIbm9ESm11d24tVkhPZU51M0ctWVNXaGJDYmhrV3lZa256Znc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbUdHLWRHNzVCNGt1ZkczUzl0SnkxWE5qZkpUQjVIZnZtdk51RWVrSU9qelZ3ZVA1OG1RbmhXVGNLX3g5WXN1c0hVeGdScGVLMnNwcmFzMmhIQ1pEaXN1b05iUWdJRlJLbWh6TEMzeFowNWxnWVhuWFpOZ1lZZks5VlZBakVVSkYySXphRlYzb3dSYmd5ZjNIbm9ESm11d24tVkhPZU51M0ctWVNXaGJDYmhrV3lZa256Znc?oc=5",
-      "source": "EWTN News",
-      "category": "World",
-      "publishedAt": "2026-12-25T11:25:00Z"
-    },
-    {
-      "id": "b92e0f056a96952e42ff",
-      "title": "Gaza international force to begin operations within 3 months, Israeli FM says - Johannesburg Sunday World",
-      "description": "Gaza international force to begin operations within 3 months, Israeli FM says Johannesburg Sunday World",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVXNObVBKM1QyRjl1aDlmZXY5b1g5VmNVeU5rbU5JSTR5Mk45NUh0bWF2RXFHWFpfZzBZRXpCdHhWaGZYcUF6T3VPWmJ1MDh0TEthTHBDakxKVVlSejl2YkJuTm9IejlXaFZGTGlYU1dOYjJ1VnhqVDVnclp6Z1pFZlR3bzBwSzR5SDBrQml0eHNvR2xoOEpCQUQwMVF1c3FwODVPUWFOTFdqSm9T?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVXNObVBKM1QyRjl1aDlmZXY5b1g5VmNVeU5rbU5JSTR5Mk45NUh0bWF2RXFHWFpfZzBZRXpCdHhWaGZYcUF6T3VPWmJ1MDh0TEthTHBDakxKVVlSejl2YkJuTm9IejlXaFZGTGlYU1dOYjJ1VnhqVDVnclp6Z1pFZlR3bzBwSzR5SDBrQml0eHNvR2xoOEpCQUQwMVF1c3FwODVPUWFOTFdqSm9T?oc=5",
-      "source": "Johannesburg Sunday World",
-      "category": "World",
-      "publishedAt": "2026-12-25T09:29:03Z"
     }
   ],
-  "lastUpdated": "2027-01-01T07:28:51Z",
-  "updatedAt": "2027-01-01T07:28:51Z"
+  "lastUpdated": "2027-01-01T15:59:10Z",
+  "updatedAt": "2027-01-01T15:59:10Z"
 }
