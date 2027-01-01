@@ -240,38 +240,66 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2027-01-01T00:06:52Z",
+    "lastRun": "2027-01-01T07:28:51Z",
     "lastSuccessfulRun": "2027-01-01T00:06:52Z",
-    "lastUpdated": "2027-01-01T00:06:52Z",
-    "articlesAdded": 6,
-    "articlesUpdated": 1,
-    "duplicatesRemoved": 30,
-    "failedSources": [],
-    "newArticleIds": [
-      "55d6e13c749a1bd0a214",
-      "9261f36c04b8a013d757",
-      "aabffb8a5565739c15c7",
-      "8623566c0dce2ba9c97c",
-      "8cf027ddade901e22b2e",
-      "ff8037fc481f50c8597b"
+    "lastUpdated": "2027-01-01T07:28:51Z",
+    "articlesAdded": 0,
+    "articlesUpdated": 0,
+    "duplicatesRemoved": 0,
+    "failedSources": [
+      {
+        "source": "world_global",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "sdg_cities",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "india_news",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "technology_news",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "environment_news",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "india_environment",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "disaster_global",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "disaster_india",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "weather_global",
+        "error": "HTTP Error 503: Service Unavailable"
+      }
     ],
-    "updatedArticleIds": [
-      "64620f60e56f8c8c5527"
-    ],
-    "articlesRemoved": 5,
-    "successfulSources": 9
+    "newArticleIds": [],
+    "updatedArticleIds": [],
+    "articlesRemoved": 7,
+    "successfulSources": 0
   },
   "statistics": {
-    "totalArticles": 180,
+    "totalArticles": 173,
     "categories": {
-      "World": 163,
+      "World": 158,
       "India": 1,
-      "Technology": 2,
-      "Environment": 5,
+      "Technology": 1,
+      "Environment": 4,
       "Disaster": 9
     },
-    "successfulSources": 9,
-    "failedSources": 0
+    "successfulSources": 0,
+    "failedSources": 9
   },
   "articles": [
     {
@@ -2003,78 +2031,8 @@
       "source": "Johannesburg Sunday World",
       "category": "World",
       "publishedAt": "2026-12-25T09:29:03Z"
-    },
-    {
-      "id": "762d59b4267fef952e48",
-      "title": "Off the Chart: the Year in Climate Change - CounterPunch.org",
-      "description": "Off the Chart: the Year in Climate Change CounterPunch.org",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNFhVMUdlUDdOOWF0OU5oZUQzX0VDV0ZaQU1UUE93XzRXdlFPR3I4TWdjYmZfU3praEVmZmIzdFNnSjBPMUFQc3NCY1VsdmlxdGNjdS1JOUJfcDN0cEJfbklJN3FtZkJEUTRSYWJ6UlBIZ09rdzF0bDhaOVZ6NGNXZGJubUVTNHlv?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNFhVMUdlUDdOOWF0OU5oZUQzX0VDV0ZaQU1UUE93XzRXdlFPR3I4TWdjYmZfU3praEVmZmIzdFNnSjBPMUFQc3NCY1VsdmlxdGNjdS1JOUJfcDN0cEJfbklJN3FtZkJEUTRSYWJ6UlBIZ09rdzF0bDhaOVZ6NGNXZGJubUVTNHlv?oc=5",
-      "source": "CounterPunch.org",
-      "category": "Environment",
-      "publishedAt": "2026-12-25T07:07:12Z"
-    },
-    {
-      "id": "4db7778acfcc50bd3c84",
-      "title": "Pope hopes 'peace of Christmas' will spread around the world - RFI",
-      "description": "Pope hopes 'peace of Christmas' will spread around the world RFI",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSktKWkZMNlVYMUtUTHVGTTBRc3N3UGIyTi1fWDNGZngycHpvUF9vSGxGYWN6aE5Yd0tVV1lEa3lMUkNDUU5aVEpJT0xja0JZa194eWpQcVM3a05xWFFhc0x0TUN6My0xNkNmbnZPaUJKOURoWmNaZ3FmVmd0ZmlRb2VqallqMzEzZlRiTG5IbWJLTzFvSlJJQl9tU2Z0N0JTMUJPVEZR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSktKWkZMNlVYMUtUTHVGTTBRc3N3UGIyTi1fWDNGZngycHpvUF9vSGxGYWN6aE5Yd0tVV1lEa3lMUkNDUU5aVEpJT0xja0JZa194eWpQcVM3a05xWFFhc0x0TUN6My0xNkNmbnZPaUJKOURoWmNaZ3FmVmd0ZmlRb2VqallqMzEzZlRiTG5IbWJLTzFvSlJJQl9tU2Z0N0JTMUJPVEZR?oc=5",
-      "source": "RFI",
-      "category": "World",
-      "publishedAt": "2026-12-25T06:12:11Z"
-    },
-    {
-      "id": "89eed3c4fa3e06082828",
-      "title": "From classroom to world stage: Sarawak lecturer Sunny Pui bags triple honours at Mister Celebrity International 2026 - DayakDaily",
-      "description": "From classroom to world stage: Sarawak lecturer Sunny Pui bags triple honours at Mister Celebrity International 2026 DayakDaily",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZm1EMDJXSi03eVlNTGlOVm9Jd3ZMajM5YTRKdDVsTk04ZGcxNHdlVjJoeXhLU2t3WEVsRlVSVmVJU3FEOXhoQ0lrN3BiT2N0enVJU0NqN3ppa0o0ek1OQjIza2VwazdXVDlWYW9OVFRIaFczdEJDVTNyV0t0SzBKYVJ3RGtxcFNRZ1RmWk1zOThnN1FZcVc5WWYtMEV3VFNIZmNvcHlFMFlJcjJJazFuQXdqNW5uUWZXeHlEYWREZVIxdHlueEpKRFppcWNtN1Z6MzZ0WHdn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZm1EMDJXSi03eVlNTGlOVm9Jd3ZMajM5YTRKdDVsTk04ZGcxNHdlVjJoeXhLU2t3WEVsRlVSVmVJU3FEOXhoQ0lrN3BiT2N0enVJU0NqN3ppa0o0ek1OQjIza2VwazdXVDlWYW9OVFRIaFczdEJDVTNyV0t0SzBKYVJ3RGtxcFNRZ1RmWk1zOThnN1FZcVc5WWYtMEV3VFNIZmNvcHlFMFlJcjJJazFuQXdqNW5uUWZXeHlEYWREZVIxdHlueEpKRFppcWNtN1Z6MzZ0WHdn?oc=5",
-      "source": "DayakDaily",
-      "category": "World",
-      "publishedAt": "2026-12-25T04:13:46Z"
-    },
-    {
-      "id": "613875910f1fd9eb15fb",
-      "title": "Pope hopes 'peace of Christmas' will spread around the world - Bangladesh Sangbad Sangstha (BSS)",
-      "description": "Pope hopes 'peace of Christmas' will spread around the world Bangladesh Sangbad Sangstha (BSS)",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBCd1R1QmpZTkRlYnhlRTJ5NzhUTzMtWk81dXYtNGNUcWpoaW01QnJ2Q2ZNMXRDX1pTMFBiaHFLdm1JN1lhU0VFRGlIYk9BNHNMZk9SNXJCZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBCd1R1QmpZTkRlYnhlRTJ5NzhUTzMtWk81dXYtNGNUcWpoaW01QnJ2Q2ZNMXRDX1pTMFBiaHFLdm1JN1lhU0VFRGlIYk9BNHNMZk9SNXJCZw?oc=5",
-      "source": "Bangladesh Sangbad Sangstha (BSS)",
-      "category": "World",
-      "publishedAt": "2026-12-25T03:44:10Z"
-    },
-    {
-      "id": "dc2e017ef7f51f36c1c9",
-      "title": "BUV graduates turn academic excellence into real-world achievements - VnExpress International",
-      "description": "BUV graduates turn academic excellence into real-world achievements VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWZUdjZOV0tOM19rVWdJS2lUckx6eHBNbnBkVE9sZjVQdnQyMmtEbFE1SURKS0EzMjV3WDZZbTd3YjYyVTJpOUZJU1VnVHU0S2c1ODVEZjJkWjhXZ2Uzc0tLUk9zTXUtTWRJcWFWSVFSM2ZzaGIxanlFdXFtVjBwLXQzYkUzNjAyZlpyVFh0Vm9Vd2p2UGxUM3BwS19SbVJuNVd6SEF6a0VTa2oxOVJsS1YwNlFCOEhOMmtrMFUwNEU4Zw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWZUdjZOV0tOM19rVWdJS2lUckx6eHBNbnBkVE9sZjVQdnQyMmtEbFE1SURKS0EzMjV3WDZZbTd3YjYyVTJpOUZJU1VnVHU0S2c1ODVEZjJkWjhXZ2Uzc0tLUk9zTXUtTWRJcWFWSVFSM2ZzaGIxanlFdXFtVjBwLXQzYkUzNjAyZlpyVFh0Vm9Vd2p2UGxUM3BwS19SbVJuNVd6SEF6a0VTa2oxOVJsS1YwNlFCOEhOMmtrMFUwNEU4Zw?oc=5",
-      "source": "VnExpress International",
-      "category": "World",
-      "publishedAt": "2026-12-25T03:00:00Z"
-    },
-    {
-      "id": "4c6808df88e3f81a87a6",
-      "title": "Hue uses data as the foundation for smart city development. - Vietnam.vn",
-      "description": "Hue uses data as the foundation for smart city development. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNanJObTMtbF9nVklsbXhTdHY5YTFPSEF5djk3VzJOWTdKQU1vOEhNNmJLYnZESEpycDJzSXl2dTJsQmJhU2VlTTAzZHJaOUNxcExCX29QMHpCdXBpUVVfa2l0RzdGS3BYa0R5OHROWUxaR3NwN2tTOVhDQlZDQUlVNkRmQXoyeHRYUVFR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNanJObTMtbF9nVklsbXhTdHY5YTFPSEF5djk3VzJOWTdKQU1vOEhNNmJLYnZESEpycDJzSXl2dTJsQmJhU2VlTTAzZHJaOUNxcExCX29QMHpCdXBpUVVfa2l0RzdGS3BYa0R5OHROWUxaR3NwN2tTOVhDQlZDQUlVNkRmQXoyeHRYUVFR?oc=5",
-      "source": "Vietnam.vn",
-      "category": "Technology",
-      "publishedAt": "2026-12-25T02:58:33Z"
-    },
-    {
-      "id": "8e06cf1b08f78cc1b6ca",
-      "title": "Key international events shaping the world in 2026 - Vietnam.vn",
-      "description": "Key international events shaping the world in 2026 Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX1FXSGM4SFNBbGlXUWxxYjZMcXhzZUkxTk5ESHVlOW8tM3lTam1iX3ZwcExoUUl5ZHlUZ21aX2tUbE5qSEFLVVVVQXBSb3ZRMXg0TDVIZVMxZGRsV1hJN0FocDUyLXVuMUM5ekJzQndRQlhxMGw0UkFnXzg0YUdxU0JicndjYTRpd05J?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX1FXSGM4SFNBbGlXUWxxYjZMcXhzZUkxTk5ESHVlOW8tM3lTam1iX3ZwcExoUUl5ZHlUZ21aX2tUbE5qSEFLVVVVQXBSb3ZRMXg0TDVIZVMxZGRsV1hJN0FocDUyLXVuMUM5ekJzQndRQlhxMGw0UkFnXzg0YUdxU0JicndjYTRpd05J?oc=5",
-      "source": "Vietnam.vn",
-      "category": "World",
-      "publishedAt": "2026-12-25T00:46:01Z"
     }
   ],
-  "lastUpdated": "2027-01-01T00:06:52Z",
-  "updatedAt": "2027-01-01T00:06:52Z"
+  "lastUpdated": "2027-01-01T07:28:51Z",
+  "updatedAt": "2027-01-01T07:28:51Z"
 }
