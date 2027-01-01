@@ -240,37 +240,31 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2026-12-31T18:30:27Z",
-    "lastSuccessfulRun": "2026-12-31T18:30:27Z",
-    "lastUpdated": "2026-12-31T18:30:27Z",
-    "articlesAdded": 14,
-    "articlesUpdated": 0,
-    "duplicatesRemoved": 22,
+    "lastRun": "2027-01-01T00:06:52Z",
+    "lastSuccessfulRun": "2027-01-01T00:06:52Z",
+    "lastUpdated": "2027-01-01T00:06:52Z",
+    "articlesAdded": 6,
+    "articlesUpdated": 1,
+    "duplicatesRemoved": 30,
     "failedSources": [],
     "newArticleIds": [
-      "7b3b6167c23f00201d65",
-      "64620f60e56f8c8c5527",
-      "9743bb755f3a484e7b04",
-      "8b22f9ae6abffd9e2b13",
-      "556e3135565fd6d4c652",
-      "341cf1132b1c70785d5d",
-      "eadafa66ce9055d4fd43",
-      "8d674e180977a3660fa3",
-      "b3f70f538b3078b13918",
-      "6989743a52b6c0424116",
-      "a8f9159e3757f28744b9",
-      "a3a303b97027fdaeb987",
-      "dbfc218459fb5561a0ec",
-      "38ab5b9effe6e6c56c60"
+      "55d6e13c749a1bd0a214",
+      "9261f36c04b8a013d757",
+      "aabffb8a5565739c15c7",
+      "8623566c0dce2ba9c97c",
+      "8cf027ddade901e22b2e",
+      "ff8037fc481f50c8597b"
     ],
-    "updatedArticleIds": [],
-    "articlesRemoved": 6,
+    "updatedArticleIds": [
+      "64620f60e56f8c8c5527"
+    ],
+    "articlesRemoved": 5,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 179,
+    "totalArticles": 180,
     "categories": {
-      "World": 162,
+      "World": 163,
       "India": 1,
       "Technology": 2,
       "Environment": 5,
@@ -281,6 +275,26 @@
   },
   "articles": [
     {
+      "id": "55d6e13c749a1bd0a214",
+      "title": "World welcomes 2027 with fireworks and hopes for peace - The Hindu",
+      "description": "World welcomes 2027 with fireworks and hopes for peace The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZUo2dUZvX05KTVdiVWhHS1ZfWkxjME04U202R0dVbjQwY2V1WTBETmdhSTZzcUxaOGFSajNsRzFYOTZWYTlwa0FwTk5iYUlua3dfQ05xMzlOZTNoT2N2RG95TzFwcFlMSFNUbm85X3VJQ19BRnB6R2wzekJfbnYta1A4RjJVQzdjNm5ISGc0bktiTWU1cTdZcmNVSnIxYVRyN2ZoOEFQNGdpTm9ENHVfNDl0b2hkOGNPRnfSAcABQVVfeXFMT09TbFpEZS1iX2djOVZ1dTRhNTE1cGxvclI0STk1ei1oNlhPODlCcGkzdENDcWN6WWxEbnBvM3daUUtaWXo4cTlQZW1Lb0t1NnBoUTY2XzBSNV84TTNiaXlCTXdpSk5qY1pNeG5vSTJuWmJZVElPYnJmaThxLVkxbjFwTGFjNlB3azZOUEp0aDNYQkVRUGZ5Wmx5THJCOGg5Y1ptMU5FRl9OWWg2bE5NMEQ5VXNLSkpkSWd3RTBVVXJH?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZUo2dUZvX05KTVdiVWhHS1ZfWkxjME04U202R0dVbjQwY2V1WTBETmdhSTZzcUxaOGFSajNsRzFYOTZWYTlwa0FwTk5iYUlua3dfQ05xMzlOZTNoT2N2RG95TzFwcFlMSFNUbm85X3VJQ19BRnB6R2wzekJfbnYta1A4RjJVQzdjNm5ISGc0bktiTWU1cTdZcmNVSnIxYVRyN2ZoOEFQNGdpTm9ENHVfNDl0b2hkOGNPRnfSAcABQVVfeXFMT09TbFpEZS1iX2djOVZ1dTRhNTE1cGxvclI0STk1ei1oNlhPODlCcGkzdENDcWN6WWxEbnBvM3daUUtaWXo4cTlQZW1Lb0t1NnBoUTY2XzBSNV84TTNiaXlCTXdpSk5qY1pNeG5vSTJuWmJZVElPYnJmaThxLVkxbjFwTGFjNlB3azZOUEp0aDNYQkVRUGZ5Wmx5THJCOGg5Y1ptMU5FRl9OWWg2bE5NMEQ5VXNLSkpkSWd3RTBVVXJH?oc=5",
+      "source": "The Hindu",
+      "category": "World",
+      "publishedAt": "2026-12-31T22:50:00Z"
+    },
+    {
+      "id": "9261f36c04b8a013d757",
+      "title": "British Animation Awards Set 2028 Return, Add International Categories - Animation World Network",
+      "description": "British Animation Awards Set 2028 Return, Add International Categories Animation World Network",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSHJvRVl6SEhfb3ZKQThhMDFuWV9WdkppeEppNzd1NC1NeTVFTW5OZFJTSWlMQWJLZXF5T1hnVFBJMHE3a1FSX2stclRZRnZXOXNqQXp5eGg1QnoyOEhncDZCS2ppTEtLX3RVNHVPS3BET1BENjBnYldLTHo0RXhzNUpIV1M5MHpqVV9zZVEwUUpjanVZV3N0TXVB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSHJvRVl6SEhfb3ZKQThhMDFuWV9WdkppeEppNzd1NC1NeTVFTW5OZFJTSWlMQWJLZXF5T1hnVFBJMHE3a1FSX2stclRZRnZXOXNqQXp5eGg1QnoyOEhncDZCS2ppTEtLX3RVNHVPS3BET1BENjBnYldLTHo0RXhzNUpIV1M5MHpqVV9zZVEwUUpjanVZV3N0TXVB?oc=5",
+      "source": "Animation World Network",
+      "category": "World",
+      "publishedAt": "2026-12-31T19:00:00Z"
+    },
+    {
       "id": "7b3b6167c23f00201d65",
       "title": "Neymar eyes 2030 World Cup return – Ex-Brazil international - Punch Newspapers",
       "description": "Neymar eyes 2030 World Cup return – Ex-Brazil international Punch Newspapers",
@@ -288,17 +302,27 @@
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTE1BSThPM1BtajNrLU1vckFLeW9ZV0JTWldDMkRQWjhIN0RyR196TGxDajVIQmFmY2Frc1ZSLVJzcHNRRE93dlhkVEwzc1RLakZqdFdlTmFNMmJKcWVwd0JFaFdOUzBGbmVySURoN0gzRHlZd1A0cVN6MW9WaHNuLXpmcGE?oc=5",
       "source": "Punch Newspapers",
       "category": "World",
-      "publishedAt": "2026-12-31T17:52:45Z"
+      "publishedAt": "2026-12-31T17:56:49Z"
     },
     {
       "id": "64620f60e56f8c8c5527",
-      "title": "Liwa International Festival 2027 makes history with three Guinness World Records - whatson.ae",
-      "description": "Liwa International Festival 2027 makes history with three Guinness World Records whatson.ae",
+      "title": "Liwa International Festival 2027 makes history with three Guinness World Records - What's On",
+      "description": "Liwa International Festival 2027 makes history with three Guinness World Records What's On",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa09qWlNHNXdGeGhzS1o1T212ckdveVJlQU12emRmTkpyZXBXMWh2d0JJWlFEcFQ4dHowMl9iazJ6cHZITHNlV0syd015SzFLdXUwbjZvMHNDamI3Mi1pc2FMc3ZrVnZxT0FhNTI4UkdEbE1lSE0yNFRubDRHME9DRVZNMUg3azFBUTFLYUJOeDFYSFhJSms0bUJYSmExWHl6STl3TGxaQnBrNzE1?oc=5",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa09qWlNHNXdGeGhzS1o1T212ckdveVJlQU12emRmTkpyZXBXMWh2d0JJWlFEcFQ4dHowMl9iazJ6cHZITHNlV0syd015SzFLdXUwbjZvMHNDamI3Mi1pc2FMc3ZrVnZxT0FhNTI4UkdEbE1lSE0yNFRubDRHME9DRVZNMUg3azFBUTFLYUJOeDFYSFhJSms0bUJYSmExWHl6STl3TGxaQnBrNzE1?oc=5",
-      "source": "whatson.ae",
+      "source": "What's On",
       "category": "World",
-      "publishedAt": "2026-12-31T16:11:57Z"
+      "publishedAt": "2026-12-31T17:09:19Z"
+    },
+    {
+      "id": "aabffb8a5565739c15c7",
+      "title": "China’s international person of the year is ... Mark Carney? - The Globe and Mail",
+      "description": "China’s international person of the year is ... Mark Carney? The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSEwyNzRqUDVXajI0cGdra0trQU5VM2YwcmZzb3E4eWd0UUhQeWprd0JLdFVWQkhUdl9SNmJJQVNCaGUyOXlYQUdud2VJN0tZS0VYVzdTblRmRlBrMWRfZENkM2pscm5xcWJSR0ZvQzM2TXB6XzJNTDdIWDctdFhUWE56dHhQVUwtNTBRN25YTlgtTWROX3p3MGtRWlRaUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSEwyNzRqUDVXajI0cGdra0trQU5VM2YwcmZzb3E4eWd0UUhQeWprd0JLdFVWQkhUdl9SNmJJQVNCaGUyOXlYQUdud2VJN0tZS0VYVzdTblRmRlBrMWRfZENkM2pscm5xcWJSR0ZvQzM2TXB6XzJNTDdIWDctdFhUWE56dHhQVUwtNTBRN25YTlgtTWROX3p3MGtRWlRaUQ?oc=5",
+      "source": "The Globe and Mail",
+      "category": "World",
+      "publishedAt": "2026-12-31T16:51:59Z"
     },
     {
       "id": "9743bb755f3a484e7b04",
@@ -319,6 +343,16 @@
       "source": "The Economic Times",
       "category": "World",
       "publishedAt": "2026-12-31T15:45:00Z"
+    },
+    {
+      "id": "8623566c0dce2ba9c97c",
+      "title": "LIVE | World welcomes 2027 with fireworks and hopes for peace - The Economic Times",
+      "description": "LIVE | World welcomes 2027 with fireworks and hopes for peace The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVGg4NnlCd1VDSUN5dDhERnJYcXdsd2hROTZkSlJkQnFJQ3dLNDZrcFJPOV9aM1QxVU5pX1kzYnpEUVduTTdCT05XR1FIMHI3VVhKUjNKY2h4MDdjWDdtZHcyOXotRHFIY1BRckVReDFHRUZCT1dUN0lDSENmYUdRLTRGc3NESG92eGpfTnNhaC1xdWNLSjZFQmJaWFU4VGt6WlIzR2wyZmdhd1F6XzZROUpNTWdRVk03SU5iajdJY241WmM0SEh2TXhkVnNFXzRxRHFyY01UNHjSAd4BQVVfeXFMTW9aQ2YtWERsbEtrd0w4cmlmbWd4Y0RjT1BGN2VUMTNsQXp1S2prblVUS2ptbmhqeTJ6dTd0MVczYV9xVTNhVllZNE13TmNuWnZrcTA4U3p6bWZicEh6UUY2dXR0VFl1ZkRkWGphc3NaTFNNcGcxRnFjZm5MNHNIY0FmcUc3TGtScmpyWmVPMzhEVF9MVzN2cHBUeDRHdXlVWWNWbzdveGE1VEpOY1A2NFhMZUdnZE5qZXFGdEM0OG9vYV93amQ1bzhaZFc1NkdTV2drbmxzck82cHJVQVVB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVGg4NnlCd1VDSUN5dDhERnJYcXdsd2hROTZkSlJkQnFJQ3dLNDZrcFJPOV9aM1QxVU5pX1kzYnpEUVduTTdCT05XR1FIMHI3VVhKUjNKY2h4MDdjWDdtZHcyOXotRHFIY1BRckVReDFHRUZCT1dUN0lDSENmYUdRLTRGc3NESG92eGpfTnNhaC1xdWNLSjZFQmJaWFU4VGt6WlIzR2wyZmdhd1F6XzZROUpNTWdRVk03SU5iajdJY241WmM0SEh2TXhkVnNFXzRxRHFyY01UNHjSAd4BQVVfeXFMTW9aQ2YtWERsbEtrd0w4cmlmbWd4Y0RjT1BGN2VUMTNsQXp1S2prblVUS2ptbmhqeTJ6dTd0MVczYV9xVTNhVllZNE13TmNuWnZrcTA4U3p6bWZicEh6UUY2dXR0VFl1ZkRkWGphc3NaTFNNcGcxRnFjZm5MNHNIY0FmcUc3TGtScmpyWmVPMzhEVF9MVzN2cHBUeDRHdXlVWWNWbzdveGE1VEpOY1A2NFhMZUdnZE5qZXFGdEM0OG9vYV93amQ1bzhaZFc1NkdTV2drbmxzck82cHJVQVVB?oc=5",
+      "source": "The Economic Times",
+      "category": "World",
+      "publishedAt": "2026-12-31T15:24:24Z"
     },
     {
       "id": "556e3135565fd6d4c652",
@@ -511,6 +545,16 @@
       "publishedAt": "2026-12-30T16:32:06Z"
     },
     {
+      "id": "8cf027ddade901e22b2e",
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says - BBC",
+      "description": "Cuba 'will not kneel before the empire', President Díaz-Canel says BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qdHdpMlY4MzVuck9vUW1XcXM1TlpqRDdXUVhlZ0xpS3NTYkpNaF9CN3NCcnV1WUNaLU84VVR1eG1zZFVtX0NKdk03WlU4OEZnUXBvRHpaLURQRzA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qdHdpMlY4MzVuck9vUW1XcXM1TlpqRDdXUVhlZ0xpS3NTYkpNaF9CN3NCcnV1WUNaLU84VVR1eG1zZFVtX0NKdk03WlU4OEZnUXBvRHpaLURQRzA?oc=5",
+      "source": "BBC",
+      "category": "World",
+      "publishedAt": "2026-12-30T16:12:12Z"
+    },
+    {
       "id": "187ff9db57cffd79cf1a",
       "title": "Guterres: World needs strong United Nations and Security Council that respects international law - وكالة سبأ",
       "description": "Guterres: World needs strong United Nations and Security Council that respects international law وكالة سبأ",
@@ -669,6 +713,16 @@
       "source": "Yahoo News UK",
       "category": "World",
       "publishedAt": "2026-12-30T08:00:03Z"
+    },
+    {
+      "id": "ff8037fc481f50c8597b",
+      "title": "China joins global condemnation of US attack as Trump vows a 'free Cuba' - Reuters",
+      "description": "China joins global condemnation of US attack as Trump vows a 'free Cuba' Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
+      "source": "Reuters",
+      "category": "World",
+      "publishedAt": "2026-12-30T06:03:00Z"
     },
     {
       "id": "fc0d73ee2f247ff9eb6b",
@@ -2019,58 +2073,8 @@
       "source": "Vietnam.vn",
       "category": "World",
       "publishedAt": "2026-12-25T00:46:01Z"
-    },
-    {
-      "id": "289247768b75bed5e302",
-      "title": "Pope Leo appeals for unity in 'Complicated' world amid Christmas celebrations - The News International",
-      "description": "Pope Leo appeals for unity in 'Complicated' world amid Christmas celebrations The News International",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMXYzRDAyalU3bE1iUTRFNUZDNl9mZ3I0TnBQMFV2dTRWWnhoZy1kNmNEWUlhaEJMMWZVWGNTaUdYcXJiamtKSVNWUTNVZGtadzJQSFRpNm91R1Q4RHJ1Xzg3SzE2NUhLYm1yckxlNFl3MGUtQWdQUGJJMmJlYUZKWWM4UDRKQVN4V2p5RzI4RE1femZmUEEwenBSOGlSRTNsMmFSQjgxeFdoTldJZ2hBMkF4NXpsOGZL0gG0AUFVX3lxTE9GVXFZeXJKVDlHcnJHZXBmLUwxMUpKR0U4M21ydHNuX19raTV3c3VFZ19RNDVxaDlfRTZXNTVhR01XWWFlLUNNSHBrNnFYTThqcmE0ZDVOMENIZEcwQ29YT0F5MHRIbUY5LWx5VjJZbWIweG12Nl9YMXlCdFpZTzd0aEt6VXlESFpZOG1MUEsycmMxTjJoUDdjeFRKM291VDZiNV93VlBQbVBEa1AwQXl4UHhvNA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMXYzRDAyalU3bE1iUTRFNUZDNl9mZ3I0TnBQMFV2dTRWWnhoZy1kNmNEWUlhaEJMMWZVWGNTaUdYcXJiamtKSVNWUTNVZGtadzJQSFRpNm91R1Q4RHJ1Xzg3SzE2NUhLYm1yckxlNFl3MGUtQWdQUGJJMmJlYUZKWWM4UDRKQVN4V2p5RzI4RE1femZmUEEwenBSOGlSRTNsMmFSQjgxeFdoTldJZ2hBMkF4NXpsOGZL0gG0AUFVX3lxTE9GVXFZeXJKVDlHcnJHZXBmLUwxMUpKR0U4M21ydHNuX19raTV3c3VFZ19RNDVxaDlfRTZXNTVhR01XWWFlLUNNSHBrNnFYTThqcmE0ZDVOMENIZEcwQ29YT0F5MHRIbUY5LWx5VjJZbWIweG12Nl9YMXlCdFpZTzd0aEt6VXlESFpZOG1MUEsycmMxTjJoUDdjeFRKM291VDZiNV93VlBQbVBEa1AwQXl4UHhvNA?oc=5",
-      "source": "The News International",
-      "category": "World",
-      "publishedAt": "2026-12-24T22:55:00Z"
-    },
-    {
-      "id": "2472daafed4002ae5304",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station - BBC",
-      "description": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIdWQwbFdaSzgtZkZJYjd0THpfbF9BZFN6bXRPV2R2VnU5YktoVTZ5d29LeDh6MHl2anh0TjZTWXFBQ1BCZ1hLNGV5Nk91TXE0a1FYUDlSX0pucms?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIdWQwbFdaSzgtZkZJYjd0THpfbF9BZFN6bXRPV2R2VnU5YktoVTZ5d29LeDh6MHl2anh0TjZTWXFBQ1BCZ1hLNGV5Nk91TXE0a1FYUDlSX0pucms?oc=5",
-      "source": "BBC",
-      "category": "World",
-      "publishedAt": "2026-12-24T20:54:43Z"
-    },
-    {
-      "id": "b6c286477256be0fd11f",
-      "title": "Libyan Authorities Reopen Tripoli International Airport After 12 Years of Closure - U.S. News & World Report",
-      "description": "Libyan Authorities Reopen Tripoli International Airport After 12 Years of Closure U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX1k5Zkp2eTdyMkkwYlBjMVBGRlRsdmRjTFdZdjZ0VFFVVS1yYVdOT25YcjY2LXU5QS1JWHF3SGxJVUlZQndhZ25taVE4OWFHMlpObnVYWmZQQ0NTMXpmSGg0TVNpbF9jdnBBaVBhSWVBZ3c0Qnkzb2NLemVnbmc1OHhEekw5bUpDb1hpeVBJbVU1LW1aV1dyZmJzMjVDUHJkT0s4Uk5oak9XMlZ2NG1SMmMyR21obFpTR1lHUy1vVWVHMktZVjVBRWQzbHRwdklm?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX1k5Zkp2eTdyMkkwYlBjMVBGRlRsdmRjTFdZdjZ0VFFVVS1yYVdOT25YcjY2LXU5QS1JWHF3SGxJVUlZQndhZ25taVE4OWFHMlpObnVYWmZQQ0NTMXpmSGg0TVNpbF9jdnBBaVBhSWVBZ3c0Qnkzb2NLemVnbmc1OHhEekw5bUpDb1hpeVBJbVU1LW1aV1dyZmJzMjVDUHJkT0s4Uk5oak9XMlZ2NG1SMmMyR21obFpTR1lHUy1vVWVHMktZVjVBRWQzbHRwdklm?oc=5",
-      "source": "U.S. News & World Report",
-      "category": "World",
-      "publishedAt": "2026-12-24T19:44:00Z"
-    },
-    {
-      "id": "331e38470ea9b5e669ac",
-      "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure | World News - Hindustan Times",
-      "description": "Libyan authorities reopen Tripoli International Airport after 12 years of closure | World News Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZG90Z0xTWnlKVzMxNGk5ZmNueFBISVZWWnV1N2xrZjNOV3ZfbThhRng3SkFsaUpUMk9tbkY2VmNvLWpzOGRfZkJaWktUeHplOUdUU2FhOVp1Q2duRXpaTWRXaE14R2xOek11ZnViYUVUQ0N1T2tWYk9jRHJUb1Brb2Rra1dPNURBdXQ0NmJpLTZfaWx1cHUya0ZnY1JjSWdBTFFIWmZUOUx0R3pEMExGY0drdWttM2h1OUE4eWQtQldOaXVjVzZHTENOenUyVnptaGdmaENqVzN3Nk0y0gHiAUFVX3lxTE41cG1xa05pSkNfVzlRU0hLLUttRVlaZmlMa1RiOHRSWEIxSHNPRVNvb1VVQTZIeEp4c2RSeTk1V3hZZFRqbTBUZngyc3g3alAxNXhpaWpKVE5iaF92QVg5S3NTcm1UaTBTaC0zWVhUSXhBREt4UThObFJ5YXBGWjFRWmVWMWl4UTBsa2RiRDk0ZGNlQlVnZmJDQ0Z0cDdkTWtmcEZUcmEyZ1ZYUHNwX2xiRnQtYkN6dDctWUZ0b1NyeWhqSVZvaGNvRFMybHdKWktRak1SQVV3TUNCbjl1ZGFEa0E?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZG90Z0xTWnlKVzMxNGk5ZmNueFBISVZWWnV1N2xrZjNOV3ZfbThhRng3SkFsaUpUMk9tbkY2VmNvLWpzOGRfZkJaWktUeHplOUdUU2FhOVp1Q2duRXpaTWRXaE14R2xOek11ZnViYUVUQ0N1T2tWYk9jRHJUb1Brb2Rra1dPNURBdXQ0NmJpLTZfaWx1cHUya0ZnY1JjSWdBTFFIWmZUOUx0R3pEMExGY0drdWttM2h1OUE4eWQtQldOaXVjVzZHTENOenUyVnptaGdmaENqVzN3Nk0y0gHiAUFVX3lxTE41cG1xa05pSkNfVzlRU0hLLUttRVlaZmlMa1RiOHRSWEIxSHNPRVNvb1VVQTZIeEp4c2RSeTk1V3hZZFRqbTBUZngyc3g3alAxNXhpaWpKVE5iaF92QVg5S3NTcm1UaTBTaC0zWVhUSXhBREt4UThObFJ5YXBGWjFRWmVWMWl4UTBsa2RiRDk0ZGNlQlVnZmJDQ0Z0cDdkTWtmcEZUcmEyZ1ZYUHNwX2xiRnQtYkN6dDctWUZ0b1NyeWhqSVZvaGNvRFMybHdKWktRak1SQVV3TUNCbjl1ZGFEa0E?oc=5",
-      "source": "Hindustan Times",
-      "category": "World",
-      "publishedAt": "2026-12-24T19:43:34Z"
-    },
-    {
-      "id": "dd055c2b431889ff15e5",
-      "title": "Peter Lakai earns international praise as All Blacks look towards 2027 World Cup - Kaniva Tonga News",
-      "description": "Peter Lakai earns international praise as All Blacks look towards 2027 World Cup Kaniva Tonga News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUXNrTTZnTjRqMVFrQU9KRkx6YW5fNjhGZFozcm9mWEVQVDBJSDlZcXVsTmM1UXFYWEtTZ3MzT1haeFZxalB3YTd6WnNMV1g3ZXJzZ3BKMWNWRVVITEVnRUxwQ3p3dzFILVhCMFAxMjZENUhjQXVHRXpyYlFXQzN4RTZFNUROYXY0amc1Q3JsMVhMOFEwZnNkbWJsVkhESWxCV2RGMHJRYzY3YXFuRVVlWEJyOGI5QQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUXNrTTZnTjRqMVFrQU9KRkx6YW5fNjhGZFozcm9mWEVQVDBJSDlZcXVsTmM1UXFYWEtTZ3MzT1haeFZxalB3YTd6WnNMV1g3ZXJzZ3BKMWNWRVVITEVnRUxwQ3p3dzFILVhCMFAxMjZENUhjQXVHRXpyYlFXQzN4RTZFNUROYXY0amc1Q3JsMVhMOFEwZnNkbWJsVkhESWxCV2RGMHJRYzY3YXFuRVVlWEJyOGI5QQ?oc=5",
-      "source": "Kaniva Tonga News",
-      "category": "World",
-      "publishedAt": "2026-12-24T18:58:19Z"
     }
   ],
-  "lastUpdated": "2026-12-31T18:30:27Z",
-  "updatedAt": "2026-12-31T18:30:27Z"
+  "lastUpdated": "2027-01-01T00:06:52Z",
+  "updatedAt": "2027-01-01T00:06:52Z"
 }
