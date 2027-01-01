@@ -240,33 +240,24 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2027-01-01T15:59:10Z",
-    "lastSuccessfulRun": "2027-01-01T15:59:10Z",
-    "lastUpdated": "2027-01-01T15:59:10Z",
-    "articlesAdded": 10,
+    "lastRun": "2027-01-01T22:07:20Z",
+    "lastSuccessfulRun": "2027-01-01T22:07:20Z",
+    "lastUpdated": "2027-01-01T22:07:20Z",
+    "articlesAdded": 1,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 21,
+    "duplicatesRemoved": 22,
     "failedSources": [],
     "newArticleIds": [
-      "64418e8d8fe68cc5b9e9",
-      "66dafac4df5dd92476ca",
-      "66dcff4add101bc111da",
-      "22657e3826179d9873b9",
-      "35f585b586382fe1a134",
-      "8f678dfdc6e914f647c1",
-      "b07a30e63bdc31758b19",
-      "f1a8e72d5dfd5408a63c",
-      "97bf3e430e246b14a69e",
-      "bdf2559e84e15cf0fe4c"
+      "d5a74fa2fb9279f0828e"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 8,
+    "articlesRemoved": 4,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 175,
+    "totalArticles": 172,
     "categories": {
-      "World": 159,
+      "World": 156,
       "India": 1,
       "Technology": 1,
       "Environment": 4,
@@ -276,6 +267,16 @@
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "d5a74fa2fb9279f0828e",
+      "title": "A ‘whirlwind’ December: Team Summit athletes sweep world cups, break records and qualify for international tournaments - SummitDaily.com",
+      "description": "A ‘whirlwind’ December: Team Summit athletes sweep world cups, break records and qualify for international tournaments SummitDaily.com",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZzZ1MFhXd255Z2dkNk5vOGhvNW9GVmVabmhodTROYTdXYW83Zml3U3o0d1FEZ0dueTFuMDF1eFdnS2RFcmNOUkM5a0RzY201WGI2QmU5RnQ4YXZjS3lCMnloaG9HZl93SXk4ZW85QzM0NzNpMDk2clN5RnIzNmhsMmE2MndHTDJTSDY5YlBvZGUyaUpNa1hGa0pnTEpsZHJKbUR4dERFcWVHWU05bDZ5TmhUM216Q3VOM3VPMTNCUEd4NWxaRmFncmdpQk00N1NCWlZiNTNpdjd1MF9POHNfenhn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZzZ1MFhXd255Z2dkNk5vOGhvNW9GVmVabmhodTROYTdXYW83Zml3U3o0d1FEZ0dueTFuMDF1eFdnS2RFcmNOUkM5a0RzY201WGI2QmU5RnQ4YXZjS3lCMnloaG9HZl93SXk4ZW85QzM0NzNpMDk2clN5RnIzNmhsMmE2MndHTDJTSDY5YlBvZGUyaUpNa1hGa0pnTEpsZHJKbUR4dERFcWVHWU05bDZ5TmhUM216Q3VOM3VPMTNCUEd4NWxaRmFncmdpQk00N1NCWlZiNTNpdjd1MF9POHNfenhn?oc=5",
+      "source": "SummitDaily.com",
+      "category": "World",
+      "publishedAt": "2027-01-01T18:59:07Z"
+    },
     {
       "id": "64418e8d8fe68cc5b9e9",
       "title": "WADA announces that the 2027 World Anti-Doping Code and International Standards, including the Prohibited List, are now in force - World Anti Doping Agency",
@@ -1985,48 +1986,8 @@
       "source": "WION",
       "category": "World",
       "publishedAt": "2026-12-26T05:43:00Z"
-    },
-    {
-      "id": "4cebdbb3ce285d5af385",
-      "title": "International Wildlife Film Festival marks 50th year by taking Missoula audiences into the wild world - KPAX News",
-      "description": "International Wildlife Film Festival marks 50th year by taking Missoula audiences into the wild world KPAX News",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOXc4WEc3TXBzQUpZVldqRHlaWU05cklLU2NkZ2hjYmNxYWhLUDBMWjh4NFRxRHRIX2poUG14UlpkbXg3RlhVYVJuTnFZMzhqX3FCSWZPQlV2bjZ2VzA0MEY2TXBISUNlaFhNYkw1TlRQNmd5TVVhVTQxSlhUV1lldko0NWkyWHdVOEQyLTV2bjNSWDQ0LVdaZ1dPTGhhOVJabi1GZlJlUV83enhhVEZiR3I5X1JRQVNLeXZobDlaR2VSWmhHbHF2QnZuUTZ1ZXRaQkgzVw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOXc4WEc3TXBzQUpZVldqRHlaWU05cklLU2NkZ2hjYmNxYWhLUDBMWjh4NFRxRHRIX2poUG14UlpkbXg3RlhVYVJuTnFZMzhqX3FCSWZPQlV2bjZ2VzA0MEY2TXBISUNlaFhNYkw1TlRQNmd5TVVhVTQxSlhUV1lldko0NWkyWHdVOEQyLTV2bjNSWDQ0LVdaZ1dPTGhhOVJabi1GZlJlUV83enhhVEZiR3I5X1JRQVNLeXZobDlaR2VSWmhHbHF2QnZuUTZ1ZXRaQkgzVw?oc=5",
-      "source": "KPAX News",
-      "category": "World",
-      "publishedAt": "2026-12-25T20:51:25Z"
-    },
-    {
-      "id": "8648539f130a6a4907ba",
-      "title": "'Baby Jesus is born in the gloom…': Pope Leo issues Christmas 'wake-up' call over AI, global wars - The Economic Times",
-      "description": "'Baby Jesus is born in the gloom…': Pope Leo issues Christmas 'wake-up' call over AI, global wars The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbUtfS2w1UUswUW9mQ1FkSU5SZmVtOFpzdGJ5dld5S0hwTHJ3T0xpbS1aSjZwZmNsR1hpUHA1UDdWWFZMR0dWN0o3LWhrSm9yMHJJV0VZOWlhcXBocDRYcTV5QmRVeDdOR2NnYXl6Ty1YMmxvaDFKSFFMVlFSSTl3OXN4Y1J4YUh2MFNtOUJmb2ZJNWJGdjc0Vy15YmRkUG5CQ0ZiY1NjbEJBQ3FJN1cxSF85NDkwU1BXMHg5MW5GaFFGOXZMVFo1YXBVc3RuVlhDMkliYzVWUVdRVXI5dTlVMHlGbXlEUHY0NzV5NVFCYnUzTUpXbFhLdFU1UDc1UzNKS1HSAYcCQVVfeXFMTzNLVHRoN1pDQTBRdTdyVk8yaGx3aGNoYjZGb3R0cGVyeURUUXdPSDdfYTYtaGltTFN3cC1rbUt6aDVIRDJsdHlJcm9yZ2NuVC1fSnRicUNyeW9PUnI1UWpId2w1SmVzR1I2LUlPaUZzMjZTYlRDYW51MlkxOHRtblRxTUhYazNTMmFYU1BUZF92c1dNQ2xDVVZFYTN1dFZ5bWJnU3VHcGdfbEVmT3dfZTQ5SmhmYmpnWTBUY1FvRjFuY2xGU1M4T3FTRFFCRW1Vb2IxcGk1N2NHSjFyUjhJVkM5a2RSeUZjWGNSOVlsM3BaWllBdnZPTjQtN2hrdWtLdnBTcTJ4eU0?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbUtfS2w1UUswUW9mQ1FkSU5SZmVtOFpzdGJ5dld5S0hwTHJ3T0xpbS1aSjZwZmNsR1hpUHA1UDdWWFZMR0dWN0o3LWhrSm9yMHJJV0VZOWlhcXBocDRYcTV5QmRVeDdOR2NnYXl6Ty1YMmxvaDFKSFFMVlFSSTl3OXN4Y1J4YUh2MFNtOUJmb2ZJNWJGdjc0Vy15YmRkUG5CQ0ZiY1NjbEJBQ3FJN1cxSF85NDkwU1BXMHg5MW5GaFFGOXZMVFo1YXBVc3RuVlhDMkliYzVWUVdRVXI5dTlVMHlGbXlEUHY0NzV5NVFCYnUzTUpXbFhLdFU1UDc1UzNKS1HSAYcCQVVfeXFMTzNLVHRoN1pDQTBRdTdyVk8yaGx3aGNoYjZGb3R0cGVyeURUUXdPSDdfYTYtaGltTFN3cC1rbUt6aDVIRDJsdHlJcm9yZ2NuVC1fSnRicUNyeW9PUnI1UWpId2w1SmVzR1I2LUlPaUZzMjZTYlRDYW51MlkxOHRtblRxTUhYazNTMmFYU1BUZF92c1dNQ2xDVVZFYTN1dFZ5bWJnU3VHcGdfbEVmT3dfZTQ5SmhmYmpnWTBUY1FvRjFuY2xGU1M4T3FTRFFCRW1Vb2IxcGk1N2NHSjFyUjhJVkM5a2RSeUZjWGNSOVlsM3BaWllBdnZPTjQtN2hrdWtLdnBTcTJ4eU0?oc=5",
-      "source": "The Economic Times",
-      "category": "World",
-      "publishedAt": "2026-12-25T20:37:30Z"
-    },
-    {
-      "id": "76b88d5e131bfd2cd937",
-      "title": "The biggest international news of 2026 - wng.org",
-      "description": "The biggest international news of 2026 wng.org",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXbjc4NF9UeVI1MUxBS01PWlBROUdST2ZrN1RSRWVCd2lMUGVjNThlZTQxd2NCOWVDVlVENU1acWRxWGxOYzFwb044eDlSVVZoUDVsaV8zM1oyMGNnSkpEYTkwV0JXeEpkTHJlcm1RTDg2X0pidG11RC1rX3FaRDQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXbjc4NF9UeVI1MUxBS01PWlBROUdST2ZrN1RSRWVCd2lMUGVjNThlZTQxd2NCOWVDVlVENU1acWRxWGxOYzFwb044eDlSVVZoUDVsaV8zM1oyMGNnSkpEYTkwV0JXeEpkTHJlcm1RTDg2X0pidG11RC1rX3FaRDQ?oc=5",
-      "source": "wng.org",
-      "category": "World",
-      "publishedAt": "2026-12-25T18:51:00Z"
-    },
-    {
-      "id": "71a5f7444ffe20393831",
-      "title": "Libya reopens Tripoli International Airport after twelve years - Antigua News",
-      "description": "Libya reopens Tripoli International Airport after twelve years Antigua News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcVJNT1pKTURyU3VrQmgybVVwOWdoMW12Unp6aFdOc2NydUJGWmNPb0RCaHpKcGJNb3R5MXExYXY3Z1FGNUpUaGczQVNPcEQ3Rll0Y3dNbWllZHBjaV9fckNPVWUyVTJwYkNXWTIwQ05yWV9ZWXZXNGd4R0FTMW8yTmpmcWhoVmwwWFE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcVJNT1pKTURyU3VrQmgybVVwOWdoMW12Unp6aFdOc2NydUJGWmNPb0RCaHpKcGJNb3R5MXExYXY3Z1FGNUpUaGczQVNPcEQ3Rll0Y3dNbWllZHBjaV9fckNPVWUyVTJwYkNXWTIwQ05yWV9ZWXZXNGd4R0FTMW8yTmpmcWhoVmwwWFE?oc=5",
-      "source": "Antigua News",
-      "category": "World",
-      "publishedAt": "2026-12-25T17:13:17Z"
     }
   ],
-  "lastUpdated": "2027-01-01T15:59:10Z",
-  "updatedAt": "2027-01-01T15:59:10Z"
+  "lastUpdated": "2027-01-01T22:07:20Z",
+  "updatedAt": "2027-01-01T22:07:20Z"
 }
