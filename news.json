@@ -240,34 +240,66 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2027-01-02T02:50:27Z",
+    "lastRun": "2027-01-02T10:00:40Z",
     "lastSuccessfulRun": "2027-01-02T02:50:27Z",
-    "lastUpdated": "2027-01-02T02:50:27Z",
-    "articlesAdded": 4,
+    "lastUpdated": "2027-01-02T10:00:40Z",
+    "articlesAdded": 0,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 19,
-    "failedSources": [],
-    "newArticleIds": [
-      "7c77f9ba73858d955f3e",
-      "9d1ed8f49f7fa710e7da",
-      "b75023ffe872e03cc175",
-      "c73706905d864e170900"
+    "duplicatesRemoved": 0,
+    "failedSources": [
+      {
+        "source": "world_global",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "sdg_cities",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "india_news",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "technology_news",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "environment_news",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "india_environment",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "disaster_global",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "disaster_india",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "source": "weather_global",
+        "error": "HTTP Error 503: Service Unavailable"
+      }
     ],
+    "newArticleIds": [],
     "updatedArticleIds": [],
-    "articlesRemoved": 0,
-    "successfulSources": 9
+    "articlesRemoved": 1,
+    "successfulSources": 0
   },
   "statistics": {
-    "totalArticles": 176,
+    "totalArticles": 175,
     "categories": {
-      "World": 160,
+      "World": 159,
       "India": 1,
       "Technology": 1,
       "Environment": 4,
       "Disaster": 10
     },
-    "successfulSources": 9,
-    "failedSources": 0
+    "successfulSources": 0,
+    "failedSources": 9
   },
   "articles": [
     {
@@ -2019,18 +2051,8 @@
       "source": "Dynamite News",
       "category": "Disaster",
       "publishedAt": "2026-12-26T14:35:54Z"
-    },
-    {
-      "id": "7b7f3333859e796c1c63",
-      "title": "'After enticing international visitors': US calls out Maldives over Christmas ban, issues warning to its citizens - WION",
-      "description": "'After enticing international visitors': US calls out Maldives over Christmas ban, issues warning to its citizens WION",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdk95akZZMlNOcExBRmwxWldCZWdINHgzQUpfWHRnYlUzOVNoOUthcFJVakQ3MVEza2otWF85blFMeW9QZXpYMzNhVzF4ZXpvZmJQdUQ4VGo3QzZ5a29QejY5TnN1cE9Qa2FHSktENzM1SE1nWnhVZ3NZLUZiYWNlMnhZY3daMVhvMDdFd0ZwRlVXak9HWkJZV0FJYVB1dEc3cDI1TmhvaUdBN2FGRTBDNjFiR1dMN0I4TTZ0anRhVzdLYWJqMlRNRXZnRUUwYmVFNG1qd0RfMUdxWEkxNUZ1V3M1ODgybmNL0gHuAUFVX3lxTE1NYnJEMkVUV2VnZjI4X2tRT2xUWVpjR3lFSFRhTUY1WkZuanN2ekNZWlZxSjBLa1paODNVNE1ZMFpCTGpfcnVkOTZ0bHlhMkhJeVdGc19fN3c4WGZGdHlKcUE5eEhXOHBRelBUUHdpVXBONnZQV3RVbkF1Rm03RDJFZU1KUTV2NlBDaW54WnVaRk9yRi1uMkNKM0d6NHl0ZndWOVN1ZndONDVwS0xpVmlwNFc4RzFHQm41UWxRUGI3NVNLbmZleHRMYTRjekRkSm5BODdseHNQdjcxcnQ5bjMzc0hwZ1RPWU9mZHVONFE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdk95akZZMlNOcExBRmwxWldCZWdINHgzQUpfWHRnYlUzOVNoOUthcFJVakQ3MVEza2otWF85blFMeW9QZXpYMzNhVzF4ZXpvZmJQdUQ4VGo3QzZ5a29QejY5TnN1cE9Qa2FHSktENzM1SE1nWnhVZ3NZLUZiYWNlMnhZY3daMVhvMDdFd0ZwRlVXak9HWkJZV0FJYVB1dEc3cDI1TmhvaUdBN2FGRTBDNjFiR1dMN0I4TTZ0anRhVzdLYWJqMlRNRXZnRUUwYmVFNG1qd0RfMUdxWEkxNUZ1V3M1ODgybmNL0gHuAUFVX3lxTE1NYnJEMkVUV2VnZjI4X2tRT2xUWVpjR3lFSFRhTUY1WkZuanN2ekNZWlZxSjBLa1paODNVNE1ZMFpCTGpfcnVkOTZ0bHlhMkhJeVdGc19fN3c4WGZGdHlKcUE5eEhXOHBRelBUUHdpVXBONnZQV3RVbkF1Rm03RDJFZU1KUTV2NlBDaW54WnVaRk9yRi1uMkNKM0d6NHl0ZndWOVN1ZndONDVwS0xpVmlwNFc4RzFHQm41UWxRUGI3NVNLbmZleHRMYTRjekRkSm5BODdseHNQdjcxcnQ5bjMzc0hwZ1RPWU9mZHVONFE?oc=5",
-      "source": "WION",
-      "category": "World",
-      "publishedAt": "2026-12-26T05:43:00Z"
     }
   ],
-  "lastUpdated": "2027-01-02T02:50:27Z",
-  "updatedAt": "2027-01-02T02:50:27Z"
+  "lastUpdated": "2027-01-02T10:00:40Z",
+  "updatedAt": "2027-01-02T10:00:40Z"
 }
