@@ -240,24 +240,27 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2027-01-01T22:07:20Z",
-    "lastSuccessfulRun": "2027-01-01T22:07:20Z",
-    "lastUpdated": "2027-01-01T22:07:20Z",
-    "articlesAdded": 1,
+    "lastRun": "2027-01-02T02:50:27Z",
+    "lastSuccessfulRun": "2027-01-02T02:50:27Z",
+    "lastUpdated": "2027-01-02T02:50:27Z",
+    "articlesAdded": 4,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 22,
+    "duplicatesRemoved": 19,
     "failedSources": [],
     "newArticleIds": [
-      "d5a74fa2fb9279f0828e"
+      "7c77f9ba73858d955f3e",
+      "9d1ed8f49f7fa710e7da",
+      "b75023ffe872e03cc175",
+      "c73706905d864e170900"
     ],
     "updatedArticleIds": [],
-    "articlesRemoved": 4,
+    "articlesRemoved": 0,
     "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 172,
+    "totalArticles": 176,
     "categories": {
-      "World": 156,
+      "World": 160,
       "India": 1,
       "Technology": 1,
       "Environment": 4,
@@ -267,6 +270,36 @@
     "failedSources": 0
   },
   "articles": [
+    {
+      "id": "7c77f9ba73858d955f3e",
+      "title": "UAE says detected 'missile threat' targeting its territory - International - World - Ahram Online",
+      "description": "UAE says detected 'missile threat' targeting its territory - International - World Ahram Online",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DLWxDZ1hHZ1p0MzE0aU5XMVdvaE82LXlpZWNTQWRqQWlDcHhEdE9ZZjZUMzdBOXIzaThDak8wV3RlU3RCUFFOSmptSzdyTFJMX2Q5VGVhNHk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DLWxDZ1hHZ1p0MzE0aU5XMVdvaE82LXlpZWNTQWRqQWlDcHhEdE9ZZjZUMzdBOXIzaThDak8wV3RlU3RCUFFOSmptSzdyTFJMX2Q5VGVhNHk?oc=5",
+      "source": "Ahram Online",
+      "category": "World",
+      "publishedAt": "2027-01-02T01:48:09Z"
+    },
+    {
+      "id": "9d1ed8f49f7fa710e7da",
+      "title": "US, Israel launch heavy bombardment of Iran - International - World - Ahram Online",
+      "description": "US, Israel launch heavy bombardment of Iran - International - World Ahram Online",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU0N3MGx3SU83V0xja2gwMDJOdVZ2ZW9VVXVBU2tFVmxMcm9Gbms3eFhEMkhMNTRhQnBVRjMzQjIwMDZVYzZRb3k2TzVqeVJ1NUhrY25kVy11UldGMzczWXhrNHJ0Ykl1Z0RuUkNUODF3Q2tJb0w3aE5FU2dHUVZlV2ZibGxkaGMwQThGYVBpblN2M2RveEN0WGZrRmRkMzJGNjJjNWRGeGY?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU0N3MGx3SU83V0xja2gwMDJOdVZ2ZW9VVXVBU2tFVmxMcm9Gbms3eFhEMkhMNTRhQnBVRjMzQjIwMDZVYzZRb3k2TzVqeVJ1NUhrY25kVy11UldGMzczWXhrNHJ0Ykl1Z0RuUkNUODF3Q2tJb0w3aE5FU2dHUVZlV2ZibGxkaGMwQThGYVBpblN2M2RveEN0WGZrRmRkMzJGNjJjNWRGeGY?oc=5",
+      "source": "Ahram Online",
+      "category": "World",
+      "publishedAt": "2027-01-02T01:30:00Z"
+    },
+    {
+      "id": "b75023ffe872e03cc175",
+      "title": "Jordan says detected missiles in its airspace: state TV - International - World - Ahram Online",
+      "description": "Jordan says detected missiles in its airspace: state TV - International - World Ahram Online",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObTNVYlJNY2pyRmVJbi1IejlNMFgzMVlxdjhWVDlHcnhFVXB6b2Y0S1Z6Qkc5WXB4QllsdlhsbWlxSG12ZWpEajBtT2k0S2c0bzNxRVhTRWlJZE54a0wxUmozU3RvMHdNSHFTZkhzSmxyZmdCXzhsclpMcG91djBYNWFqU0ZiT3JkdHV6WDlSazJ6S3RjQVJpTmQ0RGk0MkVqQTNERXJRcG1xbEdKNTlNVDln?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObTNVYlJNY2pyRmVJbi1IejlNMFgzMVlxdjhWVDlHcnhFVXB6b2Y0S1Z6Qkc5WXB4QllsdlhsbWlxSG12ZWpEajBtT2k0S2c0bzNxRVhTRWlJZE54a0wxUmozU3RvMHdNSHFTZkhzSmxyZmdCXzhsclpMcG91djBYNWFqU0ZiT3JkdHV6WDlSazJ6S3RjQVJpTmQ0RGk0MkVqQTNERXJRcG1xbEdKNTlNVDln?oc=5",
+      "source": "Ahram Online",
+      "category": "World",
+      "publishedAt": "2027-01-02T01:01:09Z"
+    },
     {
       "id": "d5a74fa2fb9279f0828e",
       "title": "A ‘whirlwind’ December: Team Summit athletes sweep world cups, break records and qualify for international tournaments - SummitDaily.com",
@@ -296,6 +329,16 @@
       "source": "EL PAÍS English",
       "category": "World",
       "publishedAt": "2027-01-01T14:04:58Z"
+    },
+    {
+      "id": "c73706905d864e170900",
+      "title": "Ahmedabad International Flower Show 2027 sets two Guinness world records - The Week",
+      "description": "Ahmedabad International Flower Show 2027 sets two Guinness world records The Week",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcHlqMGpLRWxRanYxVV91ZEF2SzNEMGxVRVZYYUM4UlZSSFhuSDBOUGlsbjNpb01KVmcwY3pXVkFXV1lUQ0RrRGRiSTZUcFA5czJqSDBDQzBaSXU3ZlJBbHNlSGRhd1hCUmxvQlpja0tIWmlweGZuZDJZLUNMSC1hcmN4aVRfNi1MRkN6M2d4S1BVLWpLbkI4V19qSThlRkF3dVhpQlh2SUp6UlZxc2pQLXA3bDVSXzNOcEwtcUE2aTl2aG83bkFwd3JIRWc5eDTSAdQBQVVfeXFMT2JNclVGZXE1TjdhNWtQZ3RCZnNjQXFWOHpoX1RkSDZXUmxaSm5SSFh4YWd6VlVBTWVWUnZub01LQUg5VUo2STI2RUdVZzNSZ2UyS2tYNG9ueUtKMnYxd3dBSmk0dmd3ZFVqLXR0U1gyWlJwZHZxRUM3TG9sWkgzZ2JLdk5sODg3ZzBNV19GaGdfQ3BnVHlRelJ1OGNXTGY5Q0lTQ2hKdnRtMi1jOUxwb1l6WnlZbGRNblZuVXJ6d3BndGdRNk85Y0dVMHNySFhnNmNMSHo?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcHlqMGpLRWxRanYxVV91ZEF2SzNEMGxVRVZYYUM4UlZSSFhuSDBOUGlsbjNpb01KVmcwY3pXVkFXV1lUQ0RrRGRiSTZUcFA5czJqSDBDQzBaSXU3ZlJBbHNlSGRhd1hCUmxvQlpja0tIWmlweGZuZDJZLUNMSC1hcmN4aVRfNi1MRkN6M2d4S1BVLWpLbkI4V19qSThlRkF3dVhpQlh2SUp6UlZxc2pQLXA3bDVSXzNOcEwtcUE2aTl2aG83bkFwd3JIRWc5eDTSAdQBQVVfeXFMT2JNclVGZXE1TjdhNWtQZ3RCZnNjQXFWOHpoX1RkSDZXUmxaSm5SSFh4YWd6VlVBTWVWUnZub01LQUg5VUo2STI2RUdVZzNSZ2UyS2tYNG9ueUtKMnYxd3dBSmk0dmd3ZFVqLXR0U1gyWlJwZHZxRUM3TG9sWkgzZ2JLdk5sODg3ZzBNV19GaGdfQ3BnVHlRelJ1OGNXTGY5Q0lTQ2hKdnRtMi1jOUxwb1l6WnlZbGRNblZuVXJ6d3BndGdRNk85Y0dVMHNySFhnNmNMSHo?oc=5",
+      "source": "The Week",
+      "category": "World",
+      "publishedAt": "2027-01-01T13:15:09Z"
     },
     {
       "id": "66dcff4add101bc111da",
@@ -1988,6 +2031,6 @@
       "publishedAt": "2026-12-26T05:43:00Z"
     }
   ],
-  "lastUpdated": "2027-01-01T22:07:20Z",
-  "updatedAt": "2027-01-01T22:07:20Z"
+  "lastUpdated": "2027-01-02T02:50:27Z",
+  "updatedAt": "2027-01-02T02:50:27Z"
 }
