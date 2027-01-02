@@ -240,68 +240,153 @@
     "showStaleDatabaseWarning": true
   },
   "changeLog": {
-    "lastRun": "2027-01-02T10:00:40Z",
-    "lastSuccessfulRun": "2027-01-02T02:50:27Z",
-    "lastUpdated": "2027-01-02T10:00:40Z",
-    "articlesAdded": 0,
+    "lastRun": "2027-01-02T17:00:11Z",
+    "lastSuccessfulRun": "2027-01-02T17:00:11Z",
+    "lastUpdated": "2027-01-02T17:00:11Z",
+    "articlesAdded": 11,
     "articlesUpdated": 0,
-    "duplicatesRemoved": 0,
-    "failedSources": [
-      {
-        "source": "world_global",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "sdg_cities",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "india_news",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "technology_news",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "environment_news",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "india_environment",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "disaster_global",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "disaster_india",
-        "error": "HTTP Error 503: Service Unavailable"
-      },
-      {
-        "source": "weather_global",
-        "error": "HTTP Error 503: Service Unavailable"
-      }
+    "duplicatesRemoved": 16,
+    "failedSources": [],
+    "newArticleIds": [
+      "8aca463d103c7a024e64",
+      "bfe6fc337e688bc79e45",
+      "24b34e698b55a3239a11",
+      "56b61a575394a63cc0ba",
+      "44dcf848c03a27b7fa8f",
+      "810b9a47faaa5eb2e6a1",
+      "4fbd6597be6aef0f69d9",
+      "722c1bf586e7c79840df",
+      "37ce7fe3527f620812f3",
+      "e2d6704cb67117b2193b",
+      "4334d9e71bc32d0f6de8"
     ],
-    "newArticleIds": [],
     "updatedArticleIds": [],
-    "articlesRemoved": 1,
-    "successfulSources": 0
+    "articlesRemoved": 4,
+    "successfulSources": 9
   },
   "statistics": {
-    "totalArticles": 175,
+    "totalArticles": 182,
     "categories": {
-      "World": 159,
+      "World": 165,
       "India": 1,
       "Technology": 1,
-      "Environment": 4,
-      "Disaster": 10
+      "Environment": 6,
+      "Disaster": 9
     },
-    "successfulSources": 0,
-    "failedSources": 9
+    "successfulSources": 9,
+    "failedSources": 0
   },
   "articles": [
+    {
+      "id": "8aca463d103c7a024e64",
+      "title": "How Mirra Andreeva can replace Elena Rybakina as world No 1 at the Brisbane International - Tennis365",
+      "description": "How Mirra Andreeva can replace Elena Rybakina as world No 1 at the Brisbane International Tennis365",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU2RvbFhaNmtXYWZuVHBTb1BWZzdqQTY0Y3VKYlQwdTNXLTZUTGNYSVVKaXhQa3lXTlpJMjhOem5iNER0OWk1czRwbnR1di1PeVNTZTI4UWxyLXg1SHV6MnpkcVNCMFZadVFndmVnVnB5NGtTSEtFbHZOMHNseDlhR1ZvTGMyRDA2MnhGUlg4YTIyTUtjNXI1MDNCMDBnSmJEMjNSdHZYMV9nNElqZ1hBcWY5ekx0Nk1T?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU2RvbFhaNmtXYWZuVHBTb1BWZzdqQTY0Y3VKYlQwdTNXLTZUTGNYSVVKaXhQa3lXTlpJMjhOem5iNER0OWk1czRwbnR1di1PeVNTZTI4UWxyLXg1SHV6MnpkcVNCMFZadVFndmVnVnB5NGtTSEtFbHZOMHNseDlhR1ZvTGMyRDA2MnhGUlg4YTIyTUtjNXI1MDNCMDBnSmJEMjNSdHZYMV9nNElqZ1hBcWY5ekx0Nk1T?oc=5",
+      "source": "Tennis365",
+      "category": "World",
+      "publishedAt": "2027-01-02T16:06:53Z"
+    },
+    {
+      "id": "d5a74fa2fb9279f0828e",
+      "title": "A ‘whirlwind’ December: Team Summit athletes sweep world cups, break records and qualify for international tournaments - SummitDaily.com",
+      "description": "A ‘whirlwind’ December: Team Summit athletes sweep world cups, break records and qualify for international tournaments SummitDaily.com",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZzZ1MFhXd255Z2dkNk5vOGhvNW9GVmVabmhodTROYTdXYW83Zml3U3o0d1FEZ0dueTFuMDF1eFdnS2RFcmNOUkM5a0RzY201WGI2QmU5RnQ4YXZjS3lCMnloaG9HZl93SXk4ZW85QzM0NzNpMDk2clN5RnIzNmhsMmE2MndHTDJTSDY5YlBvZGUyaUpNa1hGa0pnTEpsZHJKbUR4dERFcWVHWU05bDZ5TmhUM216Q3VOM3VPMTNCUEd4NWxaRmFncmdpQk00N1NCWlZiNTNpdjd1MF9POHNfenhn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZzZ1MFhXd255Z2dkNk5vOGhvNW9GVmVabmhodTROYTdXYW83Zml3U3o0d1FEZ0dueTFuMDF1eFdnS2RFcmNOUkM5a0RzY201WGI2QmU5RnQ4YXZjS3lCMnloaG9HZl93SXk4ZW85QzM0NzNpMDk2clN5RnIzNmhsMmE2MndHTDJTSDY5YlBvZGUyaUpNa1hGa0pnTEpsZHJKbUR4dERFcWVHWU05bDZ5TmhUM216Q3VOM3VPMTNCUEd4NWxaRmFncmdpQk00N1NCWlZiNTNpdjd1MF9POHNfenhn?oc=5",
+      "source": "SummitDaily.com",
+      "category": "World",
+      "publishedAt": "2027-01-02T12:59:00Z"
+    },
+    {
+      "id": "bfe6fc337e688bc79e45",
+      "title": "Trump EPA hurting environment, public health - Wisconsin State Journal",
+      "description": "Trump EPA hurting environment, public health Wisconsin State Journal",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSFAybjNEa3AxMGNDZTlJWERRS2xSLWQ5VEFfcElTNXRDa0U2STZmdjZjWGJ6SUYzelB2U290SER2dERybER4NG5veXZybzdISGpLdFUySTJhYkVER2p0VUEyR2JRWFhFS0V0RHlSUGtnYzJJVkJHNGtNUHlBQ3dJaDVqRkRSQnp2c1NSNw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSFAybjNEa3AxMGNDZTlJWERRS2xSLWQ5VEFfcElTNXRDa0U2STZmdjZjWGJ6SUYzelB2U290SER2dERybER4NG5veXZybzdISGpLdFUySTJhYkVER2p0VUEyR2JRWFhFS0V0RHlSUGtnYzJJVkJHNGtNUHlBQ3dJaDVqRkRSQnp2c1NSNw?oc=5",
+      "source": "Wisconsin State Journal",
+      "category": "Environment",
+      "publishedAt": "2027-01-02T12:40:00Z"
+    },
+    {
+      "id": "24b34e698b55a3239a11",
+      "title": "KA Paul seeks global intervention to halt wars, urges US lawmakers to remove Trump - ANI News",
+      "description": "KA Paul seeks global intervention to halt wars, urges US lawmakers to remove Trump ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZFdSdGdxbHl4S01VMnFBYUtuRjJWOTJ3RWE2VEpueW8tWlJGZXc1cHJMdVNsZFhlLW1nU2dwdmNPZWYxeFhTR2J2VEppMWFyaGhqUnVTY3c0MkdxQlJRcU01SzJGeWlBMmhab1pBMEZYVU5mRmRKTmtxOHFVandkMU96OXB4d18xamhiWUV6djVQQnBzUXIwX0lZS3l6blR3dXhRNms0NVNrQjJlOGtqZm03SkJkWFJTaDZBRVpGOEtnamZIMjUySXhHelVSeEdQOFQtbU0zR0pweXQtY0tv?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZFdSdGdxbHl4S01VMnFBYUtuRjJWOTJ3RWE2VEpueW8tWlJGZXc1cHJMdVNsZFhlLW1nU2dwdmNPZWYxeFhTR2J2VEppMWFyaGhqUnVTY3c0MkdxQlJRcU01SzJGeWlBMmhab1pBMEZYVU5mRmRKTmtxOHFVandkMU96OXB4d18xamhiWUV6djVQQnBzUXIwX0lZS3l6blR3dXhRNms0NVNrQjJlOGtqZm03SkJkWFJTaDZBRVpGOEtnamZIMjUySXhHelVSeEdQOFQtbU0zR0pweXQtY0tv?oc=5",
+      "source": "ANI News",
+      "category": "World",
+      "publishedAt": "2027-01-02T11:55:00Z"
+    },
+    {
+      "id": "56b61a575394a63cc0ba",
+      "title": "The World at the Mercy of Power in 2026: Imperial ambitions, wars, authoritarianism and the struggle for a just international order - IndiaTomorrow",
+      "description": "The World at the Mercy of Power in 2026: Imperial ambitions, wars, authoritarianism and the struggle for a just international order IndiaTomorrow",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUmRhQ1RRQnVCdHhlbGJqa2Vsb3JrcjJfdjhCczVMM0xCM3pWMS1iMFZYbUFJdFdBbnRGVnlMR1dXRExlMk5FczgzRHUzWnNiSHhBMWN4S0xUakQxRGNJVlBrYXFha2NrbkFDdFU5blJzMmtudzBqRDNLUGFyOE5IMnlGNHdYVzJCMFJCT3YxcUNfNXRYYklBc1VOYTJqbmZZVEZQcHpDZG5TV0NqMzBWS0dQVlBMTWR2Qk1sVzFqNF93d0s1YXRpaHQtQVZidGpJcWhDbDg2QXIyU1ZNS2pRQVJWREpDeHA5NGJ2MEdYakd5VnJZTDE0VkdB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUmRhQ1RRQnVCdHhlbGJqa2Vsb3JrcjJfdjhCczVMM0xCM3pWMS1iMFZYbUFJdFdBbnRGVnlMR1dXRExlMk5FczgzRHUzWnNiSHhBMWN4S0xUakQxRGNJVlBrYXFha2NrbkFDdFU5blJzMmtudzBqRDNLUGFyOE5IMnlGNHdYVzJCMFJCT3YxcUNfNXRYYklBc1VOYTJqbmZZVEZQcHpDZG5TV0NqMzBWS0dQVlBMTWR2Qk1sVzFqNF93d0s1YXRpaHQtQVZidGpJcWhDbDg2QXIyU1ZNS2pRQVJWREpDeHA5NGJ2MEdYakd5VnJZTDE0VkdB?oc=5",
+      "source": "IndiaTomorrow",
+      "category": "World",
+      "publishedAt": "2027-01-02T10:04:38Z"
+    },
+    {
+      "id": "44dcf848c03a27b7fa8f",
+      "title": "Ireland international left bewildered by 'absolute joke' World Rugby award - Wales Online",
+      "description": "Ireland international left bewildered by 'absolute joke' World Rugby award Wales Online",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONFk2Wk9qZjZ6TW5iUDIxMmxEc0h3Y2ZURVo3VGs0Nkxhc3BVdDZvNVRVeXByblFSWDFjelRPQ2JjeWhpUUp5aGs0SkV0eTV5MVNxcUI4cEZlWHNVNmxZX0tDSGloZE0yU1JadjFzSWF2LWRrd0hCLURJRkgxcTZ4Q0VTcFhBcGJ4ckRpbk95eFJlZE03Y09yN3ZoZFhFd0J1bVNMa0Z4Y3h3SGMw0gGyAUFVX3lxTE00RWVWMG81SDBLNjhIa0pscDE1dmtrdFNQdDh1Q0RCbWFnRXpmYUxEUDJBWDhpc3hMNWxvdU5pN213Z3BPaVhWb1hLMmd6YmprOEQyY2JOU09EbVo1ODR0ZDFBdklrYndGVWZJYnUtWkkyQWVyWlYyc0Z0bENoRFpsSTJpdUl0LS1sTndhVmpucE9wVTF4WE9YNmhlUVdFSnBSNmw1SzBkaHFXUmoySFlVMGc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONFk2Wk9qZjZ6TW5iUDIxMmxEc0h3Y2ZURVo3VGs0Nkxhc3BVdDZvNVRVeXByblFSWDFjelRPQ2JjeWhpUUp5aGs0SkV0eTV5MVNxcUI4cEZlWHNVNmxZX0tDSGloZE0yU1JadjFzSWF2LWRrd0hCLURJRkgxcTZ4Q0VTcFhBcGJ4ckRpbk95eFJlZE03Y09yN3ZoZFhFd0J1bVNMa0Z4Y3h3SGMw0gGyAUFVX3lxTE00RWVWMG81SDBLNjhIa0pscDE1dmtrdFNQdDh1Q0RCbWFnRXpmYUxEUDJBWDhpc3hMNWxvdU5pN213Z3BPaVhWb1hLMmd6YmprOEQyY2JOU09EbVo1ODR0ZDFBdklrYndGVWZJYnUtWkkyQWVyWlYyc0Z0bENoRFpsSTJpdUl0LS1sTndhVmpucE9wVTF4WE9YNmhlUVdFSnBSNmw1SzBkaHFXUmoySFlVMGc?oc=5",
+      "source": "Wales Online",
+      "category": "World",
+      "publishedAt": "2027-01-02T09:11:00Z"
+    },
+    {
+      "id": "810b9a47faaa5eb2e6a1",
+      "title": "Wife of Ecuador international footballer killed in shooting - İdman.Biz",
+      "description": "Wife of Ecuador international footballer killed in shooting İdman.Biz",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxUmpoYjhxRzBlbUhEbVNiS2ZWdDNsNTdZbUJ2c3JYSUs0TmxJUHA1aHpwUkNEMF9UNktLVUdCMHFwRFNpa1MtV2k1U2RaY3NSZUJQZm9LRWs1TUpDZTFlNQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxUmpoYjhxRzBlbUhEbVNiS2ZWdDNsNTdZbUJ2c3JYSUs0TmxJUHA1aHpwUkNEMF9UNktLVUdCMHFwRFNpa1MtV2k1U2RaY3NSZUJQZm9LRWs1TUpDZTFlNQ?oc=5",
+      "source": "İdman.Biz",
+      "category": "World",
+      "publishedAt": "2027-01-02T07:57:00Z"
+    },
+    {
+      "id": "4fbd6597be6aef0f69d9",
+      "title": "\"They might not be seen playing in India in international cricket after this\": Aakash on Rohit-Virat's presence in Zimbabwe ODIs - ANI News",
+      "description": "\"They might not be seen playing in India in international cricket after this\": Aakash on Rohit-Virat's presence in Zimbabwe ODIs ANI News",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQZS16M1pfZHlXMXJRRG41LTlSeFptVEd4cVpDQ01OZGdBNXZzQ0VzZnhlcFZKYVcxM3FPdkV4UFJIdHk0bEJBaEhVMVBFZF9RcmtUTGM3T3ExNjljQ2o0TzJjMU9HemVXSmQ0WVQ2cnNxWG4zSndUTU5ubUJKQTVmZzJiT1M5Ql94TDBDZXVnR2tVRXBUVDZwdFZaWW9aZzFpQU82aVB5eUZPWURuSW1wT1JIbzFxN0k4eGJpSklCdVBXcVNxSXhjdnFPbVJvcnlEWUJIT1M1X0h5RTZNbk1pUW5nYUZBZTVRQ1ZOb01JaGtwVDVrNWd5c3FhNWcwd2d0SFFBb3pOc0ZVTWR2X24w?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQZS16M1pfZHlXMXJRRG41LTlSeFptVEd4cVpDQ01OZGdBNXZzQ0VzZnhlcFZKYVcxM3FPdkV4UFJIdHk0bEJBaEhVMVBFZF9RcmtUTGM3T3ExNjljQ2o0TzJjMU9HemVXSmQ0WVQ2cnNxWG4zSndUTU5ubUJKQTVmZzJiT1M5Ql94TDBDZXVnR2tVRXBUVDZwdFZaWW9aZzFpQU82aVB5eUZPWURuSW1wT1JIbzFxN0k4eGJpSklCdVBXcVNxSXhjdnFPbVJvcnlEWUJIT1M1X0h5RTZNbk1pUW5nYUZBZTVRQ1ZOb01JaGtwVDVrNWd5c3FhNWcwd2d0SFFBb3pOc0ZVTWR2X24w?oc=5",
+      "source": "ANI News",
+      "category": "World",
+      "publishedAt": "2027-01-02T07:48:00Z"
+    },
+    {
+      "id": "722c1bf586e7c79840df",
+      "title": "Czech hockey player David Pastrnak reaches 40 points in the NHL — Radio Prague International - UA.NEWS",
+      "description": "Czech hockey player David Pastrnak reaches 40 points in the NHL — Radio Prague International UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUVFwTXU1dVljSWZaRUltMlJQU0VLbFBmcElGdTQ1TUJmV0I0a2Q5RHRKYWNRZ09FMktkeFRTUzQxbVZGYU5zNzhzbXpFOHNhUUVJYWZETVNXWTc3RU9taHgtbGlwNU9rbGFQZUJfV2lqeU1abDdnbUtDSm14RlBvaXF1UDZHbHZPUjltU2poVENsUlUyRDk0VVVvQTdCZW1ZR2NiYkc3UktmYlJHNUVBWkwzQzExajA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUVFwTXU1dVljSWZaRUltMlJQU0VLbFBmcElGdTQ1TUJmV0I0a2Q5RHRKYWNRZ09FMktkeFRTUzQxbVZGYU5zNzhzbXpFOHNhUUVJYWZETVNXWTc3RU9taHgtbGlwNU9rbGFQZUJfV2lqeU1abDdnbUtDSm14RlBvaXF1UDZHbHZPUjltU2poVENsUlUyRDk0VVVvQTdCZW1ZR2NiYkc3UktmYlJHNUVBWkwzQzExajA?oc=5",
+      "source": "UA.NEWS",
+      "category": "World",
+      "publishedAt": "2027-01-02T05:34:35Z"
+    },
+    {
+      "id": "37ce7fe3527f620812f3",
+      "title": "Drones were defensive, says Havana as it opens up site of US attack to international media - Irish Independent",
+      "description": "Drones were defensive, says Havana as it opens up site of US attack to international media Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcGRHbmNtbmw3eWpLZDBlYk1SNjN1YUtRNW04dkZPeUhHRmJ1VzJrYkViZlFwdGl1dGZIXzQzY09KNVNqYkRKczZzem8xcS0xSW9mdGQxVF96Sk9PVGJDQVRsNmdVYUVjQ2lkYzQzSk05WDhCWGRPZDJmVl9SNFAzYlBoSGVBSzQ1dmJWLVpIazVtdFVwRzJYUHJhTnF2ZWxBNTRZeEd6TkhhXzZMUnpUX1prQmZ4SnF2VG1qRzFBZFYyWk05aWc3TnJ5dVdNMDdVeDRhYVVFU2Q4SlVV?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcGRHbmNtbmw3eWpLZDBlYk1SNjN1YUtRNW04dkZPeUhHRmJ1VzJrYkViZlFwdGl1dGZIXzQzY09KNVNqYkRKczZzem8xcS0xSW9mdGQxVF96Sk9PVGJDQVRsNmdVYUVjQ2lkYzQzSk05WDhCWGRPZDJmVl9SNFAzYlBoSGVBSzQ1dmJWLVpIazVtdFVwRzJYUHJhTnF2ZWxBNTRZeEd6TkhhXzZMUnpUX1prQmZ4SnF2VG1qRzFBZFYyWk05aWc3TnJ5dVdNMDdVeDRhYVVFU2Q4SlVV?oc=5",
+      "source": "Irish Independent",
+      "category": "World",
+      "publishedAt": "2027-01-02T05:30:00Z"
+    },
+    {
+      "id": "e2d6704cb67117b2193b",
+      "title": "Iran war: Air India diverts 10 international flights, IndiGo cancels Gulf services; check affected routes - Moneycontrol.com",
+      "description": "Iran war: Air India diverts 10 international flights, IndiGo cancels Gulf services; check affected routes Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQME4ybTFJNUtra0pqWU5fa2lONWRsODlMNS1fQmY4TXBQVy1NQ0xYMmZyNl95ZUpibDkxeDVJbERnazNmc01GejBKajhGV3JSQjM0NzgzYmxBeFphcHA3WHh4MUVVM2NTa1RVUmdFazhJRmppeHN5d2xxUUZpVW1pZ1BhV1lRM1VQWUxaUUZxZHk1YkJLb2JPTnBVNi15dXRXMzdDY25YVVNDZHpTczdXVU44LW94SnlEOWJ5WE9MNHUwcjJNOG5ubEM1TVJnZm1pVmxyMjRDaEJ6ai1qdjYxcmFILTBxazk5SGfSAe8BQVVfeXFMT1FoQkc0X0l3RGFFUGFnZ3lXLVBwWWg4dWZncVpXa1hzaEw4TzkyeE43Z2hGWEZ4ZFRYZi1sc09jT1pfcTFEWFd5dDc2SVZ0RzRiTll1NVVPSEtXZE9NYXZyQUNxY1lyQXNZOGdpWk5iQmYyVG5FaEYyN3puS29ZUFMzekU0SmUzdXRMTVptdEVFQTROX0J0WU5uR0Z1ZDdYaU1IdURQMEpDX01JUW12MUZsSy1GeTk1MmhqT0FqQWNoTWU0a1JpM19mUmJjT2lLR3FRTGpYem1CaFJYb0t4djFvYVlNRTlzR2ZxRTBld1E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQME4ybTFJNUtra0pqWU5fa2lONWRsODlMNS1fQmY4TXBQVy1NQ0xYMmZyNl95ZUpibDkxeDVJbERnazNmc01GejBKajhGV3JSQjM0NzgzYmxBeFphcHA3WHh4MUVVM2NTa1RVUmdFazhJRmppeHN5d2xxUUZpVW1pZ1BhV1lRM1VQWUxaUUZxZHk1YkJLb2JPTnBVNi15dXRXMzdDY25YVVNDZHpTczdXVU44LW94SnlEOWJ5WE9MNHUwcjJNOG5ubEM1TVJnZm1pVmxyMjRDaEJ6ai1qdjYxcmFILTBxazk5SGfSAe8BQVVfeXFMT1FoQkc0X0l3RGFFUGFnZ3lXLVBwWWg4dWZncVpXa1hzaEw4TzkyeE43Z2hGWEZ4ZFRYZi1sc09jT1pfcTFEWFd5dDc2SVZ0RzRiTll1NVVPSEtXZE9NYXZyQUNxY1lyQXNZOGdpWk5iQmYyVG5FaEYyN3puS29ZUFMzekU0SmUzdXRMTVptdEVFQTROX0J0WU5uR0Z1ZDdYaU1IdURQMEpDX01JUW12MUZsSy1GeTk1MmhqT0FqQWNoTWU0a1JpM19mUmJjT2lLR3FRTGpYem1CaFJYb0t4djFvYVlNRTlzR2ZxRTBld1E?oc=5",
+      "source": "Moneycontrol.com",
+      "category": "World",
+      "publishedAt": "2027-01-02T03:49:30Z"
+    },
     {
       "id": "7c77f9ba73858d955f3e",
       "title": "UAE says detected 'missile threat' targeting its territory - International - World - Ahram Online",
@@ -333,14 +418,14 @@
       "publishedAt": "2027-01-02T01:01:09Z"
     },
     {
-      "id": "d5a74fa2fb9279f0828e",
-      "title": "A ‘whirlwind’ December: Team Summit athletes sweep world cups, break records and qualify for international tournaments - SummitDaily.com",
-      "description": "A ‘whirlwind’ December: Team Summit athletes sweep world cups, break records and qualify for international tournaments SummitDaily.com",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZzZ1MFhXd255Z2dkNk5vOGhvNW9GVmVabmhodTROYTdXYW83Zml3U3o0d1FEZ0dueTFuMDF1eFdnS2RFcmNOUkM5a0RzY201WGI2QmU5RnQ4YXZjS3lCMnloaG9HZl93SXk4ZW85QzM0NzNpMDk2clN5RnIzNmhsMmE2MndHTDJTSDY5YlBvZGUyaUpNa1hGa0pnTEpsZHJKbUR4dERFcWVHWU05bDZ5TmhUM216Q3VOM3VPMTNCUEd4NWxaRmFncmdpQk00N1NCWlZiNTNpdjd1MF9POHNfenhn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZzZ1MFhXd255Z2dkNk5vOGhvNW9GVmVabmhodTROYTdXYW83Zml3U3o0d1FEZ0dueTFuMDF1eFdnS2RFcmNOUkM5a0RzY201WGI2QmU5RnQ4YXZjS3lCMnloaG9HZl93SXk4ZW85QzM0NzNpMDk2clN5RnIzNmhsMmE2MndHTDJTSDY5YlBvZGUyaUpNa1hGa0pnTEpsZHJKbUR4dERFcWVHWU05bDZ5TmhUM216Q3VOM3VPMTNCUEd4NWxaRmFncmdpQk00N1NCWlZiNTNpdjd1MF9POHNfenhn?oc=5",
-      "source": "SummitDaily.com",
-      "category": "World",
-      "publishedAt": "2027-01-01T18:59:07Z"
+      "id": "4334d9e71bc32d0f6de8",
+      "title": "Trump says climate change is a hoax. His administration is trying to shape a climate measure. - Politico",
+      "description": "Trump says climate change is a hoax. His administration is trying to shape a climate measure. Politico",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQnQ3LW96WDl5OHVqb3VjQXh3V0xkWVg1eS03SUUzRko0em5scVNnRzdQeXFFaGw0QXZqSlJPTUxxLW5IY0hNR1NhaXBFTktRTW1EX01FWkptYm04amQxdnJDbXRGZnhoTi0yaVFXMWJPR1FYOE03ZUV2djhRNnBWNGNmc3JYR1YydGx5R3RiSXd6Sk40R3lFZndQWU9McnhPSFNuX2Z3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQnQ3LW96WDl5OHVqb3VjQXh3V0xkWVg1eS03SUUzRko0em5scVNnRzdQeXFFaGw0QXZqSlJPTUxxLW5IY0hNR1NhaXBFTktRTW1EX01FWkptYm04amQxdnJDbXRGZnhoTi0yaVFXMWJPR1FYOE03ZUV2djhRNnBWNGNmc3JYR1YydGx5R3RiSXd6Sk40R3lFZndQWU9McnhPSFNuX2Z3?oc=5",
+      "source": "Politico",
+      "category": "Environment",
+      "publishedAt": "2027-01-01T17:00:00Z"
     },
     {
       "id": "64418e8d8fe68cc5b9e9",
@@ -2011,48 +2096,8 @@
       "source": "Manchester Evening News",
       "category": "World",
       "publishedAt": "2026-12-26T17:11:00Z"
-    },
-    {
-      "id": "9b59fc4610cf6ae279ec",
-      "title": "The WHO launches an international appeal after detecting three cases of MERS-CoV in China - MARCA",
-      "description": "The WHO launches an international appeal after detecting three cases of MERS-CoV in China MARCA",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOUppUDRVZmItSlo0dzI1ajBhNlA3VV80M3pLdWEtNjRaZEZudm9nYzhiVnNfSld0Mi1xbjNJeFUzeExqNTRsNVJSSngwNFVGVDFlRFdJeEpvRm9ZNW9Mcl80eW9PbEk0UUZCb0xKVVJESHpmQWF0LUpiOWpvQkd0dXNHZC11U2MxQV9JS2g1NHMtM09Xd3BucWpSX2Y2cmN4c1JyN1BIQmJhRjBLSEZlN2xSb3FjZmNRcEplUHFyTkx6bFlja25ISGVwZV9CN0plclAzLWtuU0x2RzlzTW1tSjRLMUtZQdIB5gFBVV95cUxNQzFLcmFBZUF2c1BtZFRRQUZSM3BpSmpBUWI2Vm5qQkhnVklQMXpmbG1ESF9WX3F4TS1zbHJBZGoxVDBBMGdzVmNnTTJUbjlyN29aYUhvNmVtajVvV0pXRDgtbUZabXVCanJISlBVQWVBVVVJeHZyc3R4VWg3ZTcxenBtUVF2T092YV9uc055T0g5Q2djYzFQbUc2U3NWekNyMC1OMTRKOEJnN2ZfNGt0azdYUUNjZjYyLW9pc1Z4WWpYUlAweWI0VE1SbEZ2YlBaOENLeG9vcmdKTzNVS2YxTkp6dVFrdw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOUppUDRVZmItSlo0dzI1ajBhNlA3VV80M3pLdWEtNjRaZEZudm9nYzhiVnNfSld0Mi1xbjNJeFUzeExqNTRsNVJSSngwNFVGVDFlRFdJeEpvRm9ZNW9Mcl80eW9PbEk0UUZCb0xKVVJESHpmQWF0LUpiOWpvQkd0dXNHZC11U2MxQV9JS2g1NHMtM09Xd3BucWpSX2Y2cmN4c1JyN1BIQmJhRjBLSEZlN2xSb3FjZmNRcEplUHFyTkx6bFlja25ISGVwZV9CN0plclAzLWtuU0x2RzlzTW1tSjRLMUtZQdIB5gFBVV95cUxNQzFLcmFBZUF2c1BtZFRRQUZSM3BpSmpBUWI2Vm5qQkhnVklQMXpmbG1ESF9WX3F4TS1zbHJBZGoxVDBBMGdzVmNnTTJUbjlyN29aYUhvNmVtajVvV0pXRDgtbUZabXVCanJISlBVQWVBVVVJeHZyc3R4VWg3ZTcxenBtUVF2T092YV9uc055T0g5Q2djYzFQbUc2U3NWekNyMC1OMTRKOEJnN2ZfNGt0azdYUUNjZjYyLW9pc1Z4WWpYUlAweWI0VE1SbEZ2YlBaOENLeG9vcmdKTzNVS2YxTkp6dVFrdw?oc=5",
-      "source": "MARCA",
-      "category": "World",
-      "publishedAt": "2026-12-26T15:52:19Z"
-    },
-    {
-      "id": "c34146e95d1a4c347811",
-      "title": "College Hockey Players Take International Stage at World Juniors - College Hockey, Inc.",
-      "description": "College Hockey Players Take International Stage at World Juniors College Hockey, Inc.",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcC10dEQxbi1Za1hmZTJUOE1nUHhtWGlweDBHY1VJbHcyOEhPX09ULVRlaWRiVTNpWHNtRGtPY0xBVFZibEQ3Ry1OaEhuQWZITWxaelhHY1F6RVJhb3BlOWxRTFJtTzVkTDRPcVkwbDJkUnlVRHUzRzZkV2xZSTZPZThaSHRWQnJscGhCRzQtRTQzRnk5MWxYNjJicnRJSVNFbmtBbnNXMXJaQQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcC10dEQxbi1Za1hmZTJUOE1nUHhtWGlweDBHY1VJbHcyOEhPX09ULVRlaWRiVTNpWHNtRGtPY0xBVFZibEQ3Ry1OaEhuQWZITWxaelhHY1F6RVJhb3BlOWxRTFJtTzVkTDRPcVkwbDJkUnlVRHUzRzZkV2xZSTZPZThaSHRWQnJscGhCRzQtRTQzRnk5MWxYNjJicnRJSVNFbmtBbnNXMXJaQQ?oc=5",
-      "source": "College Hockey, Inc.",
-      "category": "World",
-      "publishedAt": "2026-12-26T15:52:10Z"
-    },
-    {
-      "id": "6ee1499c498c1a5d14b6",
-      "title": "Elections 2027: votes in over 40 countries to reshape world politics - Euronews.com",
-      "description": "Elections 2027: votes in over 40 countries to reshape world politics Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbXhPaFFPMlN4Z01nY0d6djVWeUdhMm5pWmxEWmI0UHdUVThxdEsyOGtjRGEzQUgtVlFGSlI0bV9ZcEhRRUhNRVRwZ2p1Rk5LQnB6RXo0Z0VFRGkzQXhCZzFDMXpVdDh0SFhzQmpYWDg1bEppaF9uMkVFbGNJNURubVJfTHpYUGx4SWFBZU5JMUFQREs5eENQZzhna2hhYWhwLU9uWlAzMzFfQ0F6RXpCWA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbXhPaFFPMlN4Z01nY0d6djVWeUdhMm5pWmxEWmI0UHdUVThxdEsyOGtjRGEzQUgtVlFGSlI0bV9ZcEhRRUhNRVRwZ2p1Rk5LQnB6RXo0Z0VFRGkzQXhCZzFDMXpVdDh0SFhzQmpYWDg1bEppaF9uMkVFbGNJNURubVJfTHpYUGx4SWFBZU5JMUFQREs5eENQZzhna2hhYWhwLU9uWlAzMzFfQ0F6RXpCWA?oc=5",
-      "source": "Euronews.com",
-      "category": "World",
-      "publishedAt": "2026-12-26T14:59:27Z"
-    },
-    {
-      "id": "eb15581ce96a56987a2a",
-      "title": "Climate Yearender 2026: Heatwaves, Floods And Extreme Weather That Shook India - Dynamite News",
-      "description": "Climate Yearender 2026: Heatwaves, Floods And Extreme Weather That Shook India Dynamite News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZW5ZQXJQTmpCSzFQaGlxV2N3VkJoS1EydGQxcGFvcEVrRi0xMVdGbDVBVXhqTEREWkFDS2R0eVZGZGRvTFBERkExcURoUFotT3ZJdF9nY0FxOU5nVF80UE9YNkdtbi1XYmFISGFjR3k4TGlzRzRYMGZVTF83TUs1ZnJNRGx3eEl5OU43QWZaSFFFZW5WTXMxZE84VU0zQVZkSXNVLUlpOFlXRTQ5R3piZXNn0gG3AUFVX3lxTFA0WjdPR1JtUHJVSklDZ01reEp6aXJ0U1hUcnNobnBDUHpubzlrLV9TZVA3R3QwYV9hLVp4TGZSLWE5OHdnUVlKRGlQd1M1enZvSjdKM0FnTnI4a0hpb1RWWlI0Um1FU25nN2o0RDd2YnFHV2MwWVFPQnFIcXJUOXFEQkdQZG92UDU4Mm04RFpJT0hVbk1KMnJWTThMeWV5UW5ac1Bvdks0cXY5TzhTMUxKN3BxRG9kVQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZW5ZQXJQTmpCSzFQaGlxV2N3VkJoS1EydGQxcGFvcEVrRi0xMVdGbDVBVXhqTEREWkFDS2R0eVZGZGRvTFBERkExcURoUFotT3ZJdF9nY0FxOU5nVF80UE9YNkdtbi1XYmFISGFjR3k4TGlzRzRYMGZVTF83TUs1ZnJNRGx3eEl5OU43QWZaSFFFZW5WTXMxZE84VU0zQVZkSXNVLUlpOFlXRTQ5R3piZXNn0gG3AUFVX3lxTFA0WjdPR1JtUHJVSklDZ01reEp6aXJ0U1hUcnNobnBDUHpubzlrLV9TZVA3R3QwYV9hLVp4TGZSLWE5OHdnUVlKRGlQd1M1enZvSjdKM0FnTnI4a0hpb1RWWlI0Um1FU25nN2o0RDd2YnFHV2MwWVFPQnFIcXJUOXFEQkdQZG92UDU4Mm04RFpJT0hVbk1KMnJWTThMeWV5UW5ac1Bvdks0cXY5TzhTMUxKN3BxRG9kVQ?oc=5",
-      "source": "Dynamite News",
-      "category": "Disaster",
-      "publishedAt": "2026-12-26T14:35:54Z"
     }
   ],
-  "lastUpdated": "2027-01-02T10:00:40Z",
-  "updatedAt": "2027-01-02T10:00:40Z"
+  "lastUpdated": "2027-01-02T17:00:11Z",
+  "updatedAt": "2027-01-02T17:00:11Z"
 }
